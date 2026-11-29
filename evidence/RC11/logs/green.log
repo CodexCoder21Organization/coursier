@@ -1,0 +1,11 @@
+=============== cache.jvm[2.13.16].test.testOnly...che.ProtocolHandlerFactoryTests ===============
+[202/306] cache.jvm[2.13.16].compile
+[202] [info] compiling 1 Scala source to /home/leslie/.claude/lane-scratch-kc1126/work/RC11/workspace/coursier/out/cache/jvm/2.13.16/compile.dest/classes ...
+[202] [info] done compiling
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.ProtocolHandlerFactoryTests.declining custom factory uses discovered handler [2m149ms[0m  
+[306] [32m+[39m coursier.cache.ProtocolHandlerFactoryTests.accepting custom factory wins over discovered handler [2m4ms[0m  
+[306] [32m+[39m coursier.cache.ProtocolHandlerFactoryTests.discovered handler works without custom factory [2m3ms[0m  
+[306] Tests: 3, Passed: 3, Failed: 0
+[306/306] =============== cache.jvm[2.13.16].test.t...otocolHandlerFactoryTests =============== 4s

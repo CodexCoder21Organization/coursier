@@ -1,0 +1,58 @@
+{
+  "red": {
+    "summary": {
+      "tests": "3",
+      "failures": "1",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.16"
+    },
+    "cases": [
+      {
+        "name": "declining custom factory uses discovered handler",
+        "time": "0.131",
+        "result": "FAIL"
+      },
+      {
+        "name": "accepting custom factory wins over discovered handler",
+        "time": "0.025",
+        "result": "PASS"
+      },
+      {
+        "name": "discovered handler works without custom factory",
+        "time": "0.004",
+        "result": "PASS"
+      }
+    ],
+    "exit": "1"
+  },
+  "green": {
+    "summary": {
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.156"
+    },
+    "cases": [
+      {
+        "name": "declining custom factory uses discovered handler",
+        "time": "0.149",
+        "result": "PASS"
+      },
+      {
+        "name": "accepting custom factory wins over discovered handler",
+        "time": "0.004",
+        "result": "PASS"
+      },
+      {
+        "name": "discovered handler works without custom factory",
+        "time": "0.003",
+        "result": "PASS"
+      }
+    ],
+    "exit": "0"
+  },
+  "remaining_java_mill_processes": [],
+  "remaining_fixture_directories": []
+}
