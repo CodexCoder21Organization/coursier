@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites tests="3" failures="0" errors="0" skipped="0" time="0.178">
+        <testsuite name="coursier.cache.ProtocolHandlerFactoryTests" tests="3" failures="0" errors="0" skipped="0" time="0.178" timestamp="2026-11-29T13:13:01">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.cache.ProtocolHandlerFactoryTests" name="declining custom factory uses discovered handler" time="0.172">
+          
+        </testcase><testcase classname="coursier.cache.ProtocolHandlerFactoryTests" name="accepting custom factory wins over discovered handler" time="0.003">
+          
+        </testcase><testcase classname="coursier.cache.ProtocolHandlerFactoryTests" name="discovered handler works without custom factory" time="0.003">
+          
+        </testcase>
+      </testsuite>
+      </testsuites>

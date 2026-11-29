@@ -1,0 +1,57 @@
+[
+  {
+    "run": "red",
+    "exit": "1",
+    "tests": "3",
+    "failures": "1",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.179",
+    "attempts_per_test": 1,
+    "retries": 0
+  },
+  {
+    "run": "red-formatted",
+    "exit": "1",
+    "tests": "3",
+    "failures": "1",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.181",
+    "attempts_per_test": 1,
+    "retries": 0
+  },
+  {
+    "run": "green",
+    "exit": "0",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.178",
+    "attempts_per_test": 1,
+    "retries": 0
+  },
+  {
+    "run": "fix-reverted-red",
+    "exit": "1",
+    "tests": "3",
+    "failures": "1",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.201",
+    "attempts_per_test": 1,
+    "retries": 0
+  },
+  {
+    "run": "final-targeted",
+    "exit": "0",
+    "tests": "76",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "4.703",
+    "attempts_per_test": 1,
+    "retries": 0
+  }
+]

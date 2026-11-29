@@ -1,0 +1,17 @@
+[info] compiling 1 Scala source to /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/out/cache/jvm/2.13.16/compile.dest/classes ...
+[info] done compiling
+-------------------------------- Running Tests --------------------------------
+[31mX[39m coursier.cache.ProtocolHandlerFactoryTests.declining custom factory uses discovered handler [2m171ms[0m 
+  [91m[4mutest.AssertionError[39m[24m: assert(result.isRight)
+  [36mresult[39m: [32mEither[39m[[32mArtifactError[39m, [32mjava[39m.[32mio[39m.[32mFile[39m] = [33mLeft[39m(
+    value = coursier.cache.ArtifactError$DownloadError: download error: Caught java.net.MalformedURLException (unknown protocol: curlfixture) while downloading curlfixture:/tmp/protocol-handler-factory-14652031069951382082/discovered%20artifact.bin. Visit https://get-coursier.io/docs/extra.html#extra-protocols to learn how to handle custom protocols.
+  )
+    [31mutest.asserts.Asserts$.[91massertImpl[39m([91mAsserts.scala[39m:[91m30[39m)
+    [31mcoursier.cache.ProtocolHandlerFactoryTests$.[91mcheck$1[39m([91mProtocolHandlerFactoryTests.scala[39m:[91m43[39m)
+    [31mcoursier.cache.ProtocolHandlerFactoryTests$.[91m$anonfun$tests$9[39m([91mProtocolHandlerFactoryTests.scala[39m:[91m58[39m)
+[32m+[39m coursier.cache.ProtocolHandlerFactoryTests.accepting custom factory wins over discovered handler [2m26ms[0m  
+[32m+[39m coursier.cache.ProtocolHandlerFactoryTests.discovered handler works without custom factory [2m4ms[0m  
+Tests: 3, Passed: 2, Failed: 1
+1 tasks failed
+cache.jvm[2.13.16].test.testOnly 1 tests failed: 
+  coursier.cache.ProtocolHandlerFactoryTests coursier.cache.ProtocolHandlerFactoryTests.declining custom factory uses discovered handler

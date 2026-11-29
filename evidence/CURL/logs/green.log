@@ -1,0 +1,7 @@
+[info] compiling 1 Scala source to /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/out/cache/jvm/2.13.16/compile.dest/classes ...
+[info] done compiling
+-------------------------------- Running Tests --------------------------------
+[32m+[39m coursier.cache.ProtocolHandlerFactoryTests.declining custom factory uses discovered handler [2m172ms[0m  
+[32m+[39m coursier.cache.ProtocolHandlerFactoryTests.accepting custom factory wins over discovered handler [2m3ms[0m  
+[32m+[39m coursier.cache.ProtocolHandlerFactoryTests.discovered handler works without custom factory [2m3ms[0m  
+Tests: 3, Passed: 3, Failed: 0
