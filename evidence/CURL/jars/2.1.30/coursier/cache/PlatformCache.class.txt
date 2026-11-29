@@ -1,0 +1,12 @@
+Compiled from "PlatformCache.scala"
+public abstract class coursier.cache.PlatformCache<F> {
+  public abstract coursier.util.EitherT<F, coursier.cache.ArtifactError, java.io.File> file(coursier.util.Artifact);
+    descriptor: (Lcoursier/util/Artifact;)Lcoursier/util/EitherT;
+
+  public coursier.cache.PlatformCache();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #17                 // Method java/lang/Object."<init>":()V
+       4: return
+}

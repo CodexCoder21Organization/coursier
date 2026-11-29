@@ -1,0 +1,295 @@
+--- 2.1.30/coursier/cache/CacheLocks$.class
++++ 2.1.31/coursier/cache/CacheLocks$.class
+@@ -93,34 +93,33 @@
+ 32: aload 7
+ 34: aload 5
+ 36: aload 4
+-38: aload 6
+-40: invokespecial #CP // Method loop$1:(Lscala/runtime/ObjectRef;Lscala/Function0;Lscala/Function0;Ljava/nio/file/Path;)Ljava/lang/Object;
+-43: goto 76
+-46: astore 8
+-48: aload 7
+-50: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
+-53: checkcast #CP // class java/nio/channels/FileChannel
+-56: ifnull 73
+-59: aload 7
+-61: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
+-64: checkcast #CP // class java/nio/channels/FileChannel
+-67: invokevirtual #CP // Method java/nio/channels/FileChannel.close:()V
+-70: goto 73
+-73: aload 8
+-75: athrow
+-76: aload 7
+-78: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
+-81: checkcast #CP // class java/nio/channels/FileChannel
+-84: ifnull 101
+-87: aload 7
+-89: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
+-92: checkcast #CP // class java/nio/channels/FileChannel
+-95: invokevirtual #CP // Method java/nio/channels/FileChannel.close:()V
+-98: goto 101
+-101: areturn
++38: invokespecial #CP // Method loop$1:(Lscala/runtime/ObjectRef;Lscala/Function0;Lscala/Function0;)Ljava/lang/Object;
++41: goto 74
++44: astore 8
++46: aload 7
++48: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++51: checkcast #CP // class java/nio/channels/FileChannel
++54: ifnull 71
++57: aload 7
++59: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++62: checkcast #CP // class java/nio/channels/FileChannel
++65: invokevirtual #CP // Method java/nio/channels/FileChannel.close:()V
++68: goto 71
++71: aload 8
++73: athrow
++74: aload 7
++76: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++79: checkcast #CP // class java/nio/channels/FileChannel
++82: ifnull 99
++85: aload 7
++87: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++90: checkcast #CP // class java/nio/channels/FileChannel
++93: invokevirtual #CP // Method java/nio/channels/FileChannel.close:()V
++96: goto 99
++99: areturn
+ Exception table:
+ from to target type
+-31 46 46 any
++31 44 44 any
+ 
+ public <T> scala.util.Either<coursier.cache.ArtifactError, T> withLockFor(java.io.File, java.io.File, scala.Function0<scala.util.Either<coursier.cache.ArtifactError, T>>);
+ descriptor: (Ljava/io/File;Ljava/io/File;Lscala/Function0;)Lscala/util/Either;
+@@ -146,6 +145,16 @@
+ Code:
+ 0: getstatic #CP // Field urlLockDummyObject:Ljava/lang/Object;
+ 3: areturn
++
++public <T> scala.Option<T> withDownloadLock(java.io.File, scala.Function0<T>);
++descriptor: (Ljava/io/File;Lscala/Function0;)Lscala/Option;
++Code:
++0: aload_0
++1: aload_1
++2: invokevirtual #CP // Method java/io/File.getCanonicalPath:()Ljava/lang/String;
++5: aload_2
++6: invokevirtual #CP // Method withUrlLock:(Ljava/lang/String;Lscala/Function0;)Lscala/Option;
++9: areturn
+ 
+ public <T> scala.Option<T> withUrlLock(java.lang.String, scala.Function0<T>);
+ descriptor: (Ljava/lang/String;Lscala/Function0;)Lscala/Option;
+@@ -282,40 +291,40 @@
+ from to target type
+ 0 10 13 Class java/lang/Throwable
+ 
+-private final java.lang.Object loop$1(scala.runtime.ObjectRef, scala.Function0, scala.Function0, java.nio.file.Path);
+-descriptor: (Lscala/runtime/ObjectRef;Lscala/Function0;Lscala/Function0;Ljava/nio/file/Path;)Ljava/lang/Object;
++private final java.lang.Object loop$1(scala.runtime.ObjectRef, scala.Function0, scala.Function0);
++descriptor: (Lscala/runtime/ObjectRef;Lscala/Function0;Lscala/Function0;)Ljava/lang/Object;
+ Code:
+ 0: aconst_null
+-1: astore 9
++1: astore 7
+ 3: iconst_0
+ 4: invokestatic #CP // Method scala/runtime/BooleanRef.create:(Z)Lscala/runtime/BooleanRef;
+-7: astore 10
++7: astore 8
+ 9: aload_1
+-10: aload 10
++10: aload 8
+ 12: invokestatic #CP // Method liftedTree1$1:(Lscala/runtime/ObjectRef;Lscala/runtime/BooleanRef;)Ljava/nio/channels/FileLock;
+-15: astore 9
+-17: aload 10
++15: astore 7
++17: aload 8
+ 19: getfield #CP // Field scala/runtime/BooleanRef.elem:Z
+ 22: ifeq 31
+ 25: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
+-28: goto 215
+-31: aload 9
++28: goto 115
++31: aload 7
+ 33: ifnonnull 48
+ 36: aload_2
+ 37: invokeinterface #CP, 1 // InterfaceMethod scala/Function0.apply:()Ljava/lang/Object;
+ 42: checkcast #CP // class scala/Option
+-45: goto 215
++45: goto 115
+ 48: new #CP // class scala/Some
+ 51: dup
+ 52: aload_3
+ 53: invokeinterface #CP, 1 // InterfaceMethod scala/Function0.apply:()Ljava/lang/Object;
+ 58: invokespecial #CP // Method scala/Some."<init>":(Ljava/lang/Object;)V
+-61: goto 140
+-64: astore 12
+-66: aload 9
++61: goto 92
++64: astore 9
++66: aload 7
+ 68: invokevirtual #CP // Method java/nio/channels/FileLock.release:()V
+ 71: aconst_null
+-72: astore 9
++72: astore 7
+ 74: aload_1
+ 75: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
+ 78: checkcast #CP // class java/nio/channels/FileChannel
+@@ -323,107 +332,63 @@
+ 84: aload_1
+ 85: aconst_null
+ 86: putfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
+-89: aload 4
+-91: invokestatic #CP // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+-94: pop
+-95: goto 137
+-98: astore 13
+-100: aload 13
+-102: astore 14
+-104: aload 14
+-106: instanceof #CP // class java/nio/file/AccessDeniedException
+-109: ifeq 128
+-112: getstatic #CP // Field scala/util/Properties$.MODULE$:Lscala/util/Properties$;
+-115: invokevirtual #CP // Method scala/util/Properties$.isWin:()Z
+-118: ifeq 128
+-121: getstatic #CP // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+-124: pop
+-125: goto 134
+-128: goto 131
+-131: aload 13
+-133: athrow
+-134: goto 137
+-137: aload 12
+-139: athrow
+-140: astore 11
+-142: aload 9
+-144: invokevirtual #CP // Method java/nio/channels/FileLock.release:()V
+-147: aconst_null
+-148: astore 9
+-150: aload_1
+-151: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
+-154: checkcast #CP // class java/nio/channels/FileChannel
+-157: invokevirtual #CP // Method java/nio/channels/FileChannel.close:()V
+-160: aload_1
+-161: aconst_null
+-162: putfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
+-165: aload 4
+-167: invokestatic #CP // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+-170: pop
+-171: goto 213
+-174: astore 13
+-176: aload 13
+-178: astore 14
+-180: aload 14
+-182: instanceof #CP // class java/nio/file/AccessDeniedException
+-185: ifeq 204
+-188: getstatic #CP // Field scala/util/Properties$.MODULE$:Lscala/util/Properties$;
+-191: invokevirtual #CP // Method scala/util/Properties$.isWin:()Z
+-194: ifeq 204
+-197: getstatic #CP // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+-200: pop
+-201: goto 210
+-204: goto 207
+-207: aload 13
++89: aload 9
++91: athrow
++92: aload 7
++94: invokevirtual #CP // Method java/nio/channels/FileLock.release:()V
++97: aconst_null
++98: astore 7
++100: aload_1
++101: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++104: checkcast #CP // class java/nio/channels/FileChannel
++107: invokevirtual #CP // Method java/nio/channels/FileChannel.close:()V
++110: aload_1
++111: aconst_null
++112: putfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++115: goto 136
++118: astore 10
++120: aload 7
++122: ifnull 133
++125: aload 7
++127: invokevirtual #CP // Method java/nio/channels/FileLock.release:()V
++130: goto 133
++133: aload 10
++135: athrow
++136: aload 7
++138: ifnull 149
++141: aload 7
++143: invokevirtual #CP // Method java/nio/channels/FileLock.release:()V
++146: goto 149
++149: astore 6
++151: aload 6
++153: astore 11
++155: aload 11
++157: instanceof #CP // class scala/Some
++160: ifeq 180
++163: aload 11
++165: checkcast #CP // class scala/Some
++168: astore 12
++170: aload 12
++172: invokevirtual #CP // Method scala/Some.value:()Ljava/lang/Object;
++175: astore 13
++177: aload 13
++179: areturn
++180: goto 183
++183: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
++186: aload 11
++188: invokevirtual #CP // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
++191: ifeq 197
++194: goto 0
++197: goto 200
++200: new #CP // class scala/MatchError
++203: dup
++204: aload 11
++206: invokespecial #CP // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+ 209: athrow
+-210: goto 213
+-213: aload 11
+-215: goto 236
+-218: astore 15
+-220: aload 9
+-222: ifnull 233
+-225: aload 9
+-227: invokevirtual #CP // Method java/nio/channels/FileLock.release:()V
+-230: goto 233
+-233: aload 15
+-235: athrow
+-236: aload 9
+-238: ifnull 249
+-241: aload 9
+-243: invokevirtual #CP // Method java/nio/channels/FileLock.release:()V
+-246: goto 249
+-249: astore 8
+-251: aload 8
+-253: astore 16
+-255: aload 16
+-257: instanceof #CP // class scala/Some
+-260: ifeq 280
+-263: aload 16
+-265: checkcast #CP // class scala/Some
+-268: astore 17
+-270: aload 17
+-272: invokevirtual #CP // Method scala/Some.value:()Ljava/lang/Object;
+-275: astore 18
+-277: aload 18
+-279: areturn
+-280: goto 283
+-283: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
+-286: aload 16
+-288: invokevirtual #CP // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+-291: ifeq 297
+-294: goto 0
+-297: goto 300
+-300: new #CP // class scala/MatchError
+-303: dup
+-304: aload 16
+-306: invokespecial #CP // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+-309: athrow
+ Exception table:
+ from to target type
+ 48 64 64 any
+-89 95 98 Class java/lang/Throwable
+-165 171 174 Class java/lang/Throwable
+-3 218 218 any
++3 118 118 any
+ 
+ public static final scala.Some $anonfun$withLockFor$1(java.io.File);
+ descriptor: (Ljava/io/File;)Lscala/Some;

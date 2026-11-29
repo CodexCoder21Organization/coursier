@@ -1,0 +1,73 @@
+Compiled from "DigestBasedCache.scala"
+public final class coursier.cache.DigestBasedCache$ implements java.io.Serializable {
+  public static final coursier.cache.DigestBasedCache$ MODULE$;
+    descriptor: Lcoursier/cache/DigestBasedCache$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/DigestBasedCache$
+       3: dup
+       4: invokespecial #14                 // Method "<init>":()V
+       7: putstatic     #16                 // Field MODULE$:Lcoursier/cache/DigestBasedCache$;
+      10: return
+
+  public coursier.cache.DigestBasedCache<coursier.util.Task> apply();
+    descriptor: ()Lcoursier/cache/DigestBasedCache;
+    Code:
+       0: new           #21                 // class coursier/cache/DigestBasedCache
+       3: dup
+       4: getstatic     #26                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       7: invokevirtual #30                 // Method coursier/cache/CacheDefaults$.digestBasedCacheLocation:()Ljava/io/File;
+      10: invokevirtual #36                 // Method java/io/File.toPath:()Ljava/nio/file/Path;
+      13: getstatic     #41                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+      16: invokevirtual #45                 // Method coursier/util/Task$.sync:()Lcoursier/util/Sync;
+      19: invokespecial #48                 // Method coursier/cache/DigestBasedCache."<init>":(Ljava/nio/file/Path;Lcoursier/util/Sync;)V
+      22: areturn
+
+  public <F> coursier.cache.DigestBasedCache<F> apply(java.nio.file.Path, coursier.util.Sync<F>);
+    descriptor: (Ljava/nio/file/Path;Lcoursier/util/Sync;)Lcoursier/cache/DigestBasedCache;
+    Code:
+       0: new           #21                 // class coursier/cache/DigestBasedCache
+       3: dup
+       4: aload_1
+       5: new           #54                 // class coursier/cache/internal/Retry
+       8: dup
+       9: getstatic     #26                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+      12: invokevirtual #58                 // Method coursier/cache/CacheDefaults$.retryCount:()I
+      15: getstatic     #26                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+      18: invokevirtual #62                 // Method coursier/cache/CacheDefaults$.retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+      21: getstatic     #26                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+      24: invokevirtual #66                 // Method coursier/cache/CacheDefaults$.retryBackoffMultiplier:()D
+      27: invokespecial #69                 // Method coursier/cache/internal/Retry."<init>":(ILscala/concurrent/duration/FiniteDuration;D)V
+      30: aload_2
+      31: invokespecial #72                 // Method coursier/cache/DigestBasedCache."<init>":(Ljava/nio/file/Path;Lcoursier/cache/internal/Retry;Lcoursier/util/Sync;)V
+      34: areturn
+
+  public <F> coursier.cache.DigestBasedCache<F> apply(java.nio.file.Path, coursier.cache.internal.Retry, coursier.util.Sync<F>);
+    descriptor: (Ljava/nio/file/Path;Lcoursier/cache/internal/Retry;Lcoursier/util/Sync;)Lcoursier/cache/DigestBasedCache;
+    Code:
+       0: new           #21                 // class coursier/cache/DigestBasedCache
+       3: dup
+       4: aload_1
+       5: aload_2
+       6: aload_3
+       7: invokespecial #72                 // Method coursier/cache/DigestBasedCache."<init>":(Ljava/nio/file/Path;Lcoursier/cache/internal/Retry;Lcoursier/util/Sync;)V
+      10: areturn
+
+  private java.lang.Object writeReplace();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: new           #82                 // class scala/runtime/ModuleSerializationProxy
+       3: dup
+       4: ldc           #2                  // class coursier/cache/DigestBasedCache$
+       6: invokespecial #85                 // Method scala/runtime/ModuleSerializationProxy."<init>":(Ljava/lang/Class;)V
+       9: areturn
+
+  private coursier.cache.DigestBasedCache$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #86                 // Method java/lang/Object."<init>":()V
+       4: return
+}

@@ -1,0 +1,28 @@
+Compiled from "PlatformTaskCompanion.scala"
+public final class coursier.util.PlatformTaskCompanion$$anon$1 implements java.lang.Runnable {
+  private final scala.concurrent.Promise p$1;
+    descriptor: Lscala/concurrent/Promise;
+
+  public void run();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: getfield      #18                 // Field p$1:Lscala/concurrent/Promise;
+       4: new           #20                 // class scala/util/Success
+       7: dup
+       8: getstatic     #26                 // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      11: invokespecial #30                 // Method scala/util/Success."<init>":(Ljava/lang/Object;)V
+      14: invokeinterface #36,  2           // InterfaceMethod scala/concurrent/Promise.complete:(Lscala/util/Try;)Lscala/concurrent/Promise;
+      19: pop
+      20: return
+
+  public coursier.util.PlatformTaskCompanion$$anon$1(coursier.util.PlatformTaskCompanion, scala.concurrent.Promise);
+    descriptor: (Lcoursier/util/PlatformTaskCompanion;Lscala/concurrent/Promise;)V
+    Code:
+       0: aload_0
+       1: aload_2
+       2: putfield      #18                 // Field p$1:Lscala/concurrent/Promise;
+       5: aload_0
+       6: invokespecial #42                 // Method java/lang/Object."<init>":()V
+       9: return
+}

@@ -1,0 +1,342 @@
+Compiled from "CachePolicyParser.scala"
+public final class coursier.parse.CachePolicyParser$ {
+  public static final coursier.parse.CachePolicyParser$ MODULE$;
+    descriptor: Lcoursier/parse/CachePolicyParser$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/parse/CachePolicyParser$
+       3: dup
+       4: invokespecial #72                 // Method "<init>":()V
+       7: putstatic     #74                 // Field MODULE$:Lcoursier/parse/CachePolicyParser$;
+      10: return
+
+  public scala.util.Either<java.lang.String, coursier.cache.CachePolicy> cachePolicy(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/util/Either;
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: ifnonnull     10
+       6: iconst_0
+       7: goto          14
+      10: aload_3
+      11: invokevirtual #84                 // Method java/lang/String.hashCode:()I
+      14: lookupswitch  { // 12
+           -2035633817: 120
+           -1548612125: 143
+            -838846263: 166
+            -826181101: 189
+              97618667: 212
+             103145323: 235
+             195052435: 258
+             232322839: 281
+             902897905: 304
+            1069449574: 327
+            1190726930: 350
+            1945421327: 373
+               default: 396
+          }
+     120: ldc           #86                 // String update-local
+     122: aload_3
+     123: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     126: ifeq          140
+     129: new           #92                 // class scala/util/Right
+     132: dup
+     133: getstatic     #95                 // Field coursier/cache/CachePolicy$LocalUpdate$.MODULE$:Lcoursier/cache/CachePolicy$LocalUpdate$;
+     136: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     139: areturn
+     140: goto          399
+     143: ldc           #100                // String offline
+     145: aload_3
+     146: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     149: ifeq          163
+     152: new           #92                 // class scala/util/Right
+     155: dup
+     156: getstatic     #103                // Field coursier/cache/CachePolicy$LocalOnly$.MODULE$:Lcoursier/cache/CachePolicy$LocalOnly$;
+     159: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     162: areturn
+     163: goto          399
+     166: ldc           #105                // String update
+     168: aload_3
+     169: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     172: ifeq          186
+     175: new           #92                 // class scala/util/Right
+     178: dup
+     179: getstatic     #108                // Field coursier/cache/CachePolicy$Update$.MODULE$:Lcoursier/cache/CachePolicy$Update$;
+     182: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     185: areturn
+     186: goto          399
+     189: ldc           #110                // String update-local-changing
+     191: aload_3
+     192: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     195: ifeq          209
+     198: new           #92                 // class scala/util/Right
+     201: dup
+     202: getstatic     #113                // Field coursier/cache/CachePolicy$LocalUpdateChanging$.MODULE$:Lcoursier/cache/CachePolicy$LocalUpdateChanging$;
+     205: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     208: areturn
+     209: goto          399
+     212: ldc           #115                // String force
+     214: aload_3
+     215: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     218: ifeq          232
+     221: new           #92                 // class scala/util/Right
+     224: dup
+     225: getstatic     #118                // Field coursier/cache/CachePolicy$ForceDownload$.MODULE$:Lcoursier/cache/CachePolicy$ForceDownload$;
+     228: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     231: areturn
+     232: goto          399
+     235: ldc           #120                // String local
+     237: aload_3
+     238: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     241: ifeq          255
+     244: new           #92                 // class scala/util/Right
+     247: dup
+     248: getstatic     #123                // Field coursier/cache/CachePolicy$LocalOnlyIfValid$.MODULE$:Lcoursier/cache/CachePolicy$LocalOnlyIfValid$;
+     251: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     254: areturn
+     255: goto          399
+     258: ldc           #125                // String update-local-no-changing
+     260: aload_3
+     261: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     264: ifeq          278
+     267: new           #92                 // class scala/util/Right
+     270: dup
+     271: getstatic     #128                // Field coursier/cache/CachePolicy$NoChanging$LocalUpdate$.MODULE$:Lcoursier/cache/CachePolicy$NoChanging$LocalUpdate$;
+     274: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     277: areturn
+     278: goto          399
+     281: ldc           #130                // String force-no-changing
+     283: aload_3
+     284: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     287: ifeq          301
+     290: new           #92                 // class scala/util/Right
+     293: dup
+     294: getstatic     #133                // Field coursier/cache/CachePolicy$NoChanging$ForceDownload$.MODULE$:Lcoursier/cache/CachePolicy$NoChanging$ForceDownload$;
+     297: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     300: areturn
+     301: goto          399
+     304: ldc           #135                // String update-changing
+     306: aload_3
+     307: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     310: ifeq          324
+     313: new           #92                 // class scala/util/Right
+     316: dup
+     317: getstatic     #138                // Field coursier/cache/CachePolicy$UpdateChanging$.MODULE$:Lcoursier/cache/CachePolicy$UpdateChanging$;
+     320: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     323: areturn
+     324: goto          399
+     327: ldc           #140                // String missing
+     329: aload_3
+     330: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     333: ifeq          347
+     336: new           #92                 // class scala/util/Right
+     339: dup
+     340: getstatic     #143                // Field coursier/cache/CachePolicy$FetchMissing$.MODULE$:Lcoursier/cache/CachePolicy$FetchMissing$;
+     343: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     346: areturn
+     347: goto          399
+     350: ldc           #145                // String missing-no-changing
+     352: aload_3
+     353: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     356: ifeq          370
+     359: new           #92                 // class scala/util/Right
+     362: dup
+     363: getstatic     #148                // Field coursier/cache/CachePolicy$NoChanging$FetchMissing$.MODULE$:Lcoursier/cache/CachePolicy$NoChanging$FetchMissing$;
+     366: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     369: areturn
+     370: goto          399
+     373: ldc           #150                // String offline-no-changing
+     375: aload_3
+     376: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     379: ifeq          393
+     382: new           #92                 // class scala/util/Right
+     385: dup
+     386: getstatic     #153                // Field coursier/cache/CachePolicy$NoChanging$LocalOnly$.MODULE$:Lcoursier/cache/CachePolicy$NoChanging$LocalOnly$;
+     389: invokespecial #98                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     392: areturn
+     393: goto          399
+     396: goto          399
+     399: new           #155                // class scala/util/Left
+     402: dup
+     403: new           #157                // class java/lang/StringBuilder
+     406: dup
+     407: ldc           #158                // int 27
+     409: invokespecial #161                // Method java/lang/StringBuilder."<init>":(I)V
+     412: ldc           #163                // String Unrecognized cache policy:
+     414: invokevirtual #167                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     417: aload_3
+     418: invokevirtual #167                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     421: invokevirtual #171                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     424: invokespecial #172                // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+     427: areturn
+
+  private coursier.util.ValidationNel<java.lang.String, scala.collection.immutable.Seq<coursier.cache.CachePolicy>> cachePolicies0(java.lang.String, scala.Option<scala.collection.immutable.Seq<coursier.cache.CachePolicy>>);
+    descriptor: (Ljava/lang/String;Lscala/Option;)Lcoursier/util/ValidationNel;
+    Code:
+       0: getstatic     #183                // Field coursier/util/Traverse$.MODULE$:Lcoursier/util/Traverse$;
+       3: getstatic     #188                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       6: getstatic     #193                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+       9: getstatic     #188                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      12: aload_1
+      13: invokevirtual #197                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      16: bipush        44
+      18: invokevirtual #201                // Method scala/collection/StringOps$.split$extension:(Ljava/lang/String;C)[Ljava/lang/String;
+      21: checkcast     #203                // class "[Ljava/lang/Object;"
+      24: invokevirtual #207                // Method scala/Predef$.wrapRefArray:([Ljava/lang/Object;)Lscala/collection/mutable/ArraySeq$ofRef;
+      27: invokevirtual #211                // Method scala/collection/mutable/ArraySeq$ofRef.toVector:()Lscala/collection/immutable/Vector;
+      30: invokevirtual #214                // Method coursier/util/Traverse$.TraverseOps:(Lscala/collection/immutable/Seq;)Lcoursier/util/Traverse$TraverseOps;
+      33: aload_2
+      34: invokedynamic #236,  0            // InvokeDynamic #0:apply:(Lscala/Option;)Lscala/Function1;
+      39: invokevirtual #240                // Method coursier/util/Traverse$TraverseOps.validationNelTraverse:(Lscala/Function1;)Lcoursier/util/ValidationNel;
+      42: invokedynamic #249,  0            // InvokeDynamic #1:apply:()Lscala/Function1;
+      47: invokevirtual #252                // Method coursier/util/ValidationNel.map:(Lscala/Function1;)Lcoursier/util/ValidationNel;
+      50: areturn
+
+  public coursier.util.ValidationNel<java.lang.String, scala.collection.immutable.Seq<coursier.cache.CachePolicy>> cachePolicies(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lcoursier/util/ValidationNel;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: getstatic     #260                // Field scala/None$.MODULE$:Lscala/None$;
+       5: invokespecial #262                // Method cachePolicies0:(Ljava/lang/String;Lscala/Option;)Lcoursier/util/ValidationNel;
+       8: areturn
+
+  public coursier.util.ValidationNel<java.lang.String, scala.collection.immutable.Seq<coursier.cache.CachePolicy>> cachePolicies(java.lang.String, scala.collection.immutable.Seq<coursier.cache.CachePolicy>);
+    descriptor: (Ljava/lang/String;Lscala/collection/immutable/Seq;)Lcoursier/util/ValidationNel;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: new           #266                // class scala/Some
+       5: dup
+       6: aload_2
+       7: invokespecial #267                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      10: invokespecial #262                // Method cachePolicies0:(Ljava/lang/String;Lscala/Option;)Lcoursier/util/ValidationNel;
+      13: areturn
+
+  public static final scala.collection.immutable.Nil$ $anonfun$cachePolicies0$2();
+    descriptor: ()Lscala/collection/immutable/Nil$;
+    Code:
+       0: getstatic     #275                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+       3: areturn
+
+  public static final scala.collection.immutable.Nil$ $anonfun$cachePolicies0$3();
+    descriptor: ()Lscala/collection/immutable/Nil$;
+    Code:
+       0: getstatic     #275                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+       3: areturn
+
+  public static final coursier.cache.CachePolicy$NoChanging $anonfun$cachePolicies0$4(coursier.cache.CachePolicy);
+    descriptor: (Lcoursier/cache/CachePolicy;)Lcoursier/cache/CachePolicy$NoChanging;
+    Code:
+       0: aload_0
+       1: invokevirtual #283                // Method coursier/cache/CachePolicy.rejectChanging:()Lcoursier/cache/CachePolicy$NoChanging;
+       4: areturn
+
+  public static final scala.collection.immutable.Seq $anonfun$cachePolicies0$5(coursier.cache.CachePolicy);
+    descriptor: (Lcoursier/cache/CachePolicy;)Lscala/collection/immutable/Seq;
+    Code:
+       0: new           #289                // class scala/collection/immutable/$colon$colon
+       3: dup
+       4: aload_0
+       5: getstatic     #275                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+       8: invokespecial #292                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      11: areturn
+
+  public static final coursier.util.ValidationNel $anonfun$cachePolicies0$1(scala.Option, java.lang.String);
+    descriptor: (Lscala/Option;Ljava/lang/String;)Lcoursier/util/ValidationNel;
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: ifnonnull     10
+       6: iconst_0
+       7: goto          14
+      10: aload_3
+      11: invokevirtual #84                 // Method java/lang/String.hashCode:()I
+      14: lookupswitch  { // 3
+               3452664: 48
+            1267032825: 64
+            1544803905: 80
+               default: 122
+          }
+      48: ldc_w         #296                // String pure
+      51: aload_3
+      52: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      55: ifeq          61
+      58: goto          125
+      61: goto          175
+      64: ldc_w         #298                // String no-changing
+      67: aload_3
+      68: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      71: ifeq          77
+      74: goto          125
+      77: goto          175
+      80: ldc_w         #299                // String default
+      83: aload_3
+      84: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      87: ifeq          119
+      90: aload_0
+      91: invokevirtual #305                // Method scala/Option.nonEmpty:()Z
+      94: ifeq          116
+      97: getstatic     #310                // Field coursier/util/ValidationNel$.MODULE$:Lcoursier/util/ValidationNel$;
+     100: invokevirtual #314                // Method coursier/util/ValidationNel$.success:()Lcoursier/util/ValidationNel$SuccessBuilder;
+     103: aload_0
+     104: invokedynamic #323,  0            // InvokeDynamic #2:apply:()Lscala/Function0;
+     109: invokevirtual #327                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+     112: invokevirtual #330                // Method coursier/util/ValidationNel$SuccessBuilder.apply:(Ljava/lang/Object;)Lcoursier/util/ValidationNel;
+     115: areturn
+     116: goto          175
+     119: goto          175
+     122: goto          175
+     125: aload_0
+     126: invokevirtual #305                // Method scala/Option.nonEmpty:()Z
+     129: ifeq          172
+     132: getstatic     #310                // Field coursier/util/ValidationNel$.MODULE$:Lcoursier/util/ValidationNel$;
+     135: invokevirtual #314                // Method coursier/util/ValidationNel$.success:()Lcoursier/util/ValidationNel$SuccessBuilder;
+     138: aload_0
+     139: invokedynamic #334,  0            // InvokeDynamic #3:apply:()Lscala/Function0;
+     144: invokevirtual #327                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+     147: checkcast     #336                // class scala/collection/IterableOps
+     150: invokedynamic #341,  0            // InvokeDynamic #4:apply:()Lscala/Function1;
+     155: invokeinterface #344,  2          // InterfaceMethod scala/collection/IterableOps.map:(Lscala/Function1;)Ljava/lang/Object;
+     160: checkcast     #346                // class scala/collection/SeqOps
+     163: invokeinterface #349,  1          // InterfaceMethod scala/collection/SeqOps.distinct:()Ljava/lang/Object;
+     168: invokevirtual #330                // Method coursier/util/ValidationNel$SuccessBuilder.apply:(Ljava/lang/Object;)Lcoursier/util/ValidationNel;
+     171: areturn
+     172: goto          175
+     175: getstatic     #310                // Field coursier/util/ValidationNel$.MODULE$:Lcoursier/util/ValidationNel$;
+     178: getstatic     #74                 // Field MODULE$:Lcoursier/parse/CachePolicyParser$;
+     181: aload_3
+     182: invokevirtual #351                // Method cachePolicy:(Ljava/lang/String;)Lscala/util/Either;
+     185: invokedynamic #356,  0            // InvokeDynamic #5:apply:()Lscala/Function1;
+     190: invokevirtual #361                // Method scala/util/Either.map:(Lscala/Function1;)Lscala/util/Either;
+     193: invokevirtual #365                // Method coursier/util/ValidationNel$.fromEither:(Lscala/util/Either;)Lcoursier/util/ValidationNel;
+     196: areturn
+
+  public static final scala.collection.immutable.Seq $anonfun$cachePolicies0$6(scala.collection.immutable.Seq);
+    descriptor: (Lscala/collection/immutable/Seq;)Lscala/collection/immutable/Seq;
+    Code:
+       0: aload_0
+       1: getstatic     #188                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       4: invokevirtual #369                // Method scala/Predef$.$conforms:()Lscala/Function1;
+       7: invokeinterface #374,  2          // InterfaceMethod scala/collection/immutable/Seq.flatten:(Lscala/Function1;)Ljava/lang/Object;
+      12: checkcast     #371                // class scala/collection/immutable/Seq
+      15: areturn
+
+  private coursier.parse.CachePolicyParser$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #375                // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #387,  0            // InvokeDynamic #6:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

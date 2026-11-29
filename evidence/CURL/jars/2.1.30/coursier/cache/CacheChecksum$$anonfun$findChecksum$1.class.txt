@@ -1,0 +1,81 @@
+Compiled from "CacheChecksum.scala"
+public final class coursier.cache.CacheChecksum$$anonfun$findChecksum$1 extends scala.runtime.AbstractPartialFunction<java.lang.String, java.math.BigInteger> implements java.io.Serializable {
+  private static final long serialVersionUID;
+    descriptor: J
+
+  public final <A1 extends java.lang.String, B1> B1 applyOrElse(A1, scala.Function1<A1, B1>);
+    descriptor: (Ljava/lang/String;Lscala/Function1;)Ljava/lang/Object;
+    Code:
+       0: aload_1
+       1: astore        4
+       3: getstatic     #26                 // Field coursier/cache/CacheChecksum$.MODULE$:Lcoursier/cache/CacheChecksum$;
+       6: aload         4
+       8: invokevirtual #30                 // Method coursier/cache/CacheChecksum$.coursier$cache$CacheChecksum$$ifHexString:(Ljava/lang/String;)Z
+      11: ifeq          48
+      14: getstatic     #26                 // Field coursier/cache/CacheChecksum$.MODULE$:Lcoursier/cache/CacheChecksum$;
+      17: invokevirtual #34                 // Method coursier/cache/CacheChecksum$.coursier$cache$CacheChecksum$$checksumLength:()Lscala/collection/immutable/Set;
+      20: aload         4
+      22: invokevirtual #40                 // Method java/lang/String.length:()I
+      25: invokestatic  #46                 // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+      28: invokeinterface #52,  2           // InterfaceMethod scala/collection/immutable/Set.contains:(Ljava/lang/Object;)Z
+      33: ifeq          48
+      36: new           #54                 // class java/math/BigInteger
+      39: dup
+      40: aload         4
+      42: bipush        16
+      44: invokespecial #58                 // Method java/math/BigInteger."<init>":(Ljava/lang/String;I)V
+      47: areturn
+      48: goto          51
+      51: aload_2
+      52: aload_1
+      53: invokeinterface #64,  2           // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+      58: areturn
+
+  public final boolean isDefinedAt(java.lang.String);
+    descriptor: (Ljava/lang/String;)Z
+    Code:
+       0: aload_1
+       1: astore_3
+       2: getstatic     #26                 // Field coursier/cache/CacheChecksum$.MODULE$:Lcoursier/cache/CacheChecksum$;
+       5: aload_3
+       6: invokevirtual #30                 // Method coursier/cache/CacheChecksum$.coursier$cache$CacheChecksum$$ifHexString:(Ljava/lang/String;)Z
+       9: ifeq          35
+      12: getstatic     #26                 // Field coursier/cache/CacheChecksum$.MODULE$:Lcoursier/cache/CacheChecksum$;
+      15: invokevirtual #34                 // Method coursier/cache/CacheChecksum$.coursier$cache$CacheChecksum$$checksumLength:()Lscala/collection/immutable/Set;
+      18: aload_3
+      19: invokevirtual #40                 // Method java/lang/String.length:()I
+      22: invokestatic  #46                 // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+      25: invokeinterface #52,  2           // InterfaceMethod scala/collection/immutable/Set.contains:(Ljava/lang/Object;)Z
+      30: ifeq          35
+      33: iconst_1
+      34: ireturn
+      35: goto          38
+      38: iconst_0
+      39: ireturn
+
+  public boolean isDefinedAt(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #36                 // class java/lang/String
+       5: invokevirtual #72                 // Method isDefinedAt:(Ljava/lang/String;)Z
+       8: ireturn
+
+  public java.lang.Object applyOrElse(java.lang.Object, scala.Function1);
+    descriptor: (Ljava/lang/Object;Lscala/Function1;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #36                 // class java/lang/String
+       5: aload_2
+       6: invokevirtual #76                 // Method applyOrElse:(Ljava/lang/String;Lscala/Function1;)Ljava/lang/Object;
+       9: areturn
+
+  public coursier.cache.CacheChecksum$$anonfun$findChecksum$1();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #79                 // Method scala/runtime/AbstractPartialFunction."<init>":()V
+       4: return
+}

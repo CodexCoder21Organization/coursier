@@ -1,0 +1,79 @@
+Compiled from "CacheUrl.scala"
+public final class coursier.cache.CacheUrl$$anonfun$realm$1 extends scala.runtime.AbstractPartialFunction<java.lang.String, java.lang.String> implements java.io.Serializable {
+  private static final long serialVersionUID;
+    descriptor: J
+
+  public final <A1 extends java.lang.String, B1> B1 applyOrElse(A1, scala.Function1<A1, B1>);
+    descriptor: (Ljava/lang/String;Lscala/Function1;)Ljava/lang/Object;
+    Code:
+       0: aload_1
+       1: astore        4
+       3: aload         4
+       5: ifnull        42
+       8: getstatic     #31                 // Field coursier/cache/CacheUrl$BasicRealm$.MODULE$:Lcoursier/cache/CacheUrl$BasicRealm$;
+      11: aload         4
+      13: invokevirtual #35                 // Method coursier/cache/CacheUrl$BasicRealm$.unapply:(Ljava/lang/String;)Lscala/Option;
+      16: astore        5
+      18: aload         5
+      20: invokevirtual #41                 // Method scala/Option.isEmpty:()Z
+      23: ifne          39
+      26: aload         5
+      28: invokevirtual #45                 // Method scala/Option.get:()Ljava/lang/Object;
+      31: checkcast     #47                 // class java/lang/String
+      34: astore        6
+      36: aload         6
+      38: areturn
+      39: goto          45
+      42: goto          45
+      45: aload_2
+      46: aload_1
+      47: invokeinterface #53,  2           // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+      52: areturn
+
+  public final boolean isDefinedAt(java.lang.String);
+    descriptor: (Ljava/lang/String;)Z
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: ifnull        28
+       6: getstatic     #31                 // Field coursier/cache/CacheUrl$BasicRealm$.MODULE$:Lcoursier/cache/CacheUrl$BasicRealm$;
+       9: aload_3
+      10: invokevirtual #35                 // Method coursier/cache/CacheUrl$BasicRealm$.unapply:(Ljava/lang/String;)Lscala/Option;
+      13: astore        4
+      15: aload         4
+      17: invokevirtual #41                 // Method scala/Option.isEmpty:()Z
+      20: ifne          25
+      23: iconst_1
+      24: ireturn
+      25: goto          31
+      28: goto          31
+      31: iconst_0
+      32: ireturn
+
+  public boolean isDefinedAt(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #47                 // class java/lang/String
+       5: invokevirtual #63                 // Method isDefinedAt:(Ljava/lang/String;)Z
+       8: ireturn
+
+  public java.lang.Object applyOrElse(java.lang.Object, scala.Function1);
+    descriptor: (Ljava/lang/Object;Lscala/Function1;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #47                 // class java/lang/String
+       5: aload_2
+       6: invokevirtual #67                 // Method applyOrElse:(Ljava/lang/String;Lscala/Function1;)Ljava/lang/Object;
+       9: areturn
+
+  public coursier.cache.CacheUrl$$anonfun$realm$1();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #71                 // Method scala/runtime/AbstractPartialFunction."<init>":()V
+       4: return
+}

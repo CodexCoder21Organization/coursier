@@ -1,0 +1,1450 @@
+[
+  {
+    "name": "coursier/cache/ArtifactError$.class",
+    "old_size": 651,
+    "new_size": 651,
+    "identical": true,
+    "old_sha256": "5dde02c9a22f5bf1469854e60aaf1f7853a131c00126313eaf5b9be7bc15006b",
+    "new_sha256": "5dde02c9a22f5bf1469854e60aaf1f7853a131c00126313eaf5b9be7bc15006b"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$ChecksumErrors$$anonfun$$lessinit$greater$3.class",
+    "old_size": 1782,
+    "new_size": 1782,
+    "identical": false,
+    "old_sha256": "c370512cf97b5bd0802b6484e54939207fb17bddf63fcf7d4f89894dcc64dd71",
+    "new_sha256": "be35e34c685f6a4e6b21696c26f1c94911a51a3c3d76b457b7bd9f26a891c218"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$ChecksumErrors.class",
+    "old_size": 1388,
+    "new_size": 1388,
+    "identical": false,
+    "old_sha256": "01b2cc628348f5e4114003e20a3c51dfb060678a70870b8bfd5f363b7a0c02b2",
+    "new_sha256": "f76a6a2362290aa3890425e598f99c0ca3b85df702458dc7bc48b399cfa3bade"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$ChecksumFormatError.class",
+    "old_size": 826,
+    "new_size": 826,
+    "identical": false,
+    "old_sha256": "cc6145e769f4d48f0787535f0916f1180d85fb23c502e709ce9ec08153ee4067",
+    "new_sha256": "ec8166c2afe52bf181c5cdb690efbdfe151a4ae2d1eec41e5bdc58fb218dbb6f"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$ChecksumNotFound.class",
+    "old_size": 814,
+    "new_size": 814,
+    "identical": false,
+    "old_sha256": "ef698ba9875fac44a82e37437f27a2dbcd8e411199e7233d02273285b8030aea",
+    "new_sha256": "86034d2c7a359414899a0aa68269e6db2a3e88aa9a68d59abb21360e8a2729e1"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$ConcurrentDownload.class",
+    "old_size": 810,
+    "new_size": 810,
+    "identical": false,
+    "old_sha256": "3fdcd920fa79c9422bc4346aada51c26027010eb2a666890459267c3774aef4a",
+    "new_sha256": "cd33ebab283c02cb833c614aa5f62dde2e44f35c0f6f6acc3abda73c6119f331"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$DownloadError.class",
+    "old_size": 852,
+    "new_size": 852,
+    "identical": true,
+    "old_sha256": "9308dadc0b265592b46a971e12a3d5671137ff9cfa52c88798c116cb3a9a0766",
+    "new_sha256": "9308dadc0b265592b46a971e12a3d5671137ff9cfa52c88798c116cb3a9a0766"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$FileTooOldOrNotFound.class",
+    "old_size": 749,
+    "new_size": 749,
+    "identical": false,
+    "old_sha256": "032cd1fb4cbfd0dbb412b757c61c439488c09c302ef034d4b54fab245643e154",
+    "new_sha256": "7b999807aa11ee7006d5ca510a5341df771acd62efb1eb64fe3bc882e9ac99e1"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$Forbidden.class",
+    "old_size": 691,
+    "new_size": 691,
+    "identical": false,
+    "old_sha256": "03b55004569d97e4887a98c05f1118418f25f07c4cc71fbda1caaa52f244e4b9",
+    "new_sha256": "5ef1de45bb008bac4dfb05c1f458167c8363dad5c9f40b01d6224fed08a9230a"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$ForbiddenChangingArtifact.class",
+    "old_size": 748,
+    "new_size": 748,
+    "identical": false,
+    "old_sha256": "7554720f92fe8f7a4bb945b5a4cf0b7d9c9e3a21a483c21e3fae63fdb99911ce",
+    "new_sha256": "a727cd791302ac6e2999f87dae7ba339cc5f43f6da9af517fb54a3c6352e3398"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$Locked.class",
+    "old_size": 796,
+    "new_size": 796,
+    "identical": false,
+    "old_sha256": "9cc6a7bdb6562671465c3348d4b55f8bbfa0d57b68f7fa33bbbecc065ab2c1ea",
+    "new_sha256": "aaee6ae6c1346da9ce3b633c676dd756e0d34e5615e576226afc2d46ca078756"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$MissingOtherArtifactCheck.class",
+    "old_size": 1219,
+    "new_size": 1219,
+    "identical": false,
+    "old_sha256": "0acc1b2b6556e9e5039c52a21ad86d1494d90f8a00fd6cbb8c5d10195a38db0e",
+    "new_sha256": "da0d2342b11b304daecb9a9fa3b3ea5cd9bf43fd0d5c926bce1d0186b9703ed5"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$NotFound$.class",
+    "old_size": 962,
+    "new_size": 1107,
+    "identical": false,
+    "old_sha256": "ecb87c416ef1ad324768f462e64effcc84f14aa7691a107231bc5382952593bb",
+    "new_sha256": "c88b7383d3901632df544ac9e664d44d52dabfccdd00f93bf54c9ad91e6b04dd"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$NotFound.class",
+    "old_size": 1027,
+    "new_size": 1388,
+    "identical": false,
+    "old_sha256": "3fa8a68cf82fddb9b99466b561125aea0450ce437df243a2831aebd550554801",
+    "new_sha256": "b7d4bf0e4119b2c816d2833829e1b6024760767647cdaa9a18179a9c269b2309"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$Recoverable.class",
+    "old_size": 920,
+    "new_size": 920,
+    "identical": false,
+    "old_sha256": "a44a525ee25b9bac6cb343bc11e3f92c9c6bece48ca83a5dd1c1ee7520628675",
+    "new_sha256": "aa1fe9509b1a765e1e2a1d7c6351560b3be81be8cc3ec0d60aafbf63020f8090"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$Unauthorized$$anonfun$$lessinit$greater$1.class",
+    "old_size": 1037,
+    "new_size": 1037,
+    "identical": false,
+    "old_sha256": "004a5e1bcaacc15651156a27f5d724fd708f04ad08f6d23ce252e3a82aca676f",
+    "new_sha256": "a44a787537f49d5bee68e807165361cb2466874a544b1e9577a1f64fbd70652f"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$Unauthorized$$anonfun$$lessinit$greater$2.class",
+    "old_size": 1426,
+    "new_size": 1426,
+    "identical": false,
+    "old_sha256": "8d5e5af7bf0363c603af839865a16be415763906e21ec8805f9b7ea4cf9475ae",
+    "new_sha256": "62e5d6cfdbf9c929d4983cdefb144ebbebd35fae5cff2e89f4010ea5e4ac6598"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$Unauthorized.class",
+    "old_size": 1552,
+    "new_size": 1552,
+    "identical": false,
+    "old_sha256": "1f24eff33848832d066f8b4cd0297fc728fe638f1d3a1a0748e03615d8af26f7",
+    "new_sha256": "709b99d6ab77a297e9b118f731689ad41d6ff5e92ab122a4583fd562759bb8d0"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$WrongChecksum.class",
+    "old_size": 1497,
+    "new_size": 1497,
+    "identical": false,
+    "old_sha256": "85f46b71d759d9e68ea763b7556e254c9ad42e0e9ef5b97798c8bf34b9606d8f",
+    "new_sha256": "53096ac25e6144496263ab2f933f273a3a8cc56cedd5cb3401ec77a10fe0a4e6"
+  },
+  {
+    "name": "coursier/cache/ArtifactError$WrongLength.class",
+    "old_size": 1203,
+    "new_size": 1203,
+    "identical": false,
+    "old_sha256": "c5fdc150537233001000066f50e1655b03276db2caedf9b188c5d186f9332a1e",
+    "new_sha256": "44e5039f91681f51636fbb71d3c63dcaeced4489c0c8d2149c95674384ad2098"
+  },
+  {
+    "name": "coursier/cache/ArtifactError.class",
+    "old_size": 6688,
+    "new_size": 6861,
+    "identical": false,
+    "old_sha256": "0cd2d90b88a2936d0ce20f800104612ae0896ccf788439ff8eb6b882abae1a13",
+    "new_sha256": "6d26fe2f48477b0378893b3e2c217171cc3b162ba028daea2685a6d01d775a9d"
+  },
+  {
+    "name": "coursier/cache/AuthenticatedURLConnection.class",
+    "old_size": 656,
+    "new_size": 656,
+    "identical": true,
+    "old_sha256": "04520a477f5c560f0cfec3d06ef02d72cdc02564c28424cceb38e34269a8eeae",
+    "new_sha256": "04520a477f5c560f0cfec3d06ef02d72cdc02564c28424cceb38e34269a8eeae"
+  },
+  {
+    "name": "coursier/cache/Cache$.class",
+    "old_size": 434,
+    "new_size": 434,
+    "identical": true,
+    "old_sha256": "5c9d380641f41eeed87fe46056aa2ff40f2c922ac865a2f2282173019f372e21",
+    "new_sha256": "5c9d380641f41eeed87fe46056aa2ff40f2c922ac865a2f2282173019f372e21"
+  },
+  {
+    "name": "coursier/cache/Cache.class",
+    "old_size": 2331,
+    "new_size": 2331,
+    "identical": true,
+    "old_sha256": "5f2c058982739c3a19c30a751283e2a5b4ab3dac0afea30efa51dc8c477c09eb",
+    "new_sha256": "5f2c058982739c3a19c30a751283e2a5b4ab3dac0afea30efa51dc8c477c09eb"
+  },
+  {
+    "name": "coursier/cache/CacheChecksum$$anonfun$findChecksum$1.class",
+    "old_size": 2273,
+    "new_size": 2273,
+    "identical": true,
+    "old_sha256": "eca9f1093a1c6c209764fee5124cdb59834a739ba9f81a92be1e368b5489ce2b",
+    "new_sha256": "eca9f1093a1c6c209764fee5124cdb59834a739ba9f81a92be1e368b5489ce2b"
+  },
+  {
+    "name": "coursier/cache/CacheChecksum$.class",
+    "old_size": 7395,
+    "new_size": 7395,
+    "identical": true,
+    "old_sha256": "ae224e23daf1ed0aa02729947ccf69f41d26720a0071891488b938ff131f6e55",
+    "new_sha256": "ae224e23daf1ed0aa02729947ccf69f41d26720a0071891488b938ff131f6e55"
+  },
+  {
+    "name": "coursier/cache/CacheChecksum.class",
+    "old_size": 1563,
+    "new_size": 1563,
+    "identical": true,
+    "old_sha256": "01e41df03ae46978c50eaf8497998c742ccb6b65d557f717d21909afbde8019a",
+    "new_sha256": "01e41df03ae46978c50eaf8497998c742ccb6b65d557f717d21909afbde8019a"
+  },
+  {
+    "name": "coursier/cache/CacheDefaults$$anonfun$retryBackoffInitialDelay$lzycompute$1.class",
+    "old_size": 1936,
+    "new_size": 1936,
+    "identical": true,
+    "old_sha256": "7b522890a6df49a175ea1f283b250c1a315d07fd1f08890a6a1128586453447e",
+    "new_sha256": "7b522890a6df49a175ea1f283b250c1a315d07fd1f08890a6a1128586453447e"
+  },
+  {
+    "name": "coursier/cache/CacheDefaults$.class",
+    "old_size": 15658,
+    "new_size": 15658,
+    "identical": true,
+    "old_sha256": "d9490abe6d83d3573998c54fa84f3dd30236037e53d2da015d3a7b2d45fc0aba",
+    "new_sha256": "d9490abe6d83d3573998c54fa84f3dd30236037e53d2da015d3a7b2d45fc0aba"
+  },
+  {
+    "name": "coursier/cache/CacheDefaults.class",
+    "old_size": 4656,
+    "new_size": 4656,
+    "identical": true,
+    "old_sha256": "285f011124a3c877b33cbc59dfa08274d85bb57619fd3c022560ce1b781d3125",
+    "new_sha256": "285f011124a3c877b33cbc59dfa08274d85bb57619fd3c022560ce1b781d3125"
+  },
+  {
+    "name": "coursier/cache/CacheEnv$.class",
+    "old_size": 22883,
+    "new_size": 22883,
+    "identical": true,
+    "old_sha256": "c86103c0203c7fbd50a2e90bbaaa407ee0b300b011623fe6ac6e1a188905e160",
+    "new_sha256": "c86103c0203c7fbd50a2e90bbaaa407ee0b300b011623fe6ac6e1a188905e160"
+  },
+  {
+    "name": "coursier/cache/CacheEnv.class",
+    "old_size": 4032,
+    "new_size": 4032,
+    "identical": true,
+    "old_sha256": "7a0a0bdb6c0d9097176fe2a9bb9afeef5691625fc968b229fd8c779c65958fd1",
+    "new_sha256": "7a0a0bdb6c0d9097176fe2a9bb9afeef5691625fc968b229fd8c779c65958fd1"
+  },
+  {
+    "name": "coursier/cache/CacheLocks$$anon$1.class",
+    "old_size": 905,
+    "new_size": 905,
+    "identical": true,
+    "old_sha256": "180ae2657e4c8a0fc39e12dbb10a573c4e9666c8b80b5d936d9b42c8f73da81a",
+    "new_sha256": "180ae2657e4c8a0fc39e12dbb10a573c4e9666c8b80b5d936d9b42c8f73da81a"
+  },
+  {
+    "name": "coursier/cache/CacheLocks$$anon$2.class",
+    "old_size": 911,
+    "new_size": 911,
+    "identical": true,
+    "old_sha256": "b6e4456fac02a0e4cdf5287fc2108bf864d71e101c38c919b12946a4dc124730",
+    "new_sha256": "b6e4456fac02a0e4cdf5287fc2108bf864d71e101c38c919b12946a4dc124730"
+  },
+  {
+    "name": "coursier/cache/CacheLocks$$anonfun$$nestedInanonfun$withLockOr$1$1.class",
+    "old_size": 2119,
+    "new_size": 2119,
+    "identical": true,
+    "old_sha256": "62c31d8332fdb7f2d4acf463cc26b4d4b1575dd553fa2268f6542366b915ce13",
+    "new_sha256": "62c31d8332fdb7f2d4acf463cc26b4d4b1575dd553fa2268f6542366b915ce13"
+  },
+  {
+    "name": "coursier/cache/CacheLocks$.class",
+    "old_size": 9991,
+    "new_size": 9763,
+    "identical": false,
+    "old_sha256": "2093ce2980d8591ad6fa330bb537b013406700ccefa9fcdcfe8e4ae69807a58b",
+    "new_sha256": "1ea09e336d6049d96c1862bae9bd008616e7f2434739a8ab669c513be2f5019b"
+  },
+  {
+    "name": "coursier/cache/CacheLocks.class",
+    "old_size": 3648,
+    "new_size": 3747,
+    "identical": false,
+    "old_sha256": "2db82a5f9931f3bf0f1b47e3e54ddf3417611f436348be1249ea42ad58e5ba9d",
+    "new_sha256": "830ed6d168a9d7b4969ee7844e1677e95bc0d1c730ca19b9f73f3baf91312406"
+  },
+  {
+    "name": "coursier/cache/CacheLogger$$anon$1.class",
+    "old_size": 5119,
+    "new_size": 5119,
+    "identical": true,
+    "old_sha256": "71b12330608286c6cb7e4dc704af7cb948d84e3e0edb99397d909866dd1e2085",
+    "new_sha256": "71b12330608286c6cb7e4dc704af7cb948d84e3e0edb99397d909866dd1e2085"
+  },
+  {
+    "name": "coursier/cache/CacheLogger$.class",
+    "old_size": 615,
+    "new_size": 615,
+    "identical": true,
+    "old_sha256": "f4923aa41c47eedaba2b7659c2a61cb43c5746f3bb36b2bc91b82f65a0e5ebb2",
+    "new_sha256": "f4923aa41c47eedaba2b7659c2a61cb43c5746f3bb36b2bc91b82f65a0e5ebb2"
+  },
+  {
+    "name": "coursier/cache/CacheLogger$Using.class",
+    "old_size": 4152,
+    "new_size": 4152,
+    "identical": true,
+    "old_sha256": "239527b1587c956d3ef35be5a980ff186dc9e8163909e5cde2674440545668f1",
+    "new_sha256": "239527b1587c956d3ef35be5a980ff186dc9e8163909e5cde2674440545668f1"
+  },
+  {
+    "name": "coursier/cache/CacheLogger.class",
+    "old_size": 8954,
+    "new_size": 8954,
+    "identical": true,
+    "old_sha256": "2518ad1d91925010ff1b3b17500b18740e9cd1529340276995e33ab43363f390",
+    "new_sha256": "2518ad1d91925010ff1b3b17500b18740e9cd1529340276995e33ab43363f390"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$.class",
+    "old_size": 645,
+    "new_size": 645,
+    "identical": true,
+    "old_sha256": "c04ab95089bbb0fd160b00b9bebeb62132990b8fbf62e7ff94877b16747ed7fa",
+    "new_sha256": "c04ab95089bbb0fd160b00b9bebeb62132990b8fbf62e7ff94877b16747ed7fa"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$FetchMissing$.class",
+    "old_size": 2328,
+    "new_size": 2328,
+    "identical": true,
+    "old_sha256": "95ee23649dca770c221a733596590d64fc80e3286f32b352ecbe83d71ffe001f",
+    "new_sha256": "95ee23649dca770c221a733596590d64fc80e3286f32b352ecbe83d71ffe001f"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$ForceDownload$.class",
+    "old_size": 2335,
+    "new_size": 2335,
+    "identical": true,
+    "old_sha256": "820e1904aeb869ed842c57b972a6567c7aa5979576caa1b9cad4e52f3d213a3c",
+    "new_sha256": "820e1904aeb869ed842c57b972a6567c7aa5979576caa1b9cad4e52f3d213a3c"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$LocalOnly$.class",
+    "old_size": 2307,
+    "new_size": 2307,
+    "identical": true,
+    "old_sha256": "9f1b5eb20d5095a130ea854e5f88d6a612134c1b8b14dbf9579083d048545019",
+    "new_sha256": "9f1b5eb20d5095a130ea854e5f88d6a612134c1b8b14dbf9579083d048545019"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$LocalOnlyIfValid$.class",
+    "old_size": 2348,
+    "new_size": 2348,
+    "identical": true,
+    "old_sha256": "286814000d10b67c42c9f79ab87001509f0607e9d434acd630c62e34b246b1e9",
+    "new_sha256": "286814000d10b67c42c9f79ab87001509f0607e9d434acd630c62e34b246b1e9"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$LocalUpdate$.class",
+    "old_size": 2321,
+    "new_size": 2321,
+    "identical": true,
+    "old_sha256": "e05cf113b7e07ad180694461435cb0b9454cdfc226c7189eb463071b013547aa",
+    "new_sha256": "e05cf113b7e07ad180694461435cb0b9454cdfc226c7189eb463071b013547aa"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$LocalUpdateChanging$.class",
+    "old_size": 2360,
+    "new_size": 2360,
+    "identical": true,
+    "old_sha256": "78db0b569bee2d16a6fe497ace37eed0a70c44e1df1cfadffa935c649c3dd864",
+    "new_sha256": "78db0b569bee2d16a6fe497ace37eed0a70c44e1df1cfadffa935c649c3dd864"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$Mixed.class",
+    "old_size": 612,
+    "new_size": 612,
+    "identical": true,
+    "old_sha256": "14671d500329ea98e8416fea9f4c71644034253b6d531914286db0ea01907389",
+    "new_sha256": "14671d500329ea98e8416fea9f4c71644034253b6d531914286db0ea01907389"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$NoChanging$.class",
+    "old_size": 1062,
+    "new_size": 1062,
+    "identical": true,
+    "old_sha256": "a52a838dd7afde99e1d733b7bba4d25647b6c3700467bc74eaee42b9acbc8917",
+    "new_sha256": "a52a838dd7afde99e1d733b7bba4d25647b6c3700467bc74eaee42b9acbc8917"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$NoChanging$FetchMissing$.class",
+    "old_size": 2341,
+    "new_size": 2341,
+    "identical": true,
+    "old_sha256": "45c2d5eacd75b560649ffc2a363337cc7bfacb41e58a466e4c33b5bb4412ed1b",
+    "new_sha256": "45c2d5eacd75b560649ffc2a363337cc7bfacb41e58a466e4c33b5bb4412ed1b"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$NoChanging$ForceDownload$.class",
+    "old_size": 2349,
+    "new_size": 2349,
+    "identical": true,
+    "old_sha256": "8f6b2c34738286b46727a4c68f1518f21731688c1e2bf7d22cc69aa8a80094b3",
+    "new_sha256": "8f6b2c34738286b46727a4c68f1518f21731688c1e2bf7d22cc69aa8a80094b3"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$NoChanging$LocalOnly$.class",
+    "old_size": 2317,
+    "new_size": 2317,
+    "identical": true,
+    "old_sha256": "b2a25e3e62e5bf48d964e0f5460abf77c80f3d1bc50889005df1f6de480d4637",
+    "new_sha256": "b2a25e3e62e5bf48d964e0f5460abf77c80f3d1bc50889005df1f6de480d4637"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$NoChanging$LocalUpdate$.class",
+    "old_size": 2333,
+    "new_size": 2333,
+    "identical": true,
+    "old_sha256": "0ca1e90f33248c2490f1def68a108c9374057c6939b82c793762e311770a379e",
+    "new_sha256": "0ca1e90f33248c2490f1def68a108c9374057c6939b82c793762e311770a379e"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$NoChanging.class",
+    "old_size": 632,
+    "new_size": 632,
+    "identical": true,
+    "old_sha256": "7982f439989e4f436629f2b92be902f5de6f25d94be2243d9205bf984ff2577e",
+    "new_sha256": "7982f439989e4f436629f2b92be902f5de6f25d94be2243d9205bf984ff2577e"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$Update$.class",
+    "old_size": 2320,
+    "new_size": 2320,
+    "identical": true,
+    "old_sha256": "2c16450d8432bf9ea247552cdd4d511268582c25ab5eb8c561f23595b7e51ee8",
+    "new_sha256": "2c16450d8432bf9ea247552cdd4d511268582c25ab5eb8c561f23595b7e51ee8"
+  },
+  {
+    "name": "coursier/cache/CachePolicy$UpdateChanging$.class",
+    "old_size": 2352,
+    "new_size": 2352,
+    "identical": true,
+    "old_sha256": "acbd8b959945d4cf532a0ee7a01e853c9b131d7b02a30afdce2d15a6884fd424",
+    "new_sha256": "acbd8b959945d4cf532a0ee7a01e853c9b131d7b02a30afdce2d15a6884fd424"
+  },
+  {
+    "name": "coursier/cache/CachePolicy.class",
+    "old_size": 6298,
+    "new_size": 6298,
+    "identical": true,
+    "old_sha256": "e317ca73f2e1ef2a094f0105f40beca8df56c4db537c5f143c7ce0952764cc40",
+    "new_sha256": "e317ca73f2e1ef2a094f0105f40beca8df56c4db537c5f143c7ce0952764cc40"
+  },
+  {
+    "name": "coursier/cache/CacheUrl$$anon$1.class",
+    "old_size": 1846,
+    "new_size": 1846,
+    "identical": false,
+    "old_sha256": "93573b947052554b37096aa63acf8fdf4ca50be94e456ce50a89718133f338bb",
+    "new_sha256": "344cbc4a2136a95e2c333098b432165d42f47892fb89b3b734f5e0e889275c9b"
+  },
+  {
+    "name": "coursier/cache/CacheUrl$$anonfun$realm$1.class",
+    "old_size": 2094,
+    "new_size": 2094,
+    "identical": false,
+    "old_sha256": "ab5874d2140b506899c8a2c11e7593dda6033765a9b8050ac00304c7b30b2658",
+    "new_sha256": "a72bc3cdfb4da5784b52c4c7bbfd78fe39e6157a048f1ea5af0e9b9641ba7730"
+  },
+  {
+    "name": "coursier/cache/CacheUrl$.class",
+    "old_size": 40760,
+    "new_size": 48898,
+    "identical": false,
+    "old_sha256": "221e7f8ecd00d0741f5dc359674cf7ad42ec014b392538ced7a27bd8d71a8355",
+    "new_sha256": "dedd59dfc519c4fd281bc64e9c568f09b77f16db1b987014b91ffa8bb240db2a"
+  },
+  {
+    "name": "coursier/cache/CacheUrl$Args$.class",
+    "old_size": 6320,
+    "new_size": 6320,
+    "identical": false,
+    "old_sha256": "5eaa72f050b3ba334952c469a620ad0752e1d0c27c3551ab03dc95d6743ddc62",
+    "new_sha256": "4cbc45656f379bc9114060bd019360ae9275c646778241c74da9512d19950807"
+  },
+  {
+    "name": "coursier/cache/CacheUrl$Args.class",
+    "old_size": 10872,
+    "new_size": 10872,
+    "identical": false,
+    "old_sha256": "41cf5e4446fa6bf7cb39a105af65c3c43a6cc7b9c47a3eb84ca48b53301a1105",
+    "new_sha256": "d7de0cda85d5f414e9e83f535bbf9df0908a439efe442e8aacfb7209048fb189"
+  },
+  {
+    "name": "coursier/cache/CacheUrl$BasicRealm$$anonfun$unapply$2.class",
+    "old_size": 2148,
+    "new_size": 2148,
+    "identical": false,
+    "old_sha256": "01637b7d27b30be0147640010a4cc95c4449bded75565273feb07adece747704",
+    "new_sha256": "4af9a06f1c6753e78d159522e4105946e7e7de8d2d6af72f63fffe9b661ac09d"
+  },
+  {
+    "name": "coursier/cache/CacheUrl$BasicRealm$.class",
+    "old_size": 4212,
+    "new_size": 4212,
+    "identical": false,
+    "old_sha256": "93a4e21fe73dab2e4f722e9390f3a334ec83d8c94bc04f1aa3699ba4113b398c",
+    "new_sha256": "8c14f57fdebad3ccd4301e6b78febee10b6854edfd941023cd5e7f0d1a3f58c3"
+  },
+  {
+    "name": "coursier/cache/CacheUrl.class",
+    "old_size": 11901,
+    "new_size": 12121,
+    "identical": false,
+    "old_sha256": "56384413d73556dbd49b22242f226b9110da9145e757956fdb6ca2ba2de87f0b",
+    "new_sha256": "4120797bc9d1ec5b8e17317da54b907790639185e00d7b3193c0c666f28cab9c"
+  },
+  {
+    "name": "coursier/cache/ConnectionBuilder$.class",
+    "old_size": 3563,
+    "new_size": 3563,
+    "identical": true,
+    "old_sha256": "42268a5d7e2818025fab71d5de0487fa4bda9accaf9b7216c374fbc961a18c51",
+    "new_sha256": "42268a5d7e2818025fab71d5de0487fa4bda9accaf9b7216c374fbc961a18c51"
+  },
+  {
+    "name": "coursier/cache/ConnectionBuilder.class",
+    "old_size": 20087,
+    "new_size": 20087,
+    "identical": true,
+    "old_sha256": "a02b144bfd88ab493e721ca2e887e111f03b5990895b58baaa3aa0c7a36b406b",
+    "new_sha256": "a02b144bfd88ab493e721ca2e887e111f03b5990895b58baaa3aa0c7a36b406b"
+  },
+  {
+    "name": "coursier/cache/DigestArtifact$.class",
+    "old_size": 1010,
+    "new_size": 1010,
+    "identical": true,
+    "old_sha256": "03c6a0313ff7f0f8b0453b6ee3fd73899d67a194d99abe6ed87aef970c670f01",
+    "new_sha256": "03c6a0313ff7f0f8b0453b6ee3fd73899d67a194d99abe6ed87aef970c670f01"
+  },
+  {
+    "name": "coursier/cache/DigestArtifact.class",
+    "old_size": 5025,
+    "new_size": 5025,
+    "identical": true,
+    "old_sha256": "22505640e047386744af6c745d2e3215f076465bdadde2d76ce50f24e475eb18",
+    "new_sha256": "22505640e047386744af6c745d2e3215f076465bdadde2d76ce50f24e475eb18"
+  },
+  {
+    "name": "coursier/cache/DigestBasedCache$.class",
+    "old_size": 2445,
+    "new_size": 2445,
+    "identical": true,
+    "old_sha256": "a0161f3a342ba0801edf15a4990bf67d6730c6b61fe058a27db68f0650266d18",
+    "new_sha256": "a0161f3a342ba0801edf15a4990bf67d6730c6b61fe058a27db68f0650266d18"
+  },
+  {
+    "name": "coursier/cache/DigestBasedCache.class",
+    "old_size": 11923,
+    "new_size": 11923,
+    "identical": true,
+    "old_sha256": "89d01d028c5e86efb8ac67446db1fbc19fee5280b13fd199df2dd1d5b73db4dd",
+    "new_sha256": "89d01d028c5e86efb8ac67446db1fbc19fee5280b13fd199df2dd1d5b73db4dd"
+  },
+  {
+    "name": "coursier/cache/FileCache$$anon$1.class",
+    "old_size": 887,
+    "new_size": 887,
+    "identical": false,
+    "old_sha256": "e7fb355dfc68b31b12396344df19aec30cfe07d1a2d77515a90f665c56c561a1",
+    "new_sha256": "f60c7c5a708585f284e106ffb1094381363f45de7c6144e5d6eea7f0930be54c"
+  },
+  {
+    "name": "coursier/cache/FileCache$$anonfun$1.class",
+    "old_size": 2882,
+    "new_size": 2882,
+    "identical": false,
+    "old_sha256": "407e2f4814f1ae373654f0152c81cc3a6ab91cfcfbc5ee0b16af55bd9ef25607",
+    "new_sha256": "bc9edc90742f44faf1d98ca5cfe80bc2bcdcdebd3da1aa480ccea804694ac7ab"
+  },
+  {
+    "name": "coursier/cache/FileCache$$anonfun$2.class",
+    "old_size": 2074,
+    "new_size": 2074,
+    "identical": false,
+    "old_sha256": "a2457eb50c794f064f8314e7c9c151249554e188b257da046dc4770d2f01bbac",
+    "new_sha256": "eabba07b0e895f96c40b61b449b7efcaabacbfd4435956440515d17d3a887b9f"
+  },
+  {
+    "name": "coursier/cache/FileCache$$anonfun$3.class",
+    "old_size": 2074,
+    "new_size": 2074,
+    "identical": false,
+    "old_sha256": "21c9be3a73d48b5c49fcec21bdfe658fcc5356568d79de9578069a1e08bb0e62",
+    "new_sha256": "cef8b910a24993bb8c88bdcf3d0c6c6bad4d5510c6642b2c67acd6058a2d2944"
+  },
+  {
+    "name": "coursier/cache/FileCache$$anonfun$checksumErrors$1$1.class",
+    "old_size": 3785,
+    "new_size": 3785,
+    "identical": false,
+    "old_sha256": "295371cfa5355bd138b275ee2a93da8b4be2def9fdf9e54acc18b8f549366e7f",
+    "new_sha256": "f4329ca647e686be609a32e60f151c8c8fec6d137ddc27e1d798822a649b1b1a"
+  },
+  {
+    "name": "coursier/cache/FileCache$$anonfun$computeDigest$2.class",
+    "old_size": 2034,
+    "new_size": 2034,
+    "identical": false,
+    "old_sha256": "c337670ee97c31518e19d76f25ce9d87e710941a38e97f254a21f2d94ee2c29a",
+    "new_sha256": "1c35333d35ccf5bf6d985776cbf46e74e2c1e48f9b6f719a22a8153fccc12b78"
+  },
+  {
+    "name": "coursier/cache/FileCache$$anonfun$readAllBytes$2.class",
+    "old_size": 2084,
+    "new_size": 2084,
+    "identical": true,
+    "old_sha256": "8fb5a170a329ec7a0c7c0d0d6bcdfec62395d73698058909587ab8267d66344c",
+    "new_sha256": "8fb5a170a329ec7a0c7c0d0d6bcdfec62395d73698058909587ab8267d66344c"
+  },
+  {
+    "name": "coursier/cache/FileCache$.class",
+    "old_size": 19194,
+    "new_size": 19194,
+    "identical": false,
+    "old_sha256": "3dfd6906321e0d84e9f93eafe44339f1bcc1d467923f10dd3c2ccfe2c1190902",
+    "new_sha256": "36760fd8fad1ea8f6fe8d5bf3ae8649547d02c3cd635fc39e3bd6ce8df43b13c"
+  },
+  {
+    "name": "coursier/cache/FileCache.class",
+    "old_size": 79803,
+    "new_size": 79871,
+    "identical": false,
+    "old_sha256": "33042b6e6dbbd4a2fe8e70eb279842deaa05789e8112dfe39a71ef8b3f3f53ab",
+    "new_sha256": "84979d197af03454a423113b4d6292e3db0fca3b3fa018399c83ec33cd02733c"
+  },
+  {
+    "name": "coursier/cache/MockCache$$anonfun$$lessinit$greater$1.class",
+    "old_size": 1314,
+    "new_size": 1314,
+    "identical": true,
+    "old_sha256": "940904819eb9dd9f274b5a3579667b0ab8b87dd32491b5cec07dfa9c28d24530",
+    "new_sha256": "940904819eb9dd9f274b5a3579667b0ab8b87dd32491b5cec07dfa9c28d24530"
+  },
+  {
+    "name": "coursier/cache/MockCache$$anonfun$$lessinit$greater$2.class",
+    "old_size": 1300,
+    "new_size": 1300,
+    "identical": true,
+    "old_sha256": "e27164bf0ab86e884736a70f565c1b3569d4e281c1682908242b043eeecf7ae0",
+    "new_sha256": "e27164bf0ab86e884736a70f565c1b3569d4e281c1682908242b043eeecf7ae0"
+  },
+  {
+    "name": "coursier/cache/MockCache$$anonfun$$lessinit$greater$3.class",
+    "old_size": 1283,
+    "new_size": 1283,
+    "identical": true,
+    "old_sha256": "8ef290ec8a5b2806d1b7eae4f933f9124fc607a34ac7f274c6f4d973870743ea",
+    "new_sha256": "8ef290ec8a5b2806d1b7eae4f933f9124fc607a34ac7f274c6f4d973870743ea"
+  },
+  {
+    "name": "coursier/cache/MockCache$$anonfun$$lessinit$greater$4.class",
+    "old_size": 1283,
+    "new_size": 1283,
+    "identical": true,
+    "old_sha256": "17748291dd3e8d007447bb0ba1e882a482eff500e1d753b0e9425fef35614549",
+    "new_sha256": "17748291dd3e8d007447bb0ba1e882a482eff500e1d753b0e9425fef35614549"
+  },
+  {
+    "name": "coursier/cache/MockCache$$anonfun$1.class",
+    "old_size": 2752,
+    "new_size": 2855,
+    "identical": false,
+    "old_sha256": "2721be55f9b977cb0478697fb8e310b32dce515ae636c8a3f78808a24d8f875c",
+    "new_sha256": "e82a691d492d15e0cfa31a1fb70455c00956fed627f95710cf0e73e79343d3d9"
+  },
+  {
+    "name": "coursier/cache/MockCache$.class",
+    "old_size": 13393,
+    "new_size": 13393,
+    "identical": true,
+    "old_sha256": "a5265f21f4650917e4a8f7ddedfc64d07d3fe2a653196df66707587b7a976f02",
+    "new_sha256": "a5265f21f4650917e4a8f7ddedfc64d07d3fe2a653196df66707587b7a976f02"
+  },
+  {
+    "name": "coursier/cache/MockCache.class",
+    "old_size": 37348,
+    "new_size": 37408,
+    "identical": false,
+    "old_sha256": "5201a7816a6365336000a7e57f225904a019dc42df373d560b2c56b0ec5c2953",
+    "new_sha256": "10132ae3204f5a9b7fe99d63f557d52020568fafd5cca8d00355ef5f3fc4da5c"
+  },
+  {
+    "name": "coursier/cache/PlatformCache.class",
+    "old_size": 1092,
+    "new_size": 1092,
+    "identical": true,
+    "old_sha256": "c5921973aa51079ea639b9dae91656d4a82b5e38ac3296a0ddf7cf25bafe66cc",
+    "new_sha256": "c5921973aa51079ea639b9dae91656d4a82b5e38ac3296a0ddf7cf25bafe66cc"
+  },
+  {
+    "name": "coursier/cache/PlatformCacheCompanion.class",
+    "old_size": 1508,
+    "new_size": 1508,
+    "identical": true,
+    "old_sha256": "4f311190c2ad54e30ddc0df781db376c00acc4ef550638d84a47461b68dd4a6b",
+    "new_sha256": "4f311190c2ad54e30ddc0df781db376c00acc4ef550638d84a47461b68dd4a6b"
+  },
+  {
+    "name": "coursier/cache/internal/ConsoleDim$$anon$1.class",
+    "old_size": 1060,
+    "new_size": 1060,
+    "identical": true,
+    "old_sha256": "3366af9a600bfcf775d89cfdd20e98e158fc646a2362511195490eb6a6598843",
+    "new_sha256": "3366af9a600bfcf775d89cfdd20e98e158fc646a2362511195490eb6a6598843"
+  },
+  {
+    "name": "coursier/cache/internal/ConsoleDim$.class",
+    "old_size": 1104,
+    "new_size": 1104,
+    "identical": true,
+    "old_sha256": "78027496f20b9f05ecd9d03ac5ff5d23bf90b41e72a0014f3c2e3d57c4495a41",
+    "new_sha256": "78027496f20b9f05ecd9d03ac5ff5d23bf90b41e72a0014f3c2e3d57c4495a41"
+  },
+  {
+    "name": "coursier/cache/internal/ConsoleDim.class",
+    "old_size": 4806,
+    "new_size": 4806,
+    "identical": true,
+    "old_sha256": "a41d6e9a8baa6673bade41cb0e17e7d926b35c14aab76ffe7075e06b7cb6b9e1",
+    "new_sha256": "a41d6e9a8baa6673bade41cb0e17e7d926b35c14aab76ffe7075e06b7cb6b9e1"
+  },
+  {
+    "name": "coursier/cache/internal/DownloadResult$.class",
+    "old_size": 1472,
+    "new_size": 1472,
+    "identical": true,
+    "old_sha256": "566c2965a36fcb849abf1b65a3f4f95803aef9d52dfca9363697561233b78af3",
+    "new_sha256": "566c2965a36fcb849abf1b65a3f4f95803aef9d52dfca9363697561233b78af3"
+  },
+  {
+    "name": "coursier/cache/internal/DownloadResult.class",
+    "old_size": 6653,
+    "new_size": 6653,
+    "identical": true,
+    "old_sha256": "cd3e7631595f2c3a652eca0a4a729b96eb4273beaf9a20cc4236066daf62da03",
+    "new_sha256": "cd3e7631595f2c3a652eca0a4a729b96eb4273beaf9a20cc4236066daf62da03"
+  },
+  {
+    "name": "coursier/cache/internal/Downloader$$anonfun$2.class",
+    "old_size": null,
+    "new_size": 2487,
+    "identical": false,
+    "old_sha256": null,
+    "new_sha256": "3f1c90777583556b790eb478f1b2e07bbf9fab73ee9d843701941e92d0303ca7"
+  },
+  {
+    "name": "coursier/cache/internal/Downloader$$anonfun$coursier$cache$internal$Downloader$$downloading$1.class",
+    "old_size": 2295,
+    "new_size": 2295,
+    "identical": false,
+    "old_sha256": "357b6277ab6eebf57284cfdeec1b874067589fd4df47e6ad3fa29ec5f7d2090b",
+    "new_sha256": "56a0fdb21c60e54d22698e39463e8ef28a12b9d902e2fdc7e47c0c2aea9f8f19"
+  },
+  {
+    "name": "coursier/cache/internal/Downloader$.class",
+    "old_size": 23759,
+    "new_size": 28910,
+    "identical": false,
+    "old_sha256": "5a6ed45bcd5998bd7b469a0b372a4726ec5fa1fc3dac34a9ef812b502f0cd19d",
+    "new_sha256": "5a4bd92aafc769de944a2c7dc7b49e1cd9a155ee802ab43fd67842746c991200"
+  },
+  {
+    "name": "coursier/cache/internal/Downloader$Blocking$$anonfun$1.class",
+    "old_size": 2233,
+    "new_size": 2233,
+    "identical": true,
+    "old_sha256": "fe7f431b1e1c09e262ff3809c0b95a22f5ecd179cb8d4c00431a63d72d7c3461",
+    "new_sha256": "fe7f431b1e1c09e262ff3809c0b95a22f5ecd179cb8d4c00431a63d72d7c3461"
+  },
+  {
+    "name": "coursier/cache/internal/Downloader$Blocking$.class",
+    "old_size": 32321,
+    "new_size": 41637,
+    "identical": false,
+    "old_sha256": "259283bedf2eed0c092dace2fb4781ca8768c64a7cd6b2d36d814eb33bb3ddfc",
+    "new_sha256": "41bb44e723a3cab6d3978adaf4bb3b15fa0aa878b604b50e9e51915cf8b147af"
+  },
+  {
+    "name": "coursier/cache/internal/Downloader$DecodingInputStream.class",
+    "old_size": null,
+    "new_size": 3180,
+    "identical": false,
+    "old_sha256": null,
+    "new_sha256": "e843426f125358508906dfeeea912a3bbdc113eac09066efa393800aed4df808"
+  },
+  {
+    "name": "coursier/cache/internal/Downloader$DeflateInputStream.class",
+    "old_size": null,
+    "new_size": 1938,
+    "identical": false,
+    "old_sha256": null,
+    "new_sha256": "64df9a68d751a77ebb09da0aae339ed4850c0e5545539aae8c1b5670b8d974b9"
+  },
+  {
+    "name": "coursier/cache/internal/Downloader$ResponseInputStream.class",
+    "old_size": null,
+    "new_size": 8274,
+    "identical": false,
+    "old_sha256": null,
+    "new_sha256": "6ca0fe22914f057c70a600538cca1f09da08e6a36e043a77a9e1c807a41f0034"
+  },
+  {
+    "name": "coursier/cache/internal/Downloader$UnknownProtocol$.class",
+    "old_size": 1352,
+    "new_size": 1352,
+    "identical": false,
+    "old_sha256": "f8e0e669db7d232f4e78e528746f28eda937c379cc1a18a45b053873027e3a82",
+    "new_sha256": "13628319326cef0f8fbe516bf63e8a1e915aaaee42d41cee245f3d6918d5eb12"
+  },
+  {
+    "name": "coursier/cache/internal/Downloader.class",
+    "old_size": 87428,
+    "new_size": 90125,
+    "identical": false,
+    "old_sha256": "4a74b2bfb7ae5a9b2fce2e8e9c042b0b8939621b7111aa284dbf706b3a928d4a",
+    "new_sha256": "0052b58b4be0956da1dd6bff47fef651e31531faec49b47121cb4ef13530e161"
+  },
+  {
+    "name": "coursier/cache/internal/FileUtil$.class",
+    "old_size": 2463,
+    "new_size": 2463,
+    "identical": true,
+    "old_sha256": "d434abd08b448dcc38c7a61773238c5c0acacc614ebbae2af943d593a84eda3c",
+    "new_sha256": "d434abd08b448dcc38c7a61773238c5c0acacc614ebbae2af943d593a84eda3c"
+  },
+  {
+    "name": "coursier/cache/internal/FileUtil$UpdateDigest.class",
+    "old_size": 869,
+    "new_size": 869,
+    "identical": true,
+    "old_sha256": "97df8aee7137e2af5ed69ce82ce9f89a3b4b12dde1f87991ef63c1ea658e0056",
+    "new_sha256": "97df8aee7137e2af5ed69ce82ce9f89a3b4b12dde1f87991ef63c1ea658e0056"
+  },
+  {
+    "name": "coursier/cache/internal/FileUtil$WithContent.class",
+    "old_size": 333,
+    "new_size": 333,
+    "identical": true,
+    "old_sha256": "9b592a163859d801349e09af3ff2e064e19a1715f2ac94deb54e114e955f3335",
+    "new_sha256": "9b592a163859d801349e09af3ff2e064e19a1715f2ac94deb54e114e955f3335"
+  },
+  {
+    "name": "coursier/cache/internal/FileUtil.class",
+    "old_size": 2019,
+    "new_size": 2019,
+    "identical": true,
+    "old_sha256": "bbe9e81dfb39c0e074a459d4f074f7a23bc4784f37202477f0455569a3dd0e8f",
+    "new_sha256": "bbe9e81dfb39c0e074a459d4f074f7a23bc4784f37202477f0455569a3dd0e8f"
+  },
+  {
+    "name": "coursier/cache/internal/GzipInputStream.class",
+    "old_size": null,
+    "new_size": 8520,
+    "identical": false,
+    "old_sha256": null,
+    "new_sha256": "bb6c8f9ff442c22884255fd369c20d3c512555c087610666781bfe06b05e63bd"
+  },
+  {
+    "name": "coursier/cache/internal/MockCacheEscape$.class",
+    "old_size": 5962,
+    "new_size": 5962,
+    "identical": true,
+    "old_sha256": "aeb4aeaccb3e7e8be68ea5c3755dabb2672c9e685700b6d7d186a3fd860cf148",
+    "new_sha256": "aeb4aeaccb3e7e8be68ea5c3755dabb2672c9e685700b6d7d186a3fd860cf148"
+  },
+  {
+    "name": "coursier/cache/internal/MockCacheEscape.class",
+    "old_size": 952,
+    "new_size": 952,
+    "identical": true,
+    "old_sha256": "226d3b3d2f21fc4445899b0612b788743af268ba85faf7b88cb74d4fb6e4f58b",
+    "new_sha256": "226d3b3d2f21fc4445899b0612b788743af268ba85faf7b88cb74d4fb6e4f58b"
+  },
+  {
+    "name": "coursier/cache/internal/Retry$.class",
+    "old_size": 2570,
+    "new_size": 2570,
+    "identical": true,
+    "old_sha256": "3fe1e1a337a692bdd6a1602194cb13afb99ca00587f31910de7b08dbfd9735b7",
+    "new_sha256": "3fe1e1a337a692bdd6a1602194cb13afb99ca00587f31910de7b08dbfd9735b7"
+  },
+  {
+    "name": "coursier/cache/internal/Retry.class",
+    "old_size": 10384,
+    "new_size": 10384,
+    "identical": true,
+    "old_sha256": "9240ef735b2dca8b063e7b3ced718a507380e229c27bb5f0b8bf051562c05e97",
+    "new_sha256": "9240ef735b2dca8b063e7b3ced718a507380e229c27bb5f0b8bf051562c05e97"
+  },
+  {
+    "name": "coursier/cache/internal/SigWinchNativeWindows.class",
+    "old_size": 739,
+    "new_size": 739,
+    "identical": true,
+    "old_sha256": "807a21aeb157c14ef85f1527f53b10d60aee09aa4a9ff0d899ea5262f9c4c34c",
+    "new_sha256": "807a21aeb157c14ef85f1527f53b10d60aee09aa4a9ff0d899ea5262f9c4c34c"
+  },
+  {
+    "name": "coursier/cache/internal/Terminal$$anon$1.class",
+    "old_size": 1108,
+    "new_size": 1108,
+    "identical": true,
+    "old_sha256": "bd19cc24c0c19f5c975f6e6c3a7e6f68cc1e2576a8c46e41357af21f5fad5699",
+    "new_sha256": "bd19cc24c0c19f5c975f6e6c3a7e6f68cc1e2576a8c46e41357af21f5fad5699"
+  },
+  {
+    "name": "coursier/cache/internal/Terminal$$anon$2.class",
+    "old_size": 1102,
+    "new_size": 1102,
+    "identical": true,
+    "old_sha256": "04747c4e49b583181d056aab58cb731877400dc621f6a65feed0fd6f29fe92c4",
+    "new_sha256": "04747c4e49b583181d056aab58cb731877400dc621f6a65feed0fd6f29fe92c4"
+  },
+  {
+    "name": "coursier/cache/internal/Terminal$$anon$3.class",
+    "old_size": 1098,
+    "new_size": 1098,
+    "identical": true,
+    "old_sha256": "f03d51a3660103f501ddfa2fbe35486698421a76ddc60d9237146a140e8fe2c9",
+    "new_sha256": "f03d51a3660103f501ddfa2fbe35486698421a76ddc60d9237146a140e8fe2c9"
+  },
+  {
+    "name": "coursier/cache/internal/Terminal$.class",
+    "old_size": 8453,
+    "new_size": 8453,
+    "identical": true,
+    "old_sha256": "632d24cd4ad9f5a6a88ac5ec227651d8d9a5e2708459d81784393441f1e3a2e8",
+    "new_sha256": "632d24cd4ad9f5a6a88ac5ec227651d8d9a5e2708459d81784393441f1e3a2e8"
+  },
+  {
+    "name": "coursier/cache/internal/Terminal$Ansi$.class",
+    "old_size": 2284,
+    "new_size": 2284,
+    "identical": true,
+    "old_sha256": "71e723bb83ceeacf658343c2fe42f667adaff7d54991dcba6a0973c2db51e043",
+    "new_sha256": "71e723bb83ceeacf658343c2fe42f667adaff7d54991dcba6a0973c2db51e043"
+  },
+  {
+    "name": "coursier/cache/internal/Terminal$Ansi.class",
+    "old_size": 1874,
+    "new_size": 1874,
+    "identical": true,
+    "old_sha256": "32b4cf5c18742edbe624398ab91f643f9d2b07cf5065937d064ab37f60d352bc",
+    "new_sha256": "32b4cf5c18742edbe624398ab91f643f9d2b07cf5065937d064ab37f60d352bc"
+  },
+  {
+    "name": "coursier/cache/internal/Terminal.class",
+    "old_size": 3025,
+    "new_size": 3025,
+    "identical": true,
+    "old_sha256": "3b32396e59ba5d5aac0290cc67a3e01dfee80bcf057d87b525617a13fc940831",
+    "new_sha256": "3b32396e59ba5d5aac0290cc67a3e01dfee80bcf057d87b525617a13fc940831"
+  },
+  {
+    "name": "coursier/cache/internal/ThreadUtil$$anon$1.class",
+    "old_size": 1593,
+    "new_size": 1593,
+    "identical": true,
+    "old_sha256": "9764ad09533b557688504a49c4e26ff8f8d210a454ae378e95fd112f0a3eb7dd",
+    "new_sha256": "9764ad09533b557688504a49c4e26ff8f8d210a454ae378e95fd112f0a3eb7dd"
+  },
+  {
+    "name": "coursier/cache/internal/ThreadUtil$.class",
+    "old_size": 3889,
+    "new_size": 3889,
+    "identical": true,
+    "old_sha256": "58dbcc346c19fc94923123700a2d12dabbc40dc2eba030890961ddf020d129fc",
+    "new_sha256": "58dbcc346c19fc94923123700a2d12dabbc40dc2eba030890961ddf020d129fc"
+  },
+  {
+    "name": "coursier/cache/internal/ThreadUtil.class",
+    "old_size": 2378,
+    "new_size": 2378,
+    "identical": true,
+    "old_sha256": "11f389dcb8321992ce7a5f5a2ea65a3f826f1362aed67c4c72813d81c3e3d2d6",
+    "new_sha256": "11f389dcb8321992ce7a5f5a2ea65a3f826f1362aed67c4c72813d81c3e3d2d6"
+  },
+  {
+    "name": "coursier/cache/internal/TmpConfig$$anon$1$$anon$2.class",
+    "old_size": 16459,
+    "new_size": 16459,
+    "identical": true,
+    "old_sha256": "33666adf0a14fd1bf482f3ae265d1984f0e3b58ce80ecd94d21c5d970b7eb921",
+    "new_sha256": "33666adf0a14fd1bf482f3ae265d1984f0e3b58ce80ecd94d21c5d970b7eb921"
+  },
+  {
+    "name": "coursier/cache/internal/TmpConfig$$anon$1.class",
+    "old_size": 13077,
+    "new_size": 13077,
+    "identical": true,
+    "old_sha256": "5b9bfbbda6c330166cf6d78a9508d173bf9ac308ff4385a5d999fa03208b4e68",
+    "new_sha256": "5b9bfbbda6c330166cf6d78a9508d173bf9ac308ff4385a5d999fa03208b4e68"
+  },
+  {
+    "name": "coursier/cache/internal/TmpConfig$.class",
+    "old_size": 961,
+    "new_size": 961,
+    "identical": true,
+    "old_sha256": "4005eea87b84b9cf00aa0ecf620e19d331c05575bf28ab68e0149fa845985cd3",
+    "new_sha256": "4005eea87b84b9cf00aa0ecf620e19d331c05575bf28ab68e0149fa845985cd3"
+  },
+  {
+    "name": "coursier/cache/internal/TmpConfig$AsJson$.class",
+    "old_size": 5198,
+    "new_size": 5198,
+    "identical": true,
+    "old_sha256": "ee34ca37029b15bc6bceabdba5a6e1bb4572fb557769fb4a5c7f011ea691e3b0",
+    "new_sha256": "ee34ca37029b15bc6bceabdba5a6e1bb4572fb557769fb4a5c7f011ea691e3b0"
+  },
+  {
+    "name": "coursier/cache/internal/TmpConfig$AsJson.class",
+    "old_size": 12244,
+    "new_size": 12244,
+    "identical": true,
+    "old_sha256": "4b9c3052230bb75d9542aafec72a257cfc45d4860d16fa4eabeabcef082c4480",
+    "new_sha256": "4b9c3052230bb75d9542aafec72a257cfc45d4860d16fa4eabeabcef082c4480"
+  },
+  {
+    "name": "coursier/cache/internal/TmpConfig$JsonReaderError.class",
+    "old_size": 842,
+    "new_size": 842,
+    "identical": true,
+    "old_sha256": "0aee0a24ba1a1def6845d4aa78e52c04bfe4e52e415d98c03aa0ac0e643ed304",
+    "new_sha256": "0aee0a24ba1a1def6845d4aa78e52c04bfe4e52e415d98c03aa0ac0e643ed304"
+  },
+  {
+    "name": "coursier/cache/internal/TmpConfig.class",
+    "old_size": 4337,
+    "new_size": 4337,
+    "identical": true,
+    "old_sha256": "8571429a96d85636f49b8001fe0a3ae9532f86a2626b19cb750f0c0081c8b592",
+    "new_sha256": "8571429a96d85636f49b8001fe0a3ae9532f86a2626b19cb750f0c0081c8b592"
+  },
+  {
+    "name": "coursier/cache/loggers/FallbackRefreshDisplay$.class",
+    "old_size": 579,
+    "new_size": 579,
+    "identical": true,
+    "old_sha256": "8b9fb3f6d77da53d911621ed938745b595ae47ae65096a69b0164725443cfc21",
+    "new_sha256": "8b9fb3f6d77da53d911621ed938745b595ae47ae65096a69b0164725443cfc21"
+  },
+  {
+    "name": "coursier/cache/loggers/FallbackRefreshDisplay.class",
+    "old_size": 13388,
+    "new_size": 13388,
+    "identical": true,
+    "old_sha256": "cd37b1021ae2dee442f85e1693ad09aceab526cff7d5f40a7624d67ae0e64a23",
+    "new_sha256": "cd37b1021ae2dee442f85e1693ad09aceab526cff7d5f40a7624d67ae0e64a23"
+  },
+  {
+    "name": "coursier/cache/loggers/FileTypeRefreshDisplay$$anonfun$1.class",
+    "old_size": 3370,
+    "new_size": 3370,
+    "identical": true,
+    "old_sha256": "4bbdc14bd8fbab51cba6d14b039866513e46aac04d57b65b6aa8bb56102969b5",
+    "new_sha256": "4bbdc14bd8fbab51cba6d14b039866513e46aac04d57b65b6aa8bb56102969b5"
+  },
+  {
+    "name": "coursier/cache/loggers/FileTypeRefreshDisplay$.class",
+    "old_size": 2507,
+    "new_size": 2507,
+    "identical": true,
+    "old_sha256": "9bcdb51617db2a5b38a8ff3c72f00df807b8d7816bcb8c4afeb6a4ee94e2b6d4",
+    "new_sha256": "9bcdb51617db2a5b38a8ff3c72f00df807b8d7816bcb8c4afeb6a4ee94e2b6d4"
+  },
+  {
+    "name": "coursier/cache/loggers/FileTypeRefreshDisplay.class",
+    "old_size": 20748,
+    "new_size": 20748,
+    "identical": true,
+    "old_sha256": "5470179aebd533e0f6509a74a12e5585335d196e347ad6314549a3425d4cc1e3",
+    "new_sha256": "5470179aebd533e0f6509a74a12e5585335d196e347ad6314549a3425d4cc1e3"
+  },
+  {
+    "name": "coursier/cache/loggers/ProgressBarRefreshDisplay$.class",
+    "old_size": 9305,
+    "new_size": 9305,
+    "identical": true,
+    "old_sha256": "32fbe8248bd163c3f5159c0c4744d3d9f2e7ec63cb054d2c4cf072427269f8bc",
+    "new_sha256": "32fbe8248bd163c3f5159c0c4744d3d9f2e7ec63cb054d2c4cf072427269f8bc"
+  },
+  {
+    "name": "coursier/cache/loggers/ProgressBarRefreshDisplay.class",
+    "old_size": 14586,
+    "new_size": 14586,
+    "identical": true,
+    "old_sha256": "e1a484de3cbca4c32873389e226bade4f86958fd830df409836116eabdaa9b4b",
+    "new_sha256": "e1a484de3cbca4c32873389e226bade4f86958fd830df409836116eabdaa9b4b"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshDisplay$.class",
+    "old_size": 1334,
+    "new_size": 1334,
+    "identical": true,
+    "old_sha256": "afdd0bd1aa253bb96a02cd5da6df174e4b3a254154dda7e9cde9d70a9932dafc",
+    "new_sha256": "afdd0bd1aa253bb96a02cd5da6df174e4b3a254154dda7e9cde9d70a9932dafc"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshDisplay.class",
+    "old_size": 3507,
+    "new_size": 3507,
+    "identical": true,
+    "old_sha256": "0a8d1906948a8a1ac701bb852b890f198d900980a2dec50c9af1d1f17b91040e",
+    "new_sha256": "0a8d1906948a8a1ac701bb852b890f198d900980a2dec50c9af1d1f17b91040e"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshInfo$.class",
+    "old_size": 661,
+    "new_size": 661,
+    "identical": true,
+    "old_sha256": "65c972b906e3079ba2b614586c670252c5536b394e69083e745b8bdca432e1c2",
+    "new_sha256": "65c972b906e3079ba2b614586c670252c5536b394e69083e745b8bdca432e1c2"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshInfo$CheckUpdateInfo$.class",
+    "old_size": 1728,
+    "new_size": 1728,
+    "identical": true,
+    "old_sha256": "8454563a5f9c6cf42bfb1330e4c6af2eb572582a6ba19d481ac6c0d1e7a04afa",
+    "new_sha256": "8454563a5f9c6cf42bfb1330e4c6af2eb572582a6ba19d481ac6c0d1e7a04afa"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshInfo$CheckUpdateInfo.class",
+    "old_size": 5140,
+    "new_size": 5140,
+    "identical": true,
+    "old_sha256": "d03b27e230eba19036b67918d7b20fb33c7706ff91eeb5c76ea221a04c402159",
+    "new_sha256": "d03b27e230eba19036b67918d7b20fb33c7706ff91eeb5c76ea221a04c402159"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshInfo$DownloadInfo$.class",
+    "old_size": 1753,
+    "new_size": 1753,
+    "identical": true,
+    "old_sha256": "79d0f5ec68655a2b9396fd52007408f700bfcaddbd72a728a3d909054a85105f",
+    "new_sha256": "79d0f5ec68655a2b9396fd52007408f700bfcaddbd72a728a3d909054a85105f"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshInfo$DownloadInfo.class",
+    "old_size": 7647,
+    "new_size": 7647,
+    "identical": true,
+    "old_sha256": "a863a05b92b33527f1f501fa8156703800b618a8408934fc290c3adfda5b08cd",
+    "new_sha256": "a863a05b92b33527f1f501fa8156703800b618a8408934fc290c3adfda5b08cd"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshInfo.class",
+    "old_size": 5416,
+    "new_size": 5416,
+    "identical": true,
+    "old_sha256": "710ce96994144e066b89cc0b3b43211ddb614c8313656ae1c8533713cd2845da",
+    "new_sha256": "710ce96994144e066b89cc0b3b43211ddb614c8313656ae1c8533713cd2845da"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshLogger$.class",
+    "old_size": 5061,
+    "new_size": 5061,
+    "identical": true,
+    "old_sha256": "7922efb67d9ef6ec561ddeafc71a49350fe7d85bd301552e09ac3cd18d464fc0",
+    "new_sha256": "7922efb67d9ef6ec561ddeafc71a49350fe7d85bd301552e09ac3cd18d464fc0"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshLogger$State.class",
+    "old_size": 3907,
+    "new_size": 3907,
+    "identical": true,
+    "old_sha256": "014f3c74722b1a98cb6b287e3bbfe608da053fa49f2e96d8ba9b6311d29fd5ea",
+    "new_sha256": "014f3c74722b1a98cb6b287e3bbfe608da053fa49f2e96d8ba9b6311d29fd5ea"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.class",
+    "old_size": 11713,
+    "new_size": 11713,
+    "identical": true,
+    "old_sha256": "cafda89869799199c850a66049a5e206863856d8f8bd396923b74496473d4d44",
+    "new_sha256": "cafda89869799199c850a66049a5e206863856d8f8bd396923b74496473d4d44"
+  },
+  {
+    "name": "coursier/cache/loggers/RefreshLogger.class",
+    "old_size": 24420,
+    "new_size": 24420,
+    "identical": true,
+    "old_sha256": "77ac8acef6165a59a644983d48d22a569a0698c6b84dfef8dddcc74594d7aaf0",
+    "new_sha256": "77ac8acef6165a59a644983d48d22a569a0698c6b84dfef8dddcc74594d7aaf0"
+  },
+  {
+    "name": "coursier/cache/loggers/SingleLineRefreshDisplay$.class",
+    "old_size": 9303,
+    "new_size": 9303,
+    "identical": true,
+    "old_sha256": "0392cbaf3a7e72341b039c75a3e0fb84ae4acba35a7df7f8263600d0cc1bcdf4",
+    "new_sha256": "0392cbaf3a7e72341b039c75a3e0fb84ae4acba35a7df7f8263600d0cc1bcdf4"
+  },
+  {
+    "name": "coursier/cache/loggers/SingleLineRefreshDisplay.class",
+    "old_size": 14568,
+    "new_size": 14568,
+    "identical": true,
+    "old_sha256": "b9edd7cd389498638b9acffa4e1147896cae3d40a3d8768c645626b9a98b8e36",
+    "new_sha256": "b9edd7cd389498638b9acffa4e1147896cae3d40a3d8768c645626b9a98b8e36"
+  },
+  {
+    "name": "coursier/cache/util/Cpu$.class",
+    "old_size": 4349,
+    "new_size": 4349,
+    "identical": true,
+    "old_sha256": "b2b0bee7ca85c1ff6c84bd085cca4033ef4c6e8b702ac600b5f2c4a1aa2f292f",
+    "new_sha256": "b2b0bee7ca85c1ff6c84bd085cca4033ef4c6e8b702ac600b5f2c4a1aa2f292f"
+  },
+  {
+    "name": "coursier/cache/util/Cpu$Arm64$.class",
+    "old_size": 1708,
+    "new_size": 1708,
+    "identical": true,
+    "old_sha256": "e687e4b3c50fcb10d4734552685f78a7f73bc00e75220e6907ccb6f8b6627946",
+    "new_sha256": "e687e4b3c50fcb10d4734552685f78a7f73bc00e75220e6907ccb6f8b6627946"
+  },
+  {
+    "name": "coursier/cache/util/Cpu$X86_64$.class",
+    "old_size": 1712,
+    "new_size": 1712,
+    "identical": true,
+    "old_sha256": "18bc9960207e877dea55c5449570f5ff723373c87a382ae00713505294e861f3",
+    "new_sha256": "18bc9960207e877dea55c5449570f5ff723373c87a382ae00713505294e861f3"
+  },
+  {
+    "name": "coursier/cache/util/Cpu.class",
+    "old_size": 3105,
+    "new_size": 3105,
+    "identical": true,
+    "old_sha256": "a8c123b9dbd6ad782b835bcae9a5247940299f6aa43969f0e310a732692d956c",
+    "new_sha256": "a8c123b9dbd6ad782b835bcae9a5247940299f6aa43969f0e310a732692d956c"
+  },
+  {
+    "name": "coursier/cache/util/Os$.class",
+    "old_size": 4477,
+    "new_size": 4477,
+    "identical": true,
+    "old_sha256": "8ca4a1abcf21254ef8aedce99c3492de97202e689f286c2074c74970c6376c18",
+    "new_sha256": "8ca4a1abcf21254ef8aedce99c3492de97202e689f286c2074c74970c6376c18"
+  },
+  {
+    "name": "coursier/cache/util/Os$Linux$.class",
+    "old_size": 2078,
+    "new_size": 2078,
+    "identical": true,
+    "old_sha256": "0ac008b4b5a5700951eba7742eece197700e7cad7e7d4ab6d56c535375b5ba60",
+    "new_sha256": "0ac008b4b5a5700951eba7742eece197700e7cad7e7d4ab6d56c535375b5ba60"
+  },
+  {
+    "name": "coursier/cache/util/Os$Linux.class",
+    "old_size": 2594,
+    "new_size": 2594,
+    "identical": true,
+    "old_sha256": "eb6d416ada6fbc1468c2278d8fcc1f59a1dec4f4a123357ee6bb16423cb6ed49",
+    "new_sha256": "eb6d416ada6fbc1468c2278d8fcc1f59a1dec4f4a123357ee6bb16423cb6ed49"
+  },
+  {
+    "name": "coursier/cache/util/Os$Mac$.class",
+    "old_size": 1744,
+    "new_size": 1744,
+    "identical": true,
+    "old_sha256": "5f0a2fedb9665c3050a7216538956c9e3c2e5bc2242be6de60d8821bd1b0f8ef",
+    "new_sha256": "5f0a2fedb9665c3050a7216538956c9e3c2e5bc2242be6de60d8821bd1b0f8ef"
+  },
+  {
+    "name": "coursier/cache/util/Os$Unix.class",
+    "old_size": 373,
+    "new_size": 373,
+    "identical": true,
+    "old_sha256": "3290b414dbcb5bd536a150f7b8a0f2e6ed6402f493214c5c1c69707762c03789",
+    "new_sha256": "3290b414dbcb5bd536a150f7b8a0f2e6ed6402f493214c5c1c69707762c03789"
+  },
+  {
+    "name": "coursier/cache/util/Os$Windows$.class",
+    "old_size": 1712,
+    "new_size": 1712,
+    "identical": true,
+    "old_sha256": "d990a141e87bd1d9de86ac30c9e4e85f42948aa31ecf695011e182085651fba2",
+    "new_sha256": "d990a141e87bd1d9de86ac30c9e4e85f42948aa31ecf695011e182085651fba2"
+  },
+  {
+    "name": "coursier/cache/util/Os.class",
+    "old_size": 4142,
+    "new_size": 4142,
+    "identical": true,
+    "old_sha256": "ecd00ce88c47345f00c99e25ff2b7b819ffb6be62175e27200ee44d1b29c5b28",
+    "new_sha256": "ecd00ce88c47345f00c99e25ff2b7b819ffb6be62175e27200ee44d1b29c5b28"
+  },
+  {
+    "name": "coursier/parse/CachePolicyParser$.class",
+    "old_size": 9309,
+    "new_size": 9309,
+    "identical": true,
+    "old_sha256": "54606e789169266778d9341318a0f9e0275811233be273c18b0ce09c1cc781f1",
+    "new_sha256": "54606e789169266778d9341318a0f9e0275811233be273c18b0ce09c1cc781f1"
+  },
+  {
+    "name": "coursier/parse/CachePolicyParser.class",
+    "old_size": 1919,
+    "new_size": 1919,
+    "identical": true,
+    "old_sha256": "00590475f052bec15119476dab83f2af117b37ebac0cf2c0e9e95bff9acc6390",
+    "new_sha256": "00590475f052bec15119476dab83f2af117b37ebac0cf2c0e9e95bff9acc6390"
+  },
+  {
+    "name": "coursier/util/PlatformSync.class",
+    "old_size": 907,
+    "new_size": 907,
+    "identical": true,
+    "old_sha256": "5ff020cd4109223071a29003dbaf1210a69d1967c60d86135da4a8c5beb7a982",
+    "new_sha256": "5ff020cd4109223071a29003dbaf1210a69d1967c60d86135da4a8c5beb7a982"
+  },
+  {
+    "name": "coursier/util/PlatformSyncCompanion.class",
+    "old_size": 1473,
+    "new_size": 1473,
+    "identical": true,
+    "old_sha256": "8cc9698fd2f67cd3765aa3cc42a336668e44044a87ce5a3217a7116169fa4b0d",
+    "new_sha256": "8cc9698fd2f67cd3765aa3cc42a336668e44044a87ce5a3217a7116169fa4b0d"
+  },
+  {
+    "name": "coursier/util/PlatformTaskCompanion$$anon$1.class",
+    "old_size": 1190,
+    "new_size": 1190,
+    "identical": true,
+    "old_sha256": "8b2a675efdaae9642b8d4587d7aa3c85f88db12a90fe6b0cc73f34434ee9e13f",
+    "new_sha256": "8b2a675efdaae9642b8d4587d7aa3c85f88db12a90fe6b0cc73f34434ee9e13f"
+  },
+  {
+    "name": "coursier/util/PlatformTaskCompanion$$anon$2.class",
+    "old_size": 6402,
+    "new_size": 6402,
+    "identical": true,
+    "old_sha256": "2e72a6f7775d88d82c80bfe0ace6362fb5d47ed1b63d8b1353170ab40c57c467",
+    "new_sha256": "2e72a6f7775d88d82c80bfe0ace6362fb5d47ed1b63d8b1353170ab40c57c467"
+  },
+  {
+    "name": "coursier/util/PlatformTaskCompanion$PlatformTaskOps.class",
+    "old_size": 2691,
+    "new_size": 2691,
+    "identical": true,
+    "old_sha256": "ba34dd118a41643541e8eefca6a7995c5bfe74de0ca1353bef9c428f2c7cab70",
+    "new_sha256": "ba34dd118a41643541e8eefca6a7995c5bfe74de0ca1353bef9c428f2c7cab70"
+  },
+  {
+    "name": "coursier/util/PlatformTaskCompanion.class",
+    "old_size": 7609,
+    "new_size": 7609,
+    "identical": true,
+    "old_sha256": "5617a42c0761ac25148cf87c7a369130b7b84f3808de7ef9b7e415bcf250d84c",
+    "new_sha256": "5617a42c0761ac25148cf87c7a369130b7b84f3808de7ef9b7e415bcf250d84c"
+  },
+  {
+    "name": "coursier/util/Sync$$anonfun$attempt$2.class",
+    "old_size": 1854,
+    "new_size": 1854,
+    "identical": true,
+    "old_sha256": "12a124ca56d4f2789f92b4e081cb32e9958c5cf22d50b1bca104efd90fcd95b2",
+    "new_sha256": "12a124ca56d4f2789f92b4e081cb32e9958c5cf22d50b1bca104efd90fcd95b2"
+  },
+  {
+    "name": "coursier/util/Sync$.class",
+    "old_size": 924,
+    "new_size": 924,
+    "identical": true,
+    "old_sha256": "8afd9f8e0eff610d7009fab86432f10c84a50c42f633ef5f30e052a28acdd5df",
+    "new_sha256": "8afd9f8e0eff610d7009fab86432f10c84a50c42f633ef5f30e052a28acdd5df"
+  },
+  {
+    "name": "coursier/util/Sync.class",
+    "old_size": 3919,
+    "new_size": 3919,
+    "identical": true,
+    "old_sha256": "166e6e89586a62b475868e3ecc25546e4a9f46d494a927b805ae54e7d9f7ceef",
+    "new_sha256": "166e6e89586a62b475868e3ecc25546e4a9f46d494a927b805ae54e7d9f7ceef"
+  },
+  {
+    "name": "coursier/util/Task$$anon$1.class",
+    "old_size": 2309,
+    "new_size": 2309,
+    "identical": true,
+    "old_sha256": "d596ca1c8a15bc572f7e0a50dc93ae46a38e34a32b8e73cb938b7ce9e30c7b1d",
+    "new_sha256": "d596ca1c8a15bc572f7e0a50dc93ae46a38e34a32b8e73cb938b7ce9e30c7b1d"
+  },
+  {
+    "name": "coursier/util/Task$$anonfun$attempt$extension$1.class",
+    "old_size": 1817,
+    "new_size": 1817,
+    "identical": true,
+    "old_sha256": "e325ff432d7a4c0610cd2764cfd07c9462e03f45540a974a530f91eb99f024a6",
+    "new_sha256": "e325ff432d7a4c0610cd2764cfd07c9462e03f45540a974a530f91eb99f024a6"
+  },
+  {
+    "name": "coursier/util/Task$.class",
+    "old_size": 17949,
+    "new_size": 17949,
+    "identical": true,
+    "old_sha256": "604e41cfab75b24d713dd6378c0a73aa52549ea8ed6b2822c97c06b5d428473d",
+    "new_sha256": "604e41cfab75b24d713dd6378c0a73aa52549ea8ed6b2822c97c06b5d428473d"
+  },
+  {
+    "name": "coursier/util/Task$WrappedException.class",
+    "old_size": 518,
+    "new_size": 518,
+    "identical": true,
+    "old_sha256": "7668f17190b55bbf8e05977272e532a9496cf72d23cbfe6bfa4f77da4b008800",
+    "new_sha256": "7668f17190b55bbf8e05977272e532a9496cf72d23cbfe6bfa4f77da4b008800"
+  },
+  {
+    "name": "coursier/util/Task.class",
+    "old_size": 15422,
+    "new_size": 15422,
+    "identical": true,
+    "old_sha256": "03ea092e5e12383c4265c3e81f51f70bbab260138a76e25c218795c9f6c38cf6",
+    "new_sha256": "03ea092e5e12383c4265c3e81f51f70bbab260138a76e25c218795c9f6c38cf6"
+  },
+  {
+    "name": "coursier/util/TaskSync.class",
+    "old_size": 7881,
+    "new_size": 7881,
+    "identical": true,
+    "old_sha256": "25933742fc6a6a7a0fce16b8e131b13a9b226fdba93f24345e4f4b084182074a",
+    "new_sha256": "25933742fc6a6a7a0fce16b8e131b13a9b226fdba93f24345e4f4b084182074a"
+  }
+]

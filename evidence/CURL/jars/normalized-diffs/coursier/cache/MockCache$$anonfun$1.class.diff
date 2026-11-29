@@ -1,0 +1,76 @@
+--- 2.1.30/coursier/cache/MockCache$$anonfun$1.class
++++ 2.1.31/coursier/cache/MockCache$$anonfun$1.class
+@@ -13,7 +13,7 @@
+ 1: astore 4
+ 3: aload 4
+ 5: instanceof #CP // class java/io/FileNotFoundException
+-8: ifeq 39
++8: ifeq 45
+ 11: new #CP // class scala/util/Left
+ 14: dup
+ 15: new #CP // class coursier/cache/ArtifactError$NotFound
+@@ -23,34 +23,36 @@
+ 23: invokevirtual #CP // Method coursier/util/Artifact.url:()Ljava/lang/String;
+ 26: getstatic #CP // Field coursier/cache/ArtifactError$NotFound$.MODULE$:Lcoursier/cache/ArtifactError$NotFound$;
+ 29: invokevirtual #CP // Method coursier/cache/ArtifactError$NotFound$.$lessinit$greater$default$2:()Lscala/Option;
+-32: invokespecial #CP // Method coursier/cache/ArtifactError$NotFound."<init>":(Ljava/lang/String;Lscala/Option;)V
+-35: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+-38: areturn
+-39: goto 42
+-42: aload 4
+-44: instanceof #CP // class java/lang/Exception
+-47: ifeq 86
+-50: aload 4
+-52: checkcast #CP // class java/lang/Exception
+-55: astore 5
+-57: new #CP // class scala/util/Left
+-60: dup
+-61: new #CP // class coursier/cache/ArtifactError$DownloadError
+-64: dup
+-65: aload 5
+-67: invokevirtual #CP // Method java/lang/Exception.toString:()Ljava/lang/String;
+-70: new #CP // class scala/Some
+-73: dup
+-74: aload 5
+-76: invokespecial #CP // Method scala/Some."<init>":(Ljava/lang/Object;)V
+-79: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
+-82: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+-85: areturn
+-86: goto 89
+-89: aload_2
+-90: aload_1
+-91: invokeinterface #CP, 2 // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+-96: areturn
++32: getstatic #CP // Field coursier/cache/ArtifactError$NotFound$.MODULE$:Lcoursier/cache/ArtifactError$NotFound$;
++35: invokevirtual #CP // Method coursier/cache/ArtifactError$NotFound$.$lessinit$greater$default$3:()Lscala/Option;
++38: invokespecial #CP // Method coursier/cache/ArtifactError$NotFound."<init>":(Ljava/lang/String;Lscala/Option;Lscala/Option;)V
++41: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
++44: areturn
++45: goto 48
++48: aload 4
++50: instanceof #CP // class java/lang/Exception
++53: ifeq 92
++56: aload 4
++58: checkcast #CP // class java/lang/Exception
++61: astore 5
++63: new #CP // class scala/util/Left
++66: dup
++67: new #CP // class coursier/cache/ArtifactError$DownloadError
++70: dup
++71: aload 5
++73: invokevirtual #CP // Method java/lang/Exception.toString:()Ljava/lang/String;
++76: new #CP // class scala/Some
++79: dup
++80: aload 5
++82: invokespecial #CP // Method scala/Some."<init>":(Ljava/lang/Object;)V
++85: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
++88: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
++91: areturn
++92: goto 95
++95: aload_2
++96: aload_1
++97: invokeinterface #CP, 2 // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
++102: areturn
+ 
+ public final boolean isDefinedAt(java.lang.Throwable);
+ descriptor: (Ljava/lang/Throwable;)Z

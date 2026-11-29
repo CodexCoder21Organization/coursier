@@ -1,0 +1,482 @@
+--- 2.1.30/coursier/cache/internal/Downloader$ResponseInputStream.class
++++ 2.1.31/coursier/cache/internal/Downloader$ResponseInputStream.class
+@@ -0,0 +1,479 @@
++Compiled from "Downloader.scala"
++public final class coursier.cache.internal.Downloader$ResponseInputStream extends java.io.InputStream {
++private final java.io.InputStream underlying;
++descriptor: Ljava/io/InputStream;
++
++private final java.lang.String url;
++descriptor: Ljava/lang/String;
++
++private final scala.Option<java.lang.Object> expectedLength;
++descriptor: Lscala/Option;
++
++private final boolean bounded;
++descriptor: Z
++
++private final boolean chunked;
++descriptor: Z
++
++private long count0;
++descriptor: J
++
++private boolean ended;
++descriptor: Z
++
++private final byte[] single;
++descriptor: [B
++
++private long count0();
++descriptor: ()J
++Code:
++0: aload_0
++1: getfield #CP // Field count0:J
++4: lreturn
++
++private void count0_$eq(long);
++descriptor: (J)V
++Code:
++0: aload_0
++1: lload_1
++2: putfield #CP // Field count0:J
++5: return
++
++private boolean ended();
++descriptor: ()Z
++Code:
++0: aload_0
++1: getfield #CP // Field ended:Z
++4: ireturn
++
++private void ended_$eq(boolean);
++descriptor: (Z)V
++Code:
++0: aload_0
++1: iload_1
++2: putfield #CP // Field ended:Z
++5: return
++
++private byte[] single();
++descriptor: ()[B
++Code:
++0: aload_0
++1: getfield #CP // Field single:[B
++4: areturn
++
++public long count();
++descriptor: ()J
++Code:
++0: aload_0
++1: invokespecial #CP // Method count0:()J
++4: lreturn
++
++public int read();
++descriptor: ()I
++Code:
++0: aload_0
++1: aload_0
++2: invokespecial #CP // Method single:()[B
++5: iconst_0
++6: iconst_1
++7: invokevirtual #CP // Method read:([BII)I
++10: istore_1
++11: iload_1
++12: iconst_0
++13: if_icmpge 18
++16: iconst_m1
++17: ireturn
++18: aload_0
++19: invokespecial #CP // Method single:()[B
++22: iconst_0
++23: baload
++24: sipush 255
++27: iand
++28: ireturn
++
++public int read(byte[], int, int);
++descriptor: ([BII)I
++Code:
++0: iload_3
++1: iconst_0
++2: if_icmpne 16
++5: aload_0
++6: getfield #CP // Field underlying:Ljava/io/InputStream;
++9: aload_1
++10: iload_2
++11: iconst_0
++12: invokevirtual #CP // Method java/io/InputStream.read:([BII)I
++15: ireturn
++16: aload_0
++17: invokespecial #CP // Method ended:()Z
++20: ifne 47
++23: aload_0
++24: getfield #CP // Field bounded:Z
++27: ifeq 49
++30: aload_0
++31: getfield #CP // Field expectedLength:Lscala/Option;
++34: aload_0
++35: invokespecial #CP // Method count0:()J
++38: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
++41: invokevirtual #CP // Method scala/Option.contains:(Ljava/lang/Object;)Z
++44: ifeq 49
++47: iconst_m1
++48: ireturn
++49: aload_0
++50: getfield #CP // Field bounded:Z
++53: ifeq 82
++56: aload_0
++57: getfield #CP // Field expectedLength:Lscala/Option;
++60: iload_3
++61: invokedynamic #CP, 0 // InvokeDynamic #0:apply$mcI$sp:(I)Lscala/runtime/java8/JFunction0$mcI$sp;
++66: aload_0
++67: iload_3
++68: invokedynamic #CP, 0 // InvokeDynamic #1:apply$mcIJ$sp:(Lcoursier/cache/internal/Downloader$ResponseInputStream;I)Lscala/runtime/java8/JFunction1$mcIJ$sp;
++73: invokevirtual #CP // Method scala/Option.fold:(Lscala/Function0;Lscala/Function1;)Ljava/lang/Object;
++76: invokestatic #CP // Method scala/runtime/BoxesRunTime.unboxToInt:(Ljava/lang/Object;)I
++79: goto 83
++82: iload_3
++83: istore 4
++85: aload_0
++86: getfield #CP // Field underlying:Ljava/io/InputStream;
++89: aload_1
++90: iload_2
++91: iload 4
++93: invokevirtual #CP // Method java/io/InputStream.read:([BII)I
++96: goto 232
++99: astore 6
++101: aload_0
++102: getfield #CP // Field chunked:Z
++105: ifeq 113
++108: ldc #CP // String a complete chunked message
++110: goto 133
++113: aload_0
++114: getfield #CP // Field expectedLength:Lscala/Option;
++117: invokedynamic #CP, 0 // InvokeDynamic #2:apply:()Lscala/Function0;
++122: invokedynamic #CP, 0 // InvokeDynamic #3:apply:()Lscala/Function1;
++127: invokevirtual #CP // Method scala/Option.fold:(Lscala/Function0;Lscala/Function1;)Ljava/lang/Object;
++130: checkcast #CP // class java/lang/String
++133: astore 7
++135: new #CP // class coursier/cache/ArtifactError$DownloadError
++138: dup
++139: new #CP // class java/lang/StringBuilder
++142: dup
++143: ldc #CP // int 61
++145: invokespecial #CP // Method java/lang/StringBuilder."<init>":(I)V
++148: ldc #CP // String Invalid response framing from
++150: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++153: aload_0
++154: getfield #CP // Field url:Ljava/lang/String;
++157: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++160: ldc #CP // String : expected
++162: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++165: aload 7
++167: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++170: ldc #CP // String , received
++172: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++175: aload_0
++176: invokespecial #CP // Method count0:()J
++179: invokevirtual #CP // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
++182: ldc #CP // String  bytes (
++184: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++187: getstatic #CP // Field scala/Option$.MODULE$:Lscala/Option$;
++190: aload 6
++192: invokevirtual #CP // Method java/io/IOException.getMessage:()Ljava/lang/String;
++195: invokevirtual #CP // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
++198: aload 6
++200: invokedynamic #CP, 0 // InvokeDynamic #4:apply:(Ljava/io/IOException;)Lscala/Function0;
++205: invokevirtual #CP // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
++208: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
++211: ldc #CP // String )
++213: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++216: invokevirtual #CP // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
++219: new #CP // class scala/Some
++222: dup
++223: aload 6
++225: invokespecial #CP // Method scala/Some."<init>":(Ljava/lang/Object;)V
++228: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
++231: athrow
++232: istore 5
++234: iload 5
++236: iconst_0
++237: if_icmpge 270
++240: aload_0
++241: iconst_1
++242: invokespecial #CP // Method ended_$eq:(Z)V
++245: aload_0
++246: getfield #CP // Field expectedLength:Lscala/Option;
++249: aload_0
++250: invokedynamic #CP, 0 // InvokeDynamic #5:apply$mcZJ$sp:(Lcoursier/cache/internal/Downloader$ResponseInputStream;)Lscala/runtime/java8/JFunction1$mcZJ$sp;
++255: invokevirtual #CP // Method scala/Option.withFilter:(Lscala/Function1;)Lscala/Option$WithFilter;
++258: aload_0
++259: invokedynamic #CP, 0 // InvokeDynamic #6:apply:(Lcoursier/cache/internal/Downloader$ResponseInputStream;)Lscala/Function1;
++264: invokevirtual #CP // Method scala/Option$WithFilter.foreach:(Lscala/Function1;)V
++267: goto 304
++270: aload_0
++271: aload_0
++272: invokespecial #CP // Method count0:()J
++275: iload 5
++277: i2l
++278: ladd
++279: invokespecial #CP // Method count0_$eq:(J)V
++282: aload_0
++283: getfield #CP // Field expectedLength:Lscala/Option;
++286: aload_0
++287: invokedynamic #CP, 0 // InvokeDynamic #7:apply$mcZJ$sp:(Lcoursier/cache/internal/Downloader$ResponseInputStream;)Lscala/runtime/java8/JFunction1$mcZJ$sp;
++292: invokevirtual #CP // Method scala/Option.withFilter:(Lscala/Function1;)Lscala/Option$WithFilter;
++295: aload_0
++296: invokedynamic #CP, 0 // InvokeDynamic #8:apply:(Lcoursier/cache/internal/Downloader$ResponseInputStream;)Lscala/Function1;
++301: invokevirtual #CP // Method scala/Option$WithFilter.foreach:(Lscala/Function1;)V
++304: iload 5
++306: ireturn
++Exception table:
++from to target type
++85 96 99 Class java/io/IOException
++
++public int available();
++descriptor: ()I
++Code:
++0: aload_0
++1: invokespecial #CP // Method ended:()Z
++4: ifne 31
++7: aload_0
++8: getfield #CP // Field bounded:Z
++11: ifeq 33
++14: aload_0
++15: getfield #CP // Field expectedLength:Lscala/Option;
++18: aload_0
++19: invokespecial #CP // Method count0:()J
++22: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
++25: invokevirtual #CP // Method scala/Option.contains:(Ljava/lang/Object;)Z
++28: ifeq 33
++31: iconst_0
++32: ireturn
++33: aload_0
++34: getfield #CP // Field underlying:Ljava/io/InputStream;
++37: invokevirtual #CP // Method java/io/InputStream.available:()I
++40: ireturn
++
++public void finish(int);
++descriptor: (I)V
++Code:
++0: iload_1
++1: newarray byte
++3: astore_2
++4: aload_0
++5: aload_2
++6: iconst_0
++7: aload_2
++8: arraylength
++9: invokevirtual #CP // Method read:([BII)I
++12: iconst_0
++13: if_icmplt 19
++16: goto 4
++19: return
++
++public void close();
++descriptor: ()V
++Code:
++0: aload_0
++1: getfield #CP // Field underlying:Ljava/io/InputStream;
++4: invokevirtual #CP // Method java/io/InputStream.close:()V
++7: return
++
++public static final int $anonfun$read$1(int);
++descriptor: (I)I
++Code:
++0: iload_0
++1: ireturn
++
++public static final int $anonfun$read$2(coursier.cache.internal.Downloader$ResponseInputStream, int, long);
++descriptor: (Lcoursier/cache/internal/Downloader$ResponseInputStream;IJ)I
++Code:
++0: getstatic #CP // Field scala/math/package$.MODULE$:Lscala/math/package$;
++3: iload_1
++4: i2l
++5: lload_2
++6: aload_0
++7: invokespecial #CP // Method count0:()J
++10: lsub
++11: invokevirtual #CP // Method scala/math/package$.min:(JJ)J
++14: l2i
++15: ireturn
++
++public static final java.lang.String $anonfun$read$3();
++descriptor: ()Ljava/lang/String;
++Code:
++0: ldc_w #CP // String a complete response body
++3: areturn
++
++public static final java.lang.String $anonfun$read$4(long);
++descriptor: (J)Ljava/lang/String;
++Code:
++0: new #CP // class java/lang/StringBuilder
++3: dup
++4: ldc_w #CP // int 6
++7: invokespecial #CP // Method java/lang/StringBuilder."<init>":(I)V
++10: lload_0
++11: invokevirtual #CP // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
++14: ldc_w #CP // String  bytes
++17: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++20: invokevirtual #CP // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
++23: areturn
++
++public static final java.lang.String $anonfun$read$5(java.io.IOException);
++descriptor: (Ljava/io/IOException;)Ljava/lang/String;
++Code:
++0: aload_0
++1: invokevirtual #CP // Method java/io/IOException.getClass:()Ljava/lang/Class;
++4: invokevirtual #CP // Method java/lang/Class.getName:()Ljava/lang/String;
++7: areturn
++
++public static final boolean $anonfun$read$6(coursier.cache.internal.Downloader$ResponseInputStream, long);
++descriptor: (Lcoursier/cache/internal/Downloader$ResponseInputStream;J)Z
++Code:
++0: aload_0
++1: invokespecial #CP // Method count0:()J
++4: lload_1
++5: lcmp
++6: ifeq 13
++9: iconst_1
++10: goto 14
++13: iconst_0
++14: ireturn
++
++public static final scala.runtime.Nothing$ $anonfun$read$7(coursier.cache.internal.Downloader$ResponseInputStream, long);
++descriptor: (Lcoursier/cache/internal/Downloader$ResponseInputStream;J)Lscala/runtime/Nothing$;
++Code:
++0: new #CP // class coursier/cache/ArtifactError$DownloadError
++3: dup
++4: new #CP // class java/lang/StringBuilder
++7: dup
++8: ldc_w #CP // int 59
++11: invokespecial #CP // Method java/lang/StringBuilder."<init>":(I)V
++14: ldc_w #CP // String Incomplete response from
++17: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++20: aload_0
++21: getfield #CP // Field url:Ljava/lang/String;
++24: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++27: ldc #CP // String : expected
++29: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++32: lload_1
++33: invokevirtual #CP // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
++36: ldc_w #CP // String  bytes, received
++39: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++42: aload_0
++43: invokespecial #CP // Method count0:()J
++46: invokevirtual #CP // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
++49: ldc_w #CP // String  bytes
++52: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++55: invokevirtual #CP // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
++58: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
++61: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
++64: athrow
++
++public static final boolean $anonfun$read$8(coursier.cache.internal.Downloader$ResponseInputStream, long);
++descriptor: (Lcoursier/cache/internal/Downloader$ResponseInputStream;J)Z
++Code:
++0: aload_0
++1: invokespecial #CP // Method count0:()J
++4: lload_1
++5: lcmp
++6: ifle 13
++9: iconst_1
++10: goto 14
++13: iconst_0
++14: ireturn
++
++public static final scala.runtime.Nothing$ $anonfun$read$9(coursier.cache.internal.Downloader$ResponseInputStream, long);
++descriptor: (Lcoursier/cache/internal/Downloader$ResponseInputStream;J)Lscala/runtime/Nothing$;
++Code:
++0: new #CP // class coursier/cache/ArtifactError$DownloadError
++3: dup
++4: new #CP // class java/lang/StringBuilder
++7: dup
++8: ldc_w #CP // int 57
++11: invokespecial #CP // Method java/lang/StringBuilder."<init>":(I)V
++14: ldc_w #CP // String Overlong response from
++17: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++20: aload_0
++21: getfield #CP // Field url:Ljava/lang/String;
++24: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++27: ldc #CP // String : expected
++29: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++32: lload_1
++33: invokevirtual #CP // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
++36: ldc_w #CP // String  bytes, received
++39: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++42: aload_0
++43: invokespecial #CP // Method count0:()J
++46: invokevirtual #CP // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
++49: ldc_w #CP // String  bytes
++52: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++55: invokevirtual #CP // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
++58: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
++61: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
++64: athrow
++
++public coursier.cache.internal.Downloader$ResponseInputStream(java.io.InputStream, java.lang.String, scala.Option<java.lang.Object>, boolean, boolean);
++descriptor: (Ljava/io/InputStream;Ljava/lang/String;Lscala/Option;ZZ)V
++Code:
++0: aload_0
++1: aload_1
++2: putfield #CP // Field underlying:Ljava/io/InputStream;
++5: aload_0
++6: aload_2
++7: putfield #CP // Field url:Ljava/lang/String;
++10: aload_0
++11: aload_3
++12: putfield #CP // Field expectedLength:Lscala/Option;
++15: aload_0
++16: iload 4
++18: putfield #CP // Field bounded:Z
++21: aload_0
++22: iload 5
++24: putfield #CP // Field chunked:Z
++27: aload_0
++28: invokespecial #CP // Method java/io/InputStream."<init>":()V
++31: aload_0
++32: lconst_0
++33: putfield #CP // Field count0:J
++36: aload_0
++37: iconst_0
++38: putfield #CP // Field ended:Z
++41: aload_0
++42: iconst_1
++43: newarray byte
++45: putfield #CP // Field single:[B
++48: return
++
++public static final java.lang.String $anonfun$read$4$adapted(java.lang.Object);
++descriptor: (Ljava/lang/Object;)Ljava/lang/String;
++Code:
++0: aload_0
++1: invokestatic #CP // Method scala/runtime/BoxesRunTime.unboxToLong:(Ljava/lang/Object;)J
++4: invokestatic #CP // Method $anonfun$read$4:(J)Ljava/lang/String;
++7: areturn
++
++public static final scala.runtime.Nothing$ $anonfun$read$7$adapted(coursier.cache.internal.Downloader$ResponseInputStream, java.lang.Object);
++descriptor: (Lcoursier/cache/internal/Downloader$ResponseInputStream;Ljava/lang/Object;)Lscala/runtime/Nothing$;
++Code:
++0: aload_0
++1: aload_1
++2: invokestatic #CP // Method scala/runtime/BoxesRunTime.unboxToLong:(Ljava/lang/Object;)J
++5: invokestatic #CP // Method $anonfun$read$7:(Lcoursier/cache/internal/Downloader$ResponseInputStream;J)Lscala/runtime/Nothing$;
++8: areturn
++
++public static final scala.runtime.Nothing$ $anonfun$read$9$adapted(coursier.cache.internal.Downloader$ResponseInputStream, java.lang.Object);
++descriptor: (Lcoursier/cache/internal/Downloader$ResponseInputStream;Ljava/lang/Object;)Lscala/runtime/Nothing$;
++Code:
++0: aload_0
++1: aload_1
++2: invokestatic #CP // Method scala/runtime/BoxesRunTime.unboxToLong:(Ljava/lang/Object;)J
++5: invokestatic #CP // Method $anonfun$read$9:(Lcoursier/cache/internal/Downloader$ResponseInputStream;J)Lscala/runtime/Nothing$;
++8: areturn
++
++private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
++descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
++Code:
++0: aload_0
++1: invokedynamic #CP, 0 // InvokeDynamic #9:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
++6: areturn
++}

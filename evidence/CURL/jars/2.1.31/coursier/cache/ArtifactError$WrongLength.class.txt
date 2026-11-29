@@ -1,0 +1,66 @@
+Compiled from "ArtifactError.scala"
+public final class coursier.cache.ArtifactError$WrongLength extends coursier.cache.ArtifactError {
+  private final long got;
+    descriptor: J
+
+  private final long expected;
+    descriptor: J
+
+  private final java.lang.String file;
+    descriptor: Ljava/lang/String;
+
+  public long got();
+    descriptor: ()J
+    Code:
+       0: aload_0
+       1: getfield      #14                 // Field got:J
+       4: lreturn
+
+  public long expected();
+    descriptor: ()J
+    Code:
+       0: aload_0
+       1: getfield      #18                 // Field expected:J
+       4: lreturn
+
+  public java.lang.String file();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: getfield      #21                 // Field file:Ljava/lang/String;
+       4: areturn
+
+  public coursier.cache.ArtifactError$WrongLength(long, long, java.lang.String);
+    descriptor: (JJLjava/lang/String;)V
+    Code:
+       0: aload_0
+       1: lload_1
+       2: putfield      #14                 // Field got:J
+       5: aload_0
+       6: lload_3
+       7: putfield      #18                 // Field expected:J
+      10: aload_0
+      11: aload         5
+      13: putfield      #21                 // Field file:Ljava/lang/String;
+      16: aload_0
+      17: ldc           #25                 // String wrong length
+      19: new           #27                 // class java/lang/StringBuilder
+      22: dup
+      23: ldc           #28                 // int 22
+      25: invokespecial #31                 // Method java/lang/StringBuilder."<init>":(I)V
+      28: aload         5
+      30: invokevirtual #35                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      33: ldc           #37                 // String  (expected
+      35: invokevirtual #35                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      38: lload_3
+      39: invokevirtual #40                 // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
+      42: ldc           #42                 // String  B, got
+      44: invokevirtual #35                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      47: lload_1
+      48: invokevirtual #40                 // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
+      51: ldc           #44                 // String  B)
+      53: invokevirtual #35                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      56: invokevirtual #47                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      59: invokespecial #50                 // Method coursier/cache/ArtifactError."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      62: return
+}

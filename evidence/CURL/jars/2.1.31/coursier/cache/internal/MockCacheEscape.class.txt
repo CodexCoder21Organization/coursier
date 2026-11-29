@@ -1,0 +1,10 @@
+Compiled from "MockCacheEscape.scala"
+public final class coursier.cache.internal.MockCacheEscape {
+  public static java.lang.String urlAsPath(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: getstatic     #17                 // Field coursier/cache/internal/MockCacheEscape$.MODULE$:Lcoursier/cache/internal/MockCacheEscape$;
+       3: aload_0
+       4: invokevirtual #19                 // Method coursier/cache/internal/MockCacheEscape$.urlAsPath:(Ljava/lang/String;)Ljava/lang/String;
+       7: areturn
+}

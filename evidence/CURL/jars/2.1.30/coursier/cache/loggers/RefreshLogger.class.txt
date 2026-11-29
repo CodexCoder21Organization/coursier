@@ -1,0 +1,1053 @@
+Compiled from "RefreshLogger.scala"
+public class coursier.cache.loggers.RefreshLogger implements coursier.cache.CacheLogger {
+  private final java.io.Writer out;
+    descriptor: Ljava/io/Writer;
+
+  private final coursier.cache.loggers.RefreshDisplay display;
+    descriptor: Lcoursier/cache/loggers/RefreshDisplay;
+
+  private final boolean fallbackMode;
+    descriptor: Z
+
+  private final boolean logChanging;
+    descriptor: Z
+
+  private final boolean logPickedVersions;
+    descriptor: Z
+
+  private final scala.Option<java.util.concurrent.ScheduledExecutorService> schedulerOpt;
+    descriptor: Lscala/Option;
+
+  private final java.lang.Object lock;
+    descriptor: Ljava/lang/Object;
+
+  private volatile scala.Option<coursier.cache.loggers.RefreshLogger$State> stateOpt;
+    descriptor: Lscala/Option;
+
+  public static scala.Option<java.util.concurrent.ScheduledExecutorService> $lessinit$greater$default$6();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: invokevirtual #64                 // Method coursier/cache/loggers/RefreshLogger$.$lessinit$greater$default$6:()Lscala/Option;
+       6: areturn
+
+  public static boolean $lessinit$greater$default$5();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: invokevirtual #68                 // Method coursier/cache/loggers/RefreshLogger$.$lessinit$greater$default$5:()Z
+       6: ireturn
+
+  public static boolean $lessinit$greater$default$4();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: invokevirtual #71                 // Method coursier/cache/loggers/RefreshLogger$.$lessinit$greater$default$4:()Z
+       6: ireturn
+
+  public static boolean $lessinit$greater$default$3();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: invokevirtual #74                 // Method coursier/cache/loggers/RefreshLogger$.$lessinit$greater$default$3:()Z
+       6: ireturn
+
+  public static boolean defaultFallbackMode();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: invokevirtual #77                 // Method coursier/cache/loggers/RefreshLogger$.defaultFallbackMode:()Z
+       6: ireturn
+
+  public static coursier.cache.loggers.RefreshLogger create(java.io.OutputStreamWriter, coursier.cache.loggers.RefreshDisplay, boolean, boolean);
+    descriptor: (Ljava/io/OutputStreamWriter;Lcoursier/cache/loggers/RefreshDisplay;ZZ)Lcoursier/cache/loggers/RefreshLogger;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: aload_0
+       4: aload_1
+       5: iload_2
+       6: iload_3
+       7: invokevirtual #82                 // Method coursier/cache/loggers/RefreshLogger$.create:(Ljava/io/OutputStreamWriter;Lcoursier/cache/loggers/RefreshDisplay;ZZ)Lcoursier/cache/loggers/RefreshLogger;
+      10: areturn
+
+  public static coursier.cache.loggers.RefreshLogger create(java.io.OutputStreamWriter, coursier.cache.loggers.RefreshDisplay, boolean);
+    descriptor: (Ljava/io/OutputStreamWriter;Lcoursier/cache/loggers/RefreshDisplay;Z)Lcoursier/cache/loggers/RefreshLogger;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: aload_0
+       4: aload_1
+       5: iload_2
+       6: invokevirtual #86                 // Method coursier/cache/loggers/RefreshLogger$.create:(Ljava/io/OutputStreamWriter;Lcoursier/cache/loggers/RefreshDisplay;Z)Lcoursier/cache/loggers/RefreshLogger;
+       9: areturn
+
+  public static coursier.cache.loggers.RefreshLogger create(java.io.OutputStreamWriter, coursier.cache.loggers.RefreshDisplay);
+    descriptor: (Ljava/io/OutputStreamWriter;Lcoursier/cache/loggers/RefreshDisplay;)Lcoursier/cache/loggers/RefreshLogger;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #89                 // Method coursier/cache/loggers/RefreshLogger$.create:(Ljava/io/OutputStreamWriter;Lcoursier/cache/loggers/RefreshDisplay;)Lcoursier/cache/loggers/RefreshLogger;
+       8: areturn
+
+  public static coursier.cache.loggers.RefreshLogger create(java.io.OutputStream, coursier.cache.loggers.RefreshDisplay, boolean, boolean);
+    descriptor: (Ljava/io/OutputStream;Lcoursier/cache/loggers/RefreshDisplay;ZZ)Lcoursier/cache/loggers/RefreshLogger;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: aload_0
+       4: aload_1
+       5: iload_2
+       6: iload_3
+       7: invokevirtual #93                 // Method coursier/cache/loggers/RefreshLogger$.create:(Ljava/io/OutputStream;Lcoursier/cache/loggers/RefreshDisplay;ZZ)Lcoursier/cache/loggers/RefreshLogger;
+      10: areturn
+
+  public static coursier.cache.loggers.RefreshLogger create(java.io.OutputStream, coursier.cache.loggers.RefreshDisplay, boolean);
+    descriptor: (Ljava/io/OutputStream;Lcoursier/cache/loggers/RefreshDisplay;Z)Lcoursier/cache/loggers/RefreshLogger;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: aload_0
+       4: aload_1
+       5: iload_2
+       6: invokevirtual #97                 // Method coursier/cache/loggers/RefreshLogger$.create:(Ljava/io/OutputStream;Lcoursier/cache/loggers/RefreshDisplay;Z)Lcoursier/cache/loggers/RefreshLogger;
+       9: areturn
+
+  public static coursier.cache.loggers.RefreshLogger create(java.io.OutputStream, coursier.cache.loggers.RefreshDisplay);
+    descriptor: (Ljava/io/OutputStream;Lcoursier/cache/loggers/RefreshDisplay;)Lcoursier/cache/loggers/RefreshLogger;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #100                // Method coursier/cache/loggers/RefreshLogger$.create:(Ljava/io/OutputStream;Lcoursier/cache/loggers/RefreshDisplay;)Lcoursier/cache/loggers/RefreshLogger;
+       8: areturn
+
+  public static coursier.cache.loggers.RefreshLogger create(coursier.cache.loggers.RefreshDisplay);
+    descriptor: (Lcoursier/cache/loggers/RefreshDisplay;)Lcoursier/cache/loggers/RefreshLogger;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: aload_0
+       4: invokevirtual #103                // Method coursier/cache/loggers/RefreshLogger$.create:(Lcoursier/cache/loggers/RefreshDisplay;)Lcoursier/cache/loggers/RefreshLogger;
+       7: areturn
+
+  public static coursier.cache.loggers.RefreshLogger create(java.io.OutputStreamWriter);
+    descriptor: (Ljava/io/OutputStreamWriter;)Lcoursier/cache/loggers/RefreshLogger;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: aload_0
+       4: invokevirtual #106                // Method coursier/cache/loggers/RefreshLogger$.create:(Ljava/io/OutputStreamWriter;)Lcoursier/cache/loggers/RefreshLogger;
+       7: areturn
+
+  public static coursier.cache.loggers.RefreshLogger create(java.io.OutputStream);
+    descriptor: (Ljava/io/OutputStream;)Lcoursier/cache/loggers/RefreshLogger;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: aload_0
+       4: invokevirtual #109                // Method coursier/cache/loggers/RefreshLogger$.create:(Ljava/io/OutputStream;)Lcoursier/cache/loggers/RefreshLogger;
+       7: areturn
+
+  public static coursier.cache.loggers.RefreshLogger create();
+    descriptor: ()Lcoursier/cache/loggers/RefreshLogger;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: invokevirtual #112                // Method coursier/cache/loggers/RefreshLogger$.create:()Lcoursier/cache/loggers/RefreshLogger;
+       6: areturn
+
+  public static boolean defaultDisplay$default$2();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: invokevirtual #115                // Method coursier/cache/loggers/RefreshLogger$.defaultDisplay$default$2:()Z
+       6: ireturn
+
+  public static boolean defaultDisplay$default$1();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: invokevirtual #118                // Method coursier/cache/loggers/RefreshLogger$.defaultDisplay$default$1:()Z
+       6: ireturn
+
+  public static coursier.cache.loggers.RefreshDisplay defaultDisplay(boolean, boolean);
+    descriptor: (ZZ)Lcoursier/cache/loggers/RefreshDisplay;
+    Code:
+       0: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       3: iload_0
+       4: iload_1
+       5: invokevirtual #123                // Method coursier/cache/loggers/RefreshLogger$.defaultDisplay:(ZZ)Lcoursier/cache/loggers/RefreshDisplay;
+       8: areturn
+
+  public void foundLocally(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #130                // InterfaceMethod coursier/cache/CacheLogger.foundLocally$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;)V
+       5: return
+
+  public void downloadingArtifact(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #137                // InterfaceMethod coursier/cache/CacheLogger.downloadingArtifact$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;)V
+       5: return
+
+  public void gettingLength(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #141                // InterfaceMethod coursier/cache/CacheLogger.gettingLength$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;)V
+       5: return
+
+  public void gettingLengthResult(java.lang.String, scala.Option<java.lang.Object>);
+    descriptor: (Ljava/lang/String;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #149                // InterfaceMethod coursier/cache/CacheLogger.gettingLengthResult$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;Lscala/Option;)V
+       6: return
+
+  public void removedCorruptFile(java.lang.String, scala.Option<java.lang.String>);
+    descriptor: (Ljava/lang/String;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #155                // InterfaceMethod coursier/cache/CacheLogger.removedCorruptFile$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;Lscala/Option;)V
+       6: return
+
+  public scala.Option<java.lang.Object> init$default$1();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokestatic  #161                // InterfaceMethod coursier/cache/CacheLogger.init$default$1$:(Lcoursier/cache/CacheLogger;)Lscala/Option;
+       4: areturn
+
+  public final <T> T use(scala.Function0<T>);
+    descriptor: (Lscala/Function0;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #169                // InterfaceMethod coursier/cache/CacheLogger.use$:(Lcoursier/cache/CacheLogger;Lscala/Function0;)Ljava/lang/Object;
+       5: areturn
+
+  public final <T> coursier.cache.CacheLogger$Using<T> using();
+    descriptor: ()Lcoursier/cache/CacheLogger$Using;
+    Code:
+       0: aload_0
+       1: invokestatic  #177                // InterfaceMethod coursier/cache/CacheLogger.using$:(Lcoursier/cache/CacheLogger;)Lcoursier/cache/CacheLogger$Using;
+       4: areturn
+
+  public boolean fallbackMode();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: getfield      #179                // Field fallbackMode:Z
+       4: ireturn
+
+  private java.lang.Object lock();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: getfield      #182                // Field lock:Ljava/lang/Object;
+       4: areturn
+
+  private scala.Option<coursier.cache.loggers.RefreshLogger$State> stateOpt();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: getfield      #185                // Field stateOpt:Lscala/Option;
+       4: areturn
+
+  private void stateOpt_$eq(scala.Option<coursier.cache.loggers.RefreshLogger$State>);
+    descriptor: (Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #185                // Field stateOpt:Lscala/Option;
+       5: return
+
+  private coursier.cache.loggers.RefreshLogger$UpdateDisplayRunnable updateRunnable();
+    descriptor: ()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+    Code:
+       0: aload_0
+       1: invokespecial #193                // Method stateOpt:()Lscala/Option;
+       4: invokedynamic #214,  0            // InvokeDynamic #0:apply:()Lscala/Function1;
+       9: invokevirtual #220                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+      12: aload_0
+      13: invokedynamic #231,  0            // InvokeDynamic #1:apply:(Lcoursier/cache/loggers/RefreshLogger;)Lscala/Function0;
+      18: invokevirtual #234                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+      21: checkcast     #32                 // class coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable
+      24: areturn
+
+  public void init(scala.Option<java.lang.Object>);
+    descriptor: (Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: invokespecial #239                // Method lock:()Ljava/lang/Object;
+       4: dup
+       5: astore        5
+       7: monitorenter
+       8: aload_0
+       9: invokespecial #193                // Method stateOpt:()Lscala/Option;
+      12: astore        6
+      14: aload         6
+      16: instanceof    #241                // class scala/Some
+      19: ifeq          58
+      22: aload         6
+      24: checkcast     #241                // class scala/Some
+      27: astore        7
+      29: aload         7
+      31: invokevirtual #244                // Method scala/Some.value:()Ljava/lang/Object;
+      34: checkcast     #29                 // class coursier/cache/loggers/RefreshLogger$State
+      37: astore        8
+      39: aload         8
+      41: aload         8
+      43: invokevirtual #248                // Method coursier/cache/loggers/RefreshLogger$State.refCount:()I
+      46: iconst_1
+      47: iadd
+      48: invokevirtual #252                // Method coursier/cache/loggers/RefreshLogger$State.refCount_$eq:(I)V
+      51: getstatic     #258                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      54: pop
+      55: goto          360
+      58: goto          61
+      61: getstatic     #263                // Field scala/None$.MODULE$:Lscala/None$;
+      64: aload         6
+      66: invokevirtual #267                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      69: ifeq          347
+      72: aload_0
+      73: getfield      #269                // Field schedulerOpt:Lscala/Option;
+      76: astore        11
+      78: aload         11
+      80: instanceof    #241                // class scala/Some
+      83: ifeq          118
+      86: aload         11
+      88: checkcast     #241                // class scala/Some
+      91: astore        12
+      93: aload         12
+      95: invokevirtual #244                // Method scala/Some.value:()Ljava/lang/Object;
+      98: checkcast     #271                // class java/util/concurrent/ScheduledExecutorService
+     101: astore        13
+     103: new           #273                // class scala/Tuple2
+     106: dup
+     107: aload         13
+     109: getstatic     #263                // Field scala/None$.MODULE$:Lscala/None$;
+     112: invokespecial #277                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+     115: goto          178
+     118: goto          121
+     121: getstatic     #263                // Field scala/None$.MODULE$:Lscala/None$;
+     124: aload         11
+     126: invokevirtual #267                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     129: ifeq          165
+     132: getstatic     #282                // Field coursier/cache/internal/ThreadUtil$.MODULE$:Lcoursier/cache/internal/ThreadUtil$;
+     135: iconst_1
+     136: ldc_w         #284                // String coursier-progress-bars
+     139: invokevirtual #288                // Method coursier/cache/internal/ThreadUtil$.fixedScheduledThreadPool:(ILjava/lang/String;)Ljava/util/concurrent/ScheduledExecutorService;
+     142: astore        14
+     144: new           #273                // class scala/Tuple2
+     147: dup
+     148: aload         14
+     150: new           #241                // class scala/Some
+     153: dup
+     154: aload         14
+     156: invokespecial #291                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     159: invokespecial #277                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+     162: goto          178
+     165: goto          168
+     168: new           #293                // class scala/MatchError
+     171: dup
+     172: aload         11
+     174: invokespecial #294                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     177: athrow
+     178: astore        10
+     180: aload         10
+     182: ifnull        219
+     185: aload         10
+     187: invokevirtual #297                // Method scala/Tuple2._1:()Ljava/lang/Object;
+     190: checkcast     #271                // class java/util/concurrent/ScheduledExecutorService
+     193: astore        15
+     195: aload         10
+     197: invokevirtual #300                // Method scala/Tuple2._2:()Ljava/lang/Object;
+     200: checkcast     #216                // class scala/Option
+     203: astore        16
+     205: new           #273                // class scala/Tuple2
+     208: dup
+     209: aload         15
+     211: aload         16
+     213: invokespecial #277                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+     216: goto          232
+     219: goto          222
+     222: new           #293                // class scala/MatchError
+     225: dup
+     226: aload         10
+     228: invokespecial #294                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     231: athrow
+     232: astore        9
+     234: aload         9
+     236: invokevirtual #297                // Method scala/Tuple2._1:()Ljava/lang/Object;
+     239: checkcast     #271                // class java/util/concurrent/ScheduledExecutorService
+     242: astore        17
+     244: aload         9
+     246: invokevirtual #300                // Method scala/Tuple2._2:()Ljava/lang/Object;
+     249: checkcast     #216                // class scala/Option
+     252: astore        18
+     254: new           #32                 // class coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable
+     257: dup
+     258: aload_0
+     259: getfield      #302                // Field out:Ljava/io/Writer;
+     262: aload_0
+     263: getfield      #304                // Field display:Lcoursier/cache/loggers/RefreshDisplay;
+     266: invokespecial #307                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable."<init>":(Ljava/io/Writer;Lcoursier/cache/loggers/RefreshDisplay;)V
+     269: astore        19
+     271: aload_1
+     272: aload_0
+     273: invokedynamic #317,  0            // InvokeDynamic #2:apply$mcVI$sp:(Lcoursier/cache/loggers/RefreshLogger;)Lscala/runtime/java8/JFunction1$mcVI$sp;
+     278: invokevirtual #321                // Method scala/Option.foreach:(Lscala/Function1;)V
+     281: aload_0
+     282: getfield      #304                // Field display:Lcoursier/cache/loggers/RefreshDisplay;
+     285: invokeinterface #327,  1          // InterfaceMethod coursier/cache/loggers/RefreshDisplay.refreshInterval:()Lscala/concurrent/duration/Duration;
+     290: astore        20
+     292: aload         17
+     294: aload         19
+     296: aload         20
+     298: invokevirtual #332                // Method scala/concurrent/duration/Duration.length:()J
+     301: aload         20
+     303: invokevirtual #332                // Method scala/concurrent/duration/Duration.length:()J
+     306: aload         20
+     308: invokevirtual #336                // Method scala/concurrent/duration/Duration.unit:()Ljava/util/concurrent/TimeUnit;
+     311: invokeinterface #340,  7          // InterfaceMethod java/util/concurrent/ScheduledExecutorService.scheduleAtFixedRate:(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
+     316: pop
+     317: aload_0
+     318: new           #241                // class scala/Some
+     321: dup
+     322: new           #29                 // class coursier/cache/loggers/RefreshLogger$State
+     325: dup
+     326: iconst_1
+     327: aload         19
+     329: aload         18
+     331: invokespecial #343                // Method coursier/cache/loggers/RefreshLogger$State."<init>":(ILcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;Lscala/Option;)V
+     334: invokespecial #291                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     337: invokespecial #345                // Method stateOpt_$eq:(Lscala/Option;)V
+     340: getstatic     #258                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+     343: pop
+     344: goto          360
+     347: goto          350
+     350: new           #293                // class scala/MatchError
+     353: dup
+     354: aload         6
+     356: invokespecial #294                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     359: athrow
+     360: aload         5
+     362: monitorexit
+     363: goto          370
+     366: aload         5
+     368: monitorexit
+     369: athrow
+     370: return
+    Exception table:
+       from    to  target type
+           8   360   366   any
+
+  public void stop();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #239                // Method lock:()Ljava/lang/Object;
+       4: dup
+       5: astore_2
+       6: monitorenter
+       7: aload_0
+       8: invokespecial #193                // Method stateOpt:()Lscala/Option;
+      11: astore_3
+      12: aload_3
+      13: instanceof    #241                // class scala/Some
+      16: ifeq          75
+      19: aload_3
+      20: checkcast     #241                // class scala/Some
+      23: astore        4
+      25: aload         4
+      27: invokevirtual #244                // Method scala/Some.value:()Ljava/lang/Object;
+      30: checkcast     #29                 // class coursier/cache/loggers/RefreshLogger$State
+      33: astore        5
+      35: aload         5
+      37: aload         5
+      39: invokevirtual #248                // Method coursier/cache/loggers/RefreshLogger$State.refCount:()I
+      42: iconst_1
+      43: isub
+      44: invokevirtual #252                // Method coursier/cache/loggers/RefreshLogger$State.refCount_$eq:(I)V
+      47: aload         5
+      49: invokevirtual #248                // Method coursier/cache/loggers/RefreshLogger$State.refCount:()I
+      52: iconst_0
+      53: if_icmpgt     68
+      56: aload         5
+      58: invokevirtual #360                // Method coursier/cache/loggers/RefreshLogger$State.close:()V
+      61: getstatic     #258                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      64: pop
+      65: goto          107
+      68: getstatic     #258                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      71: pop
+      72: goto          107
+      75: goto          78
+      78: getstatic     #263                // Field scala/None$.MODULE$:Lscala/None$;
+      81: aload_3
+      82: invokevirtual #267                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      85: ifeq          95
+      88: getstatic     #258                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      91: pop
+      92: goto          107
+      95: goto          98
+      98: new           #293                // class scala/MatchError
+     101: dup
+     102: aload_3
+     103: invokespecial #294                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     106: athrow
+     107: aload_2
+     108: monitorexit
+     109: goto          115
+     112: aload_2
+     113: monitorexit
+     114: athrow
+     115: return
+    Exception table:
+       from    to  target type
+           7   107   112   any
+
+  public void checkInitialized();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+       4: pop
+       5: return
+
+  public void checkingArtifact(java.lang.String, coursier.util.Artifact);
+    descriptor: (Ljava/lang/String;Lcoursier/util/Artifact;)V
+    Code:
+       0: aload_0
+       1: getfield      #368                // Field logChanging:Z
+       4: ifeq          45
+       7: aload_2
+       8: invokevirtual #373                // Method coursier/util/Artifact.changing:()Z
+      11: ifeq          45
+      14: aload_0
+      15: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+      18: new           #375                // class java/lang/StringBuilder
+      21: dup
+      22: ldc_w         #376                // int 27
+      25: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      28: ldc_w         #380                // String Checking changing artifact
+      31: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      34: aload_1
+      35: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      38: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      41: invokevirtual #391                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.log:(Ljava/lang/String;)V
+      44: return
+      45: return
+
+  public void pickedModuleVersion(java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: getfield      #398                // Field logPickedVersions:Z
+       4: ifeq          48
+       7: aload_0
+       8: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+      11: new           #375                // class java/lang/StringBuilder
+      14: dup
+      15: ldc_w         #399                // int 7
+      18: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      21: ldc_w         #401                // String Using
+      24: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      27: aload_1
+      28: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      31: ldc_w         #403                // String :
+      34: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      37: aload_2
+      38: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      41: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      44: invokevirtual #391                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.log:(Ljava/lang/String;)V
+      47: return
+      48: return
+
+  public void downloadingArtifact(java.lang.String, coursier.util.Artifact);
+    descriptor: (Ljava/lang/String;Lcoursier/util/Artifact;)V
+    Code:
+       0: aload_0
+       1: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+       4: aload_1
+       5: getstatic     #406                // Field coursier/cache/loggers/RefreshInfo$DownloadInfo$.MODULE$:Lcoursier/cache/loggers/RefreshInfo$DownloadInfo$;
+       8: lconst_0
+       9: lconst_0
+      10: getstatic     #263                // Field scala/None$.MODULE$:Lscala/None$;
+      13: invokestatic  #411                // Method java/lang/System.currentTimeMillis:()J
+      16: iconst_0
+      17: iconst_0
+      18: invokevirtual #414                // Method coursier/cache/loggers/RefreshInfo$DownloadInfo$.apply:(JJLscala/Option;JZZ)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+      21: aload_1
+      22: invokedynamic #423,  0            // InvokeDynamic #3:apply:(Ljava/lang/String;)Lscala/Function0;
+      27: invokevirtual #427                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.newEntry:(Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;Lscala/Function0;)V
+      30: return
+
+  public void downloadLength(java.lang.String, long, long, boolean);
+    descriptor: (Ljava/lang/String;JJZ)V
+    Code:
+       0: aload_0
+       1: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+       4: invokevirtual #436                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.infos:()Ljava/util/concurrent/ConcurrentHashMap;
+       7: aload_1
+       8: invokevirtual #441                // Method java/util/concurrent/ConcurrentHashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      11: checkcast     #17                 // class coursier/cache/loggers/RefreshInfo
+      14: astore        8
+      16: getstatic     #446                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      19: aload         8
+      21: ifnull        28
+      24: iconst_1
+      25: goto          29
+      28: iconst_0
+      29: aload_1
+      30: invokedynamic #451,  0            // InvokeDynamic #4:apply:(Ljava/lang/String;)Lscala/Function0;
+      35: invokevirtual #455                // Method scala/Predef$.assert:(ZLscala/Function0;)V
+      38: aload         8
+      40: astore        10
+      42: aload         10
+      44: instanceof    #23                 // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+      47: ifeq          86
+      50: aload         10
+      52: checkcast     #23                 // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+      55: astore        11
+      57: aload         11
+      59: new           #241                // class scala/Some
+      62: dup
+      63: lload_2
+      64: invokestatic  #461                // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
+      67: invokespecial #291                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      70: invokevirtual #465                // Method coursier/cache/loggers/RefreshInfo$DownloadInfo.withLength:(Lscala/Option;)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+      73: lload         4
+      75: invokevirtual #469                // Method coursier/cache/loggers/RefreshInfo$DownloadInfo.withPreviouslyDownloaded:(J)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+      78: iload         6
+      80: invokevirtual #473                // Method coursier/cache/loggers/RefreshInfo$DownloadInfo.withWatching:(Z)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+      83: goto          120
+      86: goto          89
+      89: new           #475                // class java/lang/Exception
+      92: dup
+      93: new           #375                // class java/lang/StringBuilder
+      96: dup
+      97: ldc_w         #476                // int 29
+     100: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+     103: ldc_w         #478                // String Incoherent display state for
+     106: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     109: aload_1
+     110: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     113: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     116: invokespecial #480                // Method java/lang/Exception."<init>":(Ljava/lang/String;)V
+     119: athrow
+     120: astore        9
+     122: aload_0
+     123: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+     126: invokevirtual #436                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.infos:()Ljava/util/concurrent/ConcurrentHashMap;
+     129: aload_1
+     130: aload         9
+     132: invokevirtual #484                // Method java/util/concurrent/ConcurrentHashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     135: pop
+     136: aload_0
+     137: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+     140: invokevirtual #487                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.update:()V
+     143: return
+
+  public void downloadProgress(java.lang.String, long);
+    descriptor: (Ljava/lang/String;J)V
+    Code:
+       0: aload_0
+       1: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+       4: invokevirtual #436                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.infos:()Ljava/util/concurrent/ConcurrentHashMap;
+       7: aload_1
+       8: invokevirtual #441                // Method java/util/concurrent/ConcurrentHashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      11: checkcast     #17                 // class coursier/cache/loggers/RefreshInfo
+      14: astore        5
+      16: getstatic     #446                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      19: aload         5
+      21: ifnull        28
+      24: iconst_1
+      25: goto          29
+      28: iconst_0
+      29: aload_1
+      30: invokedynamic #502,  0            // InvokeDynamic #5:apply:(Ljava/lang/String;)Lscala/Function0;
+      35: invokevirtual #455                // Method scala/Predef$.assert:(ZLscala/Function0;)V
+      38: aload         5
+      40: astore        7
+      42: aload         7
+      44: instanceof    #23                 // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+      47: ifeq          66
+      50: aload         7
+      52: checkcast     #23                 // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+      55: astore        8
+      57: aload         8
+      59: lload_2
+      60: invokevirtual #505                // Method coursier/cache/loggers/RefreshInfo$DownloadInfo.withDownloaded:(J)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+      63: goto          100
+      66: goto          69
+      69: new           #475                // class java/lang/Exception
+      72: dup
+      73: new           #375                // class java/lang/StringBuilder
+      76: dup
+      77: ldc_w         #476                // int 29
+      80: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      83: ldc_w         #478                // String Incoherent display state for
+      86: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      89: aload_1
+      90: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      93: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      96: invokespecial #480                // Method java/lang/Exception."<init>":(Ljava/lang/String;)V
+      99: athrow
+     100: astore        6
+     102: aload_0
+     103: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+     106: invokevirtual #436                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.infos:()Ljava/util/concurrent/ConcurrentHashMap;
+     109: aload_1
+     110: aload         6
+     112: invokevirtual #484                // Method java/util/concurrent/ConcurrentHashMap.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     115: pop
+     116: aload_0
+     117: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+     120: invokevirtual #487                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.update:()V
+     123: return
+
+  public void downloadedArtifact(java.lang.String, boolean);
+    descriptor: (Ljava/lang/String;Z)V
+    Code:
+       0: iload_2
+       1: ifeq          36
+       4: new           #375                // class java/lang/StringBuilder
+       7: dup
+       8: ldc_w         #509                // int 12
+      11: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      14: ldc_w         #511                // String Downloaded
+      17: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: aload_1
+      21: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      24: ldc_w         #513                // String \n
+      27: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      30: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      33: goto          65
+      36: new           #375                // class java/lang/StringBuilder
+      39: dup
+      40: ldc_w         #514                // int 20
+      43: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      46: ldc_w         #516                // String Failed to download
+      49: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      52: aload_1
+      53: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      56: ldc_w         #513                // String \n
+      59: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      62: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      65: astore_3
+      66: aload_0
+      67: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+      70: aload_1
+      71: iload_2
+      72: aload_3
+      73: invokedynamic #521,  0            // InvokeDynamic #6:apply:(Ljava/lang/String;)Lscala/Function0;
+      78: invokedynamic #528,  0            // InvokeDynamic #7:apply:()Lscala/Function1;
+      83: invokevirtual #532                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.removeEntry:(Ljava/lang/String;ZLscala/Function0;Lscala/Function1;)V
+      86: return
+
+  public void checkingUpdates(java.lang.String, scala.Option<java.lang.Object>);
+    descriptor: (Ljava/lang/String;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+       4: aload_1
+       5: getstatic     #538                // Field coursier/cache/loggers/RefreshInfo$CheckUpdateInfo$.MODULE$:Lcoursier/cache/loggers/RefreshInfo$CheckUpdateInfo$;
+       8: aload_2
+       9: getstatic     #263                // Field scala/None$.MODULE$:Lscala/None$;
+      12: iconst_0
+      13: invokevirtual #541                // Method coursier/cache/loggers/RefreshInfo$CheckUpdateInfo$.apply:(Lscala/Option;Lscala/Option;Z)Lcoursier/cache/loggers/RefreshInfo$CheckUpdateInfo;
+      16: aload_1
+      17: invokedynamic #546,  0            // InvokeDynamic #8:apply:(Ljava/lang/String;)Lscala/Function0;
+      22: invokevirtual #427                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.newEntry:(Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;Lscala/Function0;)V
+      25: return
+
+  public void checkingUpdatesResult(java.lang.String, scala.Option<java.lang.Object>, scala.Option<java.lang.Object>);
+    descriptor: (Ljava/lang/String;Lscala/Option;Lscala/Option;)V
+    Code:
+       0: aload_3
+       1: aload_2
+       2: invokedynamic #561,  0            // InvokeDynamic #9:apply$mcZJ$sp:(Lscala/Option;)Lscala/runtime/java8/JFunction1$mcZJ$sp;
+       7: invokevirtual #565                // Method scala/Option.exists:(Lscala/Function1;)Z
+      10: istore        4
+      12: aload_0
+      13: invokespecial #363                // Method updateRunnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+      16: aload_1
+      17: iload         4
+      19: ifne          26
+      22: iconst_1
+      23: goto          27
+      26: iconst_0
+      27: aload_1
+      28: invokedynamic #570,  0            // InvokeDynamic #10:apply:(Ljava/lang/String;)Lscala/Function0;
+      33: aload_3
+      34: aload_1
+      35: invokedynamic #578,  0            // InvokeDynamic #11:apply:(Lscala/Option;Ljava/lang/String;)Lscala/Function1;
+      40: invokevirtual #532                // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.removeEntry:(Ljava/lang/String;ZLscala/Function0;Lscala/Function1;)V
+      43: return
+
+  public static final coursier.cache.loggers.RefreshLogger$UpdateDisplayRunnable $anonfun$updateRunnable$1(coursier.cache.loggers.RefreshLogger$State);
+    descriptor: (Lcoursier/cache/loggers/RefreshLogger$State;)Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+    Code:
+       0: aload_0
+       1: invokevirtual #583                // Method coursier/cache/loggers/RefreshLogger$State.runnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+       4: areturn
+
+  public static final scala.runtime.Nothing$ $anonfun$updateRunnable$2(coursier.cache.loggers.RefreshLogger);
+    descriptor: (Lcoursier/cache/loggers/RefreshLogger;)Lscala/runtime/Nothing$;
+    Code:
+       0: new           #475                // class java/lang/Exception
+       3: dup
+       4: new           #375                // class java/lang/StringBuilder
+       7: dup
+       8: ldc_w         #585                // int 26
+      11: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      14: ldc_w         #587                // String Uninitialized TermDisplay
+      17: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: aload_0
+      21: invokevirtual #590                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      24: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      27: invokespecial #480                // Method java/lang/Exception."<init>":(Ljava/lang/String;)V
+      30: athrow
+
+  public static final void $anonfun$init$1(coursier.cache.loggers.RefreshLogger, int);
+    descriptor: (Lcoursier/cache/loggers/RefreshLogger;I)V
+    Code:
+       0: aload_0
+       1: getfield      #304                // Field display:Lcoursier/cache/loggers/RefreshDisplay;
+       4: iload_1
+       5: invokeinterface #593,  2          // InterfaceMethod coursier/cache/loggers/RefreshDisplay.sizeHint:(I)V
+      10: return
+
+  public static final java.lang.String $anonfun$downloadingArtifact$1(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: new           #375                // class java/lang/StringBuilder
+       3: dup
+       4: ldc_w         #509                // int 12
+       7: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      10: ldc_w         #597                // String Downloading
+      13: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      16: aload_0
+      17: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: invokestatic  #600                // Method java/lang/System.lineSeparator:()Ljava/lang/String;
+      23: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: areturn
+
+  public static final java.lang.String $anonfun$downloadLength$1(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: new           #375                // class java/lang/StringBuilder
+       3: dup
+       4: ldc_w         #602                // int 19
+       7: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      10: ldc_w         #604                // String Incoherent state (
+      13: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      16: aload_0
+      17: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: ldc_w         #606                // String )
+      23: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: areturn
+
+  public static final java.lang.String $anonfun$downloadProgress$1(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: new           #375                // class java/lang/StringBuilder
+       3: dup
+       4: ldc_w         #602                // int 19
+       7: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      10: ldc_w         #604                // String Incoherent state (
+      13: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      16: aload_0
+      17: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: ldc_w         #606                // String )
+      23: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: areturn
+
+  public static final java.lang.String $anonfun$downloadedArtifact$1(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: areturn
+
+  public static final coursier.cache.loggers.RefreshInfo $anonfun$downloadedArtifact$2(coursier.cache.loggers.RefreshInfo);
+    descriptor: (Lcoursier/cache/loggers/RefreshInfo;)Lcoursier/cache/loggers/RefreshInfo;
+    Code:
+       0: aload_0
+       1: areturn
+
+  public static final java.lang.String $anonfun$checkingUpdates$1(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: new           #375                // class java/lang/StringBuilder
+       3: dup
+       4: ldc_w         #611                // int 10
+       7: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      10: ldc_w         #613                // String Checking
+      13: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      16: aload_0
+      17: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: ldc_w         #513                // String \n
+      23: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: areturn
+
+  public static final boolean $anonfun$checkingUpdatesResult$2(long, long);
+    descriptor: (JJ)Z
+    Code:
+       0: lload_2
+       1: lload_0
+       2: lcmp
+       3: ifge          10
+       6: iconst_1
+       7: goto          11
+      10: iconst_0
+      11: ireturn
+
+  public static final boolean $anonfun$checkingUpdatesResult$1(scala.Option, long);
+    descriptor: (Lscala/Option;J)Z
+    Code:
+       0: aload_0
+       1: lload_1
+       2: invokedynamic #625,  0            // InvokeDynamic #12:apply$mcZJ$sp:(J)Lscala/runtime/java8/JFunction1$mcZJ$sp;
+       7: invokevirtual #628                // Method scala/Option.forall:(Lscala/Function1;)Z
+      10: ireturn
+
+  public static final java.lang.String $anonfun$checkingUpdatesResult$3(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: new           #375                // class java/lang/StringBuilder
+       3: dup
+       4: ldc_w         #630                // int 9
+       7: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      10: ldc_w         #632                // String Checked
+      13: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      16: aload_0
+      17: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: ldc_w         #513                // String \n
+      23: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: areturn
+
+  public static final coursier.cache.loggers.RefreshInfo $anonfun$checkingUpdatesResult$4(scala.Option, java.lang.String, coursier.cache.loggers.RefreshInfo);
+    descriptor: (Lscala/Option;Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;)Lcoursier/cache/loggers/RefreshInfo;
+    Code:
+       0: aload_2
+       1: astore        4
+       3: aload         4
+       5: instanceof    #15                 // class coursier/cache/loggers/RefreshInfo$CheckUpdateInfo
+       8: ifeq          29
+      11: aload         4
+      13: checkcast     #15                 // class coursier/cache/loggers/RefreshInfo$CheckUpdateInfo
+      16: astore        5
+      18: aload         5
+      20: aload_0
+      21: invokevirtual #638                // Method coursier/cache/loggers/RefreshInfo$CheckUpdateInfo.withRemoteTimeOpt:(Lscala/Option;)Lcoursier/cache/loggers/RefreshInfo$CheckUpdateInfo;
+      24: iconst_1
+      25: invokevirtual #642                // Method coursier/cache/loggers/RefreshInfo$CheckUpdateInfo.withIsDone:(Z)Lcoursier/cache/loggers/RefreshInfo$CheckUpdateInfo;
+      28: areturn
+      29: goto          32
+      32: new           #475                // class java/lang/Exception
+      35: dup
+      36: new           #375                // class java/lang/StringBuilder
+      39: dup
+      40: ldc_w         #476                // int 29
+      43: invokespecial #378                // Method java/lang/StringBuilder."<init>":(I)V
+      46: ldc_w         #478                // String Incoherent display state for
+      49: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      52: aload_1
+      53: invokevirtual #384                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      56: invokevirtual #388                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      59: invokespecial #480                // Method java/lang/Exception."<init>":(Ljava/lang/String;)V
+      62: athrow
+
+  public coursier.cache.loggers.RefreshLogger(java.io.Writer, coursier.cache.loggers.RefreshDisplay, boolean, boolean, boolean, scala.Option<java.util.concurrent.ScheduledExecutorService>);
+    descriptor: (Ljava/io/Writer;Lcoursier/cache/loggers/RefreshDisplay;ZZZLscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #302                // Field out:Ljava/io/Writer;
+       5: aload_0
+       6: aload_2
+       7: putfield      #304                // Field display:Lcoursier/cache/loggers/RefreshDisplay;
+      10: aload_0
+      11: iload_3
+      12: putfield      #179                // Field fallbackMode:Z
+      15: aload_0
+      16: iload         4
+      18: putfield      #368                // Field logChanging:Z
+      21: aload_0
+      22: iload         5
+      24: putfield      #398                // Field logPickedVersions:Z
+      27: aload_0
+      28: aload         6
+      30: putfield      #269                // Field schedulerOpt:Lscala/Option;
+      33: aload_0
+      34: invokespecial #646                // Method java/lang/Object."<init>":()V
+      37: aload_0
+      38: invokestatic  #650                // InterfaceMethod coursier/cache/CacheLogger.$init$:(Lcoursier/cache/CacheLogger;)V
+      41: aload_0
+      42: new           #4                  // class java/lang/Object
+      45: dup
+      46: invokespecial #646                // Method java/lang/Object."<init>":()V
+      49: putfield      #182                // Field lock:Ljava/lang/Object;
+      52: aload_0
+      53: getstatic     #655                // Field scala/Option$.MODULE$:Lscala/Option$;
+      56: invokevirtual #658                // Method scala/Option$.empty:()Lscala/Option;
+      59: putfield      #185                // Field stateOpt:Lscala/Option;
+      62: return
+
+  public coursier.cache.loggers.RefreshLogger(java.io.Writer, coursier.cache.loggers.RefreshDisplay);
+    descriptor: (Ljava/io/Writer;Lcoursier/cache/loggers/RefreshDisplay;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: getstatic     #62                 // Field coursier/cache/loggers/RefreshLogger$.MODULE$:Lcoursier/cache/loggers/RefreshLogger$;
+       6: invokevirtual #77                 // Method coursier/cache/loggers/RefreshLogger$.defaultFallbackMode:()Z
+       9: iconst_0
+      10: iconst_0
+      11: getstatic     #263                // Field scala/None$.MODULE$:Lscala/None$;
+      14: invokespecial #660                // Method "<init>":(Ljava/io/Writer;Lcoursier/cache/loggers/RefreshDisplay;ZZZLscala/Option;)V
+      17: return
+
+  public coursier.cache.loggers.RefreshLogger(java.io.Writer, coursier.cache.loggers.RefreshDisplay, boolean);
+    descriptor: (Ljava/io/Writer;Lcoursier/cache/loggers/RefreshDisplay;Z)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: iload_3
+       4: iconst_0
+       5: iconst_0
+       6: getstatic     #263                // Field scala/None$.MODULE$:Lscala/None$;
+       9: invokespecial #660                // Method "<init>":(Ljava/io/Writer;Lcoursier/cache/loggers/RefreshDisplay;ZZZLscala/Option;)V
+      12: return
+
+  public coursier.cache.loggers.RefreshLogger(java.io.Writer, coursier.cache.loggers.RefreshDisplay, boolean, boolean, boolean);
+    descriptor: (Ljava/io/Writer;Lcoursier/cache/loggers/RefreshDisplay;ZZZ)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: iload_3
+       4: iconst_0
+       5: iconst_0
+       6: getstatic     #263                // Field scala/None$.MODULE$:Lscala/None$;
+       9: invokespecial #660                // Method "<init>":(Ljava/io/Writer;Lcoursier/cache/loggers/RefreshDisplay;ZZZLscala/Option;)V
+      12: return
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #674,  0            // InvokeDynamic #13:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

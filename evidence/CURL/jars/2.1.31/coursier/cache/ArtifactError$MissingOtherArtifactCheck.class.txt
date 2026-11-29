@@ -1,0 +1,49 @@
+Compiled from "ArtifactError.scala"
+public final class coursier.cache.ArtifactError$MissingOtherArtifactCheck extends coursier.cache.ArtifactError {
+  private final coursier.util.Artifact mainArtifact;
+    descriptor: Lcoursier/util/Artifact;
+
+  private final coursier.util.Artifact otherArtifact;
+    descriptor: Lcoursier/util/Artifact;
+
+  public coursier.util.Artifact mainArtifact();
+    descriptor: ()Lcoursier/util/Artifact;
+    Code:
+       0: aload_0
+       1: getfield      #12                 // Field mainArtifact:Lcoursier/util/Artifact;
+       4: areturn
+
+  public coursier.util.Artifact otherArtifact();
+    descriptor: ()Lcoursier/util/Artifact;
+    Code:
+       0: aload_0
+       1: getfield      #16                 // Field otherArtifact:Lcoursier/util/Artifact;
+       4: areturn
+
+  public coursier.cache.ArtifactError$MissingOtherArtifactCheck(coursier.util.Artifact, coursier.util.Artifact);
+    descriptor: (Lcoursier/util/Artifact;Lcoursier/util/Artifact;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #12                 // Field mainArtifact:Lcoursier/util/Artifact;
+       5: aload_0
+       6: aload_2
+       7: putfield      #16                 // Field otherArtifact:Lcoursier/util/Artifact;
+      10: aload_0
+      11: ldc           #20                 // String missing check for other artifact
+      13: new           #22                 // class java/lang/StringBuilder
+      16: dup
+      17: ldc           #23                 // int 42
+      19: invokespecial #26                 // Method java/lang/StringBuilder."<init>":(I)V
+      22: aload_2
+      23: invokevirtual #32                 // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      26: invokevirtual #36                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      29: ldc           #38                 // String  needs to be checked before trying to use
+      31: invokevirtual #36                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      34: aload_1
+      35: invokevirtual #32                 // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      38: invokevirtual #36                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      41: invokevirtual #41                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      44: invokespecial #44                 // Method coursier/cache/ArtifactError."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      47: return
+}

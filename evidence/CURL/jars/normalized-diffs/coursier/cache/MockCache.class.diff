@@ -1,0 +1,55 @@
+--- 2.1.30/coursier/cache/MockCache.class
++++ 2.1.31/coursier/cache/MockCache.class
+@@ -1726,7 +1726,7 @@
+ 27: goto 30
+ 30: iconst_0
+ 31: iload 6
+-33: if_icmpne 248
++33: if_icmpne 254
+ 36: aload_0
+ 37: invokevirtual #CP // Method writeMissing:()Z
+ 40: ifeq 210
+@@ -1797,7 +1797,7 @@
+ 196: aload_2
+ 197: invokedynamic #CP, 0 // InvokeDynamic #15:apply:(Lcoursier/cache/MockCache;Lcoursier/util/Artifact;)Lscala/Function1;
+ 202: invokeinterface #CP, 2 // InterfaceMethod coursier/util/Monad$AllOps.map:(Lscala/Function1;)Ljava/lang/Object;
+-207: goto 243
++207: goto 249
+ 210: aload_0
+ 211: invokevirtual #CP // Method S:()Lcoursier/util/Sync;
+ 214: new #CP // class scala/util/Left
+@@ -1808,19 +1808,21 @@
+ 223: invokevirtual #CP // Method java/lang/Object.toString:()Ljava/lang/String;
+ 226: getstatic #CP // Field coursier/cache/ArtifactError$NotFound$.MODULE$:Lcoursier/cache/ArtifactError$NotFound$;
+ 229: invokevirtual #CP // Method coursier/cache/ArtifactError$NotFound$.$lessinit$greater$default$2:()Lscala/Option;
+-232: invokespecial #CP // Method coursier/cache/ArtifactError$NotFound."<init>":(Ljava/lang/String;Lscala/Option;)V
+-235: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+-238: invokeinterface #CP, 2 // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
+-243: astore 7
+-245: aload 7
+-247: areturn
+-248: goto 251
+-251: new #CP // class scala/MatchError
+-254: dup
+-255: iload 6
+-257: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+-260: invokespecial #CP // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+-263: athrow
++232: getstatic #CP // Field coursier/cache/ArtifactError$NotFound$.MODULE$:Lcoursier/cache/ArtifactError$NotFound$;
++235: invokevirtual #CP // Method coursier/cache/ArtifactError$NotFound$.$lessinit$greater$default$3:()Lscala/Option;
++238: invokespecial #CP // Method coursier/cache/ArtifactError$NotFound."<init>":(Ljava/lang/String;Lscala/Option;Lscala/Option;)V
++241: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
++244: invokeinterface #CP, 2 // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
++249: astore 7
++251: aload 7
++253: areturn
++254: goto 257
++257: new #CP // class scala/MatchError
++260: dup
++261: iload 6
++263: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++266: invokespecial #CP // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
++269: athrow
+ 
+ public static final java.lang.Object $anonfun$file$10(coursier.cache.MockCache, java.lang.Object, scala.Option);
+ descriptor: (Lcoursier/cache/MockCache;Ljava/lang/Object;Lscala/Option;)Ljava/lang/Object;

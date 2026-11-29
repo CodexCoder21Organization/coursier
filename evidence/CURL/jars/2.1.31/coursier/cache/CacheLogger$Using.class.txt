@@ -1,0 +1,112 @@
+Compiled from "CacheLogger.scala"
+public final class coursier.cache.CacheLogger$Using<T> {
+  private final coursier.cache.CacheLogger logger;
+    descriptor: Lcoursier/cache/CacheLogger;
+
+  public <F> F apply(F, coursier.util.Sync<F>);
+    descriptor: (Ljava/lang/Object;Lcoursier/util/Sync;)Ljava/lang/Object;
+    Code:
+       0: getstatic     #33                 // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+       3: aload_2
+       4: aload_0
+       5: invokedynamic #52,  0             // InvokeDynamic #0:apply$mcV$sp:(Lcoursier/cache/CacheLogger$Using;)Lscala/runtime/java8/JFunction0$mcV$sp;
+      10: invokeinterface #58,  2           // InterfaceMethod coursier/util/Sync.delay:(Lscala/Function0;)Ljava/lang/Object;
+      15: aload_2
+      16: invokevirtual #62                 // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+      19: aload_0
+      20: aload_2
+      21: aload_1
+      22: invokedynamic #75,  0             // InvokeDynamic #1:apply:(Lcoursier/cache/CacheLogger$Using;Lcoursier/util/Sync;Ljava/lang/Object;)Lscala/Function1;
+      27: invokeinterface #79,  2           // InterfaceMethod coursier/util/Monad$AllOps.flatMap:(Lscala/Function1;)Ljava/lang/Object;
+      32: areturn
+
+  public static final void $anonfun$apply$1(coursier.cache.CacheLogger$Using);
+    descriptor: (Lcoursier/cache/CacheLogger$Using;)V
+    Code:
+       0: aload_0
+       1: getfield      #86                 // Field logger:Lcoursier/cache/CacheLogger;
+       4: aload_0
+       5: getfield      #86                 // Field logger:Lcoursier/cache/CacheLogger;
+       8: invokeinterface #90,  1           // InterfaceMethod coursier/cache/CacheLogger.init$default$1:()Lscala/Option;
+      13: invokeinterface #94,  2           // InterfaceMethod coursier/cache/CacheLogger.init:(Lscala/Option;)V
+      18: return
+
+  public static final void $anonfun$apply$4(coursier.cache.CacheLogger$Using);
+    descriptor: (Lcoursier/cache/CacheLogger$Using;)V
+    Code:
+       0: aload_0
+       1: getfield      #86                 // Field logger:Lcoursier/cache/CacheLogger;
+       4: invokeinterface #98,  1           // InterfaceMethod coursier/cache/CacheLogger.stop:()V
+       9: return
+
+  public static final java.lang.Object $anonfun$apply$6(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: areturn
+
+  public static final java.lang.Object $anonfun$apply$5(coursier.util.Sync, scala.util.Either, scala.runtime.BoxedUnit);
+    descriptor: (Lcoursier/util/Sync;Lscala/util/Either;Lscala/runtime/BoxedUnit;)Ljava/lang/Object;
+    Code:
+       0: aload_2
+       1: astore        4
+       3: getstatic     #33                 // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+       6: aload_0
+       7: aload_1
+       8: invokeinterface #109,  2          // InterfaceMethod coursier/util/Sync.fromAttempt:(Lscala/util/Either;)Ljava/lang/Object;
+      13: aload_0
+      14: invokevirtual #62                 // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+      17: invokedynamic #115,  0            // InvokeDynamic #2:apply:()Lscala/Function1;
+      22: invokeinterface #118,  2          // InterfaceMethod coursier/util/Monad$AllOps.map:(Lscala/Function1;)Ljava/lang/Object;
+      27: areturn
+
+  public static final java.lang.Object $anonfun$apply$3(coursier.cache.CacheLogger$Using, coursier.util.Sync, scala.util.Either);
+    descriptor: (Lcoursier/cache/CacheLogger$Using;Lcoursier/util/Sync;Lscala/util/Either;)Ljava/lang/Object;
+    Code:
+       0: getstatic     #33                 // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+       3: aload_1
+       4: aload_0
+       5: invokedynamic #127,  0            // InvokeDynamic #3:apply$mcV$sp:(Lcoursier/cache/CacheLogger$Using;)Lscala/runtime/java8/JFunction0$mcV$sp;
+      10: invokeinterface #58,  2           // InterfaceMethod coursier/util/Sync.delay:(Lscala/Function0;)Ljava/lang/Object;
+      15: aload_1
+      16: invokevirtual #62                 // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+      19: aload_1
+      20: aload_2
+      21: invokedynamic #133,  0            // InvokeDynamic #4:apply:(Lcoursier/util/Sync;Lscala/util/Either;)Lscala/Function1;
+      26: invokeinterface #79,  2           // InterfaceMethod coursier/util/Monad$AllOps.flatMap:(Lscala/Function1;)Ljava/lang/Object;
+      31: areturn
+
+  public static final java.lang.Object $anonfun$apply$2(coursier.cache.CacheLogger$Using, coursier.util.Sync, java.lang.Object, scala.runtime.BoxedUnit);
+    descriptor: (Lcoursier/cache/CacheLogger$Using;Lcoursier/util/Sync;Ljava/lang/Object;Lscala/runtime/BoxedUnit;)Ljava/lang/Object;
+    Code:
+       0: aload_3
+       1: astore        5
+       3: getstatic     #33                 // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+       6: aload_1
+       7: aload_2
+       8: invokeinterface #138,  2          // InterfaceMethod coursier/util/Sync.attempt:(Ljava/lang/Object;)Ljava/lang/Object;
+      13: aload_1
+      14: invokevirtual #62                 // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+      17: aload_0
+      18: aload_1
+      19: invokedynamic #145,  0            // InvokeDynamic #5:apply:(Lcoursier/cache/CacheLogger$Using;Lcoursier/util/Sync;)Lscala/Function1;
+      24: invokeinterface #79,  2           // InterfaceMethod coursier/util/Monad$AllOps.flatMap:(Lscala/Function1;)Ljava/lang/Object;
+      29: areturn
+
+  public coursier.cache.CacheLogger$Using(coursier.cache.CacheLogger);
+    descriptor: (Lcoursier/cache/CacheLogger;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #86                 // Field logger:Lcoursier/cache/CacheLogger;
+       5: aload_0
+       6: invokespecial #149                // Method java/lang/Object."<init>":()V
+       9: return
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #161,  0            // InvokeDynamic #6:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

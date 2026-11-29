@@ -1,0 +1,485 @@
+Compiled from "Terminal.scala"
+public final class coursier.cache.internal.Terminal$ {
+  public static final coursier.cache.internal.Terminal$ MODULE$;
+    descriptor: Lcoursier/cache/internal/Terminal$;
+
+  private static java.lang.String pathedTput;
+    descriptor: Ljava/lang/String;
+
+  private static boolean ttyAvailable0;
+    descriptor: Z
+
+  private static boolean ttyAvailable;
+    descriptor: Z
+
+  private static volatile byte bitmap$0;
+    descriptor: B
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/internal/Terminal$
+       3: dup
+       4: invokespecial #35                 // Method "<init>":()V
+       7: putstatic     #37                 // Field MODULE$:Lcoursier/cache/internal/Terminal$;
+      10: return
+
+  private java.lang.String pathedTput$lzycompute();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: dup
+       2: astore_1
+       3: monitorenter
+       4: getstatic     #41                 // Field bitmap$0:B
+       7: iconst_1
+       8: iand
+       9: i2b
+      10: iconst_0
+      11: if_icmpne     48
+      14: new           #43                 // class java/io/File
+      17: dup
+      18: ldc           #45                 // String /usr/bin/tput
+      20: invokespecial #48                 // Method java/io/File."<init>":(Ljava/lang/String;)V
+      23: invokevirtual #52                 // Method java/io/File.exists:()Z
+      26: ifeq          34
+      29: ldc           #45                 // String /usr/bin/tput
+      31: goto          36
+      34: ldc           #54                 // String tput
+      36: putstatic     #56                 // Field pathedTput:Ljava/lang/String;
+      39: getstatic     #41                 // Field bitmap$0:B
+      42: iconst_1
+      43: ior
+      44: i2b
+      45: putstatic     #41                 // Field bitmap$0:B
+      48: aload_1
+      49: monitorexit
+      50: goto          56
+      53: aload_1
+      54: monitorexit
+      55: athrow
+      56: getstatic     #56                 // Field pathedTput:Ljava/lang/String;
+      59: areturn
+    Exception table:
+       from    to  target type
+           4    48    53   any
+
+  private java.lang.String pathedTput();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: getstatic     #41                 // Field bitmap$0:B
+       3: iconst_1
+       4: iand
+       5: i2b
+       6: iconst_0
+       7: if_icmpne     15
+      10: aload_0
+      11: invokespecial #63                 // Method pathedTput$lzycompute:()Ljava/lang/String;
+      14: areturn
+      15: getstatic     #56                 // Field pathedTput:Ljava/lang/String;
+      18: areturn
+
+  private boolean ttyAvailable0$lzycompute();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: dup
+       2: astore_1
+       3: monitorenter
+       4: getstatic     #41                 // Field bitmap$0:B
+       7: iconst_2
+       8: iand
+       9: i2b
+      10: iconst_0
+      11: if_icmpne     38
+      14: new           #43                 // class java/io/File
+      17: dup
+      18: ldc           #66                 // String /dev/tty
+      20: invokespecial #48                 // Method java/io/File."<init>":(Ljava/lang/String;)V
+      23: invokevirtual #52                 // Method java/io/File.exists:()Z
+      26: putstatic     #68                 // Field ttyAvailable0:Z
+      29: getstatic     #41                 // Field bitmap$0:B
+      32: iconst_2
+      33: ior
+      34: i2b
+      35: putstatic     #41                 // Field bitmap$0:B
+      38: aload_1
+      39: monitorexit
+      40: goto          46
+      43: aload_1
+      44: monitorexit
+      45: athrow
+      46: getstatic     #68                 // Field ttyAvailable0:Z
+      49: ireturn
+    Exception table:
+       from    to  target type
+           4    38    43   any
+
+  private boolean ttyAvailable0();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #41                 // Field bitmap$0:B
+       3: iconst_2
+       4: iand
+       5: i2b
+       6: iconst_0
+       7: if_icmpne     15
+      10: aload_0
+      11: invokespecial #70                 // Method ttyAvailable0$lzycompute:()Z
+      14: ireturn
+      15: getstatic     #68                 // Field ttyAvailable0:Z
+      18: ireturn
+
+  private boolean ttyAvailable$lzycompute();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: dup
+       2: astore_1
+       3: monitorenter
+       4: getstatic     #41                 // Field bitmap$0:B
+       7: iconst_4
+       8: iand
+       9: i2b
+      10: iconst_0
+      11: if_icmpne     30
+      14: aload_0
+      15: invokespecial #73                 // Method ttyAvailable0:()Z
+      18: putstatic     #75                 // Field ttyAvailable:Z
+      21: getstatic     #41                 // Field bitmap$0:B
+      24: iconst_4
+      25: ior
+      26: i2b
+      27: putstatic     #41                 // Field bitmap$0:B
+      30: aload_1
+      31: monitorexit
+      32: goto          38
+      35: aload_1
+      36: monitorexit
+      37: athrow
+      38: getstatic     #75                 // Field ttyAvailable:Z
+      41: ireturn
+    Exception table:
+       from    to  target type
+           4    30    35   any
+
+  public boolean ttyAvailable();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #41                 // Field bitmap$0:B
+       3: iconst_4
+       4: iand
+       5: i2b
+       6: iconst_0
+       7: if_icmpne     15
+      10: aload_0
+      11: invokespecial #77                 // Method ttyAvailable$lzycompute:()Z
+      14: ireturn
+      15: getstatic     #75                 // Field ttyAvailable:Z
+      18: ireturn
+
+  public scala.Option<java.lang.Object> consoleDim(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokespecial #73                 // Method ttyAvailable0:()Z
+       4: ifeq          32
+       7: new           #7                  // class coursier/cache/internal/Terminal$$anon$1
+      10: dup
+      11: invokespecial #82                 // Method coursier/cache/internal/Terminal$$anon$1."<init>":()V
+      14: astore_2
+      15: getstatic     #87                 // Field scala/util/Try$.MODULE$:Lscala/util/Try$;
+      18: aload_1
+      19: aload_2
+      20: invokedynamic #106,  0            // InvokeDynamic #0:apply$mcI$sp:(Ljava/lang/String;Lscala/sys/process/ProcessLogger;)Lscala/runtime/java8/JFunction0$mcI$sp;
+      25: invokevirtual #110                // Method scala/util/Try$.apply:(Lscala/Function0;)Lscala/util/Try;
+      28: invokevirtual #116                // Method scala/util/Try.toOption:()Lscala/Option;
+      31: areturn
+      32: getstatic     #121                // Field scala/None$.MODULE$:Lscala/None$;
+      35: areturn
+
+  public int consoleDimOrThrow(java.lang.String);
+    descriptor: (Ljava/lang/String;)I
+    Code:
+       0: aload_0
+       1: invokespecial #73                 // Method ttyAvailable0:()Z
+       4: ifeq          104
+       7: new           #9                  // class coursier/cache/internal/Terminal$$anon$2
+      10: dup
+      11: invokespecial #126                // Method coursier/cache/internal/Terminal$$anon$2."<init>":()V
+      14: astore_2
+      15: getstatic     #131                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+      18: getstatic     #136                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      21: getstatic     #141                // Field scala/sys/process/Process$.MODULE$:Lscala/sys/process/Process$;
+      24: new           #143                // class scala/collection/immutable/$colon$colon
+      27: dup
+      28: ldc           #145                // String bash
+      30: new           #143                // class scala/collection/immutable/$colon$colon
+      33: dup
+      34: ldc           #147                // String -c
+      36: new           #143                // class scala/collection/immutable/$colon$colon
+      39: dup
+      40: new           #149                // class java/lang/StringBuilder
+      43: dup
+      44: ldc           #150                // int 13
+      46: invokespecial #153                // Method java/lang/StringBuilder."<init>":(I)V
+      49: aload_0
+      50: invokespecial #155                // Method pathedTput:()Ljava/lang/String;
+      53: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      56: ldc           #161                // String
+      58: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      61: aload_1
+      62: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      65: ldc           #163                // String  2> /dev/tty
+      67: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      70: invokevirtual #166                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      73: getstatic     #171                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      76: invokespecial #174                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      79: invokespecial #174                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      82: invokespecial #174                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      85: invokevirtual #177                // Method scala/sys/process/Process$.apply:(Lscala/collection/Seq;)Lscala/sys/process/ProcessBuilder;
+      88: aload_2
+      89: invokeinterface #183,  2          // InterfaceMethod scala/sys/process/ProcessBuilder.$bang$bang:(Lscala/sys/process/ProcessLogger;)Ljava/lang/String;
+      94: invokevirtual #186                // Method java/lang/String.trim:()Ljava/lang/String;
+      97: invokevirtual #190                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+     100: invokevirtual #193                // Method scala/collection/StringOps$.toInt$extension:(Ljava/lang/String;)I
+     103: ireturn
+     104: new           #195                // class java/lang/Exception
+     107: dup
+     108: ldc           #197                // String TTY not available
+     110: invokespecial #198                // Method java/lang/Exception."<init>":(Ljava/lang/String;)V
+     113: athrow
+
+  private scala.Option<scala.Tuple2<java.lang.Object, java.lang.Object>> consoleDimsFromTty();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokespecial #73                 // Method ttyAvailable0:()Z
+       4: ifeq          31
+       7: new           #11                 // class coursier/cache/internal/Terminal$$anon$3
+      10: dup
+      11: invokespecial #201                // Method coursier/cache/internal/Terminal$$anon$3."<init>":()V
+      14: astore_1
+      15: ldc           #203                // String cols
+      17: aload_1
+      18: invokestatic  #207                // Method valueOpt$1:(Ljava/lang/String;Lscala/sys/process/ProcessLogger;)Lscala/Option;
+      21: aload_1
+      22: invokedynamic #220,  0            // InvokeDynamic #1:apply:(Lscala/sys/process/ProcessLogger;)Lscala/Function1;
+      27: invokevirtual #226                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+      30: areturn
+      31: getstatic     #121                // Field scala/None$.MODULE$:Lscala/None$;
+      34: areturn
+
+  private scala.Option<scala.Tuple2<java.lang.Object, java.lang.Object>> fromJLine();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #232                // Field scala/util/Properties$.MODULE$:Lscala/util/Properties$;
+       3: invokevirtual #235                // Method scala/util/Properties$.isWin:()Z
+       6: ifeq          64
+       9: new           #237                // class scala/Some
+      12: dup
+      13: invokestatic  #242                // Method coursier/paths/Util.useJni:()Z
+      16: ifeq          41
+      19: invokestatic  #248                // Method coursier/jniutils/WindowsAnsiTerminal.terminalSize:()Lcoursier/jniutils/TerminalSize;
+      22: astore_1
+      23: new           #250                // class scala/Tuple2$mcII$sp
+      26: dup
+      27: aload_1
+      28: invokevirtual #255                // Method coursier/jniutils/TerminalSize.getWidth:()I
+      31: aload_1
+      32: invokevirtual #258                // Method coursier/jniutils/TerminalSize.getHeight:()I
+      35: invokespecial #261                // Method scala/Tuple2$mcII$sp."<init>":(II)V
+      38: goto          60
+      41: invokestatic  #264                // Method io/github/alexarchambault/windowsansi/WindowsAnsi.terminalSize:()Lio/github/alexarchambault/windowsansi/WindowsAnsi$Size;
+      44: astore_2
+      45: new           #250                // class scala/Tuple2$mcII$sp
+      48: dup
+      49: aload_2
+      50: invokevirtual #265                // Method io/github/alexarchambault/windowsansi/WindowsAnsi$Size.getWidth:()I
+      53: aload_2
+      54: invokevirtual #266                // Method io/github/alexarchambault/windowsansi/WindowsAnsi$Size.getHeight:()I
+      57: invokespecial #261                // Method scala/Tuple2$mcII$sp."<init>":(II)V
+      60: invokespecial #269                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      63: areturn
+      64: getstatic     #121                // Field scala/None$.MODULE$:Lscala/None$;
+      67: areturn
+
+  public scala.Tuple2<java.lang.Object, java.lang.Object> consoleDims();
+    descriptor: ()Lscala/Tuple2;
+    Code:
+       0: aload_0
+       1: invokespecial #277                // Method consoleDimsFromTty:()Lscala/Option;
+       4: invokedynamic #287,  0            // InvokeDynamic #2:apply:()Lscala/Function0;
+       9: invokevirtual #291                // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
+      12: invokedynamic #297,  0            // InvokeDynamic #3:apply:()Lscala/Function0;
+      17: invokevirtual #301                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+      20: checkcast     #303                // class scala/Tuple2
+      23: areturn
+
+  public java.io.Writer Ansi(java.io.Writer);
+    descriptor: (Ljava/io/Writer;)Ljava/io/Writer;
+    Code:
+       0: aload_1
+       1: areturn
+
+  public static final int $anonfun$consoleDim$1(java.lang.String, scala.sys.process.ProcessLogger);
+    descriptor: (Ljava/lang/String;Lscala/sys/process/ProcessLogger;)I
+    Code:
+       0: getstatic     #131                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+       3: getstatic     #136                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       6: getstatic     #141                // Field scala/sys/process/Process$.MODULE$:Lscala/sys/process/Process$;
+       9: new           #143                // class scala/collection/immutable/$colon$colon
+      12: dup
+      13: ldc           #145                // String bash
+      15: new           #143                // class scala/collection/immutable/$colon$colon
+      18: dup
+      19: ldc           #147                // String -c
+      21: new           #143                // class scala/collection/immutable/$colon$colon
+      24: dup
+      25: new           #149                // class java/lang/StringBuilder
+      28: dup
+      29: ldc           #150                // int 13
+      31: invokespecial #153                // Method java/lang/StringBuilder."<init>":(I)V
+      34: getstatic     #37                 // Field MODULE$:Lcoursier/cache/internal/Terminal$;
+      37: invokespecial #155                // Method pathedTput:()Ljava/lang/String;
+      40: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      43: ldc           #161                // String
+      45: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      48: aload_0
+      49: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      52: ldc           #163                // String  2> /dev/tty
+      54: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      57: invokevirtual #166                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      60: getstatic     #171                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      63: invokespecial #174                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      66: invokespecial #174                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      69: invokespecial #174                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      72: invokevirtual #177                // Method scala/sys/process/Process$.apply:(Lscala/collection/Seq;)Lscala/sys/process/ProcessBuilder;
+      75: aload_1
+      76: invokeinterface #183,  2          // InterfaceMethod scala/sys/process/ProcessBuilder.$bang$bang:(Lscala/sys/process/ProcessLogger;)Ljava/lang/String;
+      81: invokevirtual #186                // Method java/lang/String.trim:()Ljava/lang/String;
+      84: invokevirtual #190                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      87: invokevirtual #193                // Method scala/collection/StringOps$.toInt$extension:(Ljava/lang/String;)I
+      90: ireturn
+
+  public static final int $anonfun$consoleDimsFromTty$1(java.lang.String, scala.sys.process.ProcessLogger);
+    descriptor: (Ljava/lang/String;Lscala/sys/process/ProcessLogger;)I
+    Code:
+       0: getstatic     #131                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+       3: getstatic     #136                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       6: getstatic     #141                // Field scala/sys/process/Process$.MODULE$:Lscala/sys/process/Process$;
+       9: new           #143                // class scala/collection/immutable/$colon$colon
+      12: dup
+      13: ldc           #145                // String bash
+      15: new           #143                // class scala/collection/immutable/$colon$colon
+      18: dup
+      19: ldc           #147                // String -c
+      21: new           #143                // class scala/collection/immutable/$colon$colon
+      24: dup
+      25: new           #149                // class java/lang/StringBuilder
+      28: dup
+      29: ldc           #150                // int 13
+      31: invokespecial #153                // Method java/lang/StringBuilder."<init>":(I)V
+      34: getstatic     #37                 // Field MODULE$:Lcoursier/cache/internal/Terminal$;
+      37: invokespecial #155                // Method pathedTput:()Ljava/lang/String;
+      40: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      43: ldc           #161                // String
+      45: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      48: aload_0
+      49: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      52: ldc           #163                // String  2> /dev/tty
+      54: invokevirtual #159                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      57: invokevirtual #166                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      60: getstatic     #171                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      63: invokespecial #174                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      66: invokespecial #174                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      69: invokespecial #174                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      72: invokevirtual #177                // Method scala/sys/process/Process$.apply:(Lscala/collection/Seq;)Lscala/sys/process/ProcessBuilder;
+      75: aload_1
+      76: invokeinterface #183,  2          // InterfaceMethod scala/sys/process/ProcessBuilder.$bang$bang:(Lscala/sys/process/ProcessLogger;)Ljava/lang/String;
+      81: invokevirtual #186                // Method java/lang/String.trim:()Ljava/lang/String;
+      84: invokevirtual #190                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      87: invokevirtual #193                // Method scala/collection/StringOps$.toInt$extension:(Ljava/lang/String;)I
+      90: ireturn
+
+  private static final scala.Option valueOpt$1(java.lang.String, scala.sys.process.ProcessLogger);
+    descriptor: (Ljava/lang/String;Lscala/sys/process/ProcessLogger;)Lscala/Option;
+    Code:
+       0: getstatic     #87                 // Field scala/util/Try$.MODULE$:Lscala/util/Try$;
+       3: aload_0
+       4: aload_1
+       5: invokedynamic #316,  0            // InvokeDynamic #4:apply$mcI$sp:(Ljava/lang/String;Lscala/sys/process/ProcessLogger;)Lscala/runtime/java8/JFunction0$mcI$sp;
+      10: invokevirtual #110                // Method scala/util/Try$.apply:(Lscala/Function0;)Lscala/util/Try;
+      13: invokevirtual #116                // Method scala/util/Try.toOption:()Lscala/Option;
+      16: areturn
+
+  public static final scala.Tuple2 $anonfun$consoleDimsFromTty$3(int, int);
+    descriptor: (II)Lscala/Tuple2;
+    Code:
+       0: new           #250                // class scala/Tuple2$mcII$sp
+       3: dup
+       4: iload_0
+       5: iload_1
+       6: invokespecial #261                // Method scala/Tuple2$mcII$sp."<init>":(II)V
+       9: areturn
+
+  public static final scala.Option $anonfun$consoleDimsFromTty$2(scala.sys.process.ProcessLogger, int);
+    descriptor: (Lscala/sys/process/ProcessLogger;I)Lscala/Option;
+    Code:
+       0: ldc_w         #326                // String lines
+       3: aload_0
+       4: invokestatic  #207                // Method valueOpt$1:(Ljava/lang/String;Lscala/sys/process/ProcessLogger;)Lscala/Option;
+       7: iload_1
+       8: invokedynamic #336,  0            // InvokeDynamic #5:apply:(I)Lscala/Function1;
+      13: invokevirtual #339                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+      16: areturn
+
+  public static final scala.Option $anonfun$consoleDims$1();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #37                 // Field MODULE$:Lcoursier/cache/internal/Terminal$;
+       3: invokespecial #341                // Method fromJLine:()Lscala/Option;
+       6: areturn
+
+  public static final scala.Tuple2 $anonfun$consoleDims$2();
+    descriptor: ()Lscala/Tuple2;
+    Code:
+       0: new           #250                // class scala/Tuple2$mcII$sp
+       3: dup
+       4: bipush        80
+       6: bipush        25
+       8: invokespecial #261                // Method scala/Tuple2$mcII$sp."<init>":(II)V
+      11: areturn
+
+  private coursier.cache.internal.Terminal$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #342                // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static final scala.Option $anonfun$consoleDimsFromTty$2$adapted(scala.sys.process.ProcessLogger, java.lang.Object);
+    descriptor: (Lscala/sys/process/ProcessLogger;Ljava/lang/Object;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #348                // Method scala/runtime/BoxesRunTime.unboxToInt:(Ljava/lang/Object;)I
+       5: invokestatic  #350                // Method $anonfun$consoleDimsFromTty$2:(Lscala/sys/process/ProcessLogger;I)Lscala/Option;
+       8: areturn
+
+  public static final scala.Tuple2 $anonfun$consoleDimsFromTty$3$adapted(int, java.lang.Object);
+    descriptor: (ILjava/lang/Object;)Lscala/Tuple2;
+    Code:
+       0: iload_0
+       1: aload_1
+       2: invokestatic  #348                // Method scala/runtime/BoxesRunTime.unboxToInt:(Ljava/lang/Object;)I
+       5: invokestatic  #353                // Method $anonfun$consoleDimsFromTty$3:(II)Lscala/Tuple2;
+       8: areturn
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #365,  0            // InvokeDynamic #6:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

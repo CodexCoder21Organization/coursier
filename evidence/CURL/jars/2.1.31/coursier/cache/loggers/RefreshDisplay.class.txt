@@ -1,0 +1,78 @@
+Compiled from "RefreshDisplay.scala"
+public interface coursier.cache.loggers.RefreshDisplay {
+  public static java.lang.String truncated(java.lang.String, int);
+    descriptor: (Ljava/lang/String;I)Ljava/lang/String;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/loggers/RefreshDisplay$.MODULE$:Lcoursier/cache/loggers/RefreshDisplay$;
+       3: aload_0
+       4: iload_1
+       5: invokevirtual #20                 // Method coursier/cache/loggers/RefreshDisplay$.truncated:(Ljava/lang/String;I)Ljava/lang/String;
+       8: areturn
+
+  public static void newEntry$(coursier.cache.loggers.RefreshDisplay, java.io.Writer, java.lang.String, coursier.cache.loggers.RefreshInfo);
+    descriptor: (Lcoursier/cache/loggers/RefreshDisplay;Ljava/io/Writer;Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: invokespecial #32                 // InterfaceMethod newEntry:(Ljava/io/Writer;Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;)V
+       7: return
+
+  public default void newEntry(java.io.Writer, java.lang.String, coursier.cache.loggers.RefreshInfo);
+    descriptor: (Ljava/io/Writer;Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;)V
+    Code:
+       0: return
+
+  public static void removeEntry$(coursier.cache.loggers.RefreshDisplay, java.io.Writer, java.lang.String, coursier.cache.loggers.RefreshInfo);
+    descriptor: (Lcoursier/cache/loggers/RefreshDisplay;Ljava/io/Writer;Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: invokespecial #40                 // InterfaceMethod removeEntry:(Ljava/io/Writer;Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;)V
+       7: return
+
+  public default void removeEntry(java.io.Writer, java.lang.String, coursier.cache.loggers.RefreshInfo);
+    descriptor: (Ljava/io/Writer;Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;)V
+    Code:
+       0: return
+
+  public static void sizeHint$(coursier.cache.loggers.RefreshDisplay, int);
+    descriptor: (Lcoursier/cache/loggers/RefreshDisplay;I)V
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokespecial #47                 // InterfaceMethod sizeHint:(I)V
+       5: return
+
+  public default void sizeHint(int);
+    descriptor: (I)V
+    Code:
+       0: return
+
+  public abstract void update(java.io.Writer, scala.collection.immutable.Seq<scala.Tuple2<java.lang.String, coursier.cache.loggers.RefreshInfo>>, scala.collection.immutable.Seq<scala.Tuple2<java.lang.String, coursier.cache.loggers.RefreshInfo>>, boolean);
+    descriptor: (Ljava/io/Writer;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Z)V
+
+  public static void stop$(coursier.cache.loggers.RefreshDisplay, java.io.Writer);
+    descriptor: (Lcoursier/cache/loggers/RefreshDisplay;Ljava/io/Writer;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #59                 // InterfaceMethod stop:(Ljava/io/Writer;)V
+       5: return
+
+  public default void stop(java.io.Writer);
+    descriptor: (Ljava/io/Writer;)V
+    Code:
+       0: return
+
+  public abstract scala.concurrent.duration.Duration refreshInterval();
+    descriptor: ()Lscala/concurrent/duration/Duration;
+
+  public static void $init$(coursier.cache.loggers.RefreshDisplay);
+    descriptor: (Lcoursier/cache/loggers/RefreshDisplay;)V
+    Code:
+       0: return
+}

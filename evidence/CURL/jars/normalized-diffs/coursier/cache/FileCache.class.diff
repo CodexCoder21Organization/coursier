@@ -1,0 +1,23 @@
+--- 2.1.30/coursier/cache/FileCache.class
++++ 2.1.31/coursier/cache/FileCache.class
+@@ -682,10 +682,16 @@
+ 69: aload_0
+ 70: invokevirtual #CP // Method clock:()Ljava/time/Clock;
+ 73: aload_0
+-74: invokevirtual #CP // Method sync:()Lcoursier/util/Sync;
+-77: invokevirtual #CP // Method coursier/cache/internal/Downloader$.apply:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;Ljava/io/File;Lscala/collection/immutable/Seq;Ljava/lang/Object;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;ILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lcoursier/util/Sync;)Lcoursier/cache/internal/Downloader;
+-80: invokevirtual #CP // Method coursier/cache/internal/Downloader.download:()Ljava/lang/Object;
+-83: areturn
++74: invokevirtual #CP // Method retry:()I
++77: aload_0
++78: invokevirtual #CP // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++81: aload_0
++82: invokevirtual #CP // Method retryBackoffMultiplier:()D
++85: aload_0
++86: invokevirtual #CP // Method sync:()Lcoursier/util/Sync;
++89: invokevirtual #CP // Method coursier/cache/internal/Downloader$.apply:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;Ljava/io/File;Lscala/collection/immutable/Seq;Ljava/lang/Object;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;ILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;ILscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)Lcoursier/cache/internal/Downloader;
++92: invokevirtual #CP // Method coursier/cache/internal/Downloader.download:()Ljava/lang/Object;
++95: areturn
+ 
+ public coursier.util.EitherT<F, coursier.cache.ArtifactError, scala.runtime.BoxedUnit> validateChecksum(coursier.util.Artifact, java.lang.String);
+ descriptor: (Lcoursier/util/Artifact;Ljava/lang/String;)Lcoursier/util/EitherT;

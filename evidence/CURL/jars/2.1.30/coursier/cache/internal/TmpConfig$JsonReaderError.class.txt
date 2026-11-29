@@ -1,0 +1,14 @@
+Compiled from "TmpConfig.scala"
+public final class coursier.cache.internal.TmpConfig$JsonReaderError extends scala.cli.config.Key$EntryError {
+  public coursier.cache.internal.TmpConfig$JsonReaderError(com.github.plokhotnyuk.jsoniter_scala.core.JsonReaderException);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReaderException;)V
+    Code:
+       0: aload_0
+       1: ldc           #16                 // String Error parsing config JSON
+       3: new           #18                 // class scala/Some
+       6: dup
+       7: aload_1
+       8: invokespecial #21                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      11: invokespecial #24                 // Method scala/cli/config/Key$EntryError."<init>":(Ljava/lang/String;Lscala/Option;)V
+      14: return
+}

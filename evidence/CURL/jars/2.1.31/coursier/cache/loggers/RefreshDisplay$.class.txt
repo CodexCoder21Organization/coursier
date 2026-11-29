@@ -1,0 +1,68 @@
+Compiled from "RefreshDisplay.scala"
+public final class coursier.cache.loggers.RefreshDisplay$ {
+  public static final coursier.cache.loggers.RefreshDisplay$ MODULE$;
+    descriptor: Lcoursier/cache/loggers/RefreshDisplay$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshDisplay$
+       3: dup
+       4: invokespecial #12                 // Method "<init>":()V
+       7: putstatic     #14                 // Field MODULE$:Lcoursier/cache/loggers/RefreshDisplay$;
+      10: return
+
+  public java.lang.String truncated(java.lang.String, int);
+    descriptor: (Ljava/lang/String;I)Ljava/lang/String;
+    Code:
+       0: aload_1
+       1: invokevirtual #24                 // Method java/lang/String.length:()I
+       4: iload_2
+       5: if_icmpgt     10
+       8: aload_1
+       9: areturn
+      10: getstatic     #29                 // Field scala/util/Properties$.MODULE$:Lscala/util/Properties$;
+      13: invokevirtual #33                 // Method scala/util/Properties$.isWin:()Z
+      16: ifeq          56
+      19: new           #35                 // class java/lang/StringBuilder
+      22: dup
+      23: ldc           #36                 // int 3
+      25: invokespecial #39                 // Method java/lang/StringBuilder."<init>":(I)V
+      28: getstatic     #44                 // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+      31: getstatic     #49                 // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      34: aload_1
+      35: invokevirtual #53                 // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      38: iload_2
+      39: iconst_4
+      40: isub
+      41: invokevirtual #56                 // Method scala/collection/StringOps$.take$extension:(Ljava/lang/String;I)Ljava/lang/String;
+      44: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      47: ldc           #62                 // String ...
+      49: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      52: invokevirtual #66                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      55: areturn
+      56: new           #35                 // class java/lang/StringBuilder
+      59: dup
+      60: ldc           #67                 // int 1
+      62: invokespecial #39                 // Method java/lang/StringBuilder."<init>":(I)V
+      65: getstatic     #44                 // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+      68: getstatic     #49                 // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      71: aload_1
+      72: invokevirtual #53                 // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      75: iload_2
+      76: iconst_1
+      77: isub
+      78: invokevirtual #56                 // Method scala/collection/StringOps$.take$extension:(Ljava/lang/String;I)Ljava/lang/String;
+      81: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      84: ldc           #69                 // String …
+      86: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      89: invokevirtual #66                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      92: areturn
+
+  private coursier.cache.loggers.RefreshDisplay$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #73                 // Method java/lang/Object."<init>":()V
+       4: return
+}

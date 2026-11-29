@@ -1,0 +1,28 @@
+Compiled from "MockCache.scala"
+public final class coursier.cache.MockCache$$anonfun$$lessinit$greater$2 extends scala.runtime.AbstractFunction1<coursier.util.Artifact, java.lang.Object> implements java.io.Serializable {
+  private static final long serialVersionUID;
+    descriptor: J
+
+  public final boolean apply(coursier.util.Artifact);
+    descriptor: (Lcoursier/util/Artifact;)Z
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public java.lang.Object apply(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #27                 // class coursier/util/Artifact
+       5: invokevirtual #29                 // Method apply:(Lcoursier/util/Artifact;)Z
+       8: invokestatic  #35                 // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      11: areturn
+
+  public coursier.cache.MockCache$$anonfun$$lessinit$greater$2();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #39                 // Method scala/runtime/AbstractFunction1."<init>":()V
+       4: return
+}

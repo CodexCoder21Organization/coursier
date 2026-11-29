@@ -1,0 +1,188 @@
+Compiled from "Os.scala"
+public final class coursier.cache.util.Os$ implements java.io.Serializable {
+  public static final coursier.cache.util.Os$ MODULE$;
+    descriptor: Lcoursier/cache/util/Os$;
+
+  private static scala.Option<coursier.cache.util.Os> currentOs;
+    descriptor: Lscala/Option;
+
+  private static volatile boolean bitmap$0;
+    descriptor: Z
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/util/Os$
+       3: dup
+       4: invokespecial #38                 // Method "<init>":()V
+       7: putstatic     #40                 // Field MODULE$:Lcoursier/cache/util/Os$;
+      10: return
+
+  public scala.Option<coursier.cache.util.Os> apply(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: aload_1
+       1: getstatic     #50                 // Field java/util/Locale.ROOT:Ljava/util/Locale;
+       4: invokevirtual #56                 // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+       7: astore_3
+       8: aload_3
+       9: ifnonnull     16
+      12: iconst_0
+      13: goto          20
+      16: aload_3
+      17: invokevirtual #60                 // Method java/lang/String.hashCode:()I
+      20: lookupswitch  { // 0
+               default: 32
+          }
+      32: goto          35
+      35: aload_3
+      36: ldc           #62                 // String linux
+      38: invokevirtual #66                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      41: ifeq          65
+      44: new           #68                 // class scala/Some
+      47: dup
+      48: new           #9                  // class coursier/cache/util/Os$Linux
+      51: dup
+      52: getstatic     #71                 // Field coursier/cache/util/Os$Linux$.MODULE$:Lcoursier/cache/util/Os$Linux$;
+      55: invokevirtual #75                 // Method coursier/cache/util/Os$Linux$.apply$default$1:()Z
+      58: invokespecial #78                 // Method coursier/cache/util/Os$Linux."<init>":(Z)V
+      61: invokespecial #81                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      64: areturn
+      65: aload_3
+      66: ldc           #83                 // String mac
+      68: invokevirtual #66                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      71: ifeq          85
+      74: new           #68                 // class scala/Some
+      77: dup
+      78: getstatic     #86                 // Field coursier/cache/util/Os$Mac$.MODULE$:Lcoursier/cache/util/Os$Mac$;
+      81: invokespecial #81                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      84: areturn
+      85: aload_3
+      86: ldc           #88                 // String windows
+      88: invokevirtual #66                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      91: ifeq          105
+      94: new           #68                 // class scala/Some
+      97: dup
+      98: getstatic     #91                 // Field coursier/cache/util/Os$Windows$.MODULE$:Lcoursier/cache/util/Os$Windows$;
+     101: invokespecial #81                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     104: areturn
+     105: getstatic     #96                 // Field scala/None$.MODULE$:Lscala/None$;
+     108: areturn
+
+  private scala.Option<coursier.cache.util.Os> currentOs$lzycompute();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: dup
+       2: astore_1
+       3: monitorenter
+       4: getstatic     #103                // Field bitmap$0:Z
+       7: ifne          36
+      10: getstatic     #108                // Field scala/sys/package$.MODULE$:Lscala/sys/package$;
+      13: invokevirtual #112                // Method scala/sys/package$.props:()Lscala/sys/SystemProperties;
+      16: ldc           #114                // String os.name
+      18: invokevirtual #119                // Method scala/sys/SystemProperties.get:(Ljava/lang/String;)Lscala/Option;
+      21: invokedynamic #138,  0            // InvokeDynamic #0:apply:()Lscala/Function1;
+      26: invokevirtual #144                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+      29: putstatic     #146                // Field currentOs:Lscala/Option;
+      32: iconst_1
+      33: putstatic     #103                // Field bitmap$0:Z
+      36: aload_1
+      37: monitorexit
+      38: goto          44
+      41: aload_1
+      42: monitorexit
+      43: athrow
+      44: getstatic     #146                // Field currentOs:Lscala/Option;
+      47: areturn
+    Exception table:
+       from    to  target type
+           4    36    41   any
+
+  private scala.Option<coursier.cache.util.Os> currentOs();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #103                // Field bitmap$0:Z
+       3: ifne          11
+       6: aload_0
+       7: invokespecial #150                // Method currentOs$lzycompute:()Lscala/Option;
+      10: areturn
+      11: getstatic     #146                // Field currentOs:Lscala/Option;
+      14: areturn
+
+  public scala.Option<coursier.cache.util.Os> apply();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokespecial #152                // Method currentOs:()Lscala/Option;
+       4: areturn
+
+  public coursier.cache.util.Os get();
+    descriptor: ()Lcoursier/cache/util/Os;
+    Code:
+       0: aload_0
+       1: invokespecial #152                // Method currentOs:()Lscala/Option;
+       4: invokedynamic #164,  0            // InvokeDynamic #1:apply:()Lscala/Function0;
+       9: invokevirtual #168                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+      12: checkcast     #11                 // class coursier/cache/util/Os
+      15: areturn
+
+  private java.lang.Object writeReplace();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: new           #171                // class scala/runtime/ModuleSerializationProxy
+       3: dup
+       4: ldc           #2                  // class coursier/cache/util/Os$
+       6: invokespecial #174                // Method scala/runtime/ModuleSerializationProxy."<init>":(Ljava/lang/Class;)V
+       9: areturn
+
+  public static final scala.Option $anonfun$currentOs$1(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: getstatic     #40                 // Field MODULE$:Lcoursier/cache/util/Os$;
+       3: aload_0
+       4: invokevirtual #177                // Method apply:(Ljava/lang/String;)Lscala/Option;
+       7: areturn
+
+  public static final java.lang.String $anonfun$get$2();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #181                // String
+       2: areturn
+
+  public static final scala.runtime.Nothing$ $anonfun$get$1();
+    descriptor: ()Lscala/runtime/Nothing$;
+    Code:
+       0: getstatic     #108                // Field scala/sys/package$.MODULE$:Lscala/sys/package$;
+       3: new           #183                // class java/lang/StringBuilder
+       6: dup
+       7: ldc           #184                // int 23
+       9: invokespecial #187                // Method java/lang/StringBuilder."<init>":(I)V
+      12: ldc           #189                // String Unrecognized OS type (
+      14: invokevirtual #193                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      17: getstatic     #108                // Field scala/sys/package$.MODULE$:Lscala/sys/package$;
+      20: invokevirtual #112                // Method scala/sys/package$.props:()Lscala/sys/SystemProperties;
+      23: ldc           #114                // String os.name
+      25: invokedynamic #198,  0            // InvokeDynamic #2:apply:()Lscala/Function0;
+      30: invokevirtual #201                // Method scala/sys/SystemProperties.getOrElse:(Ljava/lang/Object;Lscala/Function0;)Ljava/lang/Object;
+      33: invokevirtual #204                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      36: ldc           #206                // String )
+      38: invokevirtual #193                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      41: invokevirtual #209                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      44: invokevirtual #213                // Method scala/sys/package$.error:(Ljava/lang/String;)Lscala/runtime/Nothing$;
+      47: areturn
+
+  private coursier.cache.util.Os$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #214                // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #226,  0            // InvokeDynamic #3:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

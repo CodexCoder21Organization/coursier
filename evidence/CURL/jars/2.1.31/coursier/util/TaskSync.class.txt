@@ -1,0 +1,165 @@
+Compiled from "TaskSync.scala"
+public interface coursier.util.TaskSync extends coursier.util.Sync<coursier.util.Task> {
+  public static scala.Function1 point$(coursier.util.TaskSync, java.lang.Object);
+    descriptor: (Lcoursier/util/TaskSync;Ljava/lang/Object;)Lscala/Function1;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #24                 // InterfaceMethod point:(Ljava/lang/Object;)Lscala/Function1;
+       5: areturn
+
+  public default <A> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<A>> point(A);
+    descriptor: (Ljava/lang/Object;)Lscala/Function1;
+    Code:
+       0: getstatic     #33                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_1
+       4: invokevirtual #34                 // Method coursier/util/Task$.point:(Ljava/lang/Object;)Lscala/Function1;
+       7: areturn
+
+  public static scala.Function1 bind$(coursier.util.TaskSync, scala.Function1, scala.Function1);
+    descriptor: (Lcoursier/util/TaskSync;Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #43                 // InterfaceMethod bind:(Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+       6: areturn
+
+  public default <A, B> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<B>> bind(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<A>>, scala.Function1<A, coursier.util.Task<B>>);
+    descriptor: (Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #33                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_1
+       4: aload_2
+       5: invokevirtual #48                 // Method coursier/util/Task$.flatMap$extension:(Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+       8: areturn
+
+  public static scala.Function1 map$(coursier.util.TaskSync, scala.Function1, scala.Function1);
+    descriptor: (Lcoursier/util/TaskSync;Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #52                 // InterfaceMethod map:(Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+       6: areturn
+
+  public default <A, B> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<B>> map(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<A>>, scala.Function1<A, B>);
+    descriptor: (Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #33                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_1
+       4: aload_2
+       5: invokevirtual #56                 // Method coursier/util/Task$.map$extension:(Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+       8: areturn
+
+  public static scala.Function1 gather$(coursier.util.TaskSync, scala.collection.immutable.Seq);
+    descriptor: (Lcoursier/util/TaskSync;Lscala/collection/immutable/Seq;)Lscala/Function1;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #63                 // InterfaceMethod gather:(Lscala/collection/immutable/Seq;)Lscala/Function1;
+       5: areturn
+
+  public default <A> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<scala.collection.immutable.Seq<A>>> gather(scala.collection.immutable.Seq<coursier.util.Task<A>>);
+    descriptor: (Lscala/collection/immutable/Seq;)Lscala/Function1;
+    Code:
+       0: aload_1
+       1: invokedynamic #86,  0             // InvokeDynamic #0:apply:(Lscala/collection/immutable/Seq;)Lscala/Function1;
+       6: areturn
+
+  public static scala.Function1 delay$(coursier.util.TaskSync, scala.Function0);
+    descriptor: (Lcoursier/util/TaskSync;Lscala/Function0;)Lscala/Function1;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #92                 // InterfaceMethod delay:(Lscala/Function0;)Lscala/Function1;
+       5: areturn
+
+  public default <A> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<A>> delay(scala.Function0<A>);
+    descriptor: (Lscala/Function0;)Lscala/Function1;
+    Code:
+       0: getstatic     #33                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_1
+       4: invokevirtual #95                 // Method coursier/util/Task$.delay:(Lscala/Function0;)Lscala/Function1;
+       7: areturn
+
+  public static scala.Function1 fromAttempt$(coursier.util.TaskSync, scala.util.Either);
+    descriptor: (Lcoursier/util/TaskSync;Lscala/util/Either;)Lscala/Function1;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #101                // InterfaceMethod fromAttempt:(Lscala/util/Either;)Lscala/Function1;
+       5: areturn
+
+  public default <A> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<A>> fromAttempt(scala.util.Either<java.lang.Throwable, A>);
+    descriptor: (Lscala/util/Either;)Lscala/Function1;
+    Code:
+       0: getstatic     #33                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_1
+       4: invokevirtual #106                // Method coursier/util/Task$.fromEither:(Lscala/util/Either;)Lscala/Function1;
+       7: areturn
+
+  public static scala.Function1 handle$(coursier.util.TaskSync, scala.Function1, scala.PartialFunction);
+    descriptor: (Lcoursier/util/TaskSync;Lscala/Function1;Lscala/PartialFunction;)Lscala/Function1;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #112                // InterfaceMethod handle:(Lscala/Function1;Lscala/PartialFunction;)Lscala/Function1;
+       6: areturn
+
+  public default <A> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<A>> handle(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<A>>, scala.PartialFunction<java.lang.Throwable, A>);
+    descriptor: (Lscala/Function1;Lscala/PartialFunction;)Lscala/Function1;
+    Code:
+       0: getstatic     #33                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_1
+       4: aload_2
+       5: invokevirtual #117                // Method coursier/util/Task$.handle$extension:(Lscala/Function1;Lscala/PartialFunction;)Lscala/Function1;
+       8: areturn
+
+  public static scala.concurrent.Future $anonfun$gather$2(scala.concurrent.ExecutionContext, scala.Function1);
+    descriptor: (Lscala/concurrent/ExecutionContext;Lscala/Function1;)Lscala/concurrent/Future;
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokeinterface #125,  2          // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+       7: checkcast     #127                // class scala/concurrent/Future
+      10: areturn
+
+  public static scala.concurrent.Future $anonfun$gather$1(scala.collection.immutable.Seq, scala.concurrent.ExecutionContext);
+    descriptor: (Lscala/collection/immutable/Seq;Lscala/concurrent/ExecutionContext;)Lscala/concurrent/Future;
+    Code:
+       0: getstatic     #135                // Field scala/concurrent/Future$.MODULE$:Lscala/concurrent/Future$;
+       3: aload_0
+       4: aload_1
+       5: invokedynamic #145,  0            // InvokeDynamic #1:apply:(Lscala/concurrent/ExecutionContext;)Lscala/Function1;
+      10: invokeinterface #150,  2          // InterfaceMethod scala/collection/immutable/Seq.map:(Lscala/Function1;)Ljava/lang/Object;
+      15: checkcast     #152                // class scala/collection/IterableOnce
+      18: getstatic     #157                // Field scala/collection/BuildFrom$.MODULE$:Lscala/collection/BuildFrom$;
+      21: invokevirtual #161                // Method scala/collection/BuildFrom$.buildFromIterableOps:()Lscala/collection/BuildFrom;
+      24: aload_1
+      25: invokevirtual #165                // Method scala/concurrent/Future$.sequence:(Lscala/collection/IterableOnce;Lscala/collection/BuildFrom;Lscala/concurrent/ExecutionContext;)Lscala/concurrent/Future;
+      28: areturn
+
+  public static void $init$(coursier.util.TaskSync);
+    descriptor: (Lcoursier/util/TaskSync;)V
+    Code:
+       0: return
+
+  public static scala.concurrent.Future $anonfun$gather$2$adapted(scala.concurrent.ExecutionContext, java.lang.Object);
+    descriptor: (Lscala/concurrent/ExecutionContext;Ljava/lang/Object;)Lscala/concurrent/Future;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #169                // class coursier/util/Task
+       5: invokevirtual #173                // Method coursier/util/Task.value:()Lscala/Function1;
+       8: invokestatic  #175                // InterfaceMethod $anonfun$gather$2:(Lscala/concurrent/ExecutionContext;Lscala/Function1;)Lscala/concurrent/Future;
+      11: areturn
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #187,  0            // InvokeDynamic #2:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

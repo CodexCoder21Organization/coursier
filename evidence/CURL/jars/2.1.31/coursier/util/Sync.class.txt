@@ -1,0 +1,63 @@
+Compiled from "Sync.scala"
+public interface coursier.util.Sync<F> extends coursier.util.Gather<F>, coursier.util.PlatformSync<F> {
+  public static <F> coursier.util.Sync<F> apply(coursier.util.Sync<F>);
+    descriptor: (Lcoursier/util/Sync;)Lcoursier/util/Sync;
+    Code:
+       0: getstatic     #30                 // Field coursier/util/Sync$.MODULE$:Lcoursier/util/Sync$;
+       3: aload_0
+       4: invokevirtual #32                 // Method coursier/util/Sync$.apply:(Lcoursier/util/Sync;)Lcoursier/util/Sync;
+       7: areturn
+
+  public abstract <A> F delay(scala.Function0<A>);
+    descriptor: (Lscala/Function0;)Ljava/lang/Object;
+
+  public abstract <A> F handle(F, scala.PartialFunction<java.lang.Throwable, A>);
+    descriptor: (Ljava/lang/Object;Lscala/PartialFunction;)Ljava/lang/Object;
+
+  public abstract <A> F fromAttempt(scala.util.Either<java.lang.Throwable, A>);
+    descriptor: (Lscala/util/Either;)Ljava/lang/Object;
+
+  public static java.lang.Object attempt$(coursier.util.Sync, java.lang.Object);
+    descriptor: (Lcoursier/util/Sync;Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #51                 // InterfaceMethod attempt:(Ljava/lang/Object;)Ljava/lang/Object;
+       5: areturn
+
+  public default <A> F attempt(F);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_0
+       2: aload_1
+       3: invokedynamic #72,  0             // InvokeDynamic #0:apply:()Lscala/Function1;
+       8: invokeinterface #76,  3           // InterfaceMethod map:(Ljava/lang/Object;Lscala/Function1;)Ljava/lang/Object;
+      13: new           #15                 // class coursier/util/Sync$$anonfun$attempt$2
+      16: dup
+      17: aconst_null
+      18: invokespecial #80                 // Method coursier/util/Sync$$anonfun$attempt$2."<init>":(Lcoursier/util/Sync;)V
+      21: invokeinterface #82,  3           // InterfaceMethod handle:(Ljava/lang/Object;Lscala/PartialFunction;)Ljava/lang/Object;
+      26: areturn
+
+  public static scala.util.Either $anonfun$attempt$1(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Lscala/util/Either;
+    Code:
+       0: new           #86                 // class scala/util/Right
+       3: dup
+       4: aload_0
+       5: invokespecial #89                 // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+       8: areturn
+
+  public static void $init$(coursier.util.Sync);
+    descriptor: (Lcoursier/util/Sync;)V
+    Code:
+       0: return
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #102,  0            // InvokeDynamic #1:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

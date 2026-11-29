@@ -1,0 +1,9 @@
+Compiled from "Os.scala"
+public abstract class coursier.cache.util.Os$Unix extends coursier.cache.util.Os {
+  public coursier.cache.util.Os$Unix();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #10                 // Method coursier/cache/util/Os."<init>":()V
+       4: return
+}

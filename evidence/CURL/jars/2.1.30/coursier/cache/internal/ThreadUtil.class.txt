@@ -1,0 +1,60 @@
+Compiled from "ThreadUtil.scala"
+public final class coursier.cache.internal.ThreadUtil {
+  public static <T> T withFixedThreadPool(int, scala.Function1<java.util.concurrent.ExecutorService, T>);
+    descriptor: (ILscala/Function1;)Ljava/lang/Object;
+    Code:
+       0: getstatic     #19                 // Field coursier/cache/internal/ThreadUtil$.MODULE$:Lcoursier/cache/internal/ThreadUtil$;
+       3: iload_0
+       4: aload_1
+       5: invokevirtual #21                 // Method coursier/cache/internal/ThreadUtil$.withFixedThreadPool:(ILscala/Function1;)Ljava/lang/Object;
+       8: areturn
+
+  public static java.util.concurrent.ScheduledExecutorService fixedScheduledThreadPool(int, java.lang.String);
+    descriptor: (ILjava/lang/String;)Ljava/util/concurrent/ScheduledExecutorService;
+    Code:
+       0: getstatic     #19                 // Field coursier/cache/internal/ThreadUtil$.MODULE$:Lcoursier/cache/internal/ThreadUtil$;
+       3: iload_0
+       4: aload_1
+       5: invokevirtual #28                 // Method coursier/cache/internal/ThreadUtil$.fixedScheduledThreadPool:(ILjava/lang/String;)Ljava/util/concurrent/ScheduledExecutorService;
+       8: areturn
+
+  public static java.util.concurrent.ScheduledExecutorService fixedScheduledThreadPool(int);
+    descriptor: (I)Ljava/util/concurrent/ScheduledExecutorService;
+    Code:
+       0: getstatic     #19                 // Field coursier/cache/internal/ThreadUtil$.MODULE$:Lcoursier/cache/internal/ThreadUtil$;
+       3: iload_0
+       4: invokevirtual #32                 // Method coursier/cache/internal/ThreadUtil$.fixedScheduledThreadPool:(I)Ljava/util/concurrent/ScheduledExecutorService;
+       7: areturn
+
+  public static java.util.concurrent.ExecutorService fixedThreadPool(int, java.lang.String);
+    descriptor: (ILjava/lang/String;)Ljava/util/concurrent/ExecutorService;
+    Code:
+       0: getstatic     #19                 // Field coursier/cache/internal/ThreadUtil$.MODULE$:Lcoursier/cache/internal/ThreadUtil$;
+       3: iload_0
+       4: aload_1
+       5: invokevirtual #36                 // Method coursier/cache/internal/ThreadUtil$.fixedThreadPool:(ILjava/lang/String;)Ljava/util/concurrent/ExecutorService;
+       8: areturn
+
+  public static java.util.concurrent.ExecutorService fixedThreadPool(int);
+    descriptor: (I)Ljava/util/concurrent/ExecutorService;
+    Code:
+       0: getstatic     #19                 // Field coursier/cache/internal/ThreadUtil$.MODULE$:Lcoursier/cache/internal/ThreadUtil$;
+       3: iload_0
+       4: invokevirtual #39                 // Method coursier/cache/internal/ThreadUtil$.fixedThreadPool:(I)Ljava/util/concurrent/ExecutorService;
+       7: areturn
+
+  public static java.util.concurrent.ThreadFactory daemonThreadFactory(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/util/concurrent/ThreadFactory;
+    Code:
+       0: getstatic     #19                 // Field coursier/cache/internal/ThreadUtil$.MODULE$:Lcoursier/cache/internal/ThreadUtil$;
+       3: aload_0
+       4: invokevirtual #43                 // Method coursier/cache/internal/ThreadUtil$.daemonThreadFactory:(Ljava/lang/String;)Ljava/util/concurrent/ThreadFactory;
+       7: areturn
+
+  public static java.util.concurrent.ThreadFactory daemonThreadFactory();
+    descriptor: ()Ljava/util/concurrent/ThreadFactory;
+    Code:
+       0: getstatic     #19                 // Field coursier/cache/internal/ThreadUtil$.MODULE$:Lcoursier/cache/internal/ThreadUtil$;
+       3: invokevirtual #46                 // Method coursier/cache/internal/ThreadUtil$.daemonThreadFactory:()Ljava/util/concurrent/ThreadFactory;
+       6: areturn
+}

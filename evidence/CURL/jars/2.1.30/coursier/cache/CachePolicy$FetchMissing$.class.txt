@@ -1,0 +1,91 @@
+Compiled from "CachePolicy.scala"
+public class coursier.cache.CachePolicy$FetchMissing$ extends coursier.cache.CachePolicy$Mixed {
+  public static final coursier.cache.CachePolicy$FetchMissing$ MODULE$;
+    descriptor: Lcoursier/cache/CachePolicy$FetchMissing$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/CachePolicy$FetchMissing$
+       3: dup
+       4: invokespecial #24                 // Method "<init>":()V
+       7: putstatic     #26                 // Field MODULE$:Lcoursier/cache/CachePolicy$FetchMissing$;
+      10: return
+
+  public coursier.cache.CachePolicy$NoChanging$FetchMissing$ rejectChanging();
+    descriptor: ()Lcoursier/cache/CachePolicy$NoChanging$FetchMissing$;
+    Code:
+       0: getstatic     #31                 // Field coursier/cache/CachePolicy$NoChanging$FetchMissing$.MODULE$:Lcoursier/cache/CachePolicy$NoChanging$FetchMissing$;
+       3: areturn
+
+  public java.lang.String productPrefix();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #36                 // String FetchMissing
+       2: areturn
+
+  public int productArity();
+    descriptor: ()I
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public java.lang.Object productElement(int);
+    descriptor: (I)Ljava/lang/Object;
+    Code:
+       0: iload_1
+       1: istore_3
+       2: iload_1
+       3: invokestatic  #46                 // Method scala/runtime/Statics.ioobe:(I)Ljava/lang/Object;
+       6: areturn
+
+  public scala.collection.Iterator<java.lang.Object> productIterator();
+    descriptor: ()Lscala/collection/Iterator;
+    Code:
+       0: getstatic     #55                 // Field scala/runtime/ScalaRunTime$.MODULE$:Lscala/runtime/ScalaRunTime$;
+       3: aload_0
+       4: invokevirtual #59                 // Method scala/runtime/ScalaRunTime$.typedProductIterator:(Lscala/Product;)Lscala/collection/Iterator;
+       7: areturn
+
+  public boolean canEqual(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_1
+       1: instanceof    #2                  // class coursier/cache/CachePolicy$FetchMissing$
+       4: ireturn
+
+  public int hashCode();
+    descriptor: ()I
+    Code:
+       0: ldc           #64                 // int -1224916628
+       2: ireturn
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #36                 // String FetchMissing
+       2: areturn
+
+  private java.lang.Object writeReplace();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: new           #69                 // class scala/runtime/ModuleSerializationProxy
+       3: dup
+       4: ldc           #2                  // class coursier/cache/CachePolicy$FetchMissing$
+       6: invokespecial #72                 // Method scala/runtime/ModuleSerializationProxy."<init>":(Ljava/lang/Class;)V
+       9: areturn
+
+  public coursier.cache.CachePolicy$NoChanging rejectChanging();
+    descriptor: ()Lcoursier/cache/CachePolicy$NoChanging;
+    Code:
+       0: aload_0
+       1: invokevirtual #75                 // Method rejectChanging:()Lcoursier/cache/CachePolicy$NoChanging$FetchMissing$;
+       4: areturn
+
+  public coursier.cache.CachePolicy$FetchMissing$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #76                 // Method coursier/cache/CachePolicy$Mixed."<init>":()V
+       4: return
+}

@@ -1,0 +1,26 @@
+Compiled from "FileUtil.scala"
+public class coursier.cache.internal.FileUtil$UpdateDigest implements coursier.cache.internal.FileUtil$WithContent {
+  private final java.security.MessageDigest md;
+    descriptor: Ljava/security/MessageDigest;
+
+  public void apply(byte[], int);
+    descriptor: ([BI)V
+    Code:
+       0: aload_0
+       1: getfield      #19                 // Field md:Ljava/security/MessageDigest;
+       4: aload_1
+       5: iconst_0
+       6: iload_2
+       7: invokevirtual #25                 // Method java/security/MessageDigest.update:([BII)V
+      10: return
+
+  public coursier.cache.internal.FileUtil$UpdateDigest(java.security.MessageDigest);
+    descriptor: (Ljava/security/MessageDigest;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #19                 // Field md:Ljava/security/MessageDigest;
+       5: aload_0
+       6: invokespecial #34                 // Method java/lang/Object."<init>":()V
+       9: return
+}

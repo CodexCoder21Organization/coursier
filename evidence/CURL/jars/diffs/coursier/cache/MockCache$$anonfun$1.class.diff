@@ -1,0 +1,116 @@
+--- 2.1.30/coursier/cache/MockCache$$anonfun$1.class
++++ 2.1.31/coursier/cache/MockCache$$anonfun$1.class
+@@ -13,7 +13,7 @@
+        1: astore        4
+        3: aload         4
+        5: instanceof    #37                 // class java/io/FileNotFoundException
+-       8: ifeq          39
++       8: ifeq          45
+       11: new           #39                 // class scala/util/Left
+       14: dup
+       15: new           #20                 // class coursier/cache/ArtifactError$NotFound
+@@ -23,34 +23,36 @@
+       23: invokevirtual #47                 // Method coursier/util/Artifact.url:()Ljava/lang/String;
+       26: getstatic     #51                 // Field coursier/cache/ArtifactError$NotFound$.MODULE$:Lcoursier/cache/ArtifactError$NotFound$;
+       29: invokevirtual #55                 // Method coursier/cache/ArtifactError$NotFound$.$lessinit$greater$default$2:()Lscala/Option;
+-      32: invokespecial #59                 // Method coursier/cache/ArtifactError$NotFound."<init>":(Ljava/lang/String;Lscala/Option;)V
+-      35: invokespecial #62                 // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+-      38: areturn
+-      39: goto          42
+-      42: aload         4
+-      44: instanceof    #64                 // class java/lang/Exception
+-      47: ifeq          86
+-      50: aload         4
+-      52: checkcast     #64                 // class java/lang/Exception
+-      55: astore        5
+-      57: new           #39                 // class scala/util/Left
+-      60: dup
+-      61: new           #15                 // class coursier/cache/ArtifactError$DownloadError
+-      64: dup
+-      65: aload         5
+-      67: invokevirtual #67                 // Method java/lang/Exception.toString:()Ljava/lang/String;
+-      70: new           #69                 // class scala/Some
+-      73: dup
+-      74: aload         5
+-      76: invokespecial #70                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+-      79: invokespecial #71                 // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
+-      82: invokespecial #62                 // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+-      85: areturn
+-      86: goto          89
+-      89: aload_2
+-      90: aload_1
+-      91: invokeinterface #77,  2           // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+-      96: areturn
++      32: getstatic     #51                 // Field coursier/cache/ArtifactError$NotFound$.MODULE$:Lcoursier/cache/ArtifactError$NotFound$;
++      35: invokevirtual #58                 // Method coursier/cache/ArtifactError$NotFound$.$lessinit$greater$default$3:()Lscala/Option;
++      38: invokespecial #62                 // Method coursier/cache/ArtifactError$NotFound."<init>":(Ljava/lang/String;Lscala/Option;Lscala/Option;)V
++      41: invokespecial #65                 // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
++      44: areturn
++      45: goto          48
++      48: aload         4
++      50: instanceof    #67                 // class java/lang/Exception
++      53: ifeq          92
++      56: aload         4
++      58: checkcast     #67                 // class java/lang/Exception
++      61: astore        5
++      63: new           #39                 // class scala/util/Left
++      66: dup
++      67: new           #15                 // class coursier/cache/ArtifactError$DownloadError
++      70: dup
++      71: aload         5
++      73: invokevirtual #70                 // Method java/lang/Exception.toString:()Ljava/lang/String;
++      76: new           #72                 // class scala/Some
++      79: dup
++      80: aload         5
++      82: invokespecial #73                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
++      85: invokespecial #76                 // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
++      88: invokespecial #65                 // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
++      91: areturn
++      92: goto          95
++      95: aload_2
++      96: aload_1
++      97: invokeinterface #82,  2           // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
++     102: areturn
+ 
+   public final boolean isDefinedAt(java.lang.Throwable);
+     descriptor: (Ljava/lang/Throwable;)Z
+@@ -64,7 +66,7 @@
+       10: ireturn
+       11: goto          14
+       14: aload_3
+-      15: instanceof    #64                 // class java/lang/Exception
++      15: instanceof    #67                 // class java/lang/Exception
+       18: ifeq          23
+       21: iconst_1
+       22: ireturn
+@@ -77,8 +79,8 @@
+     Code:
+        0: aload_0
+        1: aload_1
+-       2: checkcast     #83                 // class java/lang/Throwable
+-       5: invokevirtual #89                 // Method isDefinedAt:(Ljava/lang/Throwable;)Z
++       2: checkcast     #88                 // class java/lang/Throwable
++       5: invokevirtual #94                 // Method isDefinedAt:(Ljava/lang/Throwable;)Z
+        8: ireturn
+ 
+   public java.lang.Object applyOrElse(java.lang.Object, scala.Function1);
+@@ -86,9 +88,9 @@
+     Code:
+        0: aload_0
+        1: aload_1
+-       2: checkcast     #83                 // class java/lang/Throwable
++       2: checkcast     #88                 // class java/lang/Throwable
+        5: aload_2
+-       6: invokevirtual #93                 // Method applyOrElse:(Ljava/lang/Throwable;Lscala/Function1;)Ljava/lang/Object;
++       6: invokevirtual #98                 // Method applyOrElse:(Ljava/lang/Throwable;Lscala/Function1;)Ljava/lang/Object;
+        9: areturn
+ 
+   public coursier.cache.MockCache$$anonfun$1(coursier.cache.MockCache, coursier.util.Artifact);
+@@ -98,6 +100,6 @@
+        1: aload_2
+        2: putfield      #41                 // Field artifact$1:Lcoursier/util/Artifact;
+        5: aload_0
+-       6: invokespecial #98                 // Method scala/runtime/AbstractPartialFunction."<init>":()V
++       6: invokespecial #103                // Method scala/runtime/AbstractPartialFunction."<init>":()V
+        9: return
+ }

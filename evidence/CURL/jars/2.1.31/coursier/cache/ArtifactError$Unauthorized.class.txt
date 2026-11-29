@@ -1,0 +1,52 @@
+Compiled from "ArtifactError.scala"
+public final class coursier.cache.ArtifactError$Unauthorized extends coursier.cache.ArtifactError {
+  private final java.lang.String file;
+    descriptor: Ljava/lang/String;
+
+  private final scala.Option<java.lang.String> realm;
+    descriptor: Lscala/Option;
+
+  public java.lang.String file();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: getfield      #18                 // Field file:Ljava/lang/String;
+       4: areturn
+
+  public scala.Option<java.lang.String> realm();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: getfield      #24                 // Field realm:Lscala/Option;
+       4: areturn
+
+  public coursier.cache.ArtifactError$Unauthorized(java.lang.String, scala.Option<java.lang.String>);
+    descriptor: (Ljava/lang/String;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #18                 // Field file:Ljava/lang/String;
+       5: aload_0
+       6: aload_2
+       7: putfield      #24                 // Field realm:Lscala/Option;
+      10: aload_0
+      11: ldc           #29                 // String unauthorized
+      13: new           #31                 // class java/lang/StringBuilder
+      16: dup
+      17: ldc           #32                 // int 0
+      19: invokespecial #35                 // Method java/lang/StringBuilder."<init>":(I)V
+      22: aload_1
+      23: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: aload_2
+      27: new           #8                  // class coursier/cache/ArtifactError$Unauthorized$$anonfun$$lessinit$greater$1
+      30: dup
+      31: invokespecial #42                 // Method coursier/cache/ArtifactError$Unauthorized$$anonfun$$lessinit$greater$1."<init>":()V
+      34: new           #10                 // class coursier/cache/ArtifactError$Unauthorized$$anonfun$$lessinit$greater$2
+      37: dup
+      38: invokespecial #43                 // Method coursier/cache/ArtifactError$Unauthorized$$anonfun$$lessinit$greater$2."<init>":()V
+      41: invokevirtual #49                 // Method scala/Option.fold:(Lscala/Function0;Lscala/Function1;)Ljava/lang/Object;
+      44: invokevirtual #52                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      47: invokevirtual #55                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      50: invokespecial #58                 // Method coursier/cache/ArtifactError."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      53: return
+}

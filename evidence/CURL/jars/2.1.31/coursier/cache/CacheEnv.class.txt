@@ -1,0 +1,109 @@
+Compiled from "CacheEnv.scala"
+public final class coursier.cache.CacheEnv {
+  public static scala.collection.immutable.Seq<coursier.cache.CachePolicy> defaultCachePolicies(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: aload_0
+       4: invokevirtual #20                 // Method coursier/cache/CacheEnv$.defaultCachePolicies:(Lcoursier/util/EnvValues;)Lscala/collection/immutable/Seq;
+       7: areturn
+
+  public static scala.Option<scala.concurrent.duration.Duration> defaultTtl(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Lscala/Option;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: aload_0
+       4: invokevirtual #26                 // Method coursier/cache/CacheEnv$.defaultTtl:(Lcoursier/util/EnvValues;)Lscala/Option;
+       7: areturn
+
+  public static scala.collection.immutable.Seq<java.nio.file.Path> defaultConfFiles(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: aload_0
+       4: invokevirtual #30                 // Method coursier/cache/CacheEnv$.defaultConfFiles:(Lcoursier/util/EnvValues;)Lscala/collection/immutable/Seq;
+       7: areturn
+
+  public static scala.collection.immutable.Seq<coursier.credentials.Credentials> credentialsFromConfig(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: aload_0
+       4: invokevirtual #36                 // Method coursier/cache/CacheEnv$.credentialsFromConfig:(Ljava/nio/file/Path;)Lscala/collection/immutable/Seq;
+       7: areturn
+
+  public static scala.collection.immutable.Seq<coursier.credentials.Credentials> defaultCredentials(coursier.util.EnvValues, coursier.util.EnvValues, coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;Lcoursier/util/EnvValues;Lcoursier/util/EnvValues;)Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: aload_0
+       4: aload_1
+       5: aload_2
+       6: invokevirtual #45                 // Method coursier/cache/CacheEnv$.defaultCredentials:(Lcoursier/util/EnvValues;Lcoursier/util/EnvValues;Lcoursier/util/EnvValues;)Lscala/collection/immutable/Seq;
+       9: areturn
+
+  public static java.nio.file.Path defaultArchiveCacheLocation(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Ljava/nio/file/Path;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: aload_0
+       4: invokevirtual #49                 // Method coursier/cache/CacheEnv$.defaultArchiveCacheLocation:(Lcoursier/util/EnvValues;)Ljava/nio/file/Path;
+       7: areturn
+
+  public static java.nio.file.Path defaultCacheLocation(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Ljava/nio/file/Path;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: aload_0
+       4: invokevirtual #52                 // Method coursier/cache/CacheEnv$.defaultCacheLocation:(Lcoursier/util/EnvValues;)Ljava/nio/file/Path;
+       7: areturn
+
+  public static coursier.util.EnvEntry configDir();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: invokevirtual #56                 // Method coursier/cache/CacheEnv$.configDir:()Lcoursier/util/EnvEntry;
+       6: areturn
+
+  public static coursier.util.EnvEntry cachePolicy();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: invokevirtual #59                 // Method coursier/cache/CacheEnv$.cachePolicy:()Lcoursier/util/EnvEntry;
+       6: areturn
+
+  public static coursier.util.EnvEntry ttl();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: invokevirtual #62                 // Method coursier/cache/CacheEnv$.ttl:()Lcoursier/util/EnvEntry;
+       6: areturn
+
+  public static coursier.util.EnvEntry scalaCliConfig();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: invokevirtual #64                 // Method coursier/cache/CacheEnv$.scalaCliConfig:()Lcoursier/util/EnvEntry;
+       6: areturn
+
+  public static coursier.util.EnvEntry credentials();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: invokevirtual #67                 // Method coursier/cache/CacheEnv$.credentials:()Lcoursier/util/EnvEntry;
+       6: areturn
+
+  public static coursier.util.EnvEntry archiveCache();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: invokevirtual #70                 // Method coursier/cache/CacheEnv$.archiveCache:()Lcoursier/util/EnvEntry;
+       6: areturn
+
+  public static coursier.util.EnvEntry cache();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheEnv$.MODULE$:Lcoursier/cache/CacheEnv$;
+       3: invokevirtual #73                 // Method coursier/cache/CacheEnv$.cache:()Lcoursier/util/EnvEntry;
+       6: areturn
+}

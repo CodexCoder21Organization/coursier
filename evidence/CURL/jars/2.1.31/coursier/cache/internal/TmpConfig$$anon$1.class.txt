@@ -1,0 +1,534 @@
+Compiled from "TmpConfig.scala"
+public final class coursier.cache.internal.TmpConfig$$anon$1 extends scala.cli.config.Key<scala.collection.immutable.List<coursier.credentials.DirectCredentials>> {
+  private final com.github.plokhotnyuk.jsoniter_scala.core.JsonValueCodec<scala.collection.immutable.List<coursier.cache.internal.TmpConfig$AsJson>> codec;
+    descriptor: Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;
+
+  private coursier.cache.internal.TmpConfig$AsJson asJson(coursier.credentials.DirectCredentials);
+    descriptor: (Lcoursier/credentials/DirectCredentials;)Lcoursier/cache/internal/TmpConfig$AsJson;
+    Code:
+       0: new           #12                 // class coursier/cache/internal/TmpConfig$AsJson
+       3: dup
+       4: aload_1
+       5: invokevirtual #46                 // Method coursier/credentials/DirectCredentials.host:()Ljava/lang/String;
+       8: aload_1
+       9: invokevirtual #50                 // Method coursier/credentials/DirectCredentials.usernameOpt:()Lscala/Option;
+      12: aload_1
+      13: invokevirtual #53                 // Method coursier/credentials/DirectCredentials.passwordOpt:()Lscala/Option;
+      16: invokedynamic #74,  0             // InvokeDynamic #0:apply:()Lscala/Function1;
+      21: invokevirtual #80                 // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+      24: aload_1
+      25: invokevirtual #83                 // Method coursier/credentials/DirectCredentials.realm:()Lscala/Option;
+      28: new           #85                 // class scala/Some
+      31: dup
+      32: aload_1
+      33: invokevirtual #89                 // Method coursier/credentials/DirectCredentials.optional:()Z
+      36: invokestatic  #95                 // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      39: invokespecial #99                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      42: invokedynamic #104,  0            // InvokeDynamic #1:apply:()Lscala/Function1;
+      47: invokevirtual #107                // Method scala/Some.filter:(Lscala/Function1;)Lscala/Option;
+      50: new           #85                 // class scala/Some
+      53: dup
+      54: aload_1
+      55: invokevirtual #110                // Method coursier/credentials/DirectCredentials.matchHost:()Z
+      58: invokestatic  #95                 // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      61: invokespecial #99                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      64: invokedynamic #115,  0            // InvokeDynamic #2:apply:()Lscala/Function1;
+      69: invokevirtual #107                // Method scala/Some.filter:(Lscala/Function1;)Lscala/Option;
+      72: new           #85                 // class scala/Some
+      75: dup
+      76: aload_1
+      77: invokevirtual #118                // Method coursier/credentials/DirectCredentials.httpsOnly:()Z
+      80: invokestatic  #95                 // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      83: invokespecial #99                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      86: invokedynamic #123,  0            // InvokeDynamic #3:apply:()Lscala/Function1;
+      91: invokevirtual #107                // Method scala/Some.filter:(Lscala/Function1;)Lscala/Option;
+      94: new           #85                 // class scala/Some
+      97: dup
+      98: aload_1
+      99: invokevirtual #126                // Method coursier/credentials/DirectCredentials.passOnRedirect:()Z
+     102: invokestatic  #95                 // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+     105: invokespecial #99                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     108: invokedynamic #131,  0            // InvokeDynamic #4:apply:()Lscala/Function1;
+     113: invokevirtual #107                // Method scala/Some.filter:(Lscala/Function1;)Lscala/Option;
+     116: invokespecial #134                // Method coursier/cache/internal/TmpConfig$AsJson."<init>":(Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;)V
+     119: areturn
+
+  private com.github.plokhotnyuk.jsoniter_scala.core.JsonValueCodec<scala.collection.immutable.List<coursier.cache.internal.TmpConfig$AsJson>> codec();
+    descriptor: ()Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;
+    Code:
+       0: aload_0
+       1: getfield      #141                // Field codec:Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;
+       4: areturn
+
+  public scala.collection.immutable.Seq<java.lang.String> prefix();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: new           #146                // class scala/collection/immutable/$colon$colon
+       3: dup
+       4: ldc           #148                // String repositories
+       6: getstatic     #154                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+       9: invokespecial #157                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      12: areturn
+
+  public java.lang.String name();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #159                // String credentials
+       2: areturn
+
+  public java.lang.String description();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #162                // String Repository credentials
+       2: areturn
+
+  public scala.cli.commands.SpecificationLevel$EXPERIMENTAL$ specificationLevel();
+    descriptor: ()Lscala/cli/commands/SpecificationLevel$EXPERIMENTAL$;
+    Code:
+       0: getstatic     #167                // Field scala/cli/commands/SpecificationLevel$EXPERIMENTAL$.MODULE$:Lscala/cli/commands/SpecificationLevel$EXPERIMENTAL$;
+       3: areturn
+
+  public scala.util.Either<scala.cli.config.Key$EntryError, scala.collection.immutable.List<coursier.credentials.DirectCredentials>> parse(byte[]);
+    descriptor: ([B)Lscala/util/Either;
+    Code:
+       0: new           #175                // class scala/util/Right
+       3: dup
+       4: getstatic     #180                // Field com/github/plokhotnyuk/jsoniter_scala/core/package$.MODULE$:Lcom/github/plokhotnyuk/jsoniter_scala/core/package$;
+       7: aload_1
+       8: getstatic     #180                // Field com/github/plokhotnyuk/jsoniter_scala/core/package$.MODULE$:Lcom/github/plokhotnyuk/jsoniter_scala/core/package$;
+      11: invokevirtual #184                // Method com/github/plokhotnyuk/jsoniter_scala/core/package$.readFromArray$default$2:()Lcom/github/plokhotnyuk/jsoniter_scala/core/ReaderConfig;
+      14: aload_0
+      15: invokespecial #186                // Method codec:()Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;
+      18: invokevirtual #190                // Method com/github/plokhotnyuk/jsoniter_scala/core/package$.readFromArray:([BLcom/github/plokhotnyuk/jsoniter_scala/core/ReaderConfig;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;)Ljava/lang/Object;
+      21: checkcast     #192                // class scala/collection/immutable/List
+      24: invokedynamic #199,  0            // InvokeDynamic #5:apply:()Lscala/Function1;
+      29: invokevirtual #202                // Method scala/collection/immutable/List.map:(Lscala/Function1;)Lscala/collection/immutable/List;
+      32: invokespecial #203                // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+      35: goto          57
+      38: astore_2
+      39: new           #205                // class scala/util/Left
+      42: dup
+      43: new           #17                 // class coursier/cache/internal/TmpConfig$JsonReaderError
+      46: dup
+      47: aload_2
+      48: invokespecial #208                // Method coursier/cache/internal/TmpConfig$JsonReaderError."<init>":(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReaderException;)V
+      51: invokespecial #209                // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+      54: goto          57
+      57: areturn
+    Exception table:
+       from    to  target type
+           0    35    38   Class com/github/plokhotnyuk/jsoniter_scala/core/JsonReaderException
+
+  public byte[] write(scala.collection.immutable.List<coursier.credentials.DirectCredentials>);
+    descriptor: (Lscala/collection/immutable/List;)[B
+    Code:
+       0: getstatic     #180                // Field com/github/plokhotnyuk/jsoniter_scala/core/package$.MODULE$:Lcom/github/plokhotnyuk/jsoniter_scala/core/package$;
+       3: aload_1
+       4: aload_0
+       5: invokedynamic #227,  0            // InvokeDynamic #6:apply:(Lcoursier/cache/internal/TmpConfig$$anon$1;)Lscala/Function1;
+      10: invokevirtual #202                // Method scala/collection/immutable/List.map:(Lscala/Function1;)Lscala/collection/immutable/List;
+      13: getstatic     #180                // Field com/github/plokhotnyuk/jsoniter_scala/core/package$.MODULE$:Lcom/github/plokhotnyuk/jsoniter_scala/core/package$;
+      16: invokevirtual #231                // Method com/github/plokhotnyuk/jsoniter_scala/core/package$.writeToArray$default$2:()Lcom/github/plokhotnyuk/jsoniter_scala/core/WriterConfig;
+      19: aload_0
+      20: invokespecial #186                // Method codec:()Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;
+      23: invokevirtual #235                // Method com/github/plokhotnyuk/jsoniter_scala/core/package$.writeToArray:(Ljava/lang/Object;Lcom/github/plokhotnyuk/jsoniter_scala/core/WriterConfig;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;)[B
+      26: areturn
+
+  public scala.collection.immutable.Seq<java.lang.String> asString(scala.collection.immutable.List<coursier.credentials.DirectCredentials>);
+    descriptor: (Lscala/collection/immutable/List;)Lscala/collection/immutable/Seq;
+    Code:
+       0: aload_1
+       1: invokevirtual #243                // Method scala/collection/immutable/List.zipWithIndex:()Ljava/lang/Object;
+       4: checkcast     #192                // class scala/collection/immutable/List
+       7: invokedynamic #250,  0            // InvokeDynamic #7:apply:()Lscala/Function1;
+      12: invokevirtual #202                // Method scala/collection/immutable/List.map:(Lscala/Function1;)Lscala/collection/immutable/List;
+      15: areturn
+
+  public scala.util.Either<scala.cli.config.Key$MalformedValue, scala.collection.immutable.List<coursier.credentials.DirectCredentials>> fromString(scala.collection.immutable.Seq<java.lang.String>);
+    descriptor: (Lscala/collection/immutable/Seq;)Lscala/util/Either;
+    Code:
+       0: getstatic     #259                // Field scala/sys/package$.MODULE$:Lscala/sys/package$;
+       3: ldc_w         #261                // String Inline credentials not accepted, please manually edit the config file
+       6: invokevirtual #265                // Method scala/sys/package$.error:(Ljava/lang/String;)Lscala/runtime/Nothing$;
+       9: athrow
+
+  public scala.collection.immutable.Seq asString(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Lscala/collection/immutable/Seq;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #192                // class scala/collection/immutable/List
+       5: invokevirtual #269                // Method asString:(Lscala/collection/immutable/List;)Lscala/collection/immutable/Seq;
+       8: areturn
+
+  public byte[] write(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)[B
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #192                // class scala/collection/immutable/List
+       5: invokevirtual #273                // Method write:(Lscala/collection/immutable/List;)[B
+       8: areturn
+
+  public scala.cli.commands.SpecificationLevel specificationLevel();
+    descriptor: ()Lscala/cli/commands/SpecificationLevel;
+    Code:
+       0: aload_0
+       1: invokevirtual #276                // Method specificationLevel:()Lscala/cli/commands/SpecificationLevel$EXPERIMENTAL$;
+       4: areturn
+
+  public static final java.lang.String $anonfun$asJson$1(coursier.credentials.Password);
+    descriptor: (Lcoursier/credentials/Password;)Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: invokevirtual #281                // Method coursier/credentials/Password.value:()Ljava/lang/Object;
+       4: checkcast     #283                // class java/lang/String
+       7: areturn
+
+  public static final boolean $anonfun$asJson$2(boolean);
+    descriptor: (Z)Z
+    Code:
+       0: iload_0
+       1: getstatic     #292                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+       4: invokevirtual #295                // Method coursier/credentials/DirectCredentials$.apply:()Lcoursier/credentials/DirectCredentials;
+       7: invokevirtual #89                 // Method coursier/credentials/DirectCredentials.optional:()Z
+      10: if_icmpeq     17
+      13: iconst_1
+      14: goto          18
+      17: iconst_0
+      18: ireturn
+
+  public static final boolean $anonfun$asJson$3(boolean);
+    descriptor: (Z)Z
+    Code:
+       0: iload_0
+       1: getstatic     #292                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+       4: invokevirtual #295                // Method coursier/credentials/DirectCredentials$.apply:()Lcoursier/credentials/DirectCredentials;
+       7: invokevirtual #110                // Method coursier/credentials/DirectCredentials.matchHost:()Z
+      10: if_icmpeq     17
+      13: iconst_1
+      14: goto          18
+      17: iconst_0
+      18: ireturn
+
+  public static final boolean $anonfun$asJson$4(boolean);
+    descriptor: (Z)Z
+    Code:
+       0: iload_0
+       1: getstatic     #292                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+       4: invokevirtual #295                // Method coursier/credentials/DirectCredentials$.apply:()Lcoursier/credentials/DirectCredentials;
+       7: invokevirtual #118                // Method coursier/credentials/DirectCredentials.httpsOnly:()Z
+      10: if_icmpeq     17
+      13: iconst_1
+      14: goto          18
+      17: iconst_0
+      18: ireturn
+
+  public static final boolean $anonfun$asJson$5(boolean);
+    descriptor: (Z)Z
+    Code:
+       0: iload_0
+       1: getstatic     #292                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+       4: invokevirtual #295                // Method coursier/credentials/DirectCredentials$.apply:()Lcoursier/credentials/DirectCredentials;
+       7: invokevirtual #126                // Method coursier/credentials/DirectCredentials.passOnRedirect:()Z
+      10: if_icmpeq     17
+      13: iconst_1
+      14: goto          18
+      17: iconst_0
+      18: ireturn
+
+  public static final coursier.credentials.DirectCredentials $anonfun$parse$1(coursier.cache.internal.TmpConfig$AsJson);
+    descriptor: (Lcoursier/cache/internal/TmpConfig$AsJson;)Lcoursier/credentials/DirectCredentials;
+    Code:
+       0: aload_0
+       1: invokevirtual #305                // Method coursier/cache/internal/TmpConfig$AsJson.credentials:()Lcoursier/credentials/DirectCredentials;
+       4: areturn
+
+  public static final coursier.cache.internal.TmpConfig$AsJson $anonfun$write$1(coursier.cache.internal.TmpConfig$$anon$1, coursier.credentials.DirectCredentials);
+    descriptor: (Lcoursier/cache/internal/TmpConfig$$anon$1;Lcoursier/credentials/DirectCredentials;)Lcoursier/cache/internal/TmpConfig$AsJson;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #309                // Method asJson:(Lcoursier/credentials/DirectCredentials;)Lcoursier/cache/internal/TmpConfig$AsJson;
+       5: areturn
+
+  public static final scala.collection.mutable.ListBuffer $anonfun$asString$2(scala.collection.mutable.ListBuffer, java.lang.String, java.lang.String);
+    descriptor: (Lscala/collection/mutable/ListBuffer;Ljava/lang/String;Ljava/lang/String;)Lscala/collection/mutable/ListBuffer;
+    Code:
+       0: aload_0
+       1: new           #316                // class java/lang/StringBuilder
+       4: dup
+       5: ldc_w         #317                // int 10
+       8: invokespecial #320                // Method java/lang/StringBuilder."<init>":(I)V
+      11: aload_1
+      12: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      15: ldc_w         #326                // String .username=
+      18: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      21: aload_2
+      22: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      25: invokevirtual #329                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      28: invokevirtual #335                // Method scala/collection/mutable/ListBuffer.$plus$eq:(Ljava/lang/Object;)Lscala/collection/mutable/Growable;
+      31: checkcast     #331                // class scala/collection/mutable/ListBuffer
+      34: areturn
+
+  public static final scala.collection.mutable.ListBuffer $anonfun$asString$3(scala.collection.mutable.ListBuffer, java.lang.String, coursier.credentials.Password);
+    descriptor: (Lscala/collection/mutable/ListBuffer;Ljava/lang/String;Lcoursier/credentials/Password;)Lscala/collection/mutable/ListBuffer;
+    Code:
+       0: aload_0
+       1: new           #316                // class java/lang/StringBuilder
+       4: dup
+       5: ldc_w         #317                // int 10
+       8: invokespecial #320                // Method java/lang/StringBuilder."<init>":(I)V
+      11: aload_1
+      12: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      15: ldc_w         #342                // String .password=
+      18: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      21: aload_2
+      22: invokevirtual #281                // Method coursier/credentials/Password.value:()Ljava/lang/Object;
+      25: invokevirtual #345                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      28: invokevirtual #329                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      31: invokevirtual #335                // Method scala/collection/mutable/ListBuffer.$plus$eq:(Ljava/lang/Object;)Lscala/collection/mutable/Growable;
+      34: checkcast     #331                // class scala/collection/mutable/ListBuffer
+      37: areturn
+
+  public static final scala.collection.mutable.ListBuffer $anonfun$asString$4(scala.collection.mutable.ListBuffer, java.lang.String, java.lang.String);
+    descriptor: (Lscala/collection/mutable/ListBuffer;Ljava/lang/String;Ljava/lang/String;)Lscala/collection/mutable/ListBuffer;
+    Code:
+       0: aload_0
+       1: new           #316                // class java/lang/StringBuilder
+       4: dup
+       5: ldc_w         #348                // int 7
+       8: invokespecial #320                // Method java/lang/StringBuilder."<init>":(I)V
+      11: aload_1
+      12: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      15: ldc_w         #350                // String .realm=
+      18: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      21: aload_2
+      22: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      25: invokevirtual #329                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      28: invokevirtual #335                // Method scala/collection/mutable/ListBuffer.$plus$eq:(Ljava/lang/Object;)Lscala/collection/mutable/Growable;
+      31: checkcast     #331                // class scala/collection/mutable/ListBuffer
+      34: areturn
+
+  public static final java.lang.String $anonfun$asString$5(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: new           #316                // class java/lang/StringBuilder
+       3: dup
+       4: ldc_w         #354                // int 0
+       7: invokespecial #320                // Method java/lang/StringBuilder."<init>":(I)V
+      10: aload_0
+      11: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      14: invokestatic  #359                // Method java/lang/System.lineSeparator:()Ljava/lang/String;
+      17: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: invokevirtual #329                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      23: areturn
+
+  public static final java.lang.String $anonfun$asString$1(scala.Tuple2);
+    descriptor: (Lscala/Tuple2;)Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: ifnull        355
+       6: aload_2
+       7: invokevirtual #365                // Method scala/Tuple2._1:()Ljava/lang/Object;
+      10: checkcast     #42                 // class coursier/credentials/DirectCredentials
+      13: astore_3
+      14: aload_2
+      15: invokevirtual #369                // Method scala/Tuple2._2$mcI$sp:()I
+      18: istore        4
+      20: new           #316                // class java/lang/StringBuilder
+      23: dup
+      24: ldc_w         #317                // int 10
+      27: invokespecial #320                // Method java/lang/StringBuilder."<init>":(I)V
+      30: ldc_w         #371                // String configRepo
+      33: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      36: iload         4
+      38: invokevirtual #374                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      41: invokevirtual #329                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      44: astore        5
+      46: new           #331                // class scala/collection/mutable/ListBuffer
+      49: dup
+      50: invokespecial #377                // Method scala/collection/mutable/ListBuffer."<init>":()V
+      53: astore        6
+      55: getstatic     #382                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+      58: getstatic     #387                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      61: aload_3
+      62: invokevirtual #46                 // Method coursier/credentials/DirectCredentials.host:()Ljava/lang/String;
+      65: invokevirtual #390                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      68: invokevirtual #394                // Method scala/collection/StringOps$.nonEmpty$extension:(Ljava/lang/String;)Z
+      71: ifeq          113
+      74: aload         6
+      76: new           #316                // class java/lang/StringBuilder
+      79: dup
+      80: ldc_w         #395                // int 6
+      83: invokespecial #320                // Method java/lang/StringBuilder."<init>":(I)V
+      86: aload         5
+      88: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      91: ldc_w         #397                // String .host=
+      94: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      97: aload_3
+      98: invokevirtual #46                 // Method coursier/credentials/DirectCredentials.host:()Ljava/lang/String;
+     101: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     104: invokevirtual #329                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     107: invokevirtual #335                // Method scala/collection/mutable/ListBuffer.$plus$eq:(Ljava/lang/Object;)Lscala/collection/mutable/Growable;
+     110: goto          116
+     113: getstatic     #403                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+     116: pop
+     117: aload_3
+     118: invokevirtual #50                 // Method coursier/credentials/DirectCredentials.usernameOpt:()Lscala/Option;
+     121: aload         6
+     123: aload         5
+     125: invokedynamic #411,  0            // InvokeDynamic #8:apply:(Lscala/collection/mutable/ListBuffer;Ljava/lang/String;)Lscala/Function1;
+     130: invokevirtual #415                // Method scala/Option.foreach:(Lscala/Function1;)V
+     133: aload_3
+     134: invokevirtual #53                 // Method coursier/credentials/DirectCredentials.passwordOpt:()Lscala/Option;
+     137: aload         6
+     139: aload         5
+     141: invokedynamic #421,  0            // InvokeDynamic #9:apply:(Lscala/collection/mutable/ListBuffer;Ljava/lang/String;)Lscala/Function1;
+     146: invokevirtual #415                // Method scala/Option.foreach:(Lscala/Function1;)V
+     149: aload_3
+     150: invokevirtual #83                 // Method coursier/credentials/DirectCredentials.realm:()Lscala/Option;
+     153: aload         6
+     155: aload         5
+     157: invokedynamic #425,  0            // InvokeDynamic #10:apply:(Lscala/collection/mutable/ListBuffer;Ljava/lang/String;)Lscala/Function1;
+     162: invokevirtual #415                // Method scala/Option.foreach:(Lscala/Function1;)V
+     165: aload_3
+     166: invokevirtual #118                // Method coursier/credentials/DirectCredentials.httpsOnly:()Z
+     169: getstatic     #292                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+     172: invokevirtual #428                // Method coursier/credentials/DirectCredentials$.defaultHttpsOnly:()Z
+     175: if_icmpeq     217
+     178: aload         6
+     180: new           #316                // class java/lang/StringBuilder
+     183: dup
+     184: ldc_w         #429                // int 12
+     187: invokespecial #320                // Method java/lang/StringBuilder."<init>":(I)V
+     190: aload         5
+     192: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     195: ldc_w         #431                // String .https-only=
+     198: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     201: aload_3
+     202: invokevirtual #118                // Method coursier/credentials/DirectCredentials.httpsOnly:()Z
+     205: invokevirtual #434                // Method java/lang/StringBuilder.append:(Z)Ljava/lang/StringBuilder;
+     208: invokevirtual #329                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     211: invokevirtual #335                // Method scala/collection/mutable/ListBuffer.$plus$eq:(Ljava/lang/Object;)Lscala/collection/mutable/Growable;
+     214: goto          220
+     217: getstatic     #403                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+     220: pop
+     221: aload_3
+     222: invokevirtual #110                // Method coursier/credentials/DirectCredentials.matchHost:()Z
+     225: getstatic     #292                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+     228: invokevirtual #437                // Method coursier/credentials/DirectCredentials$.defaultMatchHost:()Z
+     231: if_icmpeq     273
+     234: aload         6
+     236: new           #316                // class java/lang/StringBuilder
+     239: dup
+     240: ldc_w         #395                // int 6
+     243: invokespecial #320                // Method java/lang/StringBuilder."<init>":(I)V
+     246: aload         5
+     248: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     251: ldc_w         #439                // String .auto=
+     254: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     257: aload_3
+     258: invokevirtual #110                // Method coursier/credentials/DirectCredentials.matchHost:()Z
+     261: invokevirtual #434                // Method java/lang/StringBuilder.append:(Z)Ljava/lang/StringBuilder;
+     264: invokevirtual #329                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     267: invokevirtual #335                // Method scala/collection/mutable/ListBuffer.$plus$eq:(Ljava/lang/Object;)Lscala/collection/mutable/Growable;
+     270: goto          276
+     273: getstatic     #403                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+     276: pop
+     277: aload_3
+     278: invokevirtual #126                // Method coursier/credentials/DirectCredentials.passOnRedirect:()Z
+     281: getstatic     #292                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+     284: invokevirtual #295                // Method coursier/credentials/DirectCredentials$.apply:()Lcoursier/credentials/DirectCredentials;
+     287: invokevirtual #126                // Method coursier/credentials/DirectCredentials.passOnRedirect:()Z
+     290: if_icmpeq     332
+     293: aload         6
+     295: new           #316                // class java/lang/StringBuilder
+     298: dup
+     299: ldc_w         #440                // int 18
+     302: invokespecial #320                // Method java/lang/StringBuilder."<init>":(I)V
+     305: aload         5
+     307: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     310: ldc_w         #442                // String .pass-on-redirect=
+     313: invokevirtual #324                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     316: aload_3
+     317: invokevirtual #126                // Method coursier/credentials/DirectCredentials.passOnRedirect:()Z
+     320: invokevirtual #434                // Method java/lang/StringBuilder.append:(Z)Ljava/lang/StringBuilder;
+     323: invokevirtual #329                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     326: invokevirtual #335                // Method scala/collection/mutable/ListBuffer.$plus$eq:(Ljava/lang/Object;)Lscala/collection/mutable/Growable;
+     329: goto          335
+     332: getstatic     #403                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+     335: pop
+     336: aload         6
+     338: invokedynamic #447,  0            // InvokeDynamic #11:apply:()Lscala/Function1;
+     343: invokevirtual #450                // Method scala/collection/mutable/ListBuffer.map:(Lscala/Function1;)Ljava/lang/Object;
+     346: checkcast     #452                // class scala/collection/IterableOnceOps
+     349: invokeinterface #455,  1          // InterfaceMethod scala/collection/IterableOnceOps.mkString:()Ljava/lang/String;
+     354: areturn
+     355: goto          358
+     358: new           #457                // class scala/MatchError
+     361: dup
+     362: aload_2
+     363: invokespecial #458                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     366: athrow
+
+  public coursier.cache.internal.TmpConfig$$anon$1();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #466                // Method scala/cli/config/Key."<init>":()V
+       4: aload_0
+       5: new           #10                 // class coursier/cache/internal/TmpConfig$$anon$1$$anon$2
+       8: dup
+       9: aconst_null
+      10: invokespecial #469                // Method coursier/cache/internal/TmpConfig$$anon$1$$anon$2."<init>":(Lcoursier/cache/internal/TmpConfig$$anon$1;)V
+      13: astore_1
+      14: aload_1
+      15: putfield      #141                // Field codec:Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;
+      18: return
+
+  public static final java.lang.Object $anonfun$asJson$2$adapted(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #474                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+       4: invokestatic  #476                // Method $anonfun$asJson$2:(Z)Z
+       7: invokestatic  #95                 // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      10: areturn
+
+  public static final java.lang.Object $anonfun$asJson$3$adapted(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #474                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+       4: invokestatic  #478                // Method $anonfun$asJson$3:(Z)Z
+       7: invokestatic  #95                 // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      10: areturn
+
+  public static final java.lang.Object $anonfun$asJson$4$adapted(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #474                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+       4: invokestatic  #480                // Method $anonfun$asJson$4:(Z)Z
+       7: invokestatic  #95                 // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      10: areturn
+
+  public static final java.lang.Object $anonfun$asJson$5$adapted(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #474                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+       4: invokestatic  #482                // Method $anonfun$asJson$5:(Z)Z
+       7: invokestatic  #95                 // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      10: areturn
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #494,  0            // InvokeDynamic #12:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

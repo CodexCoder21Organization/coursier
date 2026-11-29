@@ -1,0 +1,30 @@
+Compiled from "RefreshInfo.scala"
+public final class coursier.cache.loggers.RefreshInfo$ implements java.io.Serializable {
+  public static final coursier.cache.loggers.RefreshInfo$ MODULE$;
+    descriptor: Lcoursier/cache/loggers/RefreshInfo$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$
+       3: dup
+       4: invokespecial #14                 // Method "<init>":()V
+       7: putstatic     #16                 // Field MODULE$:Lcoursier/cache/loggers/RefreshInfo$;
+      10: return
+
+  private java.lang.Object writeReplace();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: new           #20                 // class scala/runtime/ModuleSerializationProxy
+       3: dup
+       4: ldc           #2                  // class coursier/cache/loggers/RefreshInfo$
+       6: invokespecial #23                 // Method scala/runtime/ModuleSerializationProxy."<init>":(Ljava/lang/Class;)V
+       9: areturn
+
+  private coursier.cache.loggers.RefreshInfo$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #25                 // Method java/lang/Object."<init>":()V
+       4: return
+}

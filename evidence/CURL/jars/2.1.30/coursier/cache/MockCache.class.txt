@@ -1,0 +1,1999 @@
+Compiled from "MockCache.scala"
+public final class coursier.cache.MockCache<F> extends coursier.cache.Cache<F> implements scala.Product, java.io.Serializable {
+  private scala.concurrent.ExecutionContextExecutorService ec;
+    descriptor: Lscala/concurrent/ExecutionContextExecutorService;
+
+  private final java.nio.file.Path base;
+    descriptor: Ljava/nio/file/Path;
+
+  private final scala.collection.immutable.Seq<java.nio.file.Path> extraData;
+    descriptor: Lscala/collection/immutable/Seq;
+
+  private final boolean writeMissing;
+    descriptor: Z
+
+  private final java.util.concurrent.ExecutorService pool;
+    descriptor: Ljava/util/concurrent/ExecutorService;
+
+  private final coursier.util.Sync<F> S;
+    descriptor: Lcoursier/util/Sync;
+
+  private final scala.Function1<coursier.util.Artifact, java.lang.Object> dummyArtifact;
+    descriptor: Lscala/Function1;
+
+  private final scala.Option<java.net.Proxy> proxy;
+    descriptor: Lscala/Option;
+
+  private final scala.Option<java.nio.file.Path> baseChangingOpt;
+    descriptor: Lscala/Option;
+
+  private final scala.Function1<coursier.util.Artifact, java.lang.Object> replaceByNames;
+    descriptor: Lscala/Function1;
+
+  private final java.util.concurrent.ConcurrentHashMap<java.lang.String, coursier.cache.ArtifactError> failsWhenWritingMissing;
+    descriptor: Ljava/util/concurrent/ConcurrentHashMap;
+
+  private volatile boolean bitmap$0;
+    descriptor: Z
+
+  public static <F> coursier.cache.MockCache<F> apply(java.nio.file.Path, scala.collection.immutable.Seq<java.nio.file.Path>, boolean, java.util.concurrent.ExecutorService, coursier.util.Sync<F>, scala.Function1<coursier.util.Artifact, java.lang.Object>, scala.Option<java.net.Proxy>, scala.Option<java.nio.file.Path>, scala.Function1<coursier.util.Artifact, java.lang.Object>, java.util.concurrent.ConcurrentHashMap<java.lang.String, coursier.cache.ArtifactError>);
+    descriptor: (Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)Lcoursier/cache/MockCache;
+    Code:
+       0: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+       3: aload_0
+       4: aload_1
+       5: iload_2
+       6: aload_3
+       7: aload         4
+       9: aload         5
+      11: aload         6
+      13: aload         7
+      15: aload         8
+      17: aload         9
+      19: invokevirtual #82                 // Method coursier/cache/MockCache$.apply:(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)Lcoursier/cache/MockCache;
+      22: areturn
+
+  public static <F> coursier.cache.MockCache<F> apply(java.nio.file.Path, scala.collection.immutable.Seq<java.nio.file.Path>, boolean, java.util.concurrent.ExecutorService, coursier.util.Sync<F>, scala.Function1<coursier.util.Artifact, java.lang.Object>, scala.Option<java.net.Proxy>);
+    descriptor: (Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;)Lcoursier/cache/MockCache;
+    Code:
+       0: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+       3: aload_0
+       4: aload_1
+       5: iload_2
+       6: aload_3
+       7: aload         4
+       9: aload         5
+      11: aload         6
+      13: invokevirtual #86                 // Method coursier/cache/MockCache$.apply:(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;)Lcoursier/cache/MockCache;
+      16: areturn
+
+  public static <F> coursier.cache.MockCache<F> apply(java.nio.file.Path, scala.collection.immutable.Seq<java.nio.file.Path>, boolean, java.util.concurrent.ExecutorService, coursier.util.Sync<F>, scala.Function1<coursier.util.Artifact, java.lang.Object>);
+    descriptor: (Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;)Lcoursier/cache/MockCache;
+    Code:
+       0: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+       3: aload_0
+       4: aload_1
+       5: iload_2
+       6: aload_3
+       7: aload         4
+       9: aload         5
+      11: invokevirtual #90                 // Method coursier/cache/MockCache$.apply:(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;)Lcoursier/cache/MockCache;
+      14: areturn
+
+  public static <F> coursier.cache.MockCache<F> apply(java.nio.file.Path, scala.collection.immutable.Seq<java.nio.file.Path>, boolean, java.util.concurrent.ExecutorService, coursier.util.Sync<F>);
+    descriptor: (Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;)Lcoursier/cache/MockCache;
+    Code:
+       0: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+       3: aload_0
+       4: aload_1
+       5: iload_2
+       6: aload_3
+       7: aload         4
+       9: invokevirtual #94                 // Method coursier/cache/MockCache$.apply:(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;)Lcoursier/cache/MockCache;
+      12: areturn
+
+  public static <F> coursier.cache.MockCache<F> create(java.nio.file.Path, java.util.concurrent.ExecutorService, scala.collection.immutable.Seq<java.nio.file.Path>, boolean, coursier.util.Sync<F>);
+    descriptor: (Ljava/nio/file/Path;Ljava/util/concurrent/ExecutorService;Lscala/collection/immutable/Seq;ZLcoursier/util/Sync;)Lcoursier/cache/MockCache;
+    Code:
+       0: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+       3: aload_0
+       4: aload_1
+       5: aload_2
+       6: iload_3
+       7: aload         4
+       9: invokevirtual #100                // Method coursier/cache/MockCache$.create:(Ljava/nio/file/Path;Ljava/util/concurrent/ExecutorService;Lscala/collection/immutable/Seq;ZLcoursier/util/Sync;)Lcoursier/cache/MockCache;
+      12: areturn
+
+  public static <F> scala.Function1<coursier.util.Artifact, java.lang.Object> create$default$5();
+    descriptor: ()Lscala/Function1;
+    Code:
+       0: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+       3: invokevirtual #105                // Method coursier/cache/MockCache$.create$default$5:()Lscala/Function1;
+       6: areturn
+
+  public static <F> boolean create$default$4();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+       3: invokevirtual #110                // Method coursier/cache/MockCache$.create$default$4:()Z
+       6: ireturn
+
+  public static <F> scala.collection.immutable.Seq<java.nio.file.Path> create$default$3();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+       3: invokevirtual #115                // Method coursier/cache/MockCache$.create$default$3:()Lscala/collection/immutable/Seq;
+       6: areturn
+
+  public static <F> coursier.cache.MockCache<F> create(java.nio.file.Path, java.util.concurrent.ExecutorService, scala.collection.immutable.Seq<java.nio.file.Path>, boolean, scala.Function1<coursier.util.Artifact, java.lang.Object>, scala.Option<java.nio.file.Path>, coursier.util.Sync<F>);
+    descriptor: (Ljava/nio/file/Path;Ljava/util/concurrent/ExecutorService;Lscala/collection/immutable/Seq;ZLscala/Function1;Lscala/Option;Lcoursier/util/Sync;)Lcoursier/cache/MockCache;
+    Code:
+       0: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+       3: aload_0
+       4: aload_1
+       5: aload_2
+       6: iload_3
+       7: aload         4
+       9: aload         5
+      11: aload         6
+      13: invokevirtual #120                // Method coursier/cache/MockCache$.create:(Ljava/nio/file/Path;Ljava/util/concurrent/ExecutorService;Lscala/collection/immutable/Seq;ZLscala/Function1;Lscala/Option;Lcoursier/util/Sync;)Lcoursier/cache/MockCache;
+      16: areturn
+
+  public scala.collection.Iterator<java.lang.Object> productIterator();
+    descriptor: ()Lscala/collection/Iterator;
+    Code:
+       0: aload_0
+       1: invokestatic  #127                // InterfaceMethod scala/Product.productIterator$:(Lscala/Product;)Lscala/collection/Iterator;
+       4: areturn
+
+  public scala.collection.Iterator<java.lang.String> productElementNames();
+    descriptor: ()Lscala/collection/Iterator;
+    Code:
+       0: aload_0
+       1: invokestatic  #134                // InterfaceMethod scala/Product.productElementNames$:(Lscala/Product;)Lscala/collection/Iterator;
+       4: areturn
+
+  public java.nio.file.Path base();
+    descriptor: ()Ljava/nio/file/Path;
+    Code:
+       0: aload_0
+       1: getfield      #137                // Field base:Ljava/nio/file/Path;
+       4: areturn
+
+  public scala.collection.immutable.Seq<java.nio.file.Path> extraData();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: aload_0
+       1: getfield      #140                // Field extraData:Lscala/collection/immutable/Seq;
+       4: areturn
+
+  public boolean writeMissing();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: getfield      #142                // Field writeMissing:Z
+       4: ireturn
+
+  public java.util.concurrent.ExecutorService pool();
+    descriptor: ()Ljava/util/concurrent/ExecutorService;
+    Code:
+       0: aload_0
+       1: getfield      #145                // Field pool:Ljava/util/concurrent/ExecutorService;
+       4: areturn
+
+  public coursier.util.Sync<F> S();
+    descriptor: ()Lcoursier/util/Sync;
+    Code:
+       0: aload_0
+       1: getfield      #149                // Field S:Lcoursier/util/Sync;
+       4: areturn
+
+  public scala.Function1<coursier.util.Artifact, java.lang.Object> dummyArtifact();
+    descriptor: ()Lscala/Function1;
+    Code:
+       0: aload_0
+       1: getfield      #152                // Field dummyArtifact:Lscala/Function1;
+       4: areturn
+
+  public scala.Option<java.net.Proxy> proxy();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: getfield      #156                // Field proxy:Lscala/Option;
+       4: areturn
+
+  public scala.Option<java.nio.file.Path> baseChangingOpt();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: getfield      #159                // Field baseChangingOpt:Lscala/Option;
+       4: areturn
+
+  public scala.Function1<coursier.util.Artifact, java.lang.Object> replaceByNames();
+    descriptor: ()Lscala/Function1;
+    Code:
+       0: aload_0
+       1: getfield      #161                // Field replaceByNames:Lscala/Function1;
+       4: areturn
+
+  public java.util.concurrent.ConcurrentHashMap<java.lang.String, coursier.cache.ArtifactError> failsWhenWritingMissing();
+    descriptor: ()Ljava/util/concurrent/ConcurrentHashMap;
+    Code:
+       0: aload_0
+       1: getfield      #165                // Field failsWhenWritingMissing:Ljava/util/concurrent/ConcurrentHashMap;
+       4: areturn
+
+  private coursier.util.Sync<F> S0();
+    descriptor: ()Lcoursier/util/Sync;
+    Code:
+       0: aload_0
+       1: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+       4: areturn
+
+  public scala.Function1<coursier.util.Artifact, coursier.util.EitherT<F, java.lang.String, java.lang.String>> fetch();
+    descriptor: ()Lscala/Function1;
+    Code:
+       0: aload_0
+       1: invokedynamic #191,  0            // InvokeDynamic #0:apply:(Lcoursier/cache/MockCache;)Lscala/Function1;
+       6: areturn
+
+  public coursier.util.EitherT<F, coursier.cache.ArtifactError, java.io.File> file(coursier.util.Artifact);
+    descriptor: (Lcoursier/util/Artifact;)Lcoursier/util/EitherT;
+    Code:
+       0: aload_1
+       1: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+       4: ldc           #202                // String file:
+       6: invokevirtual #208                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+       9: ifeq          84
+      12: aload_1
+      13: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      16: ldc           #210                // String /
+      18: invokevirtual #213                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      21: ifeq          51
+      24: new           #215                // class java/lang/StringBuilder
+      27: dup
+      28: ldc           #216                // int 10
+      30: invokespecial #220                // Method java/lang/StringBuilder."<init>":(I)V
+      33: aload_1
+      34: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      37: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      40: ldc           #226                // String .directory
+      42: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      45: invokevirtual #229                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      48: goto          55
+      51: aload_1
+      52: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      55: astore_2
+      56: new           #231                // class java/io/File
+      59: dup
+      60: new           #233                // class java/net/URI
+      63: dup
+      64: aload_2
+      65: invokespecial #236                // Method java/net/URI."<init>":(Ljava/lang/String;)V
+      68: invokespecial #239                // Method java/io/File."<init>":(Ljava/net/URI;)V
+      71: astore_3
+      72: getstatic     #244                // Field coursier/util/EitherT$.MODULE$:Lcoursier/util/EitherT$;
+      75: aload_3
+      76: aload_0
+      77: invokespecial #246                // Method S0:()Lcoursier/util/Sync;
+      80: invokevirtual #250                // Method coursier/util/EitherT$.point:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+      83: areturn
+      84: aload_1
+      85: invokevirtual #253                // Method coursier/util/Artifact.changing:()Z
+      88: ifeq          110
+      91: aload_0
+      92: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      95: aload_0
+      96: invokedynamic #266,  0            // InvokeDynamic #1:apply:(Lcoursier/cache/MockCache;)Lscala/Function0;
+     101: invokevirtual #272                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+     104: checkcast     #274                // class java/nio/file/Path
+     107: goto          114
+     110: aload_0
+     111: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+     114: astore        4
+     116: getstatic     #281                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     119: aload_1
+     120: invokevirtual #284                // Method coursier/util/Artifact.authentication:()Lscala/Option;
+     123: invokevirtual #287                // Method scala/Option.isEmpty:()Z
+     126: invokevirtual #291                // Method scala/Predef$.assert:(Z)V
+     129: aload         4
+     131: getstatic     #296                // Field coursier/cache/internal/MockCacheEscape$.MODULE$:Lcoursier/cache/internal/MockCacheEscape$;
+     134: aload_1
+     135: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+     138: invokevirtual #300                // Method coursier/cache/internal/MockCacheEscape$.urlAsPath:(Ljava/lang/String;)Ljava/lang/String;
+     141: invokeinterface #304,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+     146: astore        5
+     148: aload_0
+     149: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+     152: aload_0
+     153: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+     156: getstatic     #311                // Field scala/Option$.MODULE$:Lscala/Option$;
+     159: invokevirtual #314                // Method scala/Option$.empty:()Lscala/Option;
+     162: invokeinterface #318,  2          // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
+     167: aload_0
+     168: aload_1
+     169: invokedynamic #330,  0            // InvokeDynamic #2:apply:(Lcoursier/cache/MockCache;Lcoursier/util/Artifact;)Lscala/Function2;
+     174: invokeinterface #336,  3          // InterfaceMethod scala/collection/immutable/Seq.foldLeft:(Ljava/lang/Object;Lscala/Function2;)Ljava/lang/Object;
+     179: astore        6
+     181: getstatic     #339                // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+     184: aload_0
+     185: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+     188: aload_0
+     189: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+     192: aload         5
+     194: invokedynamic #351,  0            // InvokeDynamic #3:apply$mcZ$sp:(Ljava/nio/file/Path;)Lscala/runtime/java8/JFunction0$mcZ$sp;
+     199: invokeinterface #355,  3          // InterfaceMethod coursier/util/Sync.schedule:(Ljava/util/concurrent/ExecutorService;Lscala/Function0;)Ljava/lang/Object;
+     204: aload_0
+     205: invokespecial #246                // Method S0:()Lcoursier/util/Sync;
+     208: invokevirtual #359                // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+     211: aload_0
+     212: aload         5
+     214: aload_1
+     215: invokedynamic #367,  0            // InvokeDynamic #4:apply:(Lcoursier/cache/MockCache;Ljava/nio/file/Path;Lcoursier/util/Artifact;)Lscala/Function1;
+     220: invokeinterface #371,  2          // InterfaceMethod coursier/util/Monad$AllOps.flatMap:(Lscala/Function1;)Ljava/lang/Object;
+     225: astore        7
+     227: getstatic     #339                // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+     230: aload         6
+     232: aload_0
+     233: invokespecial #246                // Method S0:()Lcoursier/util/Sync;
+     236: invokevirtual #359                // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+     239: aload_0
+     240: aload         7
+     242: invokedynamic #381,  0            // InvokeDynamic #5:apply:(Lcoursier/cache/MockCache;Ljava/lang/Object;)Lscala/Function1;
+     247: invokeinterface #371,  2          // InterfaceMethod coursier/util/Monad$AllOps.flatMap:(Lscala/Function1;)Ljava/lang/Object;
+     252: astore        8
+     254: new           #383                // class coursier/util/EitherT
+     257: dup
+     258: aload         8
+     260: invokespecial #386                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+     263: invokedynamic #394,  0            // InvokeDynamic #6:apply:()Lscala/Function1;
+     268: aload_0
+     269: invokespecial #246                // Method S0:()Lcoursier/util/Sync;
+     272: invokevirtual #398                // Method coursier/util/EitherT.map:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+     275: areturn
+
+  private scala.concurrent.ExecutionContextExecutorService ec$lzycompute();
+    descriptor: ()Lscala/concurrent/ExecutionContextExecutorService;
+    Code:
+       0: aload_0
+       1: dup
+       2: astore_1
+       3: monitorenter
+       4: aload_0
+       5: getfield      #412                // Field bitmap$0:Z
+       8: ifne          30
+      11: aload_0
+      12: getstatic     #417                // Field scala/concurrent/ExecutionContext$.MODULE$:Lscala/concurrent/ExecutionContext$;
+      15: aload_0
+      16: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      19: invokevirtual #421                // Method scala/concurrent/ExecutionContext$.fromExecutorService:(Ljava/util/concurrent/ExecutorService;)Lscala/concurrent/ExecutionContextExecutorService;
+      22: putfield      #423                // Field ec:Lscala/concurrent/ExecutionContextExecutorService;
+      25: aload_0
+      26: iconst_1
+      27: putfield      #412                // Field bitmap$0:Z
+      30: aload_1
+      31: monitorexit
+      32: goto          38
+      35: aload_1
+      36: monitorexit
+      37: athrow
+      38: aload_0
+      39: getfield      #423                // Field ec:Lscala/concurrent/ExecutionContextExecutorService;
+      42: areturn
+    Exception table:
+       from    to  target type
+           4    30    35   any
+
+  public scala.concurrent.ExecutionContextExecutorService ec();
+    descriptor: ()Lscala/concurrent/ExecutionContextExecutorService;
+    Code:
+       0: aload_0
+       1: getfield      #412                // Field bitmap$0:Z
+       4: ifne          12
+       7: aload_0
+       8: invokespecial #427                // Method ec$lzycompute:()Lscala/concurrent/ExecutionContextExecutorService;
+      11: areturn
+      12: aload_0
+      13: getfield      #423                // Field ec:Lscala/concurrent/ExecutionContextExecutorService;
+      16: areturn
+
+  public coursier.cache.MockCache<F> withBase(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Lcoursier/cache/MockCache;
+    Code:
+       0: new           #2                  // class coursier/cache/MockCache
+       3: dup
+       4: aload_1
+       5: aload_0
+       6: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+       9: aload_0
+      10: invokevirtual #432                // Method writeMissing:()Z
+      13: aload_0
+      14: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      17: aload_0
+      18: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      21: aload_0
+      22: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      25: aload_0
+      26: invokevirtual #436                // Method proxy:()Lscala/Option;
+      29: aload_0
+      30: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      33: aload_0
+      34: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+      37: aload_0
+      38: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      41: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      44: areturn
+
+  public coursier.cache.MockCache<F> withExtraData(scala.collection.immutable.Seq<java.nio.file.Path>);
+    descriptor: (Lscala/collection/immutable/Seq;)Lcoursier/cache/MockCache;
+    Code:
+       0: new           #2                  // class coursier/cache/MockCache
+       3: dup
+       4: aload_0
+       5: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+       8: aload_1
+       9: aload_0
+      10: invokevirtual #432                // Method writeMissing:()Z
+      13: aload_0
+      14: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      17: aload_0
+      18: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      21: aload_0
+      22: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      25: aload_0
+      26: invokevirtual #436                // Method proxy:()Lscala/Option;
+      29: aload_0
+      30: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      33: aload_0
+      34: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+      37: aload_0
+      38: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      41: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      44: areturn
+
+  public coursier.cache.MockCache<F> withWriteMissing(boolean);
+    descriptor: (Z)Lcoursier/cache/MockCache;
+    Code:
+       0: new           #2                  // class coursier/cache/MockCache
+       3: dup
+       4: aload_0
+       5: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+       8: aload_0
+       9: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      12: iload_1
+      13: aload_0
+      14: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      17: aload_0
+      18: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      21: aload_0
+      22: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      25: aload_0
+      26: invokevirtual #436                // Method proxy:()Lscala/Option;
+      29: aload_0
+      30: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      33: aload_0
+      34: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+      37: aload_0
+      38: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      41: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      44: areturn
+
+  public coursier.cache.MockCache<F> withPool(java.util.concurrent.ExecutorService);
+    descriptor: (Ljava/util/concurrent/ExecutorService;)Lcoursier/cache/MockCache;
+    Code:
+       0: new           #2                  // class coursier/cache/MockCache
+       3: dup
+       4: aload_0
+       5: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+       8: aload_0
+       9: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      12: aload_0
+      13: invokevirtual #432                // Method writeMissing:()Z
+      16: aload_1
+      17: aload_0
+      18: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      21: aload_0
+      22: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      25: aload_0
+      26: invokevirtual #436                // Method proxy:()Lscala/Option;
+      29: aload_0
+      30: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      33: aload_0
+      34: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+      37: aload_0
+      38: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      41: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      44: areturn
+
+  public coursier.cache.MockCache<F> withS(coursier.util.Sync<F>);
+    descriptor: (Lcoursier/util/Sync;)Lcoursier/cache/MockCache;
+    Code:
+       0: new           #2                  // class coursier/cache/MockCache
+       3: dup
+       4: aload_0
+       5: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+       8: aload_0
+       9: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      12: aload_0
+      13: invokevirtual #432                // Method writeMissing:()Z
+      16: aload_0
+      17: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      20: aload_1
+      21: aload_0
+      22: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      25: aload_0
+      26: invokevirtual #436                // Method proxy:()Lscala/Option;
+      29: aload_0
+      30: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      33: aload_0
+      34: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+      37: aload_0
+      38: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      41: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      44: areturn
+
+  public coursier.cache.MockCache<F> withDummyArtifact(scala.Function1<coursier.util.Artifact, java.lang.Object>);
+    descriptor: (Lscala/Function1;)Lcoursier/cache/MockCache;
+    Code:
+       0: new           #2                  // class coursier/cache/MockCache
+       3: dup
+       4: aload_0
+       5: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+       8: aload_0
+       9: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      12: aload_0
+      13: invokevirtual #432                // Method writeMissing:()Z
+      16: aload_0
+      17: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      20: aload_0
+      21: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      24: aload_1
+      25: aload_0
+      26: invokevirtual #436                // Method proxy:()Lscala/Option;
+      29: aload_0
+      30: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      33: aload_0
+      34: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+      37: aload_0
+      38: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      41: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      44: areturn
+
+  public coursier.cache.MockCache<F> withProxy(scala.Option<java.net.Proxy>);
+    descriptor: (Lscala/Option;)Lcoursier/cache/MockCache;
+    Code:
+       0: new           #2                  // class coursier/cache/MockCache
+       3: dup
+       4: aload_0
+       5: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+       8: aload_0
+       9: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      12: aload_0
+      13: invokevirtual #432                // Method writeMissing:()Z
+      16: aload_0
+      17: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      20: aload_0
+      21: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      24: aload_0
+      25: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      28: aload_1
+      29: aload_0
+      30: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      33: aload_0
+      34: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+      37: aload_0
+      38: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      41: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      44: areturn
+
+  public coursier.cache.MockCache<F> withBaseChangingOpt(scala.Option<java.nio.file.Path>);
+    descriptor: (Lscala/Option;)Lcoursier/cache/MockCache;
+    Code:
+       0: new           #2                  // class coursier/cache/MockCache
+       3: dup
+       4: aload_0
+       5: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+       8: aload_0
+       9: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      12: aload_0
+      13: invokevirtual #432                // Method writeMissing:()Z
+      16: aload_0
+      17: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      20: aload_0
+      21: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      24: aload_0
+      25: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      28: aload_0
+      29: invokevirtual #436                // Method proxy:()Lscala/Option;
+      32: aload_1
+      33: aload_0
+      34: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+      37: aload_0
+      38: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      41: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      44: areturn
+
+  public coursier.cache.MockCache<F> withReplaceByNames(scala.Function1<coursier.util.Artifact, java.lang.Object>);
+    descriptor: (Lscala/Function1;)Lcoursier/cache/MockCache;
+    Code:
+       0: new           #2                  // class coursier/cache/MockCache
+       3: dup
+       4: aload_0
+       5: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+       8: aload_0
+       9: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      12: aload_0
+      13: invokevirtual #432                // Method writeMissing:()Z
+      16: aload_0
+      17: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      20: aload_0
+      21: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      24: aload_0
+      25: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      28: aload_0
+      29: invokevirtual #436                // Method proxy:()Lscala/Option;
+      32: aload_0
+      33: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      36: aload_1
+      37: aload_0
+      38: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      41: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      44: areturn
+
+  public coursier.cache.MockCache<F> withFailsWhenWritingMissing(java.util.concurrent.ConcurrentHashMap<java.lang.String, coursier.cache.ArtifactError>);
+    descriptor: (Ljava/util/concurrent/ConcurrentHashMap;)Lcoursier/cache/MockCache;
+    Code:
+       0: new           #2                  // class coursier/cache/MockCache
+       3: dup
+       4: aload_0
+       5: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+       8: aload_0
+       9: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      12: aload_0
+      13: invokevirtual #432                // Method writeMissing:()Z
+      16: aload_0
+      17: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      20: aload_0
+      21: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      24: aload_0
+      25: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      28: aload_0
+      29: invokevirtual #436                // Method proxy:()Lscala/Option;
+      32: aload_0
+      33: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      36: aload_0
+      37: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+      40: aload_1
+      41: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      44: areturn
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: new           #215                // class java/lang/StringBuilder
+       3: dup
+       4: ldc_w         #469                // String MockCache(
+       7: invokespecial #470                // Method java/lang/StringBuilder."<init>":(Ljava/lang/String;)V
+      10: astore_1
+      11: aload_1
+      12: aload_0
+      13: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+      16: invokestatic  #474                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      19: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      22: pop
+      23: aload_1
+      24: ldc_w         #476                // String ,
+      27: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      30: pop
+      31: aload_1
+      32: aload_0
+      33: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      36: invokestatic  #474                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      39: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      42: pop
+      43: aload_1
+      44: ldc_w         #476                // String ,
+      47: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      50: pop
+      51: aload_1
+      52: aload_0
+      53: invokevirtual #432                // Method writeMissing:()Z
+      56: invokestatic  #479                // Method java/lang/String.valueOf:(Z)Ljava/lang/String;
+      59: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      62: pop
+      63: aload_1
+      64: ldc_w         #476                // String ,
+      67: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      70: pop
+      71: aload_1
+      72: aload_0
+      73: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      76: invokestatic  #474                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      79: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      82: pop
+      83: aload_1
+      84: ldc_w         #476                // String ,
+      87: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      90: pop
+      91: aload_1
+      92: aload_0
+      93: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      96: invokestatic  #474                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      99: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     102: pop
+     103: aload_1
+     104: ldc_w         #476                // String ,
+     107: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     110: pop
+     111: aload_1
+     112: aload_0
+     113: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+     116: invokestatic  #474                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+     119: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     122: pop
+     123: aload_1
+     124: ldc_w         #476                // String ,
+     127: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     130: pop
+     131: aload_1
+     132: aload_0
+     133: invokevirtual #436                // Method proxy:()Lscala/Option;
+     136: invokestatic  #474                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+     139: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     142: pop
+     143: aload_1
+     144: ldc_w         #476                // String ,
+     147: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     150: pop
+     151: aload_1
+     152: aload_0
+     153: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+     156: invokestatic  #474                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+     159: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     162: pop
+     163: aload_1
+     164: ldc_w         #476                // String ,
+     167: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     170: pop
+     171: aload_1
+     172: aload_0
+     173: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+     176: invokestatic  #474                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+     179: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     182: pop
+     183: aload_1
+     184: ldc_w         #476                // String ,
+     187: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     190: pop
+     191: aload_1
+     192: aload_0
+     193: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+     196: invokestatic  #474                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+     199: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     202: pop
+     203: aload_1
+     204: ldc_w         #481                // String )
+     207: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     210: pop
+     211: aload_1
+     212: invokevirtual #229                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     215: areturn
+
+  public boolean canEqual(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_1
+       1: ifnull        19
+       4: aload_1
+       5: instanceof    #2                  // class coursier/cache/MockCache
+       8: ifeq          19
+      11: iconst_1
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_0
+       1: aload_1
+       2: if_acmpeq     309
+       5: aload_0
+       6: aload_1
+       7: invokevirtual #489                // Method canEqual:(Ljava/lang/Object;)Z
+      10: ifeq          313
+      13: aload_1
+      14: checkcast     #2                  // class coursier/cache/MockCache
+      17: astore_2
+      18: iconst_1
+      19: ifeq          313
+      22: aload_0
+      23: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+      26: aload_2
+      27: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+      30: astore_3
+      31: dup
+      32: ifnonnull     43
+      35: pop
+      36: aload_3
+      37: ifnull        50
+      40: goto          313
+      43: aload_3
+      44: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      47: ifeq          313
+      50: aload_0
+      51: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      54: aload_2
+      55: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      58: astore        4
+      60: dup
+      61: ifnonnull     73
+      64: pop
+      65: aload         4
+      67: ifnull        81
+      70: goto          313
+      73: aload         4
+      75: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      78: ifeq          313
+      81: aload_0
+      82: invokevirtual #432                // Method writeMissing:()Z
+      85: aload_2
+      86: invokevirtual #432                // Method writeMissing:()Z
+      89: if_icmpne     313
+      92: aload_0
+      93: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      96: aload_2
+      97: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+     100: astore        5
+     102: dup
+     103: ifnonnull     115
+     106: pop
+     107: aload         5
+     109: ifnull        123
+     112: goto          313
+     115: aload         5
+     117: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     120: ifeq          313
+     123: aload_0
+     124: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+     127: aload_2
+     128: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+     131: astore        6
+     133: dup
+     134: ifnonnull     146
+     137: pop
+     138: aload         6
+     140: ifnull        154
+     143: goto          313
+     146: aload         6
+     148: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     151: ifeq          313
+     154: aload_0
+     155: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+     158: aload_2
+     159: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+     162: astore        7
+     164: dup
+     165: ifnonnull     177
+     168: pop
+     169: aload         7
+     171: ifnull        185
+     174: goto          313
+     177: aload         7
+     179: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     182: ifeq          313
+     185: aload_0
+     186: invokevirtual #436                // Method proxy:()Lscala/Option;
+     189: aload_2
+     190: invokevirtual #436                // Method proxy:()Lscala/Option;
+     193: astore        8
+     195: dup
+     196: ifnonnull     208
+     199: pop
+     200: aload         8
+     202: ifnull        216
+     205: goto          313
+     208: aload         8
+     210: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     213: ifeq          313
+     216: aload_0
+     217: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+     220: aload_2
+     221: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+     224: astore        9
+     226: dup
+     227: ifnonnull     239
+     230: pop
+     231: aload         9
+     233: ifnull        247
+     236: goto          313
+     239: aload         9
+     241: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     244: ifeq          313
+     247: aload_0
+     248: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+     251: aload_2
+     252: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+     255: astore        10
+     257: dup
+     258: ifnonnull     270
+     261: pop
+     262: aload         10
+     264: ifnull        278
+     267: goto          313
+     270: aload         10
+     272: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     275: ifeq          313
+     278: aload_0
+     279: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+     282: aload_2
+     283: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+     286: astore        11
+     288: dup
+     289: ifnonnull     301
+     292: pop
+     293: aload         11
+     295: ifnull        309
+     298: goto          313
+     301: aload         11
+     303: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     306: ifeq          313
+     309: iconst_1
+     310: goto          314
+     313: iconst_0
+     314: ireturn
+
+  public int hashCode();
+    descriptor: ()I
+    Code:
+       0: bipush        17
+       2: ldc_w         #504                // String MockCache
+       5: invokestatic  #510                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+       8: iadd
+       9: istore_1
+      10: bipush        37
+      12: iload_1
+      13: imul
+      14: aload_0
+      15: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+      18: invokestatic  #510                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      21: iadd
+      22: istore_1
+      23: bipush        37
+      25: iload_1
+      26: imul
+      27: aload_0
+      28: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      31: invokestatic  #510                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      34: iadd
+      35: istore_1
+      36: bipush        37
+      38: iload_1
+      39: imul
+      40: aload_0
+      41: invokevirtual #432                // Method writeMissing:()Z
+      44: ifeq          53
+      47: sipush        1231
+      50: goto          56
+      53: sipush        1237
+      56: iadd
+      57: istore_1
+      58: bipush        37
+      60: iload_1
+      61: imul
+      62: aload_0
+      63: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      66: invokestatic  #510                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      69: iadd
+      70: istore_1
+      71: bipush        37
+      73: iload_1
+      74: imul
+      75: aload_0
+      76: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      79: invokestatic  #510                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      82: iadd
+      83: istore_1
+      84: bipush        37
+      86: iload_1
+      87: imul
+      88: aload_0
+      89: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      92: invokestatic  #510                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      95: iadd
+      96: istore_1
+      97: bipush        37
+      99: iload_1
+     100: imul
+     101: aload_0
+     102: invokevirtual #436                // Method proxy:()Lscala/Option;
+     105: invokestatic  #510                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+     108: iadd
+     109: istore_1
+     110: bipush        37
+     112: iload_1
+     113: imul
+     114: aload_0
+     115: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+     118: invokestatic  #510                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+     121: iadd
+     122: istore_1
+     123: bipush        37
+     125: iload_1
+     126: imul
+     127: aload_0
+     128: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+     131: invokestatic  #510                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+     134: iadd
+     135: istore_1
+     136: bipush        37
+     138: iload_1
+     139: imul
+     140: aload_0
+     141: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+     144: invokestatic  #510                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+     147: iadd
+     148: istore_1
+     149: bipush        37
+     151: iload_1
+     152: imul
+     153: ireturn
+
+  private scala.Tuple10<java.nio.file.Path, scala.collection.immutable.Seq<java.nio.file.Path>, java.lang.Object, java.util.concurrent.ExecutorService, coursier.util.Sync<F>, scala.Function1<coursier.util.Artifact, java.lang.Object>, scala.Option<java.net.Proxy>, scala.Option<java.nio.file.Path>, scala.Function1<coursier.util.Artifact, java.lang.Object>, java.util.concurrent.ConcurrentHashMap<java.lang.String, coursier.cache.ArtifactError>> tuple();
+    descriptor: ()Lscala/Tuple10;
+    Code:
+       0: new           #517                // class scala/Tuple10
+       3: dup
+       4: aload_0
+       5: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+       8: aload_0
+       9: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      12: aload_0
+      13: invokevirtual #432                // Method writeMissing:()Z
+      16: invokestatic  #523                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      19: aload_0
+      20: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      23: aload_0
+      24: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      27: aload_0
+      28: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      31: aload_0
+      32: invokevirtual #436                // Method proxy:()Lscala/Option;
+      35: aload_0
+      36: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      39: aload_0
+      40: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+      43: aload_0
+      44: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      47: invokespecial #526                // Method scala/Tuple10."<init>":(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+      50: areturn
+
+  public java.lang.String productPrefix();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc_w         #504                // String MockCache
+       3: areturn
+
+  public int productArity();
+    descriptor: ()I
+    Code:
+       0: bipush        10
+       2: ireturn
+
+  public java.lang.Object productElement(int);
+    descriptor: (I)Ljava/lang/Object;
+    Code:
+       0: iload_1
+       1: istore_2
+       2: iload_2
+       3: tableswitch   { // 0 to 9
+                     0: 56
+                     1: 61
+                     2: 66
+                     3: 74
+                     4: 79
+                     5: 84
+                     6: 89
+                     7: 94
+                     8: 99
+                     9: 104
+               default: 109
+          }
+      56: aload_0
+      57: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+      60: areturn
+      61: aload_0
+      62: invokevirtual #306                // Method extraData:()Lscala/collection/immutable/Seq;
+      65: areturn
+      66: aload_0
+      67: invokevirtual #432                // Method writeMissing:()Z
+      70: invokestatic  #523                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      73: areturn
+      74: aload_0
+      75: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      78: areturn
+      79: aload_0
+      80: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      83: areturn
+      84: aload_0
+      85: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+      88: areturn
+      89: aload_0
+      90: invokevirtual #436                // Method proxy:()Lscala/Option;
+      93: areturn
+      94: aload_0
+      95: invokevirtual #255                // Method baseChangingOpt:()Lscala/Option;
+      98: areturn
+      99: aload_0
+     100: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+     103: areturn
+     104: aload_0
+     105: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+     108: areturn
+     109: new           #533                // class java/lang/IndexOutOfBoundsException
+     112: dup
+     113: iload_2
+     114: invokestatic  #538                // Method java/lang/Integer.toString:(I)Ljava/lang/String;
+     117: invokespecial #539                // Method java/lang/IndexOutOfBoundsException."<init>":(Ljava/lang/String;)V
+     120: athrow
+
+  public java.lang.String productElementName(int);
+    descriptor: (I)Ljava/lang/String;
+    Code:
+       0: iload_1
+       1: istore_2
+       2: iload_2
+       3: tableswitch   { // 0 to 9
+                     0: 56
+                     1: 60
+                     2: 64
+                     3: 68
+                     4: 72
+                     5: 76
+                     6: 80
+                     7: 84
+                     8: 88
+                     9: 92
+               default: 96
+          }
+      56: ldc_w         #541                // String base
+      59: areturn
+      60: ldc_w         #542                // String extraData
+      63: areturn
+      64: ldc_w         #543                // String writeMissing
+      67: areturn
+      68: ldc_w         #544                // String pool
+      71: areturn
+      72: ldc_w         #545                // String S
+      75: areturn
+      76: ldc_w         #546                // String dummyArtifact
+      79: areturn
+      80: ldc_w         #547                // String proxy
+      83: areturn
+      84: ldc_w         #548                // String baseChangingOpt
+      87: areturn
+      88: ldc_w         #549                // String replaceByNames
+      91: areturn
+      92: ldc_w         #550                // String failsWhenWritingMissing
+      95: areturn
+      96: new           #533                // class java/lang/IndexOutOfBoundsException
+      99: dup
+     100: iload_2
+     101: invokestatic  #538                // Method java/lang/Integer.toString:(I)Ljava/lang/String;
+     104: invokespecial #539                // Method java/lang/IndexOutOfBoundsException."<init>":(Ljava/lang/String;)V
+     107: athrow
+
+  public scala.concurrent.ExecutionContext ec();
+    descriptor: ()Lscala/concurrent/ExecutionContext;
+    Code:
+       0: aload_0
+       1: invokevirtual #553                // Method ec:()Lscala/concurrent/ExecutionContextExecutorService;
+       4: areturn
+
+  public static final java.io.InputStream $anonfun$fetch$2(coursier.cache.MockCache, coursier.util.Artifact);
+    descriptor: (Lcoursier/cache/MockCache;Lcoursier/util/Artifact;)Ljava/io/InputStream;
+    Code:
+       0: getstatic     #562                // Field coursier/cache/ConnectionBuilder$.MODULE$:Lcoursier/cache/ConnectionBuilder$;
+       3: aload_1
+       4: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+       7: invokevirtual #565                // Method coursier/cache/ConnectionBuilder$.apply:(Ljava/lang/String;)Lcoursier/cache/ConnectionBuilder;
+      10: aload_1
+      11: invokevirtual #284                // Method coursier/util/Artifact.authentication:()Lscala/Option;
+      14: invokevirtual #571                // Method coursier/cache/ConnectionBuilder.withAuthentication:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+      17: aload_0
+      18: invokevirtual #436                // Method proxy:()Lscala/Option;
+      21: invokevirtual #573                // Method coursier/cache/ConnectionBuilder.withProxy:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+      24: invokevirtual #577                // Method coursier/cache/ConnectionBuilder.connection:()Ljava/net/URLConnection;
+      27: invokevirtual #583                // Method java/net/URLConnection.getInputStream:()Ljava/io/InputStream;
+      30: areturn
+
+  public static final java.lang.String $anonfun$fetch$3(coursier.cache.ArtifactError);
+    descriptor: (Lcoursier/cache/ArtifactError;)Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: invokevirtual #589                // Method coursier/cache/ArtifactError.describe:()Ljava/lang/String;
+       4: areturn
+
+  public static final java.io.InputStream $anonfun$fetch$5(java.io.File);
+    descriptor: (Ljava/io/File;)Ljava/io/InputStream;
+    Code:
+       0: aload_0
+       1: invokevirtual #596                // Method java/io/File.toPath:()Ljava/nio/file/Path;
+       4: iconst_0
+       5: anewarray     #598                // class java/nio/file/OpenOption
+       8: invokestatic  #604                // Method java/nio/file/Files.newInputStream:(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/io/InputStream;
+      11: areturn
+
+  public static final coursier.util.EitherT $anonfun$fetch$4(coursier.cache.MockCache, boolean, coursier.util.Artifact, java.io.File);
+    descriptor: (Lcoursier/cache/MockCache;ZLcoursier/util/Artifact;Ljava/io/File;)Lcoursier/util/EitherT;
+    Code:
+       0: new           #383                // class coursier/util/EitherT
+       3: dup
+       4: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+       7: aload_3
+       8: invokedynamic #614,  0            // InvokeDynamic #7:apply:(Ljava/io/File;)Lscala/Function0;
+      13: iload_1
+      14: ifeq          31
+      17: new           #616                // class scala/Some
+      20: dup
+      21: aload_2
+      22: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      25: invokespecial #617                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      28: goto          34
+      31: getstatic     #622                // Field scala/None$.MODULE$:Lscala/None$;
+      34: aload_0
+      35: invokespecial #246                // Method S0:()Lcoursier/util/Sync;
+      38: invokevirtual #626                // Method coursier/cache/MockCache$.coursier$cache$MockCache$$readFully:(Lscala/Function0;Lscala/Option;Lcoursier/util/Sync;)Ljava/lang/Object;
+      41: invokespecial #386                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+      44: areturn
+
+  public static final coursier.util.EitherT $anonfun$fetch$1(coursier.cache.MockCache, coursier.util.Artifact);
+    descriptor: (Lcoursier/cache/MockCache;Lcoursier/util/Artifact;)Lcoursier/util/EitherT;
+    Code:
+       0: aload_1
+       1: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+       4: ldc_w         #630                // String /.links
+       7: invokevirtual #213                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      10: ifeq          50
+      13: new           #632                // class scala/Tuple2
+      16: dup
+      17: aload_1
+      18: getstatic     #637                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+      21: getstatic     #281                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      24: aload_1
+      25: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      28: invokevirtual #640                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      31: ldc_w         #642                // String .links
+      34: invokevirtual #646                // Method scala/collection/StringOps$.stripSuffix$extension:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      37: invokevirtual #650                // Method coursier/util/Artifact.withUrl:(Ljava/lang/String;)Lcoursier/util/Artifact;
+      40: iconst_1
+      41: invokestatic  #523                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      44: invokespecial #653                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+      47: goto          62
+      50: new           #632                // class scala/Tuple2
+      53: dup
+      54: aload_1
+      55: iconst_0
+      56: invokestatic  #523                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      59: invokespecial #653                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+      62: astore        4
+      64: aload         4
+      66: ifnull        103
+      69: aload         4
+      71: invokevirtual #656                // Method scala/Tuple2._1:()Ljava/lang/Object;
+      74: checkcast     #196                // class coursier/util/Artifact
+      77: astore        5
+      79: aload         4
+      81: invokevirtual #659                // Method scala/Tuple2._2$mcZ$sp:()Z
+      84: istore        6
+      86: new           #632                // class scala/Tuple2
+      89: dup
+      90: aload         5
+      92: iload         6
+      94: invokestatic  #523                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      97: invokespecial #653                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+     100: goto          116
+     103: goto          106
+     106: new           #661                // class scala/MatchError
+     109: dup
+     110: aload         4
+     112: invokespecial #662                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     115: athrow
+     116: astore_3
+     117: aload_3
+     118: invokevirtual #656                // Method scala/Tuple2._1:()Ljava/lang/Object;
+     121: checkcast     #196                // class coursier/util/Artifact
+     124: astore        7
+     126: aload_3
+     127: invokevirtual #659                // Method scala/Tuple2._2$mcZ$sp:()Z
+     130: istore        8
+     132: aload_0
+     133: invokevirtual #436                // Method proxy:()Lscala/Option;
+     136: invokevirtual #665                // Method scala/Option.nonEmpty:()Z
+     139: ifne          156
+     142: aload         7
+     144: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+     147: ldc_w         #667                // String http://localhost:
+     150: invokevirtual #208                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+     153: ifeq          205
+     156: new           #383                // class coursier/util/EitherT
+     159: dup
+     160: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+     163: aload_0
+     164: aload         7
+     166: invokedynamic #673,  0            // InvokeDynamic #8:apply:(Lcoursier/cache/MockCache;Lcoursier/util/Artifact;)Lscala/Function0;
+     171: iload         8
+     173: ifeq          191
+     176: new           #616                // class scala/Some
+     179: dup
+     180: aload         7
+     182: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+     185: invokespecial #617                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     188: goto          194
+     191: getstatic     #622                // Field scala/None$.MODULE$:Lscala/None$;
+     194: aload_0
+     195: invokespecial #246                // Method S0:()Lcoursier/util/Sync;
+     198: invokevirtual #626                // Method coursier/cache/MockCache$.coursier$cache$MockCache$$readFully:(Lscala/Function0;Lscala/Option;Lcoursier/util/Sync;)Ljava/lang/Object;
+     201: invokespecial #386                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+     204: areturn
+     205: aload_0
+     206: aload         7
+     208: invokevirtual #675                // Method file:(Lcoursier/util/Artifact;)Lcoursier/util/EitherT;
+     211: invokedynamic #680,  0            // InvokeDynamic #9:apply:()Lscala/Function1;
+     216: aload_0
+     217: invokespecial #246                // Method S0:()Lcoursier/util/Sync;
+     220: invokevirtual #683                // Method coursier/util/EitherT.leftMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+     223: aload_0
+     224: iload         8
+     226: aload         7
+     228: invokedynamic #691,  0            // InvokeDynamic #10:apply:(Lcoursier/cache/MockCache;ZLcoursier/util/Artifact;)Lscala/Function1;
+     233: aload_0
+     234: invokespecial #246                // Method S0:()Lcoursier/util/Sync;
+     237: invokevirtual #693                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+     240: areturn
+
+  public static final java.nio.file.Path $anonfun$file$1(coursier.cache.MockCache);
+    descriptor: (Lcoursier/cache/MockCache;)Ljava/nio/file/Path;
+    Code:
+       0: aload_0
+       1: invokevirtual #276                // Method base:()Ljava/nio/file/Path;
+       4: areturn
+
+  public static final boolean $anonfun$file$4(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Z
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: anewarray     #699                // class java/nio/file/LinkOption
+       5: invokestatic  #703                // Method java/nio/file/Files.exists:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+       8: ireturn
+
+  public static final scala.Option $anonfun$file$5(java.nio.file.Path, boolean);
+    descriptor: (Ljava/nio/file/Path;Z)Lscala/Option;
+    Code:
+       0: iload_1
+       1: istore_3
+       2: iconst_1
+       3: iload_3
+       4: if_icmpne     16
+       7: new           #616                // class scala/Some
+      10: dup
+      11: aload_0
+      12: invokespecial #617                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      15: areturn
+      16: goto          19
+      19: iconst_0
+      20: iload_3
+      21: if_icmpne     28
+      24: getstatic     #622                // Field scala/None$.MODULE$:Lscala/None$;
+      27: areturn
+      28: goto          31
+      31: new           #661                // class scala/MatchError
+      34: dup
+      35: iload_3
+      36: invokestatic  #523                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      39: invokespecial #662                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      42: athrow
+
+  public static final java.lang.Object $anonfun$file$3(coursier.cache.MockCache, java.lang.Object, java.nio.file.Path, coursier.util.Artifact, scala.Option);
+    descriptor: (Lcoursier/cache/MockCache;Ljava/lang/Object;Ljava/nio/file/Path;Lcoursier/util/Artifact;Lscala/Option;)Ljava/lang/Object;
+    Code:
+       0: aload         4
+       2: astore        6
+       4: aload         6
+       6: instanceof    #616                // class scala/Some
+       9: ifeq          14
+      12: aload_1
+      13: areturn
+      14: goto          17
+      17: getstatic     #622                // Field scala/None$.MODULE$:Lscala/None$;
+      20: aload         6
+      22: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      25: ifeq          89
+      28: aload_2
+      29: getstatic     #296                // Field coursier/cache/internal/MockCacheEscape$.MODULE$:Lcoursier/cache/internal/MockCacheEscape$;
+      32: aload_3
+      33: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      36: invokevirtual #300                // Method coursier/cache/internal/MockCacheEscape$.urlAsPath:(Ljava/lang/String;)Ljava/lang/String;
+      39: invokeinterface #304,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      44: astore        7
+      46: getstatic     #339                // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+      49: aload_0
+      50: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      53: aload_0
+      54: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+      57: aload         7
+      59: invokedynamic #716,  0            // InvokeDynamic #11:apply$mcZ$sp:(Ljava/nio/file/Path;)Lscala/runtime/java8/JFunction0$mcZ$sp;
+      64: invokeinterface #355,  3          // InterfaceMethod coursier/util/Sync.schedule:(Ljava/util/concurrent/ExecutorService;Lscala/Function0;)Ljava/lang/Object;
+      69: aload_0
+      70: invokespecial #246                // Method S0:()Lcoursier/util/Sync;
+      73: invokevirtual #359                // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+      76: aload         7
+      78: invokedynamic #726,  0            // InvokeDynamic #12:apply:(Ljava/nio/file/Path;)Lscala/Function1;
+      83: invokeinterface #728,  2          // InterfaceMethod coursier/util/Monad$AllOps.map:(Lscala/Function1;)Ljava/lang/Object;
+      88: areturn
+      89: goto          92
+      92: new           #661                // class scala/MatchError
+      95: dup
+      96: aload         6
+      98: invokespecial #662                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     101: athrow
+
+  public static final java.lang.Object $anonfun$file$2(coursier.cache.MockCache, coursier.util.Artifact, java.lang.Object, java.nio.file.Path);
+    descriptor: (Lcoursier/cache/MockCache;Lcoursier/util/Artifact;Ljava/lang/Object;Ljava/nio/file/Path;)Ljava/lang/Object;
+    Code:
+       0: getstatic     #339                // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+       3: aload_2
+       4: aload_0
+       5: invokespecial #246                // Method S0:()Lcoursier/util/Sync;
+       8: invokevirtual #359                // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+      11: aload_0
+      12: aload_2
+      13: aload_3
+      14: aload_1
+      15: invokedynamic #736,  0            // InvokeDynamic #13:apply:(Lcoursier/cache/MockCache;Ljava/lang/Object;Ljava/nio/file/Path;Lcoursier/util/Artifact;)Lscala/Function1;
+      20: invokeinterface #371,  2          // InterfaceMethod coursier/util/Monad$AllOps.flatMap:(Lscala/Function1;)Ljava/lang/Object;
+      25: areturn
+
+  public static final boolean $anonfun$file$6(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Z
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: anewarray     #699                // class java/nio/file/LinkOption
+       5: invokestatic  #703                // Method java/nio/file/Files.exists:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+       8: ireturn
+
+  private final java.io.InputStream is$1(coursier.util.Artifact);
+    descriptor: (Lcoursier/util/Artifact;)Ljava/io/InputStream;
+    Code:
+       0: aload_0
+       1: invokevirtual #434                // Method dummyArtifact:()Lscala/Function1;
+       4: aload_1
+       5: invokeinterface #741,  2          // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+      10: invokestatic  #744                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+      13: ifeq          30
+      16: new           #746                // class java/io/ByteArrayInputStream
+      19: dup
+      20: getstatic     #751                // Field scala/Array$.MODULE$:Lscala/Array$;
+      23: invokevirtual #755                // Method scala/Array$.emptyByteArray:()[B
+      26: invokespecial #758                // Method java/io/ByteArrayInputStream."<init>":([B)V
+      29: areturn
+      30: getstatic     #562                // Field coursier/cache/ConnectionBuilder$.MODULE$:Lcoursier/cache/ConnectionBuilder$;
+      33: aload_1
+      34: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      37: invokevirtual #565                // Method coursier/cache/ConnectionBuilder$.apply:(Ljava/lang/String;)Lcoursier/cache/ConnectionBuilder;
+      40: aload_1
+      41: invokevirtual #284                // Method coursier/util/Artifact.authentication:()Lscala/Option;
+      44: invokevirtual #571                // Method coursier/cache/ConnectionBuilder.withAuthentication:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+      47: invokevirtual #577                // Method coursier/cache/ConnectionBuilder.connection:()Ljava/net/URLConnection;
+      50: invokevirtual #583                // Method java/net/URLConnection.getInputStream:()Ljava/io/InputStream;
+      53: areturn
+
+  public static final scala.util.Right $anonfun$file$8(coursier.cache.MockCache, java.nio.file.Path, coursier.util.Artifact);
+    descriptor: (Lcoursier/cache/MockCache;Ljava/nio/file/Path;Lcoursier/util/Artifact;)Lscala/util/Right;
+    Code:
+       0: aload_1
+       1: invokeinterface #763,  1          // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+       6: invokestatic  #769                // Method coursier/paths/Util.createDirectories:(Ljava/nio/file/Path;)V
+       9: getstatic     #80                 // Field coursier/cache/MockCache$.MODULE$:Lcoursier/cache/MockCache$;
+      12: aload_0
+      13: aload_2
+      14: invokespecial #771                // Method is$1:(Lcoursier/util/Artifact;)Ljava/io/InputStream;
+      17: invokevirtual #775                // Method coursier/cache/MockCache$.coursier$cache$MockCache$$readFullySync:(Ljava/io/InputStream;)[B
+      20: astore_3
+      21: aload_0
+      22: invokevirtual #438                // Method replaceByNames:()Lscala/Function1;
+      25: aload_2
+      26: invokeinterface #741,  2          // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+      31: invokestatic  #744                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+      34: ifeq          363
+      37: getstatic     #637                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+      40: getstatic     #281                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      43: aload_2
+      44: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      47: invokevirtual #640                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      50: aload_2
+      51: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      54: ldc           #210                // String /
+      56: invokevirtual #779                // Method java/lang/String.lastIndexOf:(Ljava/lang/String;)I
+      59: iconst_1
+      60: iadd
+      61: invokevirtual #783                // Method scala/collection/StringOps$.drop$extension:(Ljava/lang/String;I)Ljava/lang/String;
+      64: astore        5
+      66: aload_2
+      67: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      70: ldc_w         #785                // String .gz
+      73: invokevirtual #213                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      76: ifeq          173
+      79: new           #787                // class java/io/ByteArrayOutputStream
+      82: dup
+      83: invokespecial #790                // Method java/io/ByteArrayOutputStream."<init>":()V
+      86: astore        6
+      88: new           #792                // class java/util/zip/GZIPOutputStream
+      91: dup
+      92: aload         6
+      94: invokespecial #795                // Method java/util/zip/GZIPOutputStream."<init>":(Ljava/io/OutputStream;)V
+      97: astore        7
+      99: aload         7
+     101: new           #215                // class java/lang/StringBuilder
+     104: dup
+     105: ldc           #181                // int 1
+     107: invokespecial #220                // Method java/lang/StringBuilder."<init>":(I)V
+     110: aload_2
+     111: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+     114: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     117: ldc_w         #797                // String !
+     120: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     123: getstatic     #637                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+     126: getstatic     #281                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     129: aload         5
+     131: invokevirtual #640                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+     134: ldc_w         #785                // String .gz
+     137: invokevirtual #646                // Method scala/collection/StringOps$.stripSuffix$extension:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     140: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     143: invokevirtual #229                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     146: getstatic     #803                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+     149: invokevirtual #807                // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+     152: invokevirtual #810                // Method java/util/zip/GZIPOutputStream.write:([B)V
+     155: aload         7
+     157: invokevirtual #813                // Method java/util/zip/GZIPOutputStream.finish:()V
+     160: aload         7
+     162: invokevirtual #816                // Method java/util/zip/GZIPOutputStream.flush:()V
+     165: aload         6
+     167: invokevirtual #819                // Method java/io/ByteArrayOutputStream.toByteArray:()[B
+     170: goto          364
+     173: aload_2
+     174: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+     177: ldc_w         #821                // String .zip
+     180: invokevirtual #213                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+     183: ifeq          350
+     186: new           #823                // class java/util/zip/ZipInputStream
+     189: dup
+     190: new           #746                // class java/io/ByteArrayInputStream
+     193: dup
+     194: aload_3
+     195: invokespecial #758                // Method java/io/ByteArrayInputStream."<init>":([B)V
+     198: invokespecial #826                // Method java/util/zip/ZipInputStream."<init>":(Ljava/io/InputStream;)V
+     201: astore        8
+     203: new           #787                // class java/io/ByteArrayOutputStream
+     206: dup
+     207: invokespecial #790                // Method java/io/ByteArrayOutputStream."<init>":()V
+     210: astore        9
+     212: new           #828                // class java/util/zip/ZipOutputStream
+     215: dup
+     216: aload         9
+     218: invokespecial #829                // Method java/util/zip/ZipOutputStream."<init>":(Ljava/io/OutputStream;)V
+     221: astore        10
+     223: aconst_null
+     224: astore        11
+     226: aload         8
+     228: invokevirtual #833                // Method java/util/zip/ZipInputStream.getNextEntry:()Ljava/util/zip/ZipEntry;
+     231: astore        11
+     233: aload         11
+     235: ifnull        332
+     238: new           #835                // class java/util/zip/ZipEntry
+     241: dup
+     242: aload         11
+     244: invokevirtual #838                // Method java/util/zip/ZipEntry.getName:()Ljava/lang/String;
+     247: invokespecial #839                // Method java/util/zip/ZipEntry."<init>":(Ljava/lang/String;)V
+     250: astore        12
+     252: aload         10
+     254: aload         12
+     256: invokevirtual #843                // Method java/util/zip/ZipOutputStream.putNextEntry:(Ljava/util/zip/ZipEntry;)V
+     259: aload         11
+     261: invokevirtual #838                // Method java/util/zip/ZipEntry.getName:()Ljava/lang/String;
+     264: ldc           #210                // String /
+     266: invokevirtual #213                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+     269: ifne          329
+     272: aload         10
+     274: new           #215                // class java/lang/StringBuilder
+     277: dup
+     278: ldc           #181                // int 1
+     280: invokespecial #220                // Method java/lang/StringBuilder."<init>":(I)V
+     283: aload_2
+     284: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+     287: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     290: ldc_w         #797                // String !
+     293: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     296: aload         11
+     298: invokevirtual #838                // Method java/util/zip/ZipEntry.getName:()Ljava/lang/String;
+     301: invokevirtual #224                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     304: invokevirtual #229                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     307: getstatic     #803                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+     310: invokevirtual #807                // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+     313: invokevirtual #844                // Method java/util/zip/ZipOutputStream.write:([B)V
+     316: aload         10
+     318: invokevirtual #845                // Method java/util/zip/ZipOutputStream.flush:()V
+     321: aload         10
+     323: invokevirtual #848                // Method java/util/zip/ZipOutputStream.closeEntry:()V
+     326: goto          329
+     329: goto          226
+     332: aload         10
+     334: invokevirtual #849                // Method java/util/zip/ZipOutputStream.finish:()V
+     337: aload         10
+     339: invokevirtual #845                // Method java/util/zip/ZipOutputStream.flush:()V
+     342: aload         9
+     344: invokevirtual #819                // Method java/io/ByteArrayOutputStream.toByteArray:()[B
+     347: goto          364
+     350: aload_2
+     351: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+     354: getstatic     #803                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+     357: invokevirtual #807                // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+     360: goto          364
+     363: aload_3
+     364: astore        4
+     366: aload_1
+     367: aload         4
+     369: iconst_0
+     370: anewarray     #598                // class java/nio/file/OpenOption
+     373: invokestatic  #852                // Method java/nio/file/Files.write:(Ljava/nio/file/Path;[B[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+     376: pop
+     377: new           #854                // class scala/util/Right
+     380: dup
+     381: aload_1
+     382: invokespecial #855                // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     385: areturn
+
+  public static final scala.util.Either $anonfun$file$9(coursier.cache.MockCache, coursier.util.Artifact, scala.util.Either);
+    descriptor: (Lcoursier/cache/MockCache;Lcoursier/util/Artifact;Lscala/util/Either;)Lscala/util/Either;
+    Code:
+       0: aload_2
+       1: astore        4
+       3: aload         4
+       5: instanceof    #875                // class scala/util/Left
+       8: ifeq          52
+      11: aload         4
+      13: checkcast     #875                // class scala/util/Left
+      16: astore        5
+      18: aload         5
+      20: invokevirtual #878                // Method scala/util/Left.value:()Ljava/lang/Object;
+      23: checkcast     #17                 // class coursier/cache/ArtifactError
+      26: astore        6
+      28: aload_0
+      29: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      32: aload_1
+      33: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      36: aload         6
+      38: invokevirtual #881                // Method java/util/concurrent/ConcurrentHashMap.putIfAbsent:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      41: pop
+      42: new           #875                // class scala/util/Left
+      45: dup
+      46: aload         6
+      48: invokespecial #882                // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+      51: areturn
+      52: goto          55
+      55: aload         4
+      57: instanceof    #854                // class scala/util/Right
+      60: ifeq          90
+      63: aload         4
+      65: checkcast     #854                // class scala/util/Right
+      68: astore        7
+      70: aload         7
+      72: invokevirtual #883                // Method scala/util/Right.value:()Ljava/lang/Object;
+      75: checkcast     #274                // class java/nio/file/Path
+      78: astore        8
+      80: new           #854                // class scala/util/Right
+      83: dup
+      84: aload         8
+      86: invokespecial #855                // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+      89: areturn
+      90: goto          93
+      93: new           #661                // class scala/MatchError
+      96: dup
+      97: aload         4
+      99: invokespecial #662                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     102: athrow
+
+  public static final java.lang.Object $anonfun$file$7(coursier.cache.MockCache, java.nio.file.Path, coursier.util.Artifact, boolean);
+    descriptor: (Lcoursier/cache/MockCache;Ljava/nio/file/Path;Lcoursier/util/Artifact;Z)Ljava/lang/Object;
+    Code:
+       0: iload_3
+       1: istore        6
+       3: iconst_1
+       4: iload         6
+       6: if_icmpne     27
+       9: aload_0
+      10: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      13: new           #854                // class scala/util/Right
+      16: dup
+      17: aload_1
+      18: invokespecial #855                // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+      21: invokeinterface #318,  2          // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
+      26: areturn
+      27: goto          30
+      30: iconst_0
+      31: iload         6
+      33: if_icmpne     248
+      36: aload_0
+      37: invokevirtual #432                // Method writeMissing:()Z
+      40: ifeq          210
+      43: getstatic     #311                // Field scala/Option$.MODULE$:Lscala/Option$;
+      46: aload_0
+      47: invokevirtual #440                // Method failsWhenWritingMissing:()Ljava/util/concurrent/ConcurrentHashMap;
+      50: aload_2
+      51: invokevirtual #200                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+      54: invokevirtual #893                // Method java/util/concurrent/ConcurrentHashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      57: invokevirtual #895                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+      60: astore        9
+      62: aload         9
+      64: instanceof    #616                // class scala/Some
+      67: ifeq          108
+      70: aload         9
+      72: checkcast     #616                // class scala/Some
+      75: astore        10
+      77: aload         10
+      79: invokevirtual #896                // Method scala/Some.value:()Ljava/lang/Object;
+      82: checkcast     #17                 // class coursier/cache/ArtifactError
+      85: astore        11
+      87: aload_0
+      88: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      91: new           #875                // class scala/util/Left
+      94: dup
+      95: aload         11
+      97: invokespecial #882                // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+     100: invokeinterface #318,  2          // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
+     105: goto          159
+     108: goto          111
+     111: getstatic     #622                // Field scala/None$.MODULE$:Lscala/None$;
+     114: aload         9
+     116: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     119: ifeq          146
+     122: aload_0
+     123: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+     126: aload_0
+     127: invokevirtual #341                // Method pool:()Ljava/util/concurrent/ExecutorService;
+     130: aload_0
+     131: aload_1
+     132: aload_2
+     133: invokedynamic #904,  0            // InvokeDynamic #14:apply:(Lcoursier/cache/MockCache;Ljava/nio/file/Path;Lcoursier/util/Artifact;)Lscala/Function0;
+     138: invokeinterface #355,  3          // InterfaceMethod coursier/util/Sync.schedule:(Ljava/util/concurrent/ExecutorService;Lscala/Function0;)Ljava/lang/Object;
+     143: goto          159
+     146: goto          149
+     149: new           #661                // class scala/MatchError
+     152: dup
+     153: aload         9
+     155: invokespecial #662                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     158: athrow
+     159: astore        8
+     161: aload_0
+     162: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+     165: aload         8
+     167: new           #31                 // class coursier/cache/MockCache$$anonfun$1
+     170: dup
+     171: aconst_null
+     172: aload_2
+     173: invokespecial #907                // Method coursier/cache/MockCache$$anonfun$1."<init>":(Lcoursier/cache/MockCache;Lcoursier/util/Artifact;)V
+     176: invokeinterface #911,  3          // InterfaceMethod coursier/util/Sync.handle:(Ljava/lang/Object;Lscala/PartialFunction;)Ljava/lang/Object;
+     181: astore        12
+     183: getstatic     #339                // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+     186: aload         12
+     188: aload_0
+     189: invokespecial #246                // Method S0:()Lcoursier/util/Sync;
+     192: invokevirtual #359                // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+     195: aload_0
+     196: aload_2
+     197: invokedynamic #919,  0            // InvokeDynamic #15:apply:(Lcoursier/cache/MockCache;Lcoursier/util/Artifact;)Lscala/Function1;
+     202: invokeinterface #728,  2          // InterfaceMethod coursier/util/Monad$AllOps.map:(Lscala/Function1;)Ljava/lang/Object;
+     207: goto          243
+     210: aload_0
+     211: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+     214: new           #875                // class scala/util/Left
+     217: dup
+     218: new           #15                 // class coursier/cache/ArtifactError$NotFound
+     221: dup
+     222: aload_1
+     223: invokevirtual #920                // Method java/lang/Object.toString:()Ljava/lang/String;
+     226: getstatic     #923                // Field coursier/cache/ArtifactError$NotFound$.MODULE$:Lcoursier/cache/ArtifactError$NotFound$;
+     229: invokevirtual #926                // Method coursier/cache/ArtifactError$NotFound$.$lessinit$greater$default$2:()Lscala/Option;
+     232: invokespecial #929                // Method coursier/cache/ArtifactError$NotFound."<init>":(Ljava/lang/String;Lscala/Option;)V
+     235: invokespecial #882                // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+     238: invokeinterface #318,  2          // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
+     243: astore        7
+     245: aload         7
+     247: areturn
+     248: goto          251
+     251: new           #661                // class scala/MatchError
+     254: dup
+     255: iload         6
+     257: invokestatic  #523                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+     260: invokespecial #662                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     263: athrow
+
+  public static final java.lang.Object $anonfun$file$10(coursier.cache.MockCache, java.lang.Object, scala.Option);
+    descriptor: (Lcoursier/cache/MockCache;Ljava/lang/Object;Lscala/Option;)Ljava/lang/Object;
+    Code:
+       0: aload_2
+       1: astore        4
+       3: getstatic     #622                // Field scala/None$.MODULE$:Lscala/None$;
+       6: aload         4
+       8: invokevirtual #493                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      11: ifeq          16
+      14: aload_1
+      15: areturn
+      16: goto          19
+      19: aload         4
+      21: instanceof    #616                // class scala/Some
+      24: ifeq          63
+      27: aload         4
+      29: checkcast     #616                // class scala/Some
+      32: astore        5
+      34: aload         5
+      36: invokevirtual #896                // Method scala/Some.value:()Ljava/lang/Object;
+      39: checkcast     #274                // class java/nio/file/Path
+      42: astore        6
+      44: aload_0
+      45: invokevirtual #168                // Method S:()Lcoursier/util/Sync;
+      48: new           #854                // class scala/util/Right
+      51: dup
+      52: aload         6
+      54: invokespecial #855                // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+      57: invokeinterface #318,  2          // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
+      62: areturn
+      63: goto          66
+      66: new           #661                // class scala/MatchError
+      69: dup
+      70: aload         4
+      72: invokespecial #662                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      75: athrow
+
+  public static final java.io.File $anonfun$file$11(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Ljava/io/File;
+    Code:
+       0: aload_0
+       1: invokeinterface #939,  1          // InterfaceMethod java/nio/file/Path.toFile:()Ljava/io/File;
+       6: areturn
+
+  public coursier.cache.MockCache(java.nio.file.Path, scala.collection.immutable.Seq<java.nio.file.Path>, boolean, java.util.concurrent.ExecutorService, coursier.util.Sync<F>, scala.Function1<coursier.util.Artifact, java.lang.Object>, scala.Option<java.net.Proxy>, scala.Option<java.nio.file.Path>, scala.Function1<coursier.util.Artifact, java.lang.Object>, java.util.concurrent.ConcurrentHashMap<java.lang.String, coursier.cache.ArtifactError>);
+    descriptor: (Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #137                // Field base:Ljava/nio/file/Path;
+       5: aload_0
+       6: aload_2
+       7: putfield      #140                // Field extraData:Lscala/collection/immutable/Seq;
+      10: aload_0
+      11: iload_3
+      12: putfield      #142                // Field writeMissing:Z
+      15: aload_0
+      16: aload         4
+      18: putfield      #145                // Field pool:Ljava/util/concurrent/ExecutorService;
+      21: aload_0
+      22: aload         5
+      24: putfield      #149                // Field S:Lcoursier/util/Sync;
+      27: aload_0
+      28: aload         6
+      30: putfield      #152                // Field dummyArtifact:Lscala/Function1;
+      33: aload_0
+      34: aload         7
+      36: putfield      #156                // Field proxy:Lscala/Option;
+      39: aload_0
+      40: aload         8
+      42: putfield      #159                // Field baseChangingOpt:Lscala/Option;
+      45: aload_0
+      46: aload         9
+      48: putfield      #161                // Field replaceByNames:Lscala/Function1;
+      51: aload_0
+      52: aload         10
+      54: putfield      #165                // Field failsWhenWritingMissing:Ljava/util/concurrent/ConcurrentHashMap;
+      57: aload_0
+      58: invokespecial #941                // Method coursier/cache/Cache."<init>":()V
+      61: aload_0
+      62: invokestatic  #945                // InterfaceMethod scala/Product.$init$:(Lscala/Product;)V
+      65: return
+
+  public coursier.cache.MockCache(java.nio.file.Path, scala.collection.immutable.Seq<java.nio.file.Path>, boolean, java.util.concurrent.ExecutorService, coursier.util.Sync<F>, scala.Function1<coursier.util.Artifact, java.lang.Object>, scala.Option<java.net.Proxy>);
+    descriptor: (Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: iload_3
+       4: aload         4
+       6: aload         5
+       8: aload         6
+      10: aload         7
+      12: getstatic     #622                // Field scala/None$.MODULE$:Lscala/None$;
+      15: new           #23                 // class coursier/cache/MockCache$$anonfun$$lessinit$greater$1
+      18: dup
+      19: invokespecial #948                // Method coursier/cache/MockCache$$anonfun$$lessinit$greater$1."<init>":()V
+      22: new           #500                // class java/util/concurrent/ConcurrentHashMap
+      25: dup
+      26: invokespecial #949                // Method java/util/concurrent/ConcurrentHashMap."<init>":()V
+      29: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      32: return
+
+  public coursier.cache.MockCache(java.nio.file.Path, scala.collection.immutable.Seq<java.nio.file.Path>, boolean, java.util.concurrent.ExecutorService, coursier.util.Sync<F>, scala.Function1<coursier.util.Artifact, java.lang.Object>);
+    descriptor: (Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: iload_3
+       4: aload         4
+       6: aload         5
+       8: aload         6
+      10: getstatic     #622                // Field scala/None$.MODULE$:Lscala/None$;
+      13: getstatic     #622                // Field scala/None$.MODULE$:Lscala/None$;
+      16: new           #25                 // class coursier/cache/MockCache$$anonfun$$lessinit$greater$2
+      19: dup
+      20: invokespecial #952                // Method coursier/cache/MockCache$$anonfun$$lessinit$greater$2."<init>":()V
+      23: new           #500                // class java/util/concurrent/ConcurrentHashMap
+      26: dup
+      27: invokespecial #949                // Method java/util/concurrent/ConcurrentHashMap."<init>":()V
+      30: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      33: return
+
+  public coursier.cache.MockCache(java.nio.file.Path, scala.collection.immutable.Seq<java.nio.file.Path>, boolean, java.util.concurrent.ExecutorService, coursier.util.Sync<F>);
+    descriptor: (Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: iload_3
+       4: aload         4
+       6: aload         5
+       8: new           #27                 // class coursier/cache/MockCache$$anonfun$$lessinit$greater$3
+      11: dup
+      12: invokespecial #955                // Method coursier/cache/MockCache$$anonfun$$lessinit$greater$3."<init>":()V
+      15: getstatic     #622                // Field scala/None$.MODULE$:Lscala/None$;
+      18: getstatic     #622                // Field scala/None$.MODULE$:Lscala/None$;
+      21: new           #29                 // class coursier/cache/MockCache$$anonfun$$lessinit$greater$4
+      24: dup
+      25: invokespecial #956                // Method coursier/cache/MockCache$$anonfun$$lessinit$greater$4."<init>":()V
+      28: new           #500                // class java/util/concurrent/ConcurrentHashMap
+      31: dup
+      32: invokespecial #949                // Method java/util/concurrent/ConcurrentHashMap."<init>":()V
+      35: invokespecial #443                // Method "<init>":(Ljava/nio/file/Path;Lscala/collection/immutable/Seq;ZLjava/util/concurrent/ExecutorService;Lcoursier/util/Sync;Lscala/Function1;Lscala/Option;Lscala/Option;Lscala/Function1;Ljava/util/concurrent/ConcurrentHashMap;)V
+      38: return
+
+  public static final java.lang.Object $anonfun$file$7$adapted(coursier.cache.MockCache, java.nio.file.Path, coursier.util.Artifact, java.lang.Object);
+    descriptor: (Lcoursier/cache/MockCache;Ljava/nio/file/Path;Lcoursier/util/Artifact;Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: invokestatic  #744                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+       7: invokestatic  #958                // Method $anonfun$file$7:(Lcoursier/cache/MockCache;Ljava/nio/file/Path;Lcoursier/util/Artifact;Z)Ljava/lang/Object;
+      10: areturn
+
+  public static final scala.Option $anonfun$file$5$adapted(java.nio.file.Path, java.lang.Object);
+    descriptor: (Ljava/nio/file/Path;Ljava/lang/Object;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #744                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+       5: invokestatic  #960                // Method $anonfun$file$5:(Ljava/nio/file/Path;Z)Lscala/Option;
+       8: areturn
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #972,  0            // InvokeDynamic #16:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

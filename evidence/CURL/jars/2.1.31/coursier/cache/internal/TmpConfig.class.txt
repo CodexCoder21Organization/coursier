@@ -1,0 +1,9 @@
+Compiled from "TmpConfig.scala"
+public final class coursier.cache.internal.TmpConfig {
+  public static scala.cli.config.Key<scala.collection.immutable.List<coursier.credentials.DirectCredentials>> credentialsKey();
+    descriptor: ()Lscala/cli/config/Key;
+    Code:
+       0: getstatic     #26                 // Field coursier/cache/internal/TmpConfig$.MODULE$:Lcoursier/cache/internal/TmpConfig$;
+       3: invokevirtual #28                 // Method coursier/cache/internal/TmpConfig$.credentialsKey:()Lscala/cli/config/Key;
+       6: areturn
+}

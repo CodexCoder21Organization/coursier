@@ -1,0 +1,30 @@
+Compiled from "CachePolicy.scala"
+public class coursier.cache.CachePolicy$NoChanging$ implements java.io.Serializable {
+  public static final coursier.cache.CachePolicy$NoChanging$ MODULE$;
+    descriptor: Lcoursier/cache/CachePolicy$NoChanging$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/CachePolicy$NoChanging$
+       3: dup
+       4: invokespecial #29                 // Method "<init>":()V
+       7: putstatic     #31                 // Field MODULE$:Lcoursier/cache/CachePolicy$NoChanging$;
+      10: return
+
+  private java.lang.Object writeReplace();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: new           #35                 // class scala/runtime/ModuleSerializationProxy
+       3: dup
+       4: ldc           #2                  // class coursier/cache/CachePolicy$NoChanging$
+       6: invokespecial #38                 // Method scala/runtime/ModuleSerializationProxy."<init>":(Ljava/lang/Class;)V
+       9: areturn
+
+  public coursier.cache.CachePolicy$NoChanging$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #40                 // Method java/lang/Object."<init>":()V
+       4: return
+}

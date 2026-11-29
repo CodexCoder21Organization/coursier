@@ -1,0 +1,39 @@
+Compiled from "Cache.scala"
+public abstract class coursier.cache.Cache<F> extends coursier.cache.PlatformCache<F> {
+  public static coursier.cache.Cache<coursier.util.Task> default();
+    descriptor: ()Lcoursier/cache/Cache;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/Cache$.MODULE$:Lcoursier/cache/Cache$;
+       3: invokevirtual #20                 // Method coursier/cache/Cache$.default:()Lcoursier/cache/Cache;
+       6: areturn
+
+  public abstract scala.Function1<coursier.util.Artifact, coursier.util.EitherT<F, java.lang.String, java.lang.String>> fetch();
+    descriptor: ()Lscala/Function1;
+
+  public scala.collection.immutable.Seq<scala.Function1<coursier.util.Artifact, coursier.util.EitherT<F, java.lang.String, java.lang.String>>> fetchs();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: new           #28                 // class scala/collection/immutable/$colon$colon
+       3: dup
+       4: aload_0
+       5: invokevirtual #30                 // Method fetch:()Lscala/Function1;
+       8: getstatic     #35                 // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      11: invokespecial #39                 // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      14: areturn
+
+  public abstract scala.concurrent.ExecutionContext ec();
+    descriptor: ()Lscala/concurrent/ExecutionContext;
+
+  public scala.Option<coursier.cache.CacheLogger> loggerOpt();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #51                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public coursier.cache.Cache();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #54                 // Method coursier/cache/PlatformCache."<init>":()V
+       4: return
+}

@@ -1,0 +1,59 @@
+Compiled from "Task.scala"
+public final class coursier.util.Task$$anon$1 implements java.lang.Runnable {
+  private final scala.Function1 $this$4;
+    descriptor: Lscala/Function1;
+
+  private final scala.concurrent.ExecutionContext ec$3;
+    descriptor: Lscala/concurrent/ExecutionContext;
+
+  private final scala.concurrent.Promise p$1;
+    descriptor: Lscala/concurrent/Promise;
+
+  public void run();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: getfield      #27                 // Field $this$4:Lscala/Function1;
+       4: aload_0
+       5: getfield      #29                 // Field ec$3:Lscala/concurrent/ExecutionContext;
+       8: invokeinterface #35,  2           // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+      13: checkcast     #37                 // class scala/concurrent/Future
+      16: aload_0
+      17: invokedynamic #57,  0             // InvokeDynamic #0:apply:(Lcoursier/util/Task$$anon$1;)Lscala/Function1;
+      22: aload_0
+      23: getfield      #29                 // Field ec$3:Lscala/concurrent/ExecutionContext;
+      26: invokeinterface #61,  3           // InterfaceMethod scala/concurrent/Future.onComplete:(Lscala/Function1;Lscala/concurrent/ExecutionContext;)V
+      31: return
+
+  public static final scala.concurrent.Promise $anonfun$run$1(coursier.util.Task$$anon$1, scala.util.Try);
+    descriptor: (Lcoursier/util/Task$$anon$1;Lscala/util/Try;)Lscala/concurrent/Promise;
+    Code:
+       0: aload_0
+       1: getfield      #67                 // Field p$1:Lscala/concurrent/Promise;
+       4: aload_1
+       5: invokeinterface #72,  2           // InterfaceMethod scala/concurrent/Promise.complete:(Lscala/util/Try;)Lscala/concurrent/Promise;
+      10: areturn
+
+  public coursier.util.Task$$anon$1(scala.Function1, scala.concurrent.ExecutionContext, scala.concurrent.Promise);
+    descriptor: (Lscala/Function1;Lscala/concurrent/ExecutionContext;Lscala/concurrent/Promise;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #27                 // Field $this$4:Lscala/Function1;
+       5: aload_0
+       6: aload_2
+       7: putfield      #29                 // Field ec$3:Lscala/concurrent/ExecutionContext;
+      10: aload_0
+      11: aload_3
+      12: putfield      #67                 // Field p$1:Lscala/concurrent/Promise;
+      15: aload_0
+      16: invokespecial #77                 // Method java/lang/Object."<init>":()V
+      19: return
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #89,  0             // InvokeDynamic #1:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

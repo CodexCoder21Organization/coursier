@@ -1,0 +1,98 @@
+--- 2.1.30/coursier/cache/internal/Downloader$DecodingInputStream.class
++++ 2.1.31/coursier/cache/internal/Downloader$DecodingInputStream.class
+@@ -0,0 +1,95 @@
++Compiled from "Downloader.scala"
++public final class coursier.cache.internal.Downloader$DecodingInputStream extends java.io.FilterInputStream {
++private final java.io.InputStream underlying;
++descriptor: Ljava/io/InputStream;
++
++private final java.lang.String encoding;
++descriptor: Ljava/lang/String;
++
++private final java.lang.String url;
++descriptor: Ljava/lang/String;
++
++private final coursier.cache.internal.Downloader$ResponseInputStream response;
++descriptor: Lcoursier/cache/internal/Downloader$ResponseInputStream;
++
++public int read();
++descriptor: ()I
++Code:
++0: getstatic #CP // Field coursier/cache/internal/Downloader$.MODULE$:Lcoursier/cache/internal/Downloader$;
++3: aload_0
++4: getfield #CP // Field encoding:Ljava/lang/String;
++7: aload_0
++8: getfield #CP // Field url:Ljava/lang/String;
++11: aload_0
++12: getfield #CP // Field response:Lcoursier/cache/internal/Downloader$ResponseInputStream;
++15: aload_0
++16: invokedynamic #CP, 0 // InvokeDynamic #0:apply$mcI$sp:(Lcoursier/cache/internal/Downloader$DecodingInputStream;)Lscala/runtime/java8/JFunction0$mcI$sp;
++21: invokevirtual #CP // Method coursier/cache/internal/Downloader$.coursier$cache$internal$Downloader$$withDecodingError:(Ljava/lang/String;Ljava/lang/String;Lcoursier/cache/internal/Downloader$ResponseInputStream;Lscala/Function0;)Ljava/lang/Object;
++24: invokestatic #CP // Method scala/runtime/BoxesRunTime.unboxToInt:(Ljava/lang/Object;)I
++27: ireturn
++
++public int read(byte[], int, int);
++descriptor: ([BII)I
++Code:
++0: getstatic #CP // Field coursier/cache/internal/Downloader$.MODULE$:Lcoursier/cache/internal/Downloader$;
++3: aload_0
++4: getfield #CP // Field encoding:Ljava/lang/String;
++7: aload_0
++8: getfield #CP // Field url:Ljava/lang/String;
++11: aload_0
++12: getfield #CP // Field response:Lcoursier/cache/internal/Downloader$ResponseInputStream;
++15: aload_0
++16: aload_1
++17: iload_2
++18: iload_3
++19: invokedynamic #CP, 0 // InvokeDynamic #1:apply$mcI$sp:(Lcoursier/cache/internal/Downloader$DecodingInputStream;[BII)Lscala/runtime/java8/JFunction0$mcI$sp;
++24: invokevirtual #CP // Method coursier/cache/internal/Downloader$.coursier$cache$internal$Downloader$$withDecodingError:(Ljava/lang/String;Ljava/lang/String;Lcoursier/cache/internal/Downloader$ResponseInputStream;Lscala/Function0;)Ljava/lang/Object;
++27: invokestatic #CP // Method scala/runtime/BoxesRunTime.unboxToInt:(Ljava/lang/Object;)I
++30: ireturn
++
++public static final int $anonfun$read$10(coursier.cache.internal.Downloader$DecodingInputStream);
++descriptor: (Lcoursier/cache/internal/Downloader$DecodingInputStream;)I
++Code:
++0: aload_0
++1: getfield #CP // Field underlying:Ljava/io/InputStream;
++4: invokevirtual #CP // Method java/io/InputStream.read:()I
++7: ireturn
++
++public static final int $anonfun$read$11(coursier.cache.internal.Downloader$DecodingInputStream, byte[], int, int);
++descriptor: (Lcoursier/cache/internal/Downloader$DecodingInputStream;[BII)I
++Code:
++0: aload_0
++1: getfield #CP // Field underlying:Ljava/io/InputStream;
++4: aload_1
++5: iload_2
++6: iload_3
++7: invokevirtual #CP // Method java/io/InputStream.read:([BII)I
++10: ireturn
++
++public coursier.cache.internal.Downloader$DecodingInputStream(java.io.InputStream, java.lang.String, java.lang.String, coursier.cache.internal.Downloader$ResponseInputStream);
++descriptor: (Ljava/io/InputStream;Ljava/lang/String;Ljava/lang/String;Lcoursier/cache/internal/Downloader$ResponseInputStream;)V
++Code:
++0: aload_0
++1: aload_1
++2: putfield #CP // Field underlying:Ljava/io/InputStream;
++5: aload_0
++6: aload_2
++7: putfield #CP // Field encoding:Ljava/lang/String;
++10: aload_0
++11: aload_3
++12: putfield #CP // Field url:Ljava/lang/String;
++15: aload_0
++16: aload 4
++18: putfield #CP // Field response:Lcoursier/cache/internal/Downloader$ResponseInputStream;
++21: aload_0
++22: aload_1
++23: invokespecial #CP // Method java/io/FilterInputStream."<init>":(Ljava/io/InputStream;)V
++26: return
++
++private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
++descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
++Code:
++0: aload_0
++1: invokedynamic #CP, 0 // InvokeDynamic #2:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
++6: areturn
++}

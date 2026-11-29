@@ -1,0 +1,618 @@
+--- 2.1.30/coursier/cache/internal/GzipInputStream.class
++++ 2.1.31/coursier/cache/internal/GzipInputStream.class
+@@ -0,0 +1,615 @@
++Compiled from "GzipInputStream.scala"
++public final class coursier.cache.internal.GzipInputStream extends java.io.InputStream {
++  private final java.io.PushbackInputStream input;
++    descriptor: Ljava/io/PushbackInputStream;
++
++  private final byte[] buffer;
++    descriptor: [B
++
++  private final byte[] single;
++    descriptor: [B
++
++  private final java.util.zip.CRC32 crc;
++    descriptor: Ljava/util/zip/CRC32;
++
++  private int size;
++    descriptor: I
++
++  private boolean ended;
++    descriptor: Z
++
++  private boolean closed;
++    descriptor: Z
++
++  private final java.util.zip.Inflater inflater;
++    descriptor: Ljava/util/zip/Inflater;
++
++  private java.io.PushbackInputStream input();
++    descriptor: ()Ljava/io/PushbackInputStream;
++    Code:
++       0: aload_0
++       1: getfield      #30                 // Field input:Ljava/io/PushbackInputStream;
++       4: areturn
++
++  private byte[] buffer();
++    descriptor: ()[B
++    Code:
++       0: aload_0
++       1: getfield      #35                 // Field buffer:[B
++       4: areturn
++
++  private byte[] single();
++    descriptor: ()[B
++    Code:
++       0: aload_0
++       1: getfield      #37                 // Field single:[B
++       4: areturn
++
++  private java.util.zip.CRC32 crc();
++    descriptor: ()Ljava/util/zip/CRC32;
++    Code:
++       0: aload_0
++       1: getfield      #40                 // Field crc:Ljava/util/zip/CRC32;
++       4: areturn
++
++  private int size();
++    descriptor: ()I
++    Code:
++       0: aload_0
++       1: getfield      #43                 // Field size:I
++       4: ireturn
++
++  private void size_$eq(int);
++    descriptor: (I)V
++    Code:
++       0: aload_0
++       1: iload_1
++       2: putfield      #43                 // Field size:I
++       5: return
++
++  private boolean ended();
++    descriptor: ()Z
++    Code:
++       0: aload_0
++       1: getfield      #49                 // Field ended:Z
++       4: ireturn
++
++  private void ended_$eq(boolean);
++    descriptor: (Z)V
++    Code:
++       0: aload_0
++       1: iload_1
++       2: putfield      #49                 // Field ended:Z
++       5: return
++
++  private boolean closed();
++    descriptor: ()Z
++    Code:
++       0: aload_0
++       1: getfield      #53                 // Field closed:Z
++       4: ireturn
++
++  private void closed_$eq(boolean);
++    descriptor: (Z)V
++    Code:
++       0: aload_0
++       1: iload_1
++       2: putfield      #53                 // Field closed:Z
++       5: return
++
++  private java.util.zip.Inflater inflater();
++    descriptor: ()Ljava/util/zip/Inflater;
++    Code:
++       0: aload_0
++       1: getfield      #57                 // Field inflater:Ljava/util/zip/Inflater;
++       4: areturn
++
++  private int requiredByte();
++    descriptor: ()I
++    Code:
++       0: aload_0
++       1: invokespecial #60                 // Method input:()Ljava/io/PushbackInputStream;
++       4: invokevirtual #65                 // Method java/io/PushbackInputStream.read:()I
++       7: istore_1
++       8: iload_1
++       9: iconst_0
++      10: if_icmpge     21
++      13: new           #67                 // class java/io/EOFException
++      16: dup
++      17: invokespecial #71                 // Method java/io/EOFException."<init>":()V
++      20: athrow
++      21: iload_1
++      22: ireturn
++
++  private int unsignedShort();
++    descriptor: ()I
++    Code:
++       0: aload_0
++       1: invokespecial #75                 // Method requiredByte:()I
++       4: istore_1
++       5: iload_1
++       6: aload_0
++       7: invokespecial #75                 // Method requiredByte:()I
++      10: bipush        8
++      12: ishl
++      13: ior
++      14: ireturn
++
++  private long unsignedInt();
++    descriptor: ()J
++    Code:
++       0: aload_0
++       1: invokespecial #80                 // Method unsignedShort:()I
++       4: i2l
++       5: lstore_1
++       6: lload_1
++       7: aload_0
++       8: invokespecial #80                 // Method unsignedShort:()I
++      11: i2l
++      12: bipush        16
++      14: lshl
++      15: lor
++      16: lreturn
++
++  private void readHeader(int);
++    descriptor: (I)V
++    Code:
++       0: aload_0
++       1: invokespecial #85                 // Method crc:()Ljava/util/zip/CRC32;
++       4: invokevirtual #90                 // Method java/util/zip/CRC32.reset:()V
++       7: aload_0
++       8: invokespecial #85                 // Method crc:()Ljava/util/zip/CRC32;
++      11: iload_1
++      12: invokevirtual #93                 // Method java/util/zip/CRC32.update:(I)V
++      15: iload_1
++      16: aload_0
++      17: invokespecial #96                 // Method headerByte$1:()I
++      20: bipush        8
++      22: ishl
++      23: ior
++      24: ldc           #97                 // int 35615
++      26: if_icmpeq     39
++      29: new           #99                 // class java/util/zip/ZipException
++      32: dup
++      33: ldc           #101                // String Not in GZIP format
++      35: invokespecial #104                // Method java/util/zip/ZipException."<init>":(Ljava/lang/String;)V
++      38: athrow
++      39: aload_0
++      40: invokespecial #96                 // Method headerByte$1:()I
++      43: bipush        8
++      45: if_icmpeq     58
++      48: new           #99                 // class java/util/zip/ZipException
++      51: dup
++      52: ldc           #106                // String Unsupported compression method
++      54: invokespecial #104                // Method java/util/zip/ZipException."<init>":(Ljava/lang/String;)V
++      57: athrow
++      58: aload_0
++      59: invokespecial #96                 // Method headerByte$1:()I
++      62: istore_2
++      63: iload_2
++      64: sipush        224
++      67: iand
++      68: iconst_0
++      69: if_icmpeq     101
++      72: new           #99                 // class java/util/zip/ZipException
++      75: dup
++      76: new           #108                // class java/lang/StringBuilder
++      79: dup
++      80: ldc           #109                // int 24
++      82: invokespecial #111                // Method java/lang/StringBuilder."<init>":(I)V
++      85: ldc           #113                // String Unsupported GZIP flags:
++      87: invokevirtual #117                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++      90: iload_2
++      91: invokevirtual #120                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
++      94: invokevirtual #124                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
++      97: invokespecial #104                // Method java/util/zip/ZipException."<init>":(Ljava/lang/String;)V
++     100: athrow
++     101: getstatic     #130                // Field scala/runtime/RichInt$.MODULE$:Lscala/runtime/RichInt$;
++     104: getstatic     #135                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++     107: iconst_0
++     108: invokevirtual #139                // Method scala/Predef$.intWrapper:(I)I
++     111: bipush        6
++     113: invokevirtual #143                // Method scala/runtime/RichInt$.until$extension:(II)Lscala/collection/immutable/Range;
++     116: aload_0
++     117: invokedynamic #161,  0            // InvokeDynamic #0:apply$mcII$sp:(Lcoursier/cache/internal/GzipInputStream;)Lscala/runtime/java8/JFunction1$mcII$sp;
++     122: invokevirtual #167                // Method scala/collection/immutable/Range.foreach:(Lscala/Function1;)V
++     125: iload_2
++     126: iconst_4
++     127: iand
++     128: iconst_0
++     129: if_icmpeq     175
++     132: aload_0
++     133: invokespecial #96                 // Method headerByte$1:()I
++     136: istore_3
++     137: iload_3
++     138: aload_0
++     139: invokespecial #96                 // Method headerByte$1:()I
++     142: bipush        8
++     144: ishl
++     145: ior
++     146: istore        4
++     148: getstatic     #130                // Field scala/runtime/RichInt$.MODULE$:Lscala/runtime/RichInt$;
++     151: getstatic     #135                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++     154: iconst_0
++     155: invokevirtual #139                // Method scala/Predef$.intWrapper:(I)I
++     158: iload         4
++     160: invokevirtual #143                // Method scala/runtime/RichInt$.until$extension:(II)Lscala/collection/immutable/Range;
++     163: aload_0
++     164: invokedynamic #172,  0            // InvokeDynamic #1:apply$mcII$sp:(Lcoursier/cache/internal/GzipInputStream;)Lscala/runtime/java8/JFunction1$mcII$sp;
++     169: invokevirtual #167                // Method scala/collection/immutable/Range.foreach:(Lscala/Function1;)V
++     172: goto          175
++     175: iload_2
++     176: bipush        8
++     178: iand
++     179: iconst_0
++     180: if_icmpeq     197
++     183: aload_0
++     184: invokespecial #96                 // Method headerByte$1:()I
++     187: iconst_0
++     188: if_icmpeq     194
++     191: goto          183
++     194: goto          197
++     197: iload_2
++     198: bipush        16
++     200: iand
++     201: iconst_0
++     202: if_icmpeq     219
++     205: aload_0
++     206: invokespecial #96                 // Method headerByte$1:()I
++     209: iconst_0
++     210: if_icmpeq     216
++     213: goto          205
++     216: goto          219
++     219: iload_2
++     220: iconst_2
++     221: iand
++     222: iconst_0
++     223: if_icmpeq     262
++     226: aload_0
++     227: invokespecial #85                 // Method crc:()Ljava/util/zip/CRC32;
++     230: invokevirtual #175                // Method java/util/zip/CRC32.getValue:()J
++     233: ldc2_w        #176                // long 65535l
++     236: land
++     237: l2i
++     238: istore        5
++     240: aload_0
++     241: invokespecial #80                 // Method unsignedShort:()I
++     244: iload         5
++     246: if_icmpeq     259
++     249: new           #99                 // class java/util/zip/ZipException
++     252: dup
++     253: ldc           #179                // String Corrupt GZIP header
++     255: invokespecial #104                // Method java/util/zip/ZipException."<init>":(Ljava/lang/String;)V
++     258: athrow
++     259: goto          262
++     262: aload_0
++     263: invokespecial #85                 // Method crc:()Ljava/util/zip/CRC32;
++     266: invokevirtual #90                 // Method java/util/zip/CRC32.reset:()V
++     269: return
++
++  public int read();
++    descriptor: ()I
++    Code:
++       0: aload_0
++       1: aload_0
++       2: invokespecial #184                // Method single:()[B
++       5: iconst_0
++       6: iconst_1
++       7: invokevirtual #187                // Method read:([BII)I
++      10: istore_1
++      11: iload_1
++      12: iconst_0
++      13: if_icmpge     18
++      16: iconst_m1
++      17: ireturn
++      18: aload_0
++      19: invokespecial #184                // Method single:()[B
++      22: iconst_0
++      23: baload
++      24: sipush        255
++      27: iand
++      28: ireturn
++
++  public int read(byte[], int, int);
++    descriptor: ([BII)I
++    Code:
++       0: aload_0
++       1: invokespecial #193                // Method closed:()Z
++       4: ifeq          17
++       7: new           #195                // class java/io/IOException
++      10: dup
++      11: ldc           #197                // String Stream closed
++      13: invokespecial #198                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
++      16: athrow
++      17: iload_2
++      18: iconst_0
++      19: if_icmplt     35
++      22: iload_3
++      23: iconst_0
++      24: if_icmplt     35
++      27: iload_2
++      28: aload_1
++      29: arraylength
++      30: iload_3
++      31: isub
++      32: if_icmple     43
++      35: new           #200                // class java/lang/IndexOutOfBoundsException
++      38: dup
++      39: invokespecial #201                // Method java/lang/IndexOutOfBoundsException."<init>":()V
++      42: athrow
++      43: iload_3
++      44: iconst_0
++      45: if_icmpne     50
++      48: iconst_0
++      49: ireturn
++      50: aload_0
++      51: invokespecial #203                // Method ended:()Z
++      54: ifne          366
++      57: aload_0
++      58: invokespecial #205                // Method inflater:()Ljava/util/zip/Inflater;
++      61: aload_1
++      62: iload_2
++      63: iload_3
++      64: invokevirtual #210                // Method java/util/zip/Inflater.inflate:([BII)I
++      67: goto          114
++      70: astore        5
++      72: new           #99                 // class java/util/zip/ZipException
++      75: dup
++      76: getstatic     #215                // Field scala/Option$.MODULE$:Lscala/Option$;
++      79: aload         5
++      81: invokevirtual #218                // Method java/util/zip/DataFormatException.getMessage:()Ljava/lang/String;
++      84: invokevirtual #222                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
++      87: invokedynamic #233,  0            // InvokeDynamic #2:apply:()Lscala/Function0;
++      92: invokevirtual #239                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
++      95: checkcast     #241                // class java/lang/String
++      98: invokespecial #104                // Method java/util/zip/ZipException."<init>":(Ljava/lang/String;)V
++     101: astore        6
++     103: aload         6
++     105: aload         5
++     107: invokevirtual #245                // Method java/util/zip/ZipException.initCause:(Ljava/lang/Throwable;)Ljava/lang/Throwable;
++     110: pop
++     111: aload         6
++     113: athrow
++     114: istore        4
++     116: iload         4
++     118: iconst_0
++     119: if_icmple     136
++     122: aload_0
++     123: invokespecial #85                 // Method crc:()Ljava/util/zip/CRC32;
++     126: aload_1
++     127: iload_2
++     128: iload         4
++     130: invokevirtual #248                // Method java/util/zip/CRC32.update:([BII)V
++     133: iload         4
++     135: ireturn
++     136: aload_0
++     137: invokespecial #205                // Method inflater:()Ljava/util/zip/Inflater;
++     140: invokevirtual #251                // Method java/util/zip/Inflater.finished:()Z
++     143: ifeq          276
++     146: aload_0
++     147: invokespecial #205                // Method inflater:()Ljava/util/zip/Inflater;
++     150: invokevirtual #254                // Method java/util/zip/Inflater.getRemaining:()I
++     153: istore        7
++     155: iload         7
++     157: iconst_0
++     158: if_icmple     184
++     161: aload_0
++     162: invokespecial #60                 // Method input:()Ljava/io/PushbackInputStream;
++     165: aload_0
++     166: invokespecial #256                // Method buffer:()[B
++     169: aload_0
++     170: invokespecial #258                // Method size:()I
++     173: iload         7
++     175: isub
++     176: iload         7
++     178: invokevirtual #261                // Method java/io/PushbackInputStream.unread:([BII)V
++     181: goto          184
++     184: aload_0
++     185: invokespecial #263                // Method unsignedInt:()J
++     188: lstore        8
++     190: aload_0
++     191: invokespecial #263                // Method unsignedInt:()J
++     194: lstore        10
++     196: lload         8
++     198: aload_0
++     199: invokespecial #85                 // Method crc:()Ljava/util/zip/CRC32;
++     202: invokevirtual #175                // Method java/util/zip/CRC32.getValue:()J
++     205: lcmp
++     206: ifne          226
++     209: lload         10
++     211: aload_0
++     212: invokespecial #205                // Method inflater:()Ljava/util/zip/Inflater;
++     215: invokevirtual #266                // Method java/util/zip/Inflater.getBytesWritten:()J
++     218: ldc2_w        #267                // long 4294967295l
++     221: land
++     222: lcmp
++     223: ifeq          237
++     226: new           #99                 // class java/util/zip/ZipException
++     229: dup
++     230: ldc_w         #270                // String Corrupt GZIP trailer
++     233: invokespecial #104                // Method java/util/zip/ZipException."<init>":(Ljava/lang/String;)V
++     236: athrow
++     237: aload_0
++     238: invokespecial #60                 // Method input:()Ljava/io/PushbackInputStream;
++     241: invokevirtual #65                 // Method java/io/PushbackInputStream.read:()I
++     244: istore        12
++     246: iload         12
++     248: iconst_0
++     249: if_icmpge     260
++     252: aload_0
++     253: iconst_1
++     254: invokespecial #272                // Method ended_$eq:(Z)V
++     257: goto          363
++     260: aload_0
++     261: iload         12
++     263: invokespecial #274                // Method readHeader:(I)V
++     266: aload_0
++     267: invokespecial #205                // Method inflater:()Ljava/util/zip/Inflater;
++     270: invokevirtual #275                // Method java/util/zip/Inflater.reset:()V
++     273: goto          363
++     276: aload_0
++     277: invokespecial #205                // Method inflater:()Ljava/util/zip/Inflater;
++     280: invokevirtual #278                // Method java/util/zip/Inflater.needsDictionary:()Z
++     283: ifeq          297
++     286: new           #99                 // class java/util/zip/ZipException
++     289: dup
++     290: ldc_w         #280                // String Unexpected gzip dictionary request
++     293: invokespecial #104                // Method java/util/zip/ZipException."<init>":(Ljava/lang/String;)V
++     296: athrow
++     297: aload_0
++     298: invokespecial #205                // Method inflater:()Ljava/util/zip/Inflater;
++     301: invokevirtual #283                // Method java/util/zip/Inflater.needsInput:()Z
++     304: ifeq          363
++     307: aload_0
++     308: aload_0
++     309: invokespecial #60                 // Method input:()Ljava/io/PushbackInputStream;
++     312: aload_0
++     313: invokespecial #256                // Method buffer:()[B
++     316: iconst_0
++     317: aload_0
++     318: invokespecial #256                // Method buffer:()[B
++     321: arraylength
++     322: invokevirtual #284                // Method java/io/PushbackInputStream.read:([BII)I
++     325: invokespecial #286                // Method size_$eq:(I)V
++     328: aload_0
++     329: invokespecial #258                // Method size:()I
++     332: iconst_0
++     333: if_icmpge     344
++     336: new           #67                 // class java/io/EOFException
++     339: dup
++     340: invokespecial #71                 // Method java/io/EOFException."<init>":()V
++     343: athrow
++     344: aload_0
++     345: invokespecial #205                // Method inflater:()Ljava/util/zip/Inflater;
++     348: aload_0
++     349: invokespecial #256                // Method buffer:()[B
++     352: iconst_0
++     353: aload_0
++     354: invokespecial #258                // Method size:()I
++     357: invokevirtual #289                // Method java/util/zip/Inflater.setInput:([BII)V
++     360: goto          363
++     363: goto          50
++     366: iconst_m1
++     367: ireturn
++    Exception table:
++       from    to  target type
++          57    67    70   Class java/util/zip/DataFormatException
++
++  public void close();
++    descriptor: ()V
++    Code:
++       0: aload_0
++       1: invokespecial #193                // Method closed:()Z
++       4: ifne          40
++       7: aload_0
++       8: iconst_1
++       9: invokespecial #300                // Method closed_$eq:(Z)V
++      12: aload_0
++      13: invokespecial #205                // Method inflater:()Ljava/util/zip/Inflater;
++      16: invokevirtual #303                // Method java/util/zip/Inflater.end:()V
++      19: goto          32
++      22: astore_1
++      23: aload_0
++      24: invokespecial #60                 // Method input:()Ljava/io/PushbackInputStream;
++      27: invokevirtual #305                // Method java/io/PushbackInputStream.close:()V
++      30: aload_1
++      31: athrow
++      32: aload_0
++      33: invokespecial #60                 // Method input:()Ljava/io/PushbackInputStream;
++      36: invokevirtual #305                // Method java/io/PushbackInputStream.close:()V
++      39: return
++      40: return
++    Exception table:
++       from    to  target type
++          12    22    22   any
++
++  private final int headerByte$1();
++    descriptor: ()I
++    Code:
++       0: aload_0
++       1: invokespecial #75                 // Method requiredByte:()I
++       4: istore_1
++       5: aload_0
++       6: invokespecial #85                 // Method crc:()Ljava/util/zip/CRC32;
++       9: iload_1
++      10: invokevirtual #93                 // Method java/util/zip/CRC32.update:(I)V
++      13: iload_1
++      14: ireturn
++
++  public static final int $anonfun$readHeader$1(coursier.cache.internal.GzipInputStream, int);
++    descriptor: (Lcoursier/cache/internal/GzipInputStream;I)I
++    Code:
++       0: iload_1
++       1: istore_3
++       2: aload_0
++       3: invokespecial #96                 // Method headerByte$1:()I
++       6: ireturn
++
++  public static final int $anonfun$readHeader$2(coursier.cache.internal.GzipInputStream, int);
++    descriptor: (Lcoursier/cache/internal/GzipInputStream;I)I
++    Code:
++       0: iload_1
++       1: istore_3
++       2: aload_0
++       3: invokespecial #96                 // Method headerByte$1:()I
++       6: ireturn
++
++  public static final java.lang.String $anonfun$read$1();
++    descriptor: ()Ljava/lang/String;
++    Code:
++       0: ldc_w         #311                // String Invalid gzip data
++       3: areturn
++
++  public coursier.cache.internal.GzipInputStream(java.io.InputStream, int);
++    descriptor: (Ljava/io/InputStream;I)V
++    Code:
++       0: aload_0
++       1: invokespecial #315                // Method java/io/InputStream."<init>":()V
++       4: aload_0
++       5: new           #62                 // class java/io/PushbackInputStream
++       8: dup
++       9: aload_1
++      10: iload_2
++      11: invokespecial #317                // Method java/io/PushbackInputStream."<init>":(Ljava/io/InputStream;I)V
++      14: putfield      #30                 // Field input:Ljava/io/PushbackInputStream;
++      17: aload_0
++      18: iload_2
++      19: newarray       byte
++      21: putfield      #35                 // Field buffer:[B
++      24: aload_0
++      25: iconst_1
++      26: newarray       byte
++      28: putfield      #37                 // Field single:[B
++      31: aload_0
++      32: new           #87                 // class java/util/zip/CRC32
++      35: dup
++      36: invokespecial #318                // Method java/util/zip/CRC32."<init>":()V
++      39: putfield      #40                 // Field crc:Ljava/util/zip/CRC32;
++      42: aload_0
++      43: iconst_0
++      44: putfield      #43                 // Field size:I
++      47: aload_0
++      48: iconst_0
++      49: putfield      #49                 // Field ended:Z
++      52: aload_0
++      53: iconst_0
++      54: putfield      #53                 // Field closed:Z
++      57: aload_0
++      58: aload_0
++      59: invokespecial #75                 // Method requiredByte:()I
++      62: invokespecial #274                // Method readHeader:(I)V
++      65: aload_0
++      66: new           #207                // class java/util/zip/Inflater
++      69: dup
++      70: iconst_1
++      71: invokespecial #320                // Method java/util/zip/Inflater."<init>":(Z)V
++      74: putfield      #57                 // Field inflater:Ljava/util/zip/Inflater;
++      77: return
++
++  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
++    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
++    Code:
++       0: aload_0
++       1: invokedynamic #333,  0            // InvokeDynamic #3:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
++       6: areturn
++}

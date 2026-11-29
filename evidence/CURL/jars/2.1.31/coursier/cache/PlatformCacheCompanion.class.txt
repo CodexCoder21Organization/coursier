@@ -1,0 +1,61 @@
+Compiled from "PlatformCacheCompanion.scala"
+public abstract class coursier.cache.PlatformCacheCompanion {
+  private coursier.cache.Cache<coursier.util.Task> default;
+    descriptor: Lcoursier/cache/Cache;
+
+  private volatile boolean bitmap$0;
+    descriptor: Z
+
+  private coursier.cache.Cache<coursier.util.Task> default$lzycompute();
+    descriptor: ()Lcoursier/cache/Cache;
+    Code:
+       0: aload_0
+       1: dup
+       2: astore_1
+       3: monitorenter
+       4: aload_0
+       5: getfield      #18                 // Field bitmap$0:Z
+       8: ifne          35
+      11: aload_0
+      12: getstatic     #24                 // Field coursier/cache/FileCache$.MODULE$:Lcoursier/cache/FileCache$;
+      15: getstatic     #24                 // Field coursier/cache/FileCache$.MODULE$:Lcoursier/cache/FileCache$;
+      18: invokevirtual #28                 // Method coursier/cache/FileCache$.apply$default$1:()Lcoursier/util/Sync;
+      21: invokevirtual #32                 // Method coursier/cache/FileCache$.apply:(Lcoursier/util/Sync;)Lcoursier/cache/FileCache;
+      24: invokevirtual #38                 // Method coursier/cache/FileCache.noCredentials:()Lcoursier/cache/FileCache;
+      27: putfield      #40                 // Field default:Lcoursier/cache/Cache;
+      30: aload_0
+      31: iconst_1
+      32: putfield      #18                 // Field bitmap$0:Z
+      35: aload_1
+      36: monitorexit
+      37: goto          43
+      40: aload_1
+      41: monitorexit
+      42: athrow
+      43: aload_0
+      44: getfield      #40                 // Field default:Lcoursier/cache/Cache;
+      47: areturn
+    Exception table:
+       from    to  target type
+           4    35    40   any
+
+  public coursier.cache.Cache<coursier.util.Task> default();
+    descriptor: ()Lcoursier/cache/Cache;
+    Code:
+       0: aload_0
+       1: getfield      #18                 // Field bitmap$0:Z
+       4: ifne          12
+       7: aload_0
+       8: invokespecial #46                 // Method default$lzycompute:()Lcoursier/cache/Cache;
+      11: areturn
+      12: aload_0
+      13: getfield      #40                 // Field default:Lcoursier/cache/Cache;
+      16: areturn
+
+  public coursier.cache.PlatformCacheCompanion();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #50                 // Method java/lang/Object."<init>":()V
+       4: return
+}

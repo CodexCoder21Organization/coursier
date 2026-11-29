@@ -1,0 +1,698 @@
+Compiled from "RefreshInfo.scala"
+public final class coursier.cache.loggers.RefreshInfo$DownloadInfo extends coursier.cache.loggers.RefreshInfo {
+  private final long downloaded;
+    descriptor: J
+
+  private final long previouslyDownloaded;
+    descriptor: J
+
+  private final scala.Option<java.lang.Object> length;
+    descriptor: Lscala/Option;
+
+  private final long startTime;
+    descriptor: J
+
+  private final boolean updateCheck;
+    descriptor: Z
+
+  private final boolean watching;
+    descriptor: Z
+
+  private final boolean success;
+    descriptor: Z
+
+  public long downloaded();
+    descriptor: ()J
+    Code:
+       0: aload_0
+       1: getfield      #25                 // Field downloaded:J
+       4: lreturn
+
+  public long previouslyDownloaded();
+    descriptor: ()J
+    Code:
+       0: aload_0
+       1: getfield      #29                 // Field previouslyDownloaded:J
+       4: lreturn
+
+  public scala.Option<java.lang.Object> length();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: getfield      #33                 // Field length:Lscala/Option;
+       4: areturn
+
+  public long startTime();
+    descriptor: ()J
+    Code:
+       0: aload_0
+       1: getfield      #35                 // Field startTime:J
+       4: lreturn
+
+  public boolean updateCheck();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: getfield      #38                 // Field updateCheck:Z
+       4: ireturn
+
+  public boolean watching();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: getfield      #40                 // Field watching:Z
+       4: ireturn
+
+  public boolean success();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: getfield      #42                 // Field success:Z
+       4: ireturn
+
+  public scala.Option<java.lang.Object> fraction();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokevirtual #45                 // Method length:()Lscala/Option;
+       4: aload_0
+       5: invokedynamic #64,  0             // InvokeDynamic #0:apply$mcDJ$sp:(Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;)Lscala/runtime/java8/JFunction1$mcDJ$sp;
+      10: invokevirtual #70                 // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+      13: areturn
+
+  public scala.Option<java.lang.Object> rate();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: invokestatic  #76                 // Method java/lang/System.currentTimeMillis:()J
+       3: lstore_1
+       4: lload_1
+       5: aload_0
+       6: invokevirtual #78                 // Method startTime:()J
+       9: lcmp
+      10: ifle          48
+      13: new           #80                 // class scala/Some
+      16: dup
+      17: aload_0
+      18: invokevirtual #82                 // Method downloaded:()J
+      21: aload_0
+      22: invokevirtual #84                 // Method previouslyDownloaded:()J
+      25: lsub
+      26: l2d
+      27: invokestatic  #76                 // Method java/lang/System.currentTimeMillis:()J
+      30: aload_0
+      31: invokevirtual #78                 // Method startTime:()J
+      34: lsub
+      35: l2d
+      36: ddiv
+      37: ldc2_w        #85                 // double 1000.0d
+      40: dmul
+      41: invokestatic  #92                 // Method scala/runtime/BoxesRunTime.boxToDouble:(D)Ljava/lang/Double;
+      44: invokespecial #96                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      47: areturn
+      48: getstatic     #102                // Field scala/None$.MODULE$:Lscala/None$;
+      51: areturn
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo withDownloaded(long);
+    descriptor: (J)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+       3: dup
+       4: lload_1
+       5: aload_0
+       6: invokevirtual #84                 // Method previouslyDownloaded:()J
+       9: aload_0
+      10: invokevirtual #45                 // Method length:()Lscala/Option;
+      13: aload_0
+      14: invokevirtual #78                 // Method startTime:()J
+      17: aload_0
+      18: invokevirtual #107                // Method updateCheck:()Z
+      21: aload_0
+      22: invokevirtual #109                // Method watching:()Z
+      25: aload_0
+      26: invokevirtual #111                // Method success:()Z
+      29: invokespecial #114                // Method "<init>":(JJLscala/Option;JZZZ)V
+      32: areturn
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo withPreviouslyDownloaded(long);
+    descriptor: (J)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+       3: dup
+       4: aload_0
+       5: invokevirtual #82                 // Method downloaded:()J
+       8: lload_1
+       9: aload_0
+      10: invokevirtual #45                 // Method length:()Lscala/Option;
+      13: aload_0
+      14: invokevirtual #78                 // Method startTime:()J
+      17: aload_0
+      18: invokevirtual #107                // Method updateCheck:()Z
+      21: aload_0
+      22: invokevirtual #109                // Method watching:()Z
+      25: aload_0
+      26: invokevirtual #111                // Method success:()Z
+      29: invokespecial #114                // Method "<init>":(JJLscala/Option;JZZZ)V
+      32: areturn
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo withLength(scala.Option<java.lang.Object>);
+    descriptor: (Lscala/Option;)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+       3: dup
+       4: aload_0
+       5: invokevirtual #82                 // Method downloaded:()J
+       8: aload_0
+       9: invokevirtual #84                 // Method previouslyDownloaded:()J
+      12: aload_1
+      13: aload_0
+      14: invokevirtual #78                 // Method startTime:()J
+      17: aload_0
+      18: invokevirtual #107                // Method updateCheck:()Z
+      21: aload_0
+      22: invokevirtual #109                // Method watching:()Z
+      25: aload_0
+      26: invokevirtual #111                // Method success:()Z
+      29: invokespecial #114                // Method "<init>":(JJLscala/Option;JZZZ)V
+      32: areturn
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo withStartTime(long);
+    descriptor: (J)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+       3: dup
+       4: aload_0
+       5: invokevirtual #82                 // Method downloaded:()J
+       8: aload_0
+       9: invokevirtual #84                 // Method previouslyDownloaded:()J
+      12: aload_0
+      13: invokevirtual #45                 // Method length:()Lscala/Option;
+      16: lload_1
+      17: aload_0
+      18: invokevirtual #107                // Method updateCheck:()Z
+      21: aload_0
+      22: invokevirtual #109                // Method watching:()Z
+      25: aload_0
+      26: invokevirtual #111                // Method success:()Z
+      29: invokespecial #114                // Method "<init>":(JJLscala/Option;JZZZ)V
+      32: areturn
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo withUpdateCheck(boolean);
+    descriptor: (Z)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+       3: dup
+       4: aload_0
+       5: invokevirtual #82                 // Method downloaded:()J
+       8: aload_0
+       9: invokevirtual #84                 // Method previouslyDownloaded:()J
+      12: aload_0
+      13: invokevirtual #45                 // Method length:()Lscala/Option;
+      16: aload_0
+      17: invokevirtual #78                 // Method startTime:()J
+      20: iload_1
+      21: aload_0
+      22: invokevirtual #109                // Method watching:()Z
+      25: aload_0
+      26: invokevirtual #111                // Method success:()Z
+      29: invokespecial #114                // Method "<init>":(JJLscala/Option;JZZZ)V
+      32: areturn
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo withWatching(boolean);
+    descriptor: (Z)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+       3: dup
+       4: aload_0
+       5: invokevirtual #82                 // Method downloaded:()J
+       8: aload_0
+       9: invokevirtual #84                 // Method previouslyDownloaded:()J
+      12: aload_0
+      13: invokevirtual #45                 // Method length:()Lscala/Option;
+      16: aload_0
+      17: invokevirtual #78                 // Method startTime:()J
+      20: aload_0
+      21: invokevirtual #107                // Method updateCheck:()Z
+      24: iload_1
+      25: aload_0
+      26: invokevirtual #111                // Method success:()Z
+      29: invokespecial #114                // Method "<init>":(JJLscala/Option;JZZZ)V
+      32: areturn
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo withSuccess(boolean);
+    descriptor: (Z)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+       3: dup
+       4: aload_0
+       5: invokevirtual #82                 // Method downloaded:()J
+       8: aload_0
+       9: invokevirtual #84                 // Method previouslyDownloaded:()J
+      12: aload_0
+      13: invokevirtual #45                 // Method length:()Lscala/Option;
+      16: aload_0
+      17: invokevirtual #78                 // Method startTime:()J
+      20: aload_0
+      21: invokevirtual #107                // Method updateCheck:()Z
+      24: aload_0
+      25: invokevirtual #109                // Method watching:()Z
+      28: iload_1
+      29: invokespecial #114                // Method "<init>":(JJLscala/Option;JZZZ)V
+      32: areturn
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: new           #127                // class java/lang/StringBuilder
+       3: dup
+       4: ldc           #129                // String DownloadInfo(
+       6: invokespecial #132                // Method java/lang/StringBuilder."<init>":(Ljava/lang/String;)V
+       9: astore_1
+      10: aload_1
+      11: aload_0
+      12: invokevirtual #82                 // Method downloaded:()J
+      15: invokestatic  #138                // Method java/lang/String.valueOf:(J)Ljava/lang/String;
+      18: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      21: pop
+      22: aload_1
+      23: ldc           #144                // String ,
+      25: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      28: pop
+      29: aload_1
+      30: aload_0
+      31: invokevirtual #84                 // Method previouslyDownloaded:()J
+      34: invokestatic  #138                // Method java/lang/String.valueOf:(J)Ljava/lang/String;
+      37: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      40: pop
+      41: aload_1
+      42: ldc           #144                // String ,
+      44: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      47: pop
+      48: aload_1
+      49: aload_0
+      50: invokevirtual #45                 // Method length:()Lscala/Option;
+      53: invokestatic  #147                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      56: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      59: pop
+      60: aload_1
+      61: ldc           #144                // String ,
+      63: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      66: pop
+      67: aload_1
+      68: aload_0
+      69: invokevirtual #78                 // Method startTime:()J
+      72: invokestatic  #138                // Method java/lang/String.valueOf:(J)Ljava/lang/String;
+      75: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      78: pop
+      79: aload_1
+      80: ldc           #144                // String ,
+      82: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      85: pop
+      86: aload_1
+      87: aload_0
+      88: invokevirtual #107                // Method updateCheck:()Z
+      91: invokestatic  #150                // Method java/lang/String.valueOf:(Z)Ljava/lang/String;
+      94: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      97: pop
+      98: aload_1
+      99: ldc           #144                // String ,
+     101: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     104: pop
+     105: aload_1
+     106: aload_0
+     107: invokevirtual #109                // Method watching:()Z
+     110: invokestatic  #150                // Method java/lang/String.valueOf:(Z)Ljava/lang/String;
+     113: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     116: pop
+     117: aload_1
+     118: ldc           #144                // String ,
+     120: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     123: pop
+     124: aload_1
+     125: aload_0
+     126: invokevirtual #111                // Method success:()Z
+     129: invokestatic  #150                // Method java/lang/String.valueOf:(Z)Ljava/lang/String;
+     132: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     135: pop
+     136: aload_1
+     137: ldc           #152                // String )
+     139: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     142: pop
+     143: aload_1
+     144: invokevirtual #154                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     147: areturn
+
+  public boolean canEqual(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_1
+       1: ifnull        19
+       4: aload_1
+       5: instanceof    #2                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+       8: ifeq          19
+      11: iconst_1
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_0
+       1: aload_1
+       2: if_acmpeq     119
+       5: aload_0
+       6: aload_1
+       7: invokevirtual #163                // Method canEqual:(Ljava/lang/Object;)Z
+      10: ifeq          123
+      13: aload_1
+      14: checkcast     #2                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+      17: astore_2
+      18: iconst_1
+      19: ifeq          123
+      22: aload_0
+      23: invokevirtual #82                 // Method downloaded:()J
+      26: aload_2
+      27: invokevirtual #82                 // Method downloaded:()J
+      30: lcmp
+      31: ifne          123
+      34: aload_0
+      35: invokevirtual #84                 // Method previouslyDownloaded:()J
+      38: aload_2
+      39: invokevirtual #84                 // Method previouslyDownloaded:()J
+      42: lcmp
+      43: ifne          123
+      46: aload_0
+      47: invokevirtual #45                 // Method length:()Lscala/Option;
+      50: aload_2
+      51: invokevirtual #45                 // Method length:()Lscala/Option;
+      54: astore_3
+      55: dup
+      56: ifnonnull     67
+      59: pop
+      60: aload_3
+      61: ifnull        74
+      64: goto          123
+      67: aload_3
+      68: invokevirtual #167                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      71: ifeq          123
+      74: aload_0
+      75: invokevirtual #78                 // Method startTime:()J
+      78: aload_2
+      79: invokevirtual #78                 // Method startTime:()J
+      82: lcmp
+      83: ifne          123
+      86: aload_0
+      87: invokevirtual #107                // Method updateCheck:()Z
+      90: aload_2
+      91: invokevirtual #107                // Method updateCheck:()Z
+      94: if_icmpne     123
+      97: aload_0
+      98: invokevirtual #109                // Method watching:()Z
+     101: aload_2
+     102: invokevirtual #109                // Method watching:()Z
+     105: if_icmpne     123
+     108: aload_0
+     109: invokevirtual #111                // Method success:()Z
+     112: aload_2
+     113: invokevirtual #111                // Method success:()Z
+     116: if_icmpne     123
+     119: iconst_1
+     120: goto          124
+     123: iconst_0
+     124: ireturn
+
+  public int hashCode();
+    descriptor: ()I
+    Code:
+       0: bipush        17
+       2: ldc           #171                // String DownloadInfo
+       4: invokestatic  #177                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+       7: iadd
+       8: istore_1
+       9: bipush        37
+      11: iload_1
+      12: imul
+      13: aload_0
+      14: invokevirtual #82                 // Method downloaded:()J
+      17: invokestatic  #181                // Method scala/runtime/Statics.longHash:(J)I
+      20: iadd
+      21: istore_1
+      22: bipush        37
+      24: iload_1
+      25: imul
+      26: aload_0
+      27: invokevirtual #84                 // Method previouslyDownloaded:()J
+      30: invokestatic  #181                // Method scala/runtime/Statics.longHash:(J)I
+      33: iadd
+      34: istore_1
+      35: bipush        37
+      37: iload_1
+      38: imul
+      39: aload_0
+      40: invokevirtual #45                 // Method length:()Lscala/Option;
+      43: invokestatic  #177                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      46: iadd
+      47: istore_1
+      48: bipush        37
+      50: iload_1
+      51: imul
+      52: aload_0
+      53: invokevirtual #78                 // Method startTime:()J
+      56: invokestatic  #181                // Method scala/runtime/Statics.longHash:(J)I
+      59: iadd
+      60: istore_1
+      61: bipush        37
+      63: iload_1
+      64: imul
+      65: aload_0
+      66: invokevirtual #107                // Method updateCheck:()Z
+      69: ifeq          78
+      72: sipush        1231
+      75: goto          81
+      78: sipush        1237
+      81: iadd
+      82: istore_1
+      83: bipush        37
+      85: iload_1
+      86: imul
+      87: aload_0
+      88: invokevirtual #109                // Method watching:()Z
+      91: ifeq          100
+      94: sipush        1231
+      97: goto          103
+     100: sipush        1237
+     103: iadd
+     104: istore_1
+     105: bipush        37
+     107: iload_1
+     108: imul
+     109: aload_0
+     110: invokevirtual #111                // Method success:()Z
+     113: ifeq          122
+     116: sipush        1231
+     119: goto          125
+     122: sipush        1237
+     125: iadd
+     126: istore_1
+     127: bipush        37
+     129: iload_1
+     130: imul
+     131: ireturn
+
+  private scala.Tuple7<java.lang.Object, java.lang.Object, scala.Option<java.lang.Object>, java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object> tuple();
+    descriptor: ()Lscala/Tuple7;
+    Code:
+       0: new           #188                // class scala/Tuple7
+       3: dup
+       4: aload_0
+       5: invokevirtual #82                 // Method downloaded:()J
+       8: invokestatic  #192                // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
+      11: aload_0
+      12: invokevirtual #84                 // Method previouslyDownloaded:()J
+      15: invokestatic  #192                // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
+      18: aload_0
+      19: invokevirtual #45                 // Method length:()Lscala/Option;
+      22: aload_0
+      23: invokevirtual #78                 // Method startTime:()J
+      26: invokestatic  #192                // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
+      29: aload_0
+      30: invokevirtual #107                // Method updateCheck:()Z
+      33: invokestatic  #196                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      36: aload_0
+      37: invokevirtual #109                // Method watching:()Z
+      40: invokestatic  #196                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      43: aload_0
+      44: invokevirtual #111                // Method success:()Z
+      47: invokestatic  #196                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      50: invokespecial #199                // Method scala/Tuple7."<init>":(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+      53: areturn
+
+  public java.lang.String productPrefix();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #171                // String DownloadInfo
+       2: areturn
+
+  public int productArity();
+    descriptor: ()I
+    Code:
+       0: bipush        7
+       2: ireturn
+
+  public java.lang.Object productElement(int);
+    descriptor: (I)Ljava/lang/Object;
+    Code:
+       0: iload_1
+       1: istore_2
+       2: iload_2
+       3: tableswitch   { // 0 to 6
+                     0: 44
+                     1: 52
+                     2: 60
+                     3: 65
+                     4: 73
+                     5: 81
+                     6: 89
+               default: 97
+          }
+      44: aload_0
+      45: invokevirtual #82                 // Method downloaded:()J
+      48: invokestatic  #192                // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
+      51: areturn
+      52: aload_0
+      53: invokevirtual #84                 // Method previouslyDownloaded:()J
+      56: invokestatic  #192                // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
+      59: areturn
+      60: aload_0
+      61: invokevirtual #45                 // Method length:()Lscala/Option;
+      64: areturn
+      65: aload_0
+      66: invokevirtual #78                 // Method startTime:()J
+      69: invokestatic  #192                // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
+      72: areturn
+      73: aload_0
+      74: invokevirtual #107                // Method updateCheck:()Z
+      77: invokestatic  #196                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      80: areturn
+      81: aload_0
+      82: invokevirtual #109                // Method watching:()Z
+      85: invokestatic  #196                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      88: areturn
+      89: aload_0
+      90: invokevirtual #111                // Method success:()Z
+      93: invokestatic  #196                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      96: areturn
+      97: new           #206                // class java/lang/IndexOutOfBoundsException
+     100: dup
+     101: iload_2
+     102: invokestatic  #211                // Method java/lang/Integer.toString:(I)Ljava/lang/String;
+     105: invokespecial #212                // Method java/lang/IndexOutOfBoundsException."<init>":(Ljava/lang/String;)V
+     108: athrow
+
+  public java.lang.String productElementName(int);
+    descriptor: (I)Ljava/lang/String;
+    Code:
+       0: iload_1
+       1: istore_2
+       2: iload_2
+       3: tableswitch   { // 0 to 6
+                     0: 44
+                     1: 47
+                     2: 50
+                     3: 53
+                     4: 56
+                     5: 59
+                     6: 62
+               default: 65
+          }
+      44: ldc           #214                // String downloaded
+      46: areturn
+      47: ldc           #215                // String previouslyDownloaded
+      49: areturn
+      50: ldc           #216                // String length
+      52: areturn
+      53: ldc           #217                // String startTime
+      55: areturn
+      56: ldc           #218                // String updateCheck
+      58: areturn
+      59: ldc           #219                // String watching
+      61: areturn
+      62: ldc           #220                // String success
+      64: areturn
+      65: new           #206                // class java/lang/IndexOutOfBoundsException
+      68: dup
+      69: iload_2
+      70: invokestatic  #211                // Method java/lang/Integer.toString:(I)Ljava/lang/String;
+      73: invokespecial #212                // Method java/lang/IndexOutOfBoundsException."<init>":(Ljava/lang/String;)V
+      76: athrow
+
+  public coursier.cache.loggers.RefreshInfo withSuccess(boolean);
+    descriptor: (Z)Lcoursier/cache/loggers/RefreshInfo;
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokevirtual #223                // Method withSuccess:(Z)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+       5: areturn
+
+  public static final double $anonfun$fraction$1(coursier.cache.loggers.RefreshInfo$DownloadInfo, long);
+    descriptor: (Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;J)D
+    Code:
+       0: aload_0
+       1: invokevirtual #82                 // Method downloaded:()J
+       4: l2d
+       5: lload_1
+       6: l2d
+       7: ddiv
+       8: dreturn
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo(long, long, scala.Option<java.lang.Object>, long, boolean, boolean, boolean);
+    descriptor: (JJLscala/Option;JZZZ)V
+    Code:
+       0: aload_0
+       1: lload_1
+       2: putfield      #25                 // Field downloaded:J
+       5: aload_0
+       6: lload_3
+       7: putfield      #29                 // Field previouslyDownloaded:J
+      10: aload_0
+      11: aload         5
+      13: putfield      #33                 // Field length:Lscala/Option;
+      16: aload_0
+      17: lload         6
+      19: putfield      #35                 // Field startTime:J
+      22: aload_0
+      23: iload         8
+      25: putfield      #38                 // Field updateCheck:Z
+      28: aload_0
+      29: iload         9
+      31: putfield      #40                 // Field watching:Z
+      34: aload_0
+      35: iload         10
+      37: putfield      #42                 // Field success:Z
+      40: aload_0
+      41: invokespecial #229                // Method coursier/cache/loggers/RefreshInfo."<init>":()V
+      44: return
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo(long, long, scala.Option<java.lang.Object>, long, boolean, boolean);
+    descriptor: (JJLscala/Option;JZZ)V
+    Code:
+       0: aload_0
+       1: lload_1
+       2: lload_3
+       3: aload         5
+       5: lload         6
+       7: iload         8
+       9: iload         9
+      11: iconst_1
+      12: invokespecial #114                // Method "<init>":(JJLscala/Option;JZZZ)V
+      15: return
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #243,  0            // InvokeDynamic #1:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

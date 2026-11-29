@@ -1,0 +1,124 @@
+--- 2.1.30/coursier/cache/internal/Downloader$$anonfun$2.class
++++ 2.1.31/coursier/cache/internal/Downloader$$anonfun$2.class
+@@ -0,0 +1,121 @@
++Compiled from "Downloader.scala"
++public final class coursier.cache.internal.Downloader$$anonfun$2 extends scala.runtime.AbstractPartialFunction<scala.Tuple2<scala.Option<java.lang.String>, scala.Option<java.lang.String>>, java.lang.String> implements java.io.Serializable {
++private static final long serialVersionUID;
++descriptor: J
++
++public final <A1 extends scala.Tuple2<scala.Option<java.lang.String>, scala.Option<java.lang.String>>, B1> B1 applyOrElse(A1, scala.Function1<A1, B1>);
++descriptor: (Lscala/Tuple2;Lscala/Function1;)Ljava/lang/Object;
++Code:
++0: aload_1
++1: astore 4
++3: aload 4
++5: ifnull 100
++8: aload 4
++10: invokevirtual #CP // Method scala/Tuple2._1:()Ljava/lang/Object;
++13: checkcast #CP // class scala/Option
++16: astore 5
++18: aload 4
++20: invokevirtual #CP // Method scala/Tuple2._2:()Ljava/lang/Object;
++23: checkcast #CP // class scala/Option
++26: astore 6
++28: aload 5
++30: instanceof #CP // class scala/Some
++33: ifeq 97
++36: aload 5
++38: checkcast #CP // class scala/Some
++41: astore 7
++43: aload 7
++45: invokevirtual #CP // Method scala/Some.value:()Ljava/lang/Object;
++48: checkcast #CP // class java/lang/String
++51: astore 8
++53: aload 6
++55: instanceof #CP // class scala/Some
++58: ifeq 94
++61: aload 6
++63: checkcast #CP // class scala/Some
++66: astore 9
++68: aload 9
++70: invokevirtual #CP // Method scala/Some.value:()Ljava/lang/Object;
++73: checkcast #CP // class java/lang/String
++76: astore 10
++78: aload 8
++80: ldc #CP // String Content-Encoding
++82: invokevirtual #CP // Method java/lang/String.equalsIgnoreCase:(Ljava/lang/String;)Z
++85: ifeq 91
++88: aload 10
++90: areturn
++91: goto 103
++94: goto 103
++97: goto 103
++100: goto 103
++103: aload_2
++104: aload_1
++105: invokeinterface #CP, 2 // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
++110: areturn
++
++public final boolean isDefinedAt(scala.Tuple2<scala.Option<java.lang.String>, scala.Option<java.lang.String>>);
++descriptor: (Lscala/Tuple2;)Z
++Code:
++0: aload_1
++1: astore_3
++2: aload_3
++3: ifnull 75
++6: aload_3
++7: invokevirtual #CP // Method scala/Tuple2._1:()Ljava/lang/Object;
++10: checkcast #CP // class scala/Option
++13: astore 4
++15: aload_3
++16: invokevirtual #CP // Method scala/Tuple2._2:()Ljava/lang/Object;
++19: checkcast #CP // class scala/Option
++22: astore 5
++24: aload 4
++26: instanceof #CP // class scala/Some
++29: ifeq 72
++32: aload 4
++34: checkcast #CP // class scala/Some
++37: astore 6
++39: aload 6
++41: invokevirtual #CP // Method scala/Some.value:()Ljava/lang/Object;
++44: checkcast #CP // class java/lang/String
++47: astore 7
++49: aload 5
++51: instanceof #CP // class scala/Some
++54: ifeq 69
++57: aload 7
++59: ldc #CP // String Content-Encoding
++61: invokevirtual #CP // Method java/lang/String.equalsIgnoreCase:(Ljava/lang/String;)Z
++64: ifeq 69
++67: iconst_1
++68: ireturn
++69: goto 78
++72: goto 78
++75: goto 78
++78: iconst_0
++79: ireturn
++
++public boolean isDefinedAt(java.lang.Object);
++descriptor: (Ljava/lang/Object;)Z
++Code:
++0: aload_0
++1: aload_1
++2: checkcast #CP // class scala/Tuple2
++5: invokevirtual #CP // Method isDefinedAt:(Lscala/Tuple2;)Z
++8: ireturn
++
++public java.lang.Object applyOrElse(java.lang.Object, scala.Function1);
++descriptor: (Ljava/lang/Object;Lscala/Function1;)Ljava/lang/Object;
++Code:
++0: aload_0
++1: aload_1
++2: checkcast #CP // class scala/Tuple2
++5: aload_2
++6: invokevirtual #CP // Method applyOrElse:(Lscala/Tuple2;Lscala/Function1;)Ljava/lang/Object;
++9: areturn
++
++public coursier.cache.internal.Downloader$$anonfun$2();
++descriptor: ()V
++Code:
++0: aload_0
++1: invokespecial #CP // Method scala/runtime/AbstractPartialFunction."<init>":()V
++4: return
++}

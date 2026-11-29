@@ -1,0 +1,190 @@
+Compiled from "TmpConfig.scala"
+public class coursier.cache.internal.TmpConfig$AsJson$ extends scala.runtime.AbstractFunction8<java.lang.String, scala.Option<java.lang.String>, scala.Option<java.lang.String>, scala.Option<java.lang.String>, scala.Option<java.lang.Object>, scala.Option<java.lang.Object>, scala.Option<java.lang.Object>, scala.Option<java.lang.Object>, coursier.cache.internal.TmpConfig$AsJson> implements java.io.Serializable {
+  public static final coursier.cache.internal.TmpConfig$AsJson$ MODULE$;
+    descriptor: Lcoursier/cache/internal/TmpConfig$AsJson$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/internal/TmpConfig$AsJson$
+       3: dup
+       4: invokespecial #21                 // Method "<init>":()V
+       7: putstatic     #23                 // Field MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+      10: return
+
+  public scala.Option<java.lang.String> $lessinit$greater$default$2();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.String> $lessinit$greater$default$3();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.String> $lessinit$greater$default$4();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.Object> $lessinit$greater$default$5();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.Object> $lessinit$greater$default$6();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.Object> $lessinit$greater$default$7();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.Object> $lessinit$greater$default$8();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public final java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #42                 // String AsJson
+       2: areturn
+
+  public coursier.cache.internal.TmpConfig$AsJson apply(java.lang.String, scala.Option<java.lang.String>, scala.Option<java.lang.String>, scala.Option<java.lang.String>, scala.Option<java.lang.Object>, scala.Option<java.lang.Object>, scala.Option<java.lang.Object>, scala.Option<java.lang.Object>);
+    descriptor: (Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;)Lcoursier/cache/internal/TmpConfig$AsJson;
+    Code:
+       0: new           #10                 // class coursier/cache/internal/TmpConfig$AsJson
+       3: dup
+       4: aload_1
+       5: aload_2
+       6: aload_3
+       7: aload         4
+       9: aload         5
+      11: aload         6
+      13: aload         7
+      15: aload         8
+      17: invokespecial #56                 // Method coursier/cache/internal/TmpConfig$AsJson."<init>":(Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;)V
+      20: areturn
+
+  public scala.Option<java.lang.String> apply$default$2();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.String> apply$default$3();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.String> apply$default$4();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.Object> apply$default$5();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.Object> apply$default$6();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.Object> apply$default$7();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.Object> apply$default$8();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<scala.Tuple8<java.lang.String, scala.Option<java.lang.String>, scala.Option<java.lang.String>, scala.Option<java.lang.String>, scala.Option<java.lang.Object>, scala.Option<java.lang.Object>, scala.Option<java.lang.Object>, scala.Option<java.lang.Object>>> unapply(coursier.cache.internal.TmpConfig$AsJson);
+    descriptor: (Lcoursier/cache/internal/TmpConfig$AsJson;)Lscala/Option;
+    Code:
+       0: aload_1
+       1: ifnonnull     8
+       4: getstatic     #31                 // Field scala/None$.MODULE$:Lscala/None$;
+       7: areturn
+       8: new           #71                 // class scala/Some
+      11: dup
+      12: new           #73                 // class scala/Tuple8
+      15: dup
+      16: aload_1
+      17: invokevirtual #75                 // Method coursier/cache/internal/TmpConfig$AsJson.host:()Ljava/lang/String;
+      20: aload_1
+      21: invokevirtual #77                 // Method coursier/cache/internal/TmpConfig$AsJson.user:()Lscala/Option;
+      24: aload_1
+      25: invokevirtual #79                 // Method coursier/cache/internal/TmpConfig$AsJson.password:()Lscala/Option;
+      28: aload_1
+      29: invokevirtual #81                 // Method coursier/cache/internal/TmpConfig$AsJson.realm:()Lscala/Option;
+      32: aload_1
+      33: invokevirtual #83                 // Method coursier/cache/internal/TmpConfig$AsJson.optional:()Lscala/Option;
+      36: aload_1
+      37: invokevirtual #85                 // Method coursier/cache/internal/TmpConfig$AsJson.matchHost:()Lscala/Option;
+      40: aload_1
+      41: invokevirtual #87                 // Method coursier/cache/internal/TmpConfig$AsJson.httpsOnly:()Lscala/Option;
+      44: aload_1
+      45: invokevirtual #89                 // Method coursier/cache/internal/TmpConfig$AsJson.passOnRedirect:()Lscala/Option;
+      48: invokespecial #92                 // Method scala/Tuple8."<init>":(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+      51: invokespecial #95                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      54: areturn
+
+  private java.lang.Object writeReplace();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: new           #100                // class scala/runtime/ModuleSerializationProxy
+       3: dup
+       4: ldc           #2                  // class coursier/cache/internal/TmpConfig$AsJson$
+       6: invokespecial #103                // Method scala/runtime/ModuleSerializationProxy."<init>":(Ljava/lang/Class;)V
+       9: areturn
+
+  public java.lang.Object apply(java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #114                // class java/lang/String
+       5: aload_2
+       6: checkcast     #116                // class scala/Option
+       9: aload_3
+      10: checkcast     #116                // class scala/Option
+      13: aload         4
+      15: checkcast     #116                // class scala/Option
+      18: aload         5
+      20: checkcast     #116                // class scala/Option
+      23: aload         6
+      25: checkcast     #116                // class scala/Option
+      28: aload         7
+      30: checkcast     #116                // class scala/Option
+      33: aload         8
+      35: checkcast     #116                // class scala/Option
+      38: invokevirtual #118                // Method apply:(Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;)Lcoursier/cache/internal/TmpConfig$AsJson;
+      41: areturn
+
+  public coursier.cache.internal.TmpConfig$AsJson$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #120                // Method scala/runtime/AbstractFunction8."<init>":()V
+       4: return
+}

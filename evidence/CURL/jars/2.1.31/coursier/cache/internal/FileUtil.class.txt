@@ -1,0 +1,35 @@
+Compiled from "FileUtil.scala"
+public final class coursier.cache.internal.FileUtil {
+  public static int withContent$default$3();
+    descriptor: ()I
+    Code:
+       0: getstatic     #22                 // Field coursier/cache/internal/FileUtil$.MODULE$:Lcoursier/cache/internal/FileUtil$;
+       3: invokevirtual #24                 // Method coursier/cache/internal/FileUtil$.withContent$default$3:()I
+       6: ireturn
+
+  public static void withContent(java.io.InputStream, coursier.cache.internal.FileUtil$WithContent, int);
+    descriptor: (Ljava/io/InputStream;Lcoursier/cache/internal/FileUtil$WithContent;I)V
+    Code:
+       0: getstatic     #22                 // Field coursier/cache/internal/FileUtil$.MODULE$:Lcoursier/cache/internal/FileUtil$;
+       3: aload_0
+       4: aload_1
+       5: iload_2
+       6: invokevirtual #31                 // Method coursier/cache/internal/FileUtil$.withContent:(Ljava/io/InputStream;Lcoursier/cache/internal/FileUtil$WithContent;I)V
+       9: return
+
+  public static byte[] readFully(scala.Function0<java.io.InputStream>);
+    descriptor: (Lscala/Function0;)[B
+    Code:
+       0: getstatic     #22                 // Field coursier/cache/internal/FileUtil$.MODULE$:Lcoursier/cache/internal/FileUtil$;
+       3: aload_0
+       4: invokevirtual #39                 // Method coursier/cache/internal/FileUtil$.readFully:(Lscala/Function0;)[B
+       7: areturn
+
+  public static byte[] readFullyUnsafe(java.io.InputStream);
+    descriptor: (Ljava/io/InputStream;)[B
+    Code:
+       0: getstatic     #22                 // Field coursier/cache/internal/FileUtil$.MODULE$:Lcoursier/cache/internal/FileUtil$;
+       3: aload_0
+       4: invokevirtual #44                 // Method coursier/cache/internal/FileUtil$.readFullyUnsafe:(Ljava/io/InputStream;)[B
+       7: areturn
+}

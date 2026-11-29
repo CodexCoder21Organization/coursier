@@ -1,0 +1,78 @@
+Compiled from "Cpu.scala"
+public class coursier.cache.util.Cpu$Arm64$ extends coursier.cache.util.Cpu {
+  public static final coursier.cache.util.Cpu$Arm64$ MODULE$;
+    descriptor: Lcoursier/cache/util/Cpu$Arm64$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/util/Cpu$Arm64$
+       3: dup
+       4: invokespecial #13                 // Method "<init>":()V
+       7: putstatic     #15                 // Field MODULE$:Lcoursier/cache/util/Cpu$Arm64$;
+      10: return
+
+  public java.lang.String productPrefix();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #19                 // String Arm64
+       2: areturn
+
+  public int productArity();
+    descriptor: ()I
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public java.lang.Object productElement(int);
+    descriptor: (I)Ljava/lang/Object;
+    Code:
+       0: iload_1
+       1: istore_3
+       2: iload_1
+       3: invokestatic  #30                 // Method scala/runtime/Statics.ioobe:(I)Ljava/lang/Object;
+       6: areturn
+
+  public scala.collection.Iterator<java.lang.Object> productIterator();
+    descriptor: ()Lscala/collection/Iterator;
+    Code:
+       0: getstatic     #39                 // Field scala/runtime/ScalaRunTime$.MODULE$:Lscala/runtime/ScalaRunTime$;
+       3: aload_0
+       4: invokevirtual #43                 // Method scala/runtime/ScalaRunTime$.typedProductIterator:(Lscala/Product;)Lscala/collection/Iterator;
+       7: areturn
+
+  public boolean canEqual(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_1
+       1: instanceof    #2                  // class coursier/cache/util/Cpu$Arm64$
+       4: ireturn
+
+  public int hashCode();
+    descriptor: ()I
+    Code:
+       0: ldc           #48                 // int 63531514
+       2: ireturn
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #19                 // String Arm64
+       2: areturn
+
+  private java.lang.Object writeReplace();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: new           #53                 // class scala/runtime/ModuleSerializationProxy
+       3: dup
+       4: ldc           #2                  // class coursier/cache/util/Cpu$Arm64$
+       6: invokespecial #56                 // Method scala/runtime/ModuleSerializationProxy."<init>":(Ljava/lang/Class;)V
+       9: areturn
+
+  public coursier.cache.util.Cpu$Arm64$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #57                 // Method coursier/cache/util/Cpu."<init>":()V
+       4: return
+}

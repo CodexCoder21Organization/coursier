@@ -1,0 +1,25 @@
+Compiled from "ArtifactError.scala"
+public final class coursier.cache.ArtifactError$Locked extends coursier.cache.ArtifactError$Recoverable {
+  private final java.io.File file;
+    descriptor: Ljava/io/File;
+
+  public java.io.File file();
+    descriptor: ()Ljava/io/File;
+    Code:
+       0: aload_0
+       1: getfield      #14                 // Field file:Ljava/io/File;
+       4: areturn
+
+  public coursier.cache.ArtifactError$Locked(java.io.File);
+    descriptor: (Ljava/io/File;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #14                 // Field file:Ljava/io/File;
+       5: aload_0
+       6: ldc           #20                 // String locked
+       8: aload_1
+       9: invokevirtual #26                 // Method java/io/File.toString:()Ljava/lang/String;
+      12: invokespecial #29                 // Method coursier/cache/ArtifactError$Recoverable."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      15: return
+}

@@ -1,0 +1,10 @@
+Compiled from "Task.scala"
+public final class coursier.util.Task$WrappedException extends java.lang.Throwable {
+  public coursier.util.Task$WrappedException(java.lang.Throwable);
+    descriptor: (Ljava/lang/Throwable;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #13                 // Method java/lang/Throwable."<init>":(Ljava/lang/Throwable;)V
+       5: return
+}

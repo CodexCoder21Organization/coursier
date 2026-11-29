@@ -1,0 +1,25 @@
+Compiled from "ArtifactError.scala"
+public final class coursier.cache.ArtifactError$Unauthorized$$anonfun$$lessinit$greater$1 extends scala.runtime.AbstractFunction0<java.lang.String> implements java.io.Serializable {
+  private static final long serialVersionUID;
+    descriptor: J
+
+  public final java.lang.String apply();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #24                 // String
+       2: areturn
+
+  public java.lang.Object apply();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokevirtual #29                 // Method apply:()Ljava/lang/String;
+       4: areturn
+
+  public coursier.cache.ArtifactError$Unauthorized$$anonfun$$lessinit$greater$1();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #32                 // Method scala/runtime/AbstractFunction0."<init>":()V
+       4: return
+}

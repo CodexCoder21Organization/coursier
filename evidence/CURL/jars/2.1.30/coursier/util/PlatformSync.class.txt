@@ -1,0 +1,5 @@
+Compiled from "PlatformSync.scala"
+public interface coursier.util.PlatformSync<F> {
+  public abstract <A> F schedule(java.util.concurrent.ExecutorService, scala.Function0<A>);
+    descriptor: (Ljava/util/concurrent/ExecutorService;Lscala/Function0;)Ljava/lang/Object;
+}

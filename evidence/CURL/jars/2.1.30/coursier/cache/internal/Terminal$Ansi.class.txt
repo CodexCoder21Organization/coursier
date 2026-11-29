@@ -1,0 +1,92 @@
+Compiled from "Terminal.scala"
+public final class coursier.cache.internal.Terminal$Ansi {
+  private final java.io.Writer output;
+    descriptor: Ljava/io/Writer;
+
+  public java.io.Writer output();
+    descriptor: ()Ljava/io/Writer;
+    Code:
+       0: aload_0
+       1: getfield      #16                 // Field output:Ljava/io/Writer;
+       4: areturn
+
+  private void control(int, char);
+    descriptor: (IC)V
+    Code:
+       0: getstatic     #26                 // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+       3: aload_0
+       4: invokevirtual #28                 // Method output:()Ljava/io/Writer;
+       7: iload_1
+       8: iload_2
+       9: invokevirtual #32                 // Method coursier/cache/internal/Terminal$Ansi$.control$extension:(Ljava/io/Writer;IC)V
+      12: return
+
+  public void up(int);
+    descriptor: (I)V
+    Code:
+       0: getstatic     #26                 // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+       3: aload_0
+       4: invokevirtual #28                 // Method output:()Ljava/io/Writer;
+       7: iload_1
+       8: invokevirtual #40                 // Method coursier/cache/internal/Terminal$Ansi$.up$extension:(Ljava/io/Writer;I)V
+      11: return
+
+  public void down(int);
+    descriptor: (I)V
+    Code:
+       0: getstatic     #26                 // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+       3: aload_0
+       4: invokevirtual #28                 // Method output:()Ljava/io/Writer;
+       7: iload_1
+       8: invokevirtual #44                 // Method coursier/cache/internal/Terminal$Ansi$.down$extension:(Ljava/io/Writer;I)V
+      11: return
+
+  public void left(int);
+    descriptor: (I)V
+    Code:
+       0: getstatic     #26                 // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+       3: aload_0
+       4: invokevirtual #28                 // Method output:()Ljava/io/Writer;
+       7: iload_1
+       8: invokevirtual #48                 // Method coursier/cache/internal/Terminal$Ansi$.left$extension:(Ljava/io/Writer;I)V
+      11: return
+
+  public void clearLine(int);
+    descriptor: (I)V
+    Code:
+       0: getstatic     #26                 // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+       3: aload_0
+       4: invokevirtual #28                 // Method output:()Ljava/io/Writer;
+       7: iload_1
+       8: invokevirtual #52                 // Method coursier/cache/internal/Terminal$Ansi$.clearLine$extension:(Ljava/io/Writer;I)V
+      11: return
+
+  public int hashCode();
+    descriptor: ()I
+    Code:
+       0: getstatic     #26                 // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+       3: aload_0
+       4: invokevirtual #28                 // Method output:()Ljava/io/Writer;
+       7: invokevirtual #58                 // Method coursier/cache/internal/Terminal$Ansi$.hashCode$extension:(Ljava/io/Writer;)I
+      10: ireturn
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: getstatic     #26                 // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+       3: aload_0
+       4: invokevirtual #28                 // Method output:()Ljava/io/Writer;
+       7: aload_1
+       8: invokevirtual #65                 // Method coursier/cache/internal/Terminal$Ansi$.equals$extension:(Ljava/io/Writer;Ljava/lang/Object;)Z
+      11: ireturn
+
+  public coursier.cache.internal.Terminal$Ansi(java.io.Writer);
+    descriptor: (Ljava/io/Writer;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #16                 // Field output:Ljava/io/Writer;
+       5: aload_0
+       6: invokespecial #71                 // Method java/lang/Object."<init>":()V
+       9: return
+}

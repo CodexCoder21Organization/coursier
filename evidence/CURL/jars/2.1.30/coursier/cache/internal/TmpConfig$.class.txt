@@ -1,0 +1,34 @@
+Compiled from "TmpConfig.scala"
+public final class coursier.cache.internal.TmpConfig$ {
+  public static final coursier.cache.internal.TmpConfig$ MODULE$;
+    descriptor: Lcoursier/cache/internal/TmpConfig$;
+
+  private static final scala.cli.config.Key<scala.collection.immutable.List<coursier.credentials.DirectCredentials>> credentialsKey;
+    descriptor: Lscala/cli/config/Key;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/internal/TmpConfig$
+       3: dup
+       4: invokespecial #17                 // Method "<init>":()V
+       7: putstatic     #19                 // Field MODULE$:Lcoursier/cache/internal/TmpConfig$;
+      10: new           #7                  // class coursier/cache/internal/TmpConfig$$anon$1
+      13: dup
+      14: invokespecial #20                 // Method coursier/cache/internal/TmpConfig$$anon$1."<init>":()V
+      17: putstatic     #22                 // Field credentialsKey:Lscala/cli/config/Key;
+      20: return
+
+  public scala.cli.config.Key<scala.collection.immutable.List<coursier.credentials.DirectCredentials>> credentialsKey();
+    descriptor: ()Lscala/cli/config/Key;
+    Code:
+       0: getstatic     #22                 // Field credentialsKey:Lscala/cli/config/Key;
+       3: areturn
+
+  private coursier.cache.internal.TmpConfig$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #26                 // Method java/lang/Object."<init>":()V
+       4: return
+}

@@ -1,0 +1,62 @@
+Compiled from "Os.scala"
+public abstract class coursier.cache.util.Os implements scala.Product,java.io.Serializable {
+  public static coursier.cache.util.Os get();
+    descriptor: ()Lcoursier/cache/util/Os;
+    Code:
+       0: getstatic     #35                 // Field coursier/cache/util/Os$.MODULE$:Lcoursier/cache/util/Os$;
+       3: invokevirtual #37                 // Method coursier/cache/util/Os$.get:()Lcoursier/cache/util/Os;
+       6: areturn
+
+  public static scala.Option<coursier.cache.util.Os> apply();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #35                 // Field coursier/cache/util/Os$.MODULE$:Lcoursier/cache/util/Os$;
+       3: invokevirtual #42                 // Method coursier/cache/util/Os$.apply:()Lscala/Option;
+       6: areturn
+
+  public static scala.Option<coursier.cache.util.Os> apply(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: getstatic     #35                 // Field coursier/cache/util/Os$.MODULE$:Lcoursier/cache/util/Os$;
+       3: aload_0
+       4: invokevirtual #47                 // Method coursier/cache/util/Os$.apply:(Ljava/lang/String;)Lscala/Option;
+       7: areturn
+
+  public scala.collection.Iterator<java.lang.Object> productIterator();
+    descriptor: ()Lscala/collection/Iterator;
+    Code:
+       0: aload_0
+       1: invokestatic  #55                 // InterfaceMethod scala/Product.productIterator$:(Lscala/Product;)Lscala/collection/Iterator;
+       4: areturn
+
+  public java.lang.String productPrefix();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: invokestatic  #63                 // InterfaceMethod scala/Product.productPrefix$:(Lscala/Product;)Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String productElementName(int);
+    descriptor: (I)Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokestatic  #70                 // InterfaceMethod scala/Product.productElementName$:(Lscala/Product;I)Ljava/lang/String;
+       5: areturn
+
+  public scala.collection.Iterator<java.lang.String> productElementNames();
+    descriptor: ()Lscala/collection/Iterator;
+    Code:
+       0: aload_0
+       1: invokestatic  #76                 // InterfaceMethod scala/Product.productElementNames$:(Lscala/Product;)Lscala/collection/Iterator;
+       4: areturn
+
+  public coursier.cache.util.Os();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #80                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: invokestatic  #84                 // InterfaceMethod scala/Product.$init$:(Lscala/Product;)V
+       8: return
+}

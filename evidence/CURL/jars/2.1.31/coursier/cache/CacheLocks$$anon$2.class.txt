@@ -1,0 +1,23 @@
+Compiled from "CacheLocks.scala"
+public final class coursier.cache.CacheLocks$$anon$2 implements java.util.concurrent.Callable<T> {
+  private final scala.Function0 f$2;
+    descriptor: Lscala/Function0;
+
+  public T call();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: getfield      #20                 // Field f$2:Lscala/Function0;
+       4: invokeinterface #25,  1           // InterfaceMethod scala/Function0.apply:()Ljava/lang/Object;
+       9: areturn
+
+  public coursier.cache.CacheLocks$$anon$2(scala.Function0);
+    descriptor: (Lscala/Function0;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #20                 // Field f$2:Lscala/Function0;
+       5: aload_0
+       6: invokespecial #32                 // Method java/lang/Object."<init>":()V
+       9: return
+}

@@ -1,0 +1,24 @@
+Compiled from "ArtifactError.scala"
+public final class coursier.cache.ArtifactError$ConcurrentDownload extends coursier.cache.ArtifactError$Recoverable {
+  private final java.lang.String url;
+    descriptor: Ljava/lang/String;
+
+  public java.lang.String url();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: getfield      #14                 // Field url:Ljava/lang/String;
+       4: areturn
+
+  public coursier.cache.ArtifactError$ConcurrentDownload(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #14                 // Field url:Ljava/lang/String;
+       5: aload_0
+       6: ldc           #20                 // String concurrent download
+       8: aload_1
+       9: invokespecial #23                 // Method coursier/cache/ArtifactError$Recoverable."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      12: return
+}

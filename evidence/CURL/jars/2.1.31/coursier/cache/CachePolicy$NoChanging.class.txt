@@ -1,0 +1,21 @@
+Compiled from "CachePolicy.scala"
+public abstract class coursier.cache.CachePolicy$NoChanging extends coursier.cache.CachePolicy {
+  public coursier.cache.CachePolicy$NoChanging rejectChanging();
+    descriptor: ()Lcoursier/cache/CachePolicy$NoChanging;
+    Code:
+       0: aload_0
+       1: areturn
+
+  public boolean acceptsChangingArtifacts();
+    descriptor: ()Z
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public coursier.cache.CachePolicy$NoChanging();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #16                 // Method coursier/cache/CachePolicy."<init>":()V
+       4: return
+}

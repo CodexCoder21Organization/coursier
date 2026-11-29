@@ -1,0 +1,26 @@
+Compiled from "PlatformSyncCompanion.scala"
+public abstract class coursier.util.PlatformSyncCompanion {
+  public java.util.concurrent.ExecutorService fixedThreadPool(int);
+    descriptor: (I)Ljava/util/concurrent/ExecutorService;
+    Code:
+       0: getstatic     #17                 // Field coursier/cache/internal/ThreadUtil$.MODULE$:Lcoursier/cache/internal/ThreadUtil$;
+       3: iload_1
+       4: invokevirtual #19                 // Method coursier/cache/internal/ThreadUtil$.fixedThreadPool:(I)Ljava/util/concurrent/ExecutorService;
+       7: areturn
+
+  public <T> T withFixedThreadPool(int, scala.Function1<java.util.concurrent.ExecutorService, T>);
+    descriptor: (ILscala/Function1;)Ljava/lang/Object;
+    Code:
+       0: getstatic     #17                 // Field coursier/cache/internal/ThreadUtil$.MODULE$:Lcoursier/cache/internal/ThreadUtil$;
+       3: iload_1
+       4: aload_2
+       5: invokevirtual #28                 // Method coursier/cache/internal/ThreadUtil$.withFixedThreadPool:(ILscala/Function1;)Ljava/lang/Object;
+       8: areturn
+
+  public coursier.util.PlatformSyncCompanion();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #33                 // Method java/lang/Object."<init>":()V
+       4: return
+}

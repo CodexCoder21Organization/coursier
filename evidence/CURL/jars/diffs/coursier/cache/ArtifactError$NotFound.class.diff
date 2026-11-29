@@ -1,0 +1,56 @@
+--- 2.1.30/coursier/cache/ArtifactError$NotFound.class
++++ 2.1.31/coursier/cache/ArtifactError$NotFound.class
+@@ -1,8 +1,5 @@
+ Compiled from "ArtifactError.scala"
+ public final class coursier.cache.ArtifactError$NotFound extends coursier.cache.ArtifactError {
+-  private final java.lang.String file;
+-    descriptor: Ljava/lang/String;
+-
+   private final scala.Option<java.lang.Object> permanent;
+     descriptor: Lscala/Option;
+ 
+@@ -10,7 +7,7 @@
+     descriptor: ()Ljava/lang/String;
+     Code:
+        0: aload_0
+-       1: getfield      #14                 // Field file:Ljava/lang/String;
++       1: invokespecial #14                 // Method coursier/cache/ArtifactError.message:()Ljava/lang/String;
+        4: areturn
+ 
+   public scala.Option<java.lang.Object> permanent();
+@@ -20,18 +17,26 @@
+        1: getfield      #20                 // Field permanent:Lscala/Option;
+        4: areturn
+ 
++  public coursier.cache.ArtifactError$NotFound(java.lang.String, scala.Option<java.lang.Object>, scala.Option<java.lang.Throwable>);
++    descriptor: (Ljava/lang/String;Lscala/Option;Lscala/Option;)V
++    Code:
++       0: aload_0
++       1: aload_2
++       2: putfield      #20                 // Field permanent:Lscala/Option;
++       5: aload_0
++       6: ldc           #26                 // String not found
++       8: aload_1
++       9: aload_3
++      10: invokespecial #29                 // Method coursier/cache/ArtifactError."<init>":(Ljava/lang/String;Ljava/lang/String;Lscala/Option;)V
++      13: return
++
+   public coursier.cache.ArtifactError$NotFound(java.lang.String, scala.Option<java.lang.Object>);
+     descriptor: (Ljava/lang/String;Lscala/Option;)V
+     Code:
+        0: aload_0
+        1: aload_1
+-       2: putfield      #14                 // Field file:Ljava/lang/String;
+-       5: aload_0
+-       6: aload_2
+-       7: putfield      #20                 // Field permanent:Lscala/Option;
+-      10: aload_0
+-      11: ldc           #25                 // String not found
+-      13: aload_1
+-      14: invokespecial #28                 // Method coursier/cache/ArtifactError."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+-      17: return
++       2: aload_2
++       3: getstatic     #38                 // Field scala/None$.MODULE$:Lscala/None$;
++       6: invokespecial #40                 // Method "<init>":(Ljava/lang/String;Lscala/Option;Lscala/Option;)V
++       9: return
+ }

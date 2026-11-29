@@ -1,0 +1,437 @@
+Compiled from "Task.scala"
+public final class coursier.util.Task<T> implements scala.Product, java.io.Serializable {
+  private final scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>> value;
+    descriptor: Lscala/Function1;
+
+  public static <T> java.lang.String toString$extension(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>);
+    descriptor: (Lscala/Function1;)Ljava/lang/String;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #40                 // Method coursier/util/Task$.toString$extension:(Lscala/Function1;)Ljava/lang/String;
+       7: areturn
+
+  public static <T> boolean equals$extension(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>, java.lang.Object);
+    descriptor: (Lscala/Function1;Ljava/lang/Object;)Z
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #46                 // Method coursier/util/Task$.equals$extension:(Lscala/Function1;Ljava/lang/Object;)Z
+       8: ireturn
+
+  public static <T> int hashCode$extension(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>);
+    descriptor: (Lscala/Function1;)I
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #52                 // Method coursier/util/Task$.hashCode$extension:(Lscala/Function1;)I
+       7: ireturn
+
+  public static <T> java.lang.String productElementName$extension(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>, int);
+    descriptor: (Lscala/Function1;I)Ljava/lang/String;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: iload_1
+       5: invokevirtual #57                 // Method coursier/util/Task$.productElementName$extension:(Lscala/Function1;I)Ljava/lang/String;
+       8: areturn
+
+  public static <T> boolean canEqual$extension(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>, java.lang.Object);
+    descriptor: (Lscala/Function1;Ljava/lang/Object;)Z
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #61                 // Method coursier/util/Task$.canEqual$extension:(Lscala/Function1;Ljava/lang/Object;)Z
+       8: ireturn
+
+  public static <T> scala.collection.Iterator<java.lang.Object> productIterator$extension(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>);
+    descriptor: (Lscala/Function1;)Lscala/collection/Iterator;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #66                 // Method coursier/util/Task$.productIterator$extension:(Lscala/Function1;)Lscala/collection/Iterator;
+       7: areturn
+
+  public static <T> java.lang.Object productElement$extension(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>, int);
+    descriptor: (Lscala/Function1;I)Ljava/lang/Object;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: iload_1
+       5: invokevirtual #71                 // Method coursier/util/Task$.productElement$extension:(Lscala/Function1;I)Ljava/lang/Object;
+       8: areturn
+
+  public static <T> int productArity$extension(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>);
+    descriptor: (Lscala/Function1;)I
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #74                 // Method coursier/util/Task$.productArity$extension:(Lscala/Function1;)I
+       7: ireturn
+
+  public static <T> java.lang.String productPrefix$extension(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>);
+    descriptor: (Lscala/Function1;)Ljava/lang/String;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #77                 // Method coursier/util/Task$.productPrefix$extension:(Lscala/Function1;)Ljava/lang/String;
+       7: areturn
+
+  public static <T, T> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>> copy$default$1$extension(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>);
+    descriptor: (Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #82                 // Method coursier/util/Task$.copy$default$1$extension:(Lscala/Function1;)Lscala/Function1;
+       7: areturn
+
+  public static scala.Function1 copy$extension(scala.Function1, scala.Function1);
+    descriptor: (Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #86                 // Method coursier/util/Task$.copy$extension:(Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+       8: areturn
+
+  public static scala.Function1 schedule$extension(scala.Function1, scala.concurrent.duration.Duration, java.util.concurrent.ScheduledExecutorService);
+    descriptor: (Lscala/Function1;Lscala/concurrent/duration/Duration;Ljava/util/concurrent/ScheduledExecutorService;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: aload_1
+       5: aload_2
+       6: invokevirtual #92                 // Method coursier/util/Task$.schedule$extension:(Lscala/Function1;Lscala/concurrent/duration/Duration;Ljava/util/concurrent/ScheduledExecutorService;)Lscala/Function1;
+       9: areturn
+
+  public static scala.Function1 attempt$extension(scala.Function1);
+    descriptor: (Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #97                 // Method coursier/util/Task$.attempt$extension:(Lscala/Function1;)Lscala/Function1;
+       7: areturn
+
+  public static <T> scala.concurrent.Future<T> future$extension(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>, scala.concurrent.ExecutionContext);
+    descriptor: (Lscala/Function1;Lscala/concurrent/ExecutionContext;)Lscala/concurrent/Future;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #103                // Method coursier/util/Task$.future$extension:(Lscala/Function1;Lscala/concurrent/ExecutionContext;)Lscala/concurrent/Future;
+       8: areturn
+
+  public static scala.Function1 handle$extension(scala.Function1, scala.PartialFunction);
+    descriptor: (Lscala/Function1;Lscala/PartialFunction;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #109                // Method coursier/util/Task$.handle$extension:(Lscala/Function1;Lscala/PartialFunction;)Lscala/Function1;
+       8: areturn
+
+  public static scala.Function1 flatMap$extension(scala.Function1, scala.Function1);
+    descriptor: (Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #113                // Method coursier/util/Task$.flatMap$extension:(Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+       8: areturn
+
+  public static scala.Function1 map$extension(scala.Function1, scala.Function1);
+    descriptor: (Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #116                // Method coursier/util/Task$.map$extension:(Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+       8: areturn
+
+  public static <T> scala.Option<scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>> unapply(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>);
+    descriptor: (Lscala/Function1;)Lscala/Option;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #122                // Method coursier/util/Task$.unapply:(Lscala/Function1;)Lscala/Option;
+       7: areturn
+
+  public static scala.Function1 apply(scala.Function1);
+    descriptor: (Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #125                // Method coursier/util/Task$.apply:(Lscala/Function1;)Lscala/Function1;
+       7: areturn
+
+  public static coursier.util.Gather<coursier.util.Task> gather();
+    descriptor: ()Lcoursier/util/Gather;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: invokevirtual #130                // Method coursier/util/Task$.gather:()Lcoursier/util/Gather;
+       6: areturn
+
+  public static scala.Function1 tailRecM(java.lang.Object, scala.Function1);
+    descriptor: (Ljava/lang/Object;Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #136                // Method coursier/util/Task$.tailRecM:(Ljava/lang/Object;Lscala/Function1;)Lscala/Function1;
+       8: areturn
+
+  public static scala.Function1 fail(java.lang.Throwable);
+    descriptor: (Ljava/lang/Throwable;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #141                // Method coursier/util/Task$.fail:(Ljava/lang/Throwable;)Lscala/Function1;
+       7: areturn
+
+  public static scala.Function1 fromEither(scala.util.Either);
+    descriptor: (Lscala/util/Either;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #146                // Method coursier/util/Task$.fromEither:(Lscala/util/Either;)Lscala/Function1;
+       7: areturn
+
+  public static scala.Function1 never();
+    descriptor: ()Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: invokevirtual #151                // Method coursier/util/Task$.never:()Lscala/Function1;
+       6: areturn
+
+  public static scala.Function1 delay(scala.Function0);
+    descriptor: (Lscala/Function0;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #155                // Method coursier/util/Task$.delay:(Lscala/Function0;)Lscala/Function1;
+       7: areturn
+
+  public static scala.Function1 point(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #160                // Method coursier/util/Task$.point:(Ljava/lang/Object;)Lscala/Function1;
+       7: areturn
+
+  public static <T> coursier.util.PlatformTaskCompanion$PlatformTaskOps<T> PlatformTaskOps(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>);
+    descriptor: (Lscala/Function1;)Lcoursier/util/PlatformTaskCompanion$PlatformTaskOps;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #165                // Method coursier/util/Task$.PlatformTaskOps:(Lscala/Function1;)Lcoursier/util/PlatformTaskCompanion$PlatformTaskOps;
+       7: areturn
+
+  public static coursier.util.Sync<coursier.util.Task> sync();
+    descriptor: ()Lcoursier/util/Sync;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: invokevirtual #170                // Method coursier/util/Task$.sync:()Lcoursier/util/Sync;
+       6: areturn
+
+  public static scala.Function1 completeAfter(java.util.concurrent.ScheduledExecutorService, scala.concurrent.duration.FiniteDuration);
+    descriptor: (Ljava/util/concurrent/ScheduledExecutorService;Lscala/concurrent/duration/FiniteDuration;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #175                // Method coursier/util/Task$.completeAfter:(Ljava/util/concurrent/ScheduledExecutorService;Lscala/concurrent/duration/FiniteDuration;)Lscala/Function1;
+       8: areturn
+
+  public scala.collection.Iterator<java.lang.String> productElementNames();
+    descriptor: ()Lscala/collection/Iterator;
+    Code:
+       0: aload_0
+       1: invokestatic  #183                // InterfaceMethod scala/Product.productElementNames$:(Lscala/Product;)Lscala/collection/Iterator;
+       4: areturn
+
+  public scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>> value();
+    descriptor: ()Lscala/Function1;
+    Code:
+       0: aload_0
+       1: getfield      #188                // Field value:Lscala/Function1;
+       4: areturn
+
+  public <U> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<U>> map(scala.Function1<T, U>);
+    descriptor: (Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: aload_1
+       8: invokevirtual #116                // Method coursier/util/Task$.map$extension:(Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+      11: areturn
+
+  public <U> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<U>> flatMap(scala.Function1<T, coursier.util.Task<U>>);
+    descriptor: (Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: aload_1
+       8: invokevirtual #113                // Method coursier/util/Task$.flatMap$extension:(Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+      11: areturn
+
+  public <U> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<U>> handle(scala.PartialFunction<java.lang.Throwable, U>);
+    descriptor: (Lscala/PartialFunction;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: aload_1
+       8: invokevirtual #109                // Method coursier/util/Task$.handle$extension:(Lscala/Function1;Lscala/PartialFunction;)Lscala/Function1;
+      11: areturn
+
+  public scala.concurrent.Future<T> future(scala.concurrent.ExecutionContext);
+    descriptor: (Lscala/concurrent/ExecutionContext;)Lscala/concurrent/Future;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: aload_1
+       8: invokevirtual #103                // Method coursier/util/Task$.future$extension:(Lscala/Function1;Lscala/concurrent/ExecutionContext;)Lscala/concurrent/Future;
+      11: areturn
+
+  public scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<scala.util.Either<java.lang.Throwable, T>>> attempt();
+    descriptor: ()Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: invokevirtual #97                 // Method coursier/util/Task$.attempt$extension:(Lscala/Function1;)Lscala/Function1;
+      10: areturn
+
+  public scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>> schedule(scala.concurrent.duration.Duration, java.util.concurrent.ScheduledExecutorService);
+    descriptor: (Lscala/concurrent/duration/Duration;Ljava/util/concurrent/ScheduledExecutorService;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: aload_1
+       8: aload_2
+       9: invokevirtual #92                 // Method coursier/util/Task$.schedule$extension:(Lscala/Function1;Lscala/concurrent/duration/Duration;Ljava/util/concurrent/ScheduledExecutorService;)Lscala/Function1;
+      12: areturn
+
+  public <T> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>> copy(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>);
+    descriptor: (Lscala/Function1;)Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: aload_1
+       8: invokevirtual #86                 // Method coursier/util/Task$.copy$extension:(Lscala/Function1;Lscala/Function1;)Lscala/Function1;
+      11: areturn
+
+  public <T> scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>> copy$default$1();
+    descriptor: ()Lscala/Function1;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: invokevirtual #82                 // Method coursier/util/Task$.copy$default$1$extension:(Lscala/Function1;)Lscala/Function1;
+      10: areturn
+
+  public java.lang.String productPrefix();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: invokevirtual #77                 // Method coursier/util/Task$.productPrefix$extension:(Lscala/Function1;)Ljava/lang/String;
+      10: areturn
+
+  public int productArity();
+    descriptor: ()I
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: invokevirtual #74                 // Method coursier/util/Task$.productArity$extension:(Lscala/Function1;)I
+      10: ireturn
+
+  public java.lang.Object productElement(int);
+    descriptor: (I)Ljava/lang/Object;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: iload_1
+       8: invokevirtual #71                 // Method coursier/util/Task$.productElement$extension:(Lscala/Function1;I)Ljava/lang/Object;
+      11: areturn
+
+  public scala.collection.Iterator<java.lang.Object> productIterator();
+    descriptor: ()Lscala/collection/Iterator;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: invokevirtual #66                 // Method coursier/util/Task$.productIterator$extension:(Lscala/Function1;)Lscala/collection/Iterator;
+      10: areturn
+
+  public boolean canEqual(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: aload_1
+       8: invokevirtual #61                 // Method coursier/util/Task$.canEqual$extension:(Lscala/Function1;Ljava/lang/Object;)Z
+      11: ireturn
+
+  public java.lang.String productElementName(int);
+    descriptor: (I)Ljava/lang/String;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: iload_1
+       8: invokevirtual #57                 // Method coursier/util/Task$.productElementName$extension:(Lscala/Function1;I)Ljava/lang/String;
+      11: areturn
+
+  public int hashCode();
+    descriptor: ()I
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: invokevirtual #52                 // Method coursier/util/Task$.hashCode$extension:(Lscala/Function1;)I
+      10: ireturn
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: aload_1
+       8: invokevirtual #46                 // Method coursier/util/Task$.equals$extension:(Lscala/Function1;Ljava/lang/Object;)Z
+      11: ireturn
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: getstatic     #38                 // Field coursier/util/Task$.MODULE$:Lcoursier/util/Task$;
+       3: aload_0
+       4: invokevirtual #192                // Method value:()Lscala/Function1;
+       7: invokevirtual #40                 // Method coursier/util/Task$.toString$extension:(Lscala/Function1;)Ljava/lang/String;
+      10: areturn
+
+  public coursier.util.Task(scala.Function1<scala.concurrent.ExecutionContext, scala.concurrent.Future<T>>);
+    descriptor: (Lscala/Function1;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #188                // Field value:Lscala/Function1;
+       5: aload_0
+       6: invokespecial #230                // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: invokestatic  #234                // InterfaceMethod scala/Product.$init$:(Lscala/Product;)V
+      13: return
+}

@@ -1,0 +1,67 @@
+Compiled from "FileCache.scala"
+public final class coursier.cache.FileCache$$anonfun$computeDigest$2 extends scala.runtime.AbstractPartialFunction<java.lang.Throwable, scala.runtime.BoxedUnit> implements java.io.Serializable {
+  private static final long serialVersionUID;
+    descriptor: J
+
+  public final <A1 extends java.lang.Throwable, B1> B1 applyOrElse(A1, scala.Function1<A1, B1>);
+    descriptor: (Ljava/lang/Throwable;Lscala/Function1;)Ljava/lang/Object;
+    Code:
+       0: aload_1
+       1: astore        4
+       3: aload         4
+       5: instanceof    #24                 // class java/io/FileNotFoundException
+       8: ifeq          24
+      11: getstatic     #30                 // Field scala/util/Properties$.MODULE$:Lscala/util/Properties$;
+      14: invokevirtual #34                 // Method scala/util/Properties$.isWin:()Z
+      17: ifeq          24
+      20: getstatic     #40                 // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      23: areturn
+      24: goto          27
+      27: aload_2
+      28: aload_1
+      29: invokeinterface #46,  2           // InterfaceMethod scala/Function1.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+      34: areturn
+
+  public final boolean isDefinedAt(java.lang.Throwable);
+    descriptor: (Ljava/lang/Throwable;)Z
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: instanceof    #24                 // class java/io/FileNotFoundException
+       6: ifeq          20
+       9: getstatic     #30                 // Field scala/util/Properties$.MODULE$:Lscala/util/Properties$;
+      12: invokevirtual #34                 // Method scala/util/Properties$.isWin:()Z
+      15: ifeq          20
+      18: iconst_1
+      19: ireturn
+      20: goto          23
+      23: iconst_0
+      24: ireturn
+
+  public boolean isDefinedAt(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #52                 // class java/lang/Throwable
+       5: invokevirtual #58                 // Method isDefinedAt:(Ljava/lang/Throwable;)Z
+       8: ireturn
+
+  public java.lang.Object applyOrElse(java.lang.Object, scala.Function1);
+    descriptor: (Ljava/lang/Object;Lscala/Function1;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #52                 // class java/lang/Throwable
+       5: aload_2
+       6: invokevirtual #62                 // Method applyOrElse:(Ljava/lang/Throwable;Lscala/Function1;)Ljava/lang/Object;
+       9: areturn
+
+  public coursier.cache.FileCache$$anonfun$computeDigest$2();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #66                 // Method scala/runtime/AbstractPartialFunction."<init>":()V
+       4: return
+}

@@ -1,0 +1,55 @@
+Compiled from "ArtifactError.scala"
+public final class coursier.cache.ArtifactError$ChecksumErrors$$anonfun$$lessinit$greater$3 extends scala.runtime.AbstractFunction1<scala.Tuple2<java.lang.String, java.lang.String>, java.lang.String> implements java.io.Serializable {
+  private static final long serialVersionUID;
+    descriptor: J
+
+  public final java.lang.String apply(scala.Tuple2<java.lang.String, java.lang.String>);
+    descriptor: (Lscala/Tuple2;)Ljava/lang/String;
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: ifnull        52
+       6: aload_3
+       7: invokevirtual #30                 // Method scala/Tuple2._1:()Ljava/lang/Object;
+      10: checkcast     #32                 // class java/lang/String
+      13: astore        4
+      15: aload_3
+      16: invokevirtual #35                 // Method scala/Tuple2._2:()Ljava/lang/Object;
+      19: checkcast     #32                 // class java/lang/String
+      22: astore        5
+      24: new           #37                 // class java/lang/StringBuilder
+      27: dup
+      28: ldc           #38                 // int 2
+      30: invokespecial #41                 // Method java/lang/StringBuilder."<init>":(I)V
+      33: aload         4
+      35: invokevirtual #45                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      38: ldc           #47                 // String :
+      40: invokevirtual #45                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      43: aload         5
+      45: invokevirtual #45                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      48: invokevirtual #51                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      51: areturn
+      52: goto          55
+      55: new           #53                 // class scala/MatchError
+      58: dup
+      59: aload_3
+      60: invokespecial #56                 // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      63: athrow
+
+  public java.lang.Object apply(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #26                 // class scala/Tuple2
+       5: invokevirtual #66                 // Method apply:(Lscala/Tuple2;)Ljava/lang/String;
+       8: areturn
+
+  public coursier.cache.ArtifactError$ChecksumErrors$$anonfun$$lessinit$greater$3();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #70                 // Method scala/runtime/AbstractFunction1."<init>":()V
+       4: return
+}

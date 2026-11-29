@@ -1,0 +1,22 @@
+Compiled from "ArtifactError.scala"
+public abstract class coursier.cache.ArtifactError$Recoverable extends coursier.cache.ArtifactError {
+  public coursier.cache.ArtifactError$Recoverable(java.lang.String, java.lang.String, scala.Option<java.lang.Throwable>);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: invokespecial #14                 // Method coursier/cache/ArtifactError."<init>":(Ljava/lang/String;Ljava/lang/String;Lscala/Option;)V
+       7: return
+
+  public coursier.cache.ArtifactError$Recoverable(java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: getstatic     #25                 // Field scala/None$.MODULE$:Lscala/None$;
+       6: invokespecial #26                 // Method "<init>":(Ljava/lang/String;Ljava/lang/String;Lscala/Option;)V
+       9: return
+}

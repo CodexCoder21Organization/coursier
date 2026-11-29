@@ -1,0 +1,26 @@
+Compiled from "Terminal.scala"
+public final class coursier.cache.internal.Terminal$$anon$2 implements scala.sys.process.ProcessLogger {
+  public void out(scala.Function0<java.lang.String>);
+    descriptor: (Lscala/Function0;)V
+    Code:
+       0: return
+
+  public void err(scala.Function0<java.lang.String>);
+    descriptor: (Lscala/Function0;)V
+    Code:
+       0: return
+
+  public <T> T buffer(scala.Function0<T>);
+    descriptor: (Lscala/Function0;)Ljava/lang/Object;
+    Code:
+       0: aload_1
+       1: invokeinterface #30,  1           // InterfaceMethod scala/Function0.apply:()Ljava/lang/Object;
+       6: areturn
+
+  public coursier.cache.internal.Terminal$$anon$2();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #34                 // Method java/lang/Object."<init>":()V
+       4: return
+}

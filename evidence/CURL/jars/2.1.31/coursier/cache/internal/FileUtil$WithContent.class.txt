@@ -1,0 +1,5 @@
+Compiled from "FileUtil.scala"
+public interface coursier.cache.internal.FileUtil$WithContent {
+  public abstract void apply(byte[], int);
+    descriptor: ([BI)V
+}

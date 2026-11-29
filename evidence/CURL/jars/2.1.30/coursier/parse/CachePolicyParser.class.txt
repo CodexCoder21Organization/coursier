@@ -1,0 +1,27 @@
+Compiled from "CachePolicyParser.scala"
+public final class coursier.parse.CachePolicyParser {
+  public static coursier.util.ValidationNel<java.lang.String, scala.collection.immutable.Seq<coursier.cache.CachePolicy>> cachePolicies(java.lang.String, scala.collection.immutable.Seq<coursier.cache.CachePolicy>);
+    descriptor: (Ljava/lang/String;Lscala/collection/immutable/Seq;)Lcoursier/util/ValidationNel;
+    Code:
+       0: getstatic     #19                 // Field coursier/parse/CachePolicyParser$.MODULE$:Lcoursier/parse/CachePolicyParser$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #21                 // Method coursier/parse/CachePolicyParser$.cachePolicies:(Ljava/lang/String;Lscala/collection/immutable/Seq;)Lcoursier/util/ValidationNel;
+       8: areturn
+
+  public static coursier.util.ValidationNel<java.lang.String, scala.collection.immutable.Seq<coursier.cache.CachePolicy>> cachePolicies(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lcoursier/util/ValidationNel;
+    Code:
+       0: getstatic     #19                 // Field coursier/parse/CachePolicyParser$.MODULE$:Lcoursier/parse/CachePolicyParser$;
+       3: aload_0
+       4: invokevirtual #27                 // Method coursier/parse/CachePolicyParser$.cachePolicies:(Ljava/lang/String;)Lcoursier/util/ValidationNel;
+       7: areturn
+
+  public static scala.util.Either<java.lang.String, coursier.cache.CachePolicy> cachePolicy(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/util/Either;
+    Code:
+       0: getstatic     #19                 // Field coursier/parse/CachePolicyParser$.MODULE$:Lcoursier/parse/CachePolicyParser$;
+       3: aload_0
+       4: invokevirtual #32                 // Method coursier/parse/CachePolicyParser$.cachePolicy:(Ljava/lang/String;)Lscala/util/Either;
+       7: areturn
+}

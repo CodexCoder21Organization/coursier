@@ -1,0 +1,18 @@
+Compiled from "CacheChecksum.scala"
+public final class coursier.cache.CacheChecksum {
+  public static scala.Option<java.math.BigInteger> parseRawChecksum(byte[]);
+    descriptor: ([B)Lscala/Option;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheChecksum$.MODULE$:Lcoursier/cache/CacheChecksum$;
+       3: aload_0
+       4: invokevirtual #20                 // Method coursier/cache/CacheChecksum$.parseRawChecksum:([B)Lscala/Option;
+       7: areturn
+
+  public static scala.Option<java.math.BigInteger> parseChecksum(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: getstatic     #18                 // Field coursier/cache/CacheChecksum$.MODULE$:Lcoursier/cache/CacheChecksum$;
+       3: aload_0
+       4: invokevirtual #26                 // Method coursier/cache/CacheChecksum$.parseChecksum:(Ljava/lang/String;)Lscala/Option;
+       7: areturn
+}

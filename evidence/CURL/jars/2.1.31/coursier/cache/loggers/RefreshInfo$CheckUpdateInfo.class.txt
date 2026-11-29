@@ -1,0 +1,427 @@
+Compiled from "RefreshInfo.scala"
+public final class coursier.cache.loggers.RefreshInfo$CheckUpdateInfo extends coursier.cache.loggers.RefreshInfo {
+  private final scala.Option<java.lang.Object> currentTimeOpt;
+    descriptor: Lscala/Option;
+
+  private final scala.Option<java.lang.Object> remoteTimeOpt;
+    descriptor: Lscala/Option;
+
+  private final boolean isDone;
+    descriptor: Z
+
+  private final boolean success;
+    descriptor: Z
+
+  public scala.Option<java.lang.Object> currentTimeOpt();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: getfield      #17                 // Field currentTimeOpt:Lscala/Option;
+       4: areturn
+
+  public scala.Option<java.lang.Object> remoteTimeOpt();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: getfield      #21                 // Field remoteTimeOpt:Lscala/Option;
+       4: areturn
+
+  public boolean isDone();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: getfield      #24                 // Field isDone:Z
+       4: ireturn
+
+  public boolean success();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: getfield      #26                 // Field success:Z
+       4: ireturn
+
+  public boolean watching();
+    descriptor: ()Z
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public scala.None$ fraction();
+    descriptor: ()Lscala/None$;
+    Code:
+       0: getstatic     #35                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public coursier.cache.loggers.RefreshInfo$CheckUpdateInfo withCurrentTimeOpt(scala.Option<java.lang.Object>);
+    descriptor: (Lscala/Option;)Lcoursier/cache/loggers/RefreshInfo$CheckUpdateInfo;
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$CheckUpdateInfo
+       3: dup
+       4: aload_1
+       5: aload_0
+       6: invokevirtual #40                 // Method remoteTimeOpt:()Lscala/Option;
+       9: aload_0
+      10: invokevirtual #42                 // Method isDone:()Z
+      13: aload_0
+      14: invokevirtual #44                 // Method success:()Z
+      17: invokespecial #48                 // Method "<init>":(Lscala/Option;Lscala/Option;ZZ)V
+      20: areturn
+
+  public coursier.cache.loggers.RefreshInfo$CheckUpdateInfo withRemoteTimeOpt(scala.Option<java.lang.Object>);
+    descriptor: (Lscala/Option;)Lcoursier/cache/loggers/RefreshInfo$CheckUpdateInfo;
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$CheckUpdateInfo
+       3: dup
+       4: aload_0
+       5: invokevirtual #51                 // Method currentTimeOpt:()Lscala/Option;
+       8: aload_1
+       9: aload_0
+      10: invokevirtual #42                 // Method isDone:()Z
+      13: aload_0
+      14: invokevirtual #44                 // Method success:()Z
+      17: invokespecial #48                 // Method "<init>":(Lscala/Option;Lscala/Option;ZZ)V
+      20: areturn
+
+  public coursier.cache.loggers.RefreshInfo$CheckUpdateInfo withIsDone(boolean);
+    descriptor: (Z)Lcoursier/cache/loggers/RefreshInfo$CheckUpdateInfo;
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$CheckUpdateInfo
+       3: dup
+       4: aload_0
+       5: invokevirtual #51                 // Method currentTimeOpt:()Lscala/Option;
+       8: aload_0
+       9: invokevirtual #40                 // Method remoteTimeOpt:()Lscala/Option;
+      12: iload_1
+      13: aload_0
+      14: invokevirtual #44                 // Method success:()Z
+      17: invokespecial #48                 // Method "<init>":(Lscala/Option;Lscala/Option;ZZ)V
+      20: areturn
+
+  public coursier.cache.loggers.RefreshInfo$CheckUpdateInfo withSuccess(boolean);
+    descriptor: (Z)Lcoursier/cache/loggers/RefreshInfo$CheckUpdateInfo;
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$CheckUpdateInfo
+       3: dup
+       4: aload_0
+       5: invokevirtual #51                 // Method currentTimeOpt:()Lscala/Option;
+       8: aload_0
+       9: invokevirtual #40                 // Method remoteTimeOpt:()Lscala/Option;
+      12: aload_0
+      13: invokevirtual #42                 // Method isDone:()Z
+      16: iload_1
+      17: invokespecial #48                 // Method "<init>":(Lscala/Option;Lscala/Option;ZZ)V
+      20: areturn
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: new           #58                 // class java/lang/StringBuilder
+       3: dup
+       4: ldc           #60                 // String CheckUpdateInfo(
+       6: invokespecial #63                 // Method java/lang/StringBuilder."<init>":(Ljava/lang/String;)V
+       9: astore_1
+      10: aload_1
+      11: aload_0
+      12: invokevirtual #51                 // Method currentTimeOpt:()Lscala/Option;
+      15: invokestatic  #69                 // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      18: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      21: pop
+      22: aload_1
+      23: ldc           #75                 // String ,
+      25: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      28: pop
+      29: aload_1
+      30: aload_0
+      31: invokevirtual #40                 // Method remoteTimeOpt:()Lscala/Option;
+      34: invokestatic  #69                 // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      37: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      40: pop
+      41: aload_1
+      42: ldc           #75                 // String ,
+      44: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      47: pop
+      48: aload_1
+      49: aload_0
+      50: invokevirtual #42                 // Method isDone:()Z
+      53: invokestatic  #78                 // Method java/lang/String.valueOf:(Z)Ljava/lang/String;
+      56: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      59: pop
+      60: aload_1
+      61: ldc           #75                 // String ,
+      63: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      66: pop
+      67: aload_1
+      68: aload_0
+      69: invokevirtual #44                 // Method success:()Z
+      72: invokestatic  #78                 // Method java/lang/String.valueOf:(Z)Ljava/lang/String;
+      75: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      78: pop
+      79: aload_1
+      80: ldc           #80                 // String )
+      82: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      85: pop
+      86: aload_1
+      87: invokevirtual #82                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      90: areturn
+
+  public boolean canEqual(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_1
+       1: ifnull        19
+       4: aload_1
+       5: instanceof    #2                  // class coursier/cache/loggers/RefreshInfo$CheckUpdateInfo
+       8: ifeq          19
+      11: iconst_1
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_0
+       1: aload_1
+       2: if_acmpeq     103
+       5: aload_0
+       6: aload_1
+       7: invokevirtual #91                 // Method canEqual:(Ljava/lang/Object;)Z
+      10: ifeq          107
+      13: aload_1
+      14: checkcast     #2                  // class coursier/cache/loggers/RefreshInfo$CheckUpdateInfo
+      17: astore_2
+      18: iconst_1
+      19: ifeq          107
+      22: aload_0
+      23: invokevirtual #51                 // Method currentTimeOpt:()Lscala/Option;
+      26: aload_2
+      27: invokevirtual #51                 // Method currentTimeOpt:()Lscala/Option;
+      30: astore_3
+      31: dup
+      32: ifnonnull     43
+      35: pop
+      36: aload_3
+      37: ifnull        50
+      40: goto          107
+      43: aload_3
+      44: invokevirtual #95                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      47: ifeq          107
+      50: aload_0
+      51: invokevirtual #40                 // Method remoteTimeOpt:()Lscala/Option;
+      54: aload_2
+      55: invokevirtual #40                 // Method remoteTimeOpt:()Lscala/Option;
+      58: astore        4
+      60: dup
+      61: ifnonnull     73
+      64: pop
+      65: aload         4
+      67: ifnull        81
+      70: goto          107
+      73: aload         4
+      75: invokevirtual #95                 // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      78: ifeq          107
+      81: aload_0
+      82: invokevirtual #42                 // Method isDone:()Z
+      85: aload_2
+      86: invokevirtual #42                 // Method isDone:()Z
+      89: if_icmpne     107
+      92: aload_0
+      93: invokevirtual #44                 // Method success:()Z
+      96: aload_2
+      97: invokevirtual #44                 // Method success:()Z
+     100: if_icmpne     107
+     103: iconst_1
+     104: goto          108
+     107: iconst_0
+     108: ireturn
+
+  public int hashCode();
+    descriptor: ()I
+    Code:
+       0: bipush        17
+       2: ldc           #101                // String CheckUpdateInfo
+       4: invokestatic  #107                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+       7: iadd
+       8: istore_1
+       9: bipush        37
+      11: iload_1
+      12: imul
+      13: aload_0
+      14: invokevirtual #51                 // Method currentTimeOpt:()Lscala/Option;
+      17: invokestatic  #107                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      20: iadd
+      21: istore_1
+      22: bipush        37
+      24: iload_1
+      25: imul
+      26: aload_0
+      27: invokevirtual #40                 // Method remoteTimeOpt:()Lscala/Option;
+      30: invokestatic  #107                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      33: iadd
+      34: istore_1
+      35: bipush        37
+      37: iload_1
+      38: imul
+      39: aload_0
+      40: invokevirtual #42                 // Method isDone:()Z
+      43: ifeq          52
+      46: sipush        1231
+      49: goto          55
+      52: sipush        1237
+      55: iadd
+      56: istore_1
+      57: bipush        37
+      59: iload_1
+      60: imul
+      61: aload_0
+      62: invokevirtual #44                 // Method success:()Z
+      65: ifeq          74
+      68: sipush        1231
+      71: goto          77
+      74: sipush        1237
+      77: iadd
+      78: istore_1
+      79: bipush        37
+      81: iload_1
+      82: imul
+      83: ireturn
+
+  private scala.Tuple4<scala.Option<java.lang.Object>, scala.Option<java.lang.Object>, java.lang.Object, java.lang.Object> tuple();
+    descriptor: ()Lscala/Tuple4;
+    Code:
+       0: new           #114                // class scala/Tuple4
+       3: dup
+       4: aload_0
+       5: invokevirtual #51                 // Method currentTimeOpt:()Lscala/Option;
+       8: aload_0
+       9: invokevirtual #40                 // Method remoteTimeOpt:()Lscala/Option;
+      12: aload_0
+      13: invokevirtual #42                 // Method isDone:()Z
+      16: invokestatic  #120                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      19: aload_0
+      20: invokevirtual #44                 // Method success:()Z
+      23: invokestatic  #120                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      26: invokespecial #123                // Method scala/Tuple4."<init>":(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+      29: areturn
+
+  public java.lang.String productPrefix();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #101                // String CheckUpdateInfo
+       2: areturn
+
+  public int productArity();
+    descriptor: ()I
+    Code:
+       0: iconst_4
+       1: ireturn
+
+  public java.lang.Object productElement(int);
+    descriptor: (I)Ljava/lang/Object;
+    Code:
+       0: iload_1
+       1: istore_2
+       2: iload_2
+       3: tableswitch   { // 0 to 3
+                     0: 32
+                     1: 37
+                     2: 42
+                     3: 50
+               default: 58
+          }
+      32: aload_0
+      33: invokevirtual #51                 // Method currentTimeOpt:()Lscala/Option;
+      36: areturn
+      37: aload_0
+      38: invokevirtual #40                 // Method remoteTimeOpt:()Lscala/Option;
+      41: areturn
+      42: aload_0
+      43: invokevirtual #42                 // Method isDone:()Z
+      46: invokestatic  #120                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      49: areturn
+      50: aload_0
+      51: invokevirtual #44                 // Method success:()Z
+      54: invokestatic  #120                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      57: areturn
+      58: new           #130                // class java/lang/IndexOutOfBoundsException
+      61: dup
+      62: iload_2
+      63: invokestatic  #135                // Method java/lang/Integer.toString:(I)Ljava/lang/String;
+      66: invokespecial #136                // Method java/lang/IndexOutOfBoundsException."<init>":(Ljava/lang/String;)V
+      69: athrow
+
+  public java.lang.String productElementName(int);
+    descriptor: (I)Ljava/lang/String;
+    Code:
+       0: iload_1
+       1: istore_2
+       2: iload_2
+       3: tableswitch   { // 0 to 3
+                     0: 32
+                     1: 35
+                     2: 38
+                     3: 41
+               default: 44
+          }
+      32: ldc           #138                // String currentTimeOpt
+      34: areturn
+      35: ldc           #139                // String remoteTimeOpt
+      37: areturn
+      38: ldc           #140                // String isDone
+      40: areturn
+      41: ldc           #141                // String success
+      43: areturn
+      44: new           #130                // class java/lang/IndexOutOfBoundsException
+      47: dup
+      48: iload_2
+      49: invokestatic  #135                // Method java/lang/Integer.toString:(I)Ljava/lang/String;
+      52: invokespecial #136                // Method java/lang/IndexOutOfBoundsException."<init>":(Ljava/lang/String;)V
+      55: athrow
+
+  public coursier.cache.loggers.RefreshInfo withSuccess(boolean);
+    descriptor: (Z)Lcoursier/cache/loggers/RefreshInfo;
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokevirtual #144                // Method withSuccess:(Z)Lcoursier/cache/loggers/RefreshInfo$CheckUpdateInfo;
+       5: areturn
+
+  public scala.Option fraction();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokevirtual #146                // Method fraction:()Lscala/None$;
+       4: areturn
+
+  public coursier.cache.loggers.RefreshInfo$CheckUpdateInfo(scala.Option<java.lang.Object>, scala.Option<java.lang.Object>, boolean, boolean);
+    descriptor: (Lscala/Option;Lscala/Option;ZZ)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #17                 // Field currentTimeOpt:Lscala/Option;
+       5: aload_0
+       6: aload_2
+       7: putfield      #21                 // Field remoteTimeOpt:Lscala/Option;
+      10: aload_0
+      11: iload_3
+      12: putfield      #24                 // Field isDone:Z
+      15: aload_0
+      16: iload         4
+      18: putfield      #26                 // Field success:Z
+      21: aload_0
+      22: invokespecial #150                // Method coursier/cache/loggers/RefreshInfo."<init>":()V
+      25: return
+
+  public coursier.cache.loggers.RefreshInfo$CheckUpdateInfo(scala.Option<java.lang.Object>, scala.Option<java.lang.Object>, boolean);
+    descriptor: (Lscala/Option;Lscala/Option;Z)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: iload_3
+       4: iconst_1
+       5: invokespecial #48                 // Method "<init>":(Lscala/Option;Lscala/Option;ZZ)V
+       8: return
+}

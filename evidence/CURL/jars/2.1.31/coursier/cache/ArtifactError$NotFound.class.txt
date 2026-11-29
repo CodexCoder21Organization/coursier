@@ -1,0 +1,42 @@
+Compiled from "ArtifactError.scala"
+public final class coursier.cache.ArtifactError$NotFound extends coursier.cache.ArtifactError {
+  private final scala.Option<java.lang.Object> permanent;
+    descriptor: Lscala/Option;
+
+  public java.lang.String file();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method coursier/cache/ArtifactError.message:()Ljava/lang/String;
+       4: areturn
+
+  public scala.Option<java.lang.Object> permanent();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: getfield      #20                 // Field permanent:Lscala/Option;
+       4: areturn
+
+  public coursier.cache.ArtifactError$NotFound(java.lang.String, scala.Option<java.lang.Object>, scala.Option<java.lang.Throwable>);
+    descriptor: (Ljava/lang/String;Lscala/Option;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_2
+       2: putfield      #20                 // Field permanent:Lscala/Option;
+       5: aload_0
+       6: ldc           #26                 // String not found
+       8: aload_1
+       9: aload_3
+      10: invokespecial #29                 // Method coursier/cache/ArtifactError."<init>":(Ljava/lang/String;Ljava/lang/String;Lscala/Option;)V
+      13: return
+
+  public coursier.cache.ArtifactError$NotFound(java.lang.String, scala.Option<java.lang.Object>);
+    descriptor: (Ljava/lang/String;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: getstatic     #38                 // Field scala/None$.MODULE$:Lscala/None$;
+       6: invokespecial #40                 // Method "<init>":(Ljava/lang/String;Lscala/Option;Lscala/Option;)V
+       9: return
+}

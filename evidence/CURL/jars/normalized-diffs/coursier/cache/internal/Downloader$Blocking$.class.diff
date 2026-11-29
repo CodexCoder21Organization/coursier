@@ -1,0 +1,1734 @@
+--- 2.1.30/coursier/cache/internal/Downloader$Blocking$.class
++++ 2.1.31/coursier/cache/internal/Downloader$Blocking$.class
+@@ -151,83 +151,83 @@
+ 293: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
+ 296: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+ 299: goto 302
+-302: goto 465
++302: goto 467
+ 305: astore 15
+ 307: aload 15
+ 309: astore 16
+ 311: aload 16
+-313: ifnull 435
++313: ifnull 437
+ 316: aload 16
+ 318: astore 17
+ 320: getstatic #CP // Field scala/util/control/NonFatal$.MODULE$:Lscala/util/control/NonFatal$;
+ 323: aload 17
+ 325: invokevirtual #CP // Method scala/util/control/NonFatal$.apply:(Ljava/lang/Throwable;)Z
+-328: ifeq 432
++328: ifeq 434
+ 331: new #CP // class coursier/cache/ArtifactError$DownloadError
+ 334: dup
+ 335: new #CP // class java/lang/StringBuilder
+ 338: dup
+-339: ldc #CP // int 44
+-341: invokespecial #CP // Method java/lang/StringBuilder."<init>":(I)V
+-344: ldc #CP // String Caught
+-346: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+-349: aload 17
+-351: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+-354: getstatic #CP // Field scala/Option$.MODULE$:Lscala/Option$;
+-357: aload 17
+-359: invokevirtual #CP // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
+-362: invokevirtual #CP // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+-365: invokedynamic #CP, 0 // InvokeDynamic #1:apply:()Lscala/Function0;
+-370: invokedynamic #CP, 0 // InvokeDynamic #2:apply:()Lscala/Function1;
+-375: invokevirtual #CP // Method scala/Option.fold:(Lscala/Function0;Lscala/Function1;)Ljava/lang/Object;
+-378: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+-381: ldc_w #CP // String  while getting last modified time of
+-384: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+-387: aload_1
+-388: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+-391: invokevirtual #CP // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+-394: new #CP // class scala/Some
+-397: dup
+-398: aload 17
+-400: invokespecial #CP // Method scala/Some."<init>":(Ljava/lang/Object;)V
+-403: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
+-406: astore 18
+-408: getstatic #CP // Field coursier/cache/internal/Downloader$.MODULE$:Lcoursier/cache/internal/Downloader$;
+-411: invokevirtual #CP // Method coursier/cache/internal/Downloader$.throwExceptions:()Z
+-414: ifeq 420
+-417: aload 18
+-419: athrow
+-420: new #CP // class scala/util/Left
+-423: dup
+-424: aload 18
+-426: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+-429: goto 441
+-432: goto 438
+-435: goto 438
+-438: aload 15
+-440: athrow
+-441: goto 465
+-444: astore 19
+-446: aload 7
+-448: ifnull 462
+-451: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
+-454: aload 7
+-456: invokevirtual #CP // Method coursier/cache/CacheUrl$.closeConn:(Ljava/net/URLConnection;)V
+-459: goto 462
+-462: aload 19
+-464: athrow
+-465: aload 7
+-467: ifnull 481
+-470: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
+-473: aload 7
+-475: invokevirtual #CP // Method coursier/cache/CacheUrl$.closeConn:(Ljava/net/URLConnection;)V
+-478: goto 481
+-481: areturn
++339: ldc_w #CP // int 44
++342: invokespecial #CP // Method java/lang/StringBuilder."<init>":(I)V
++345: ldc_w #CP // String Caught
++348: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++351: aload 17
++353: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
++356: getstatic #CP // Field scala/Option$.MODULE$:Lscala/Option$;
++359: aload 17
++361: invokevirtual #CP // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
++364: invokevirtual #CP // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
++367: invokedynamic #CP, 0 // InvokeDynamic #1:apply:()Lscala/Function0;
++372: invokedynamic #CP, 0 // InvokeDynamic #2:apply:()Lscala/Function1;
++377: invokevirtual #CP // Method scala/Option.fold:(Lscala/Function0;Lscala/Function1;)Ljava/lang/Object;
++380: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
++383: ldc_w #CP // String  while getting last modified time of
++386: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++389: aload_1
++390: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++393: invokevirtual #CP // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
++396: new #CP // class scala/Some
++399: dup
++400: aload 17
++402: invokespecial #CP // Method scala/Some."<init>":(Ljava/lang/Object;)V
++405: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
++408: astore 18
++410: getstatic #CP // Field coursier/cache/internal/Downloader$.MODULE$:Lcoursier/cache/internal/Downloader$;
++413: invokevirtual #CP // Method coursier/cache/internal/Downloader$.throwExceptions:()Z
++416: ifeq 422
++419: aload 18
++421: athrow
++422: new #CP // class scala/util/Left
++425: dup
++426: aload 18
++428: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
++431: goto 443
++434: goto 440
++437: goto 440
++440: aload 15
++442: athrow
++443: goto 467
++446: astore 19
++448: aload 7
++450: ifnull 464
++453: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
++456: aload 7
++458: invokevirtual #CP // Method coursier/cache/CacheUrl$.closeConn:(Ljava/net/URLConnection;)V
++461: goto 464
++464: aload 19
++466: athrow
++467: aload 7
++469: ifnull 483
++472: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
++475: aload 7
++477: invokevirtual #CP // Method coursier/cache/CacheUrl$.closeConn:(Ljava/net/URLConnection;)V
++480: goto 483
++483: areturn
+ Exception table:
+ from to target type
+ 138 197 197 any
+ 3 302 305 Class java/lang/Throwable
+-3 444 444 any
++3 446 446 any
+ 
+ public scala.Option<java.lang.Object> lastCheck(java.io.File);
+ descriptor: (Ljava/io/File;)Lscala/Option;
+@@ -372,375 +372,613 @@
+ 5: lstore 10
+ 7: aconst_null
+ 8: astore 12
+-10: aload_0
+-11: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-14: invokevirtual #CP // Method coursier/cache/internal/Downloader.artifact:()Lcoursier/util/Artifact;
+-17: invokevirtual #CP // Method coursier/util/Artifact.authentication:()Lscala/Option;
+-20: astore 14
+-22: aload 14
+-24: instanceof #CP // class scala/Some
+-27: ifeq 165
+-30: aload 14
+-32: checkcast #CP // class scala/Some
+-35: astore 15
+-37: aload 15
+-39: invokevirtual #CP // Method scala/Some.value:()Ljava/lang/Object;
+-42: checkcast #CP // class coursier/core/Authentication
+-45: astore 16
+-47: aload 16
+-49: invokevirtual #CP // Method coursier/core/Authentication.userOnly:()Z
+-52: ifeq 162
+-55: aload 16
+-57: invokevirtual #CP // Method coursier/core/Authentication.userOpt:()Lscala/Option;
+-60: astore 17
+-62: aload 17
+-64: instanceof #CP // class scala/Some
+-67: ifeq 122
+-70: aload 17
+-72: checkcast #CP // class scala/Some
+-75: astore 18
+-77: aload 18
+-79: invokevirtual #CP // Method scala/Some.value:()Ljava/lang/Object;
+-82: checkcast #CP // class java/lang/String
+-85: astore 19
+-87: aload 4
+-89: aload_2
+-90: aload 19
+-92: invokedynamic #CP, 0 // InvokeDynamic #8:apply:(Ljava/lang/String;Ljava/lang/String;)Lscala/Function1;
+-97: invokeinterface #CP, 2 // InterfaceMethod scala/collection/immutable/Seq.find:(Lscala/Function1;)Lscala/Option;
+-102: invokedynamic #CP, 0 // InvokeDynamic #9:apply:()Lscala/Function1;
+-107: invokevirtual #CP // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+-110: aload_0
+-111: invokedynamic #CP, 0 // InvokeDynamic #10:apply:(Lcoursier/cache/internal/Downloader$Blocking$;)Lscala/Function0;
+-116: invokevirtual #CP // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
+-119: goto 181
+-122: goto 125
+-125: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
+-128: aload 17
+-130: invokevirtual #CP // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+-133: ifeq 149
+-136: aload_0
+-137: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-140: invokevirtual #CP // Method coursier/cache/internal/Downloader.artifact:()Lcoursier/util/Artifact;
+-143: invokevirtual #CP // Method coursier/util/Artifact.authentication:()Lscala/Option;
+-146: goto 181
+-149: goto 152
+-152: new #CP // class scala/MatchError
+-155: dup
+-156: aload 17
+-158: invokespecial #CP // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+-161: athrow
+-162: goto 168
+-165: goto 168
+-168: aload_0
+-169: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-172: invokevirtual #CP // Method coursier/cache/internal/Downloader.artifact:()Lcoursier/util/Artifact;
+-175: invokevirtual #CP // Method coursier/util/Artifact.authentication:()Lscala/Option;
+-178: goto 181
+-181: astore 13
+-183: getstatic #CP // Field coursier/cache/ConnectionBuilder$.MODULE$:Lcoursier/cache/ConnectionBuilder$;
+-186: aload_2
+-187: invokevirtual #CP // Method coursier/cache/ConnectionBuilder$.apply:(Ljava/lang/String;)Lcoursier/cache/ConnectionBuilder;
+-190: aload 13
+-192: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withAuthentication:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+-195: lload 10
+-197: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withAlreadyDownloaded:(J)Lcoursier/cache/ConnectionBuilder;
+-200: aload_0
+-201: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-204: invokevirtual #CP // Method coursier/cache/internal/Downloader.followHttpToHttpsRedirections:()Z
+-207: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withFollowHttpToHttpsRedirections:(Z)Lcoursier/cache/ConnectionBuilder;
+-210: aload_0
+-211: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-214: invokevirtual #CP // Method coursier/cache/internal/Downloader.followHttpsToHttpRedirections:()Z
+-217: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withFollowHttpsToHttpRedirections:(Z)Lcoursier/cache/ConnectionBuilder;
+-220: aload 4
+-222: invokedynamic #CP, 0 // InvokeDynamic #11:apply:()Lscala/Function1;
+-227: invokeinterface #CP, 2 // InterfaceMethod scala/collection/immutable/Seq.filter:(Lscala/Function1;)Ljava/lang/Object;
+-232: checkcast #CP // class scala/collection/immutable/Seq
+-235: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withAutoCredentials:(Lscala/collection/immutable/Seq;)Lcoursier/cache/ConnectionBuilder;
+-238: aload_0
+-239: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-242: invokevirtual #CP // Method coursier/cache/internal/Downloader.sslSocketFactoryOpt:()Lscala/Option;
+-245: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withSslSocketFactoryOpt:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+-248: aload_0
+-249: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-252: invokevirtual #CP // Method coursier/cache/internal/Downloader.hostnameVerifierOpt:()Lscala/Option;
+-255: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withHostnameVerifierOpt:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+-258: ldc_w #CP // String GET
+-261: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withMethod:(Ljava/lang/String;)Lcoursier/cache/ConnectionBuilder;
+-264: aload_0
+-265: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-268: invokevirtual #CP // Method coursier/cache/internal/Downloader.maxRedirections:()Lscala/Option;
+-271: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withMaxRedirectionsOpt:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+-274: aload_0
+-275: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-278: invokevirtual #CP // Method coursier/cache/internal/Downloader.classLoaders:()Lscala/collection/immutable/Seq;
+-281: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withClassLoaders:(Lscala/collection/immutable/Seq;)Lcoursier/cache/ConnectionBuilder;
+-284: aload_0
+-285: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-288: invokevirtual #CP // Method coursier/cache/internal/Downloader.customHandlerFactory:()Lscala/Option;
+-291: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withCustomHandlerFactory:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+-294: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.connectionMaybePartial:()Lscala/Tuple2;
+-297: astore 21
+-299: aload 21
+-301: ifnull 338
+-304: aload 21
+-306: invokevirtual #CP // Method scala/Tuple2._1:()Ljava/lang/Object;
+-309: checkcast #CP // class java/net/URLConnection
+-312: astore 22
+-314: aload 21
+-316: invokevirtual #CP // Method scala/Tuple2._2$mcZ$sp:()Z
+-319: istore 23
+-321: new #CP // class scala/Tuple2
+-324: dup
+-325: aload 22
+-327: iload 23
+-329: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+-332: invokespecial #CP // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+-335: goto 351
+-338: goto 341
+-341: new #CP // class scala/MatchError
+-344: dup
+-345: aload 21
+-347: invokespecial #CP // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+-350: athrow
+-351: astore 20
+-353: aload 20
+-355: invokevirtual #CP // Method scala/Tuple2._1:()Ljava/lang/Object;
+-358: checkcast #CP // class java/net/URLConnection
+-361: astore 24
+-363: aload 20
+-365: invokevirtual #CP // Method scala/Tuple2._2$mcZ$sp:()Z
+-368: istore 25
+-370: aload 24
+-372: astore 12
+-374: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
+-377: aload 12
+-379: invokevirtual #CP // Method coursier/cache/CacheUrl$.responseCode:(Ljava/net/URLConnection;)Lscala/Option;
+-382: astore 26
+-384: aload 26
+-386: sipush 404
+-389: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+-392: invokevirtual #CP // Method scala/Option.contains:(Ljava/lang/Object;)Z
+-395: ifeq 427
+-398: new #CP // class scala/util/Left
+-401: dup
+-402: new #CP // class coursier/cache/ArtifactError$NotFound
+-405: dup
+-406: aload_2
+-407: new #CP // class scala/Some
+-410: dup
+-411: iconst_1
+-412: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+-415: invokespecial #CP // Method scala/Some."<init>":(Ljava/lang/Object;)V
+-418: invokespecial #CP // Method coursier/cache/ArtifactError$NotFound."<init>":(Ljava/lang/String;Lscala/Option;)V
+-421: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+-424: goto 887
+-427: aload 26
+-429: sipush 403
+-432: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+-435: invokevirtual #CP // Method scala/Option.contains:(Ljava/lang/Object;)Z
+-438: ifeq 459
+-441: new #CP // class scala/util/Left
+-444: dup
+-445: new #CP // class coursier/cache/ArtifactError$Forbidden
+-448: dup
+-449: aload_2
+-450: invokespecial #CP // Method coursier/cache/ArtifactError$Forbidden."<init>":(Ljava/lang/String;)V
+-453: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+-456: goto 887
+-459: aload 26
+-461: sipush 401
+-464: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+-467: invokevirtual #CP // Method scala/Option.contains:(Ljava/lang/Object;)Z
+-470: ifeq 499
+-473: new #CP // class scala/util/Left
+-476: dup
+-477: new #CP // class coursier/cache/ArtifactError$Unauthorized
+-480: dup
+-481: aload_2
+-482: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
+-485: aload 12
+-487: invokevirtual #CP // Method coursier/cache/CacheUrl$.realm:(Ljava/net/URLConnection;)Lscala/Option;
+-490: invokespecial #CP // Method coursier/cache/ArtifactError$Unauthorized."<init>":(Ljava/lang/String;Lscala/Option;)V
+-493: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+-496: goto 887
+-499: getstatic #CP // Field scala/Option$.MODULE$:Lscala/Option$;
+-502: aload 12
+-504: invokevirtual #CP // Method java/net/URLConnection.getContentLengthLong:()J
+-507: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
+-510: invokevirtual #CP // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+-513: invokedynamic #CP, 0 // InvokeDynamic #12:apply$mcZJ$sp:()Lscala/runtime/java8/JFunction1$mcZJ$sp;
+-518: invokevirtual #CP // Method scala/Option.withFilter:(Lscala/Function1;)Lscala/Option$WithFilter;
++10: iconst_0
++11: istore 13
++13: aload_0
++14: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++17: invokevirtual #CP // Method coursier/cache/internal/Downloader.artifact:()Lcoursier/util/Artifact;
++20: invokevirtual #CP // Method coursier/util/Artifact.authentication:()Lscala/Option;
++23: astore 15
++25: aload 15
++27: instanceof #CP // class scala/Some
++30: ifeq 168
++33: aload 15
++35: checkcast #CP // class scala/Some
++38: astore 16
++40: aload 16
++42: invokevirtual #CP // Method scala/Some.value:()Ljava/lang/Object;
++45: checkcast #CP // class coursier/core/Authentication
++48: astore 17
++50: aload 17
++52: invokevirtual #CP // Method coursier/core/Authentication.userOnly:()Z
++55: ifeq 165
++58: aload 17
++60: invokevirtual #CP // Method coursier/core/Authentication.userOpt:()Lscala/Option;
++63: astore 18
++65: aload 18
++67: instanceof #CP // class scala/Some
++70: ifeq 125
++73: aload 18
++75: checkcast #CP // class scala/Some
++78: astore 19
++80: aload 19
++82: invokevirtual #CP // Method scala/Some.value:()Ljava/lang/Object;
++85: checkcast #CP // class java/lang/String
++88: astore 20
++90: aload 4
++92: aload_2
++93: aload 20
++95: invokedynamic #CP, 0 // InvokeDynamic #8:apply:(Ljava/lang/String;Ljava/lang/String;)Lscala/Function1;
++100: invokeinterface #CP, 2 // InterfaceMethod scala/collection/immutable/Seq.find:(Lscala/Function1;)Lscala/Option;
++105: invokedynamic #CP, 0 // InvokeDynamic #9:apply:()Lscala/Function1;
++110: invokevirtual #CP // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
++113: aload_0
++114: invokedynamic #CP, 0 // InvokeDynamic #10:apply:(Lcoursier/cache/internal/Downloader$Blocking$;)Lscala/Function0;
++119: invokevirtual #CP // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
++122: goto 184
++125: goto 128
++128: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
++131: aload 18
++133: invokevirtual #CP // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
++136: ifeq 152
++139: aload_0
++140: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++143: invokevirtual #CP // Method coursier/cache/internal/Downloader.artifact:()Lcoursier/util/Artifact;
++146: invokevirtual #CP // Method coursier/util/Artifact.authentication:()Lscala/Option;
++149: goto 184
++152: goto 155
++155: new #CP // class scala/MatchError
++158: dup
++159: aload 18
++161: invokespecial #CP // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
++164: athrow
++165: goto 171
++168: goto 171
++171: aload_0
++172: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++175: invokevirtual #CP // Method coursier/cache/internal/Downloader.artifact:()Lcoursier/util/Artifact;
++178: invokevirtual #CP // Method coursier/util/Artifact.authentication:()Lscala/Option;
++181: goto 184
++184: astore 14
++186: getstatic #CP // Field coursier/cache/ConnectionBuilder$.MODULE$:Lcoursier/cache/ConnectionBuilder$;
++189: aload_2
++190: invokevirtual #CP // Method coursier/cache/ConnectionBuilder$.apply:(Ljava/lang/String;)Lcoursier/cache/ConnectionBuilder;
++193: aload 14
++195: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withAuthentication:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
++198: lload 10
++200: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withAlreadyDownloaded:(J)Lcoursier/cache/ConnectionBuilder;
++203: aload_0
++204: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++207: invokevirtual #CP // Method coursier/cache/internal/Downloader.followHttpToHttpsRedirections:()Z
++210: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withFollowHttpToHttpsRedirections:(Z)Lcoursier/cache/ConnectionBuilder;
++213: aload_0
++214: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++217: invokevirtual #CP // Method coursier/cache/internal/Downloader.followHttpsToHttpRedirections:()Z
++220: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withFollowHttpsToHttpRedirections:(Z)Lcoursier/cache/ConnectionBuilder;
++223: aload 4
++225: invokedynamic #CP, 0 // InvokeDynamic #11:apply:()Lscala/Function1;
++230: invokeinterface #CP, 2 // InterfaceMethod scala/collection/immutable/Seq.filter:(Lscala/Function1;)Ljava/lang/Object;
++235: checkcast #CP // class scala/collection/immutable/Seq
++238: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withAutoCredentials:(Lscala/collection/immutable/Seq;)Lcoursier/cache/ConnectionBuilder;
++241: aload_0
++242: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++245: invokevirtual #CP // Method coursier/cache/internal/Downloader.sslSocketFactoryOpt:()Lscala/Option;
++248: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withSslSocketFactoryOpt:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
++251: aload_0
++252: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++255: invokevirtual #CP // Method coursier/cache/internal/Downloader.hostnameVerifierOpt:()Lscala/Option;
++258: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withHostnameVerifierOpt:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
++261: ldc_w #CP // String GET
++264: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withMethod:(Ljava/lang/String;)Lcoursier/cache/ConnectionBuilder;
++267: aload_0
++268: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++271: invokevirtual #CP // Method coursier/cache/internal/Downloader.maxRedirections:()Lscala/Option;
++274: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withMaxRedirectionsOpt:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
++277: aload_0
++278: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++281: invokevirtual #CP // Method coursier/cache/internal/Downloader.classLoaders:()Lscala/collection/immutable/Seq;
++284: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withClassLoaders:(Lscala/collection/immutable/Seq;)Lcoursier/cache/ConnectionBuilder;
++287: aload_0
++288: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++291: invokevirtual #CP // Method coursier/cache/internal/Downloader.customHandlerFactory:()Lscala/Option;
++294: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.withCustomHandlerFactory:(Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
++297: invokevirtual #CP // Method coursier/cache/ConnectionBuilder.connectionMaybePartial:()Lscala/Tuple2;
++300: astore 23
++302: aload 23
++304: ifnull 341
++307: aload 23
++309: invokevirtual #CP // Method scala/Tuple2._1:()Ljava/lang/Object;
++312: checkcast #CP // class java/net/URLConnection
++315: astore 24
++317: aload 23
++319: invokevirtual #CP // Method scala/Tuple2._2$mcZ$sp:()Z
++322: istore 25
++324: new #CP // class scala/Tuple2
++327: dup
++328: aload 24
++330: iload 25
++332: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++335: invokespecial #CP // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
++338: goto 354
++341: goto 344
++344: new #CP // class scala/MatchError
++347: dup
++348: aload 23
++350: invokespecial #CP // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
++353: athrow
++354: astore 22
++356: aload 22
++358: invokevirtual #CP // Method scala/Tuple2._1:()Ljava/lang/Object;
++361: checkcast #CP // class java/net/URLConnection
++364: astore 26
++366: aload 22
++368: invokevirtual #CP // Method scala/Tuple2._2$mcZ$sp:()Z
++371: istore 27
++373: aload 26
++375: astore 12
++377: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
++380: aload 12
++382: invokevirtual #CP // Method coursier/cache/CacheUrl$.responseCode:(Ljava/net/URLConnection;)Lscala/Option;
++385: astore 28
++387: aload 28
++389: sipush 404
++392: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
++395: invokevirtual #CP // Method scala/Option.contains:(Ljava/lang/Object;)Z
++398: ifeq 430
++401: new #CP // class scala/util/Left
++404: dup
++405: new #CP // class coursier/cache/ArtifactError$NotFound
++408: dup
++409: aload_2
++410: new #CP // class scala/Some
++413: dup
++414: iconst_1
++415: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++418: invokespecial #CP // Method scala/Some."<init>":(Ljava/lang/Object;)V
++421: invokespecial #CP // Method coursier/cache/ArtifactError$NotFound."<init>":(Ljava/lang/String;Lscala/Option;)V
++424: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
++427: goto 1348
++430: aload 28
++432: sipush 403
++435: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
++438: invokevirtual #CP // Method scala/Option.contains:(Ljava/lang/Object;)Z
++441: ifeq 462
++444: new #CP // class scala/util/Left
++447: dup
++448: new #CP // class coursier/cache/ArtifactError$Forbidden
++451: dup
++452: aload_2
++453: invokespecial #CP // Method coursier/cache/ArtifactError$Forbidden."<init>":(Ljava/lang/String;)V
++456: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
++459: goto 1348
++462: aload 28
++464: sipush 401
++467: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
++470: invokevirtual #CP // Method scala/Option.contains:(Ljava/lang/Object;)Z
++473: ifeq 502
++476: new #CP // class scala/util/Left
++479: dup
++480: new #CP // class coursier/cache/ArtifactError$Unauthorized
++483: dup
++484: aload_2
++485: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
++488: aload 12
++490: invokevirtual #CP // Method coursier/cache/CacheUrl$.realm:(Ljava/net/URLConnection;)Lscala/Option;
++493: invokespecial #CP // Method coursier/cache/ArtifactError$Unauthorized."<init>":(Ljava/lang/String;Lscala/Option;)V
++496: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
++499: goto 1348
++502: aload 28
++504: invokedynamic #CP, 0 // InvokeDynamic #12:apply$mcZI$sp:()Lscala/runtime/java8/JFunction1$mcZI$sp;
++509: invokevirtual #CP // Method scala/Option.withFilter:(Lscala/Function1;)Lscala/Option$WithFilter;
++512: aload_2
++513: invokedynamic #CP, 0 // InvokeDynamic #13:apply:(Ljava/lang/String;)Lscala/Function1;
++518: invokevirtual #CP // Method scala/Option$WithFilter.foreach:(Lscala/Function1;)V
+ 521: aload_0
+-522: iload 25
+-524: lload 10
+-526: aload_2
+-527: invokedynamic #CP, 0 // InvokeDynamic #13:apply$mcVJ$sp:(Lcoursier/cache/internal/Downloader$Blocking$;ZJLjava/lang/String;)Lscala/runtime/java8/JFunction1$mcVJ$sp;
+-532: invokevirtual #CP // Method scala/Option$WithFilter.foreach:(Lscala/Function1;)V
+-535: aload 12
+-537: astore 28
+-539: aload 28
+-541: instanceof #CP // class java/net/HttpURLConnection
+-544: ifeq 580
+-547: aload 28
+-549: checkcast #CP // class java/net/HttpURLConnection
+-552: astore 29
+-554: iload_3
+-555: ifeq 577
+-558: aload 29
+-560: invokestatic #CP // Method entries$1:(Ljava/net/HttpURLConnection;)Lscala/collection/Iterator;
+-563: getstatic #CP // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+-566: invokevirtual #CP // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+-569: invokeinterface #CP, 2 // InterfaceMethod scala/collection/Iterator.toMap:(Lscala/$less$colon$less;)Lscala/collection/immutable/Map;
+-574: goto 601
+-577: goto 583
+-580: goto 583
+-583: getstatic #CP // Field scala/Predef$.MODULE$:Lscala/Predef$;
+-586: invokevirtual #CP // Method scala/Predef$.Map:()Lscala/collection/immutable/Map$;
+-589: getstatic #CP // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+-592: invokevirtual #CP // Method scala/collection/immutable/Map$.apply:(Lscala/collection/immutable/Seq;)Ljava/lang/Object;
+-595: checkcast #CP // class scala/collection/immutable/Map
+-598: goto 601
+-601: astore 27
+-603: getstatic #CP // Field scala/Option$.MODULE$:Lscala/Option$;
+-606: aload 12
+-608: invokevirtual #CP // Method java/net/URLConnection.getLastModified:()J
+-611: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
+-614: invokevirtual #CP // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+-617: invokedynamic #CP, 0 // InvokeDynamic #14:apply$mcZJ$sp:()Lscala/runtime/java8/JFunction1$mcZJ$sp;
+-622: invokevirtual #CP // Method scala/Option.filter:(Lscala/Function1;)Lscala/Option;
+-625: astore 30
+-627: aload 12
+-629: invokevirtual #CP // Method java/net/URLConnection.getContentEncoding:()Ljava/lang/String;
+-632: ldc_w #CP // String gzip
+-635: astore 33
+-637: dup
+-638: ifnonnull 650
+-641: pop
+-642: aload 33
+-644: ifnull 658
+-647: goto 673
+-650: aload 33
+-652: invokevirtual #CP // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+-655: ifeq 673
+-658: new #CP // class java/util/zip/GZIPInputStream
+-661: dup
+-662: aload 12
+-664: invokevirtual #CP // Method java/net/URLConnection.getInputStream:()Ljava/io/InputStream;
+-667: invokespecial #CP // Method java/util/zip/GZIPInputStream."<init>":(Ljava/io/InputStream;)V
+-670: goto 678
+-673: aload 12
+-675: invokevirtual #CP // Method java/net/URLConnection.getInputStream:()Ljava/io/InputStream;
+-678: astore 32
+-680: new #CP // class java/io/BufferedInputStream
+-683: dup
+-684: aload 32
+-686: aload_0
+-687: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-690: invokevirtual #CP // Method coursier/cache/internal/Downloader.bufferSize:()I
+-693: invokespecial #CP // Method java/io/BufferedInputStream."<init>":(Ljava/io/InputStream;I)V
+-696: astore 31
+-698: getstatic #CP // Field coursier/cache/CacheLocks$.MODULE$:Lcoursier/cache/CacheLocks$;
+-701: aload_0
+-702: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-705: invokevirtual #CP // Method coursier/cache/internal/Downloader.location:()Ljava/io/File;
+-708: aload 5
+-710: iload 25
+-712: invokedynamic #CP, 0 // InvokeDynamic #15:apply:(Ljava/io/File;Z)Lscala/Function0;
+-717: invokevirtual #CP // Method coursier/cache/CacheLocks$.withStructureLock:(Ljava/io/File;Lscala/Function0;)Ljava/lang/Object;
+-720: checkcast #CP // class java/io/OutputStream
+-723: astore 35
+-725: getstatic #CP // Field coursier/cache/internal/Downloader$.MODULE$:Lcoursier/cache/internal/Downloader$;
+-728: aload 31
+-730: aload 35
+-732: aload_0
+-733: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-736: invokevirtual #CP // Method coursier/cache/internal/Downloader.logger:()Lcoursier/cache/CacheLogger;
+-739: aload_2
+-740: iload 25
+-742: ifeq 750
+-745: lload 10
+-747: goto 751
+-750: lconst_0
+-751: aload_0
+-752: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-755: invokevirtual #CP // Method coursier/cache/internal/Downloader.bufferSize:()I
+-758: invokevirtual #CP // Method coursier/cache/internal/Downloader$.coursier$cache$internal$Downloader$$readFullyTo:(Ljava/io/InputStream;Ljava/io/OutputStream;Lcoursier/cache/CacheLogger;Ljava/lang/String;JI)V
+-761: getstatic #CP // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+-764: goto 777
+-767: astore 36
+-769: aload 35
+-771: invokevirtual #CP // Method java/io/OutputStream.close:()V
+-774: aload 36
+-776: athrow
+-777: aload 35
+-779: invokevirtual #CP // Method java/io/OutputStream.close:()V
+-782: goto 795
+-785: astore 37
+-787: aload 31
+-789: invokevirtual #CP // Method java/io/BufferedInputStream.close:()V
+-792: aload 37
+-794: athrow
+-795: aload 31
+-797: invokevirtual #CP // Method java/io/BufferedInputStream.close:()V
+-800: astore 34
+-802: getstatic #CP // Field coursier/cache/FileCache$.MODULE$:Lcoursier/cache/FileCache$;
+-805: aload_1
+-806: invokevirtual #CP // Method coursier/cache/FileCache$.clearAuxiliaryFiles:(Ljava/io/File;)V
+-809: aload 27
+-811: invokedynamic #CP, 0 // InvokeDynamic #16:apply:()Lscala/Function1;
+-816: invokeinterface #CP, 2 // InterfaceMethod scala/collection/immutable/Map.withFilter:(Lscala/Function1;)Lscala/collection/MapOps$WithFilter;
+-821: aload_1
+-822: aload 30
+-824: invokedynamic #CP, 0 // InvokeDynamic #17:apply:(Ljava/io/File;Lscala/Option;)Lscala/Function1;
+-829: invokevirtual #CP // Method scala/collection/MapOps$WithFilter.foreach:(Lscala/Function1;)V
+-832: getstatic #CP // Field coursier/cache/CacheLocks$.MODULE$:Lcoursier/cache/CacheLocks$;
+-835: aload_0
+-836: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-839: invokevirtual #CP // Method coursier/cache/internal/Downloader.location:()Ljava/io/File;
+-842: aload_1
+-843: aload 5
+-845: invokedynamic #CP, 0 // InvokeDynamic #18:apply:(Ljava/io/File;Ljava/io/File;)Lscala/Function0;
+-850: invokevirtual #CP // Method coursier/cache/CacheLocks$.withStructureLock:(Ljava/io/File;Lscala/Function0;)Ljava/lang/Object;
+-853: pop
+-854: aload 30
+-856: aload_1
+-857: invokedynamic #CP, 0 // InvokeDynamic #19:apply$mcZJ$sp:(Ljava/io/File;)Lscala/runtime/java8/JFunction1$mcZJ$sp;
+-862: invokevirtual #CP // Method scala/Option.foreach:(Lscala/Function1;)V
+-865: aload_0
+-866: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-869: invokevirtual #CP // Method coursier/cache/internal/Downloader.coursier$cache$internal$Downloader$$Blocking:()Lcoursier/cache/internal/Downloader$Blocking$;
+-872: aload_1
+-873: aload_2
+-874: iconst_1
+-875: invokevirtual #CP // Method doTouchCheckFile:(Ljava/io/File;Ljava/lang/String;Z)V
+-878: new #CP // class scala/util/Right
+-881: dup
+-882: aload 34
+-884: invokespecial #CP // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+-887: goto 911
+-890: astore 38
+-892: aload 12
+-894: ifnull 908
+-897: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
+-900: aload 12
+-902: invokevirtual #CP // Method coursier/cache/CacheUrl$.closeConn:(Ljava/net/URLConnection;)V
+-905: goto 908
+-908: aload 38
+-910: athrow
+-911: aload 12
+-913: ifnull 927
+-916: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
+-919: aload 12
+-921: invokevirtual #CP // Method coursier/cache/CacheUrl$.closeConn:(Ljava/net/URLConnection;)V
+-924: goto 927
+-927: areturn
++522: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++525: invokevirtual #CP // Method coursier/cache/internal/Downloader.bufferSize:()I
++528: iconst_0
++529: if_icmpgt 588
++532: new #CP // class coursier/cache/ArtifactError$DownloadError
++535: dup
++536: new #CP // class java/lang/StringBuilder
++539: dup
++540: ldc_w #CP // int 60
++543: invokespecial #CP // Method java/lang/StringBuilder."<init>":(I)V
++546: ldc_w #CP // String Invalid download buffer size
++549: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++552: aload_0
++553: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++556: invokevirtual #CP // Method coursier/cache/internal/Downloader.bufferSize:()I
++559: invokevirtual #CP // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
++562: ldc_w #CP // String  for
++565: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++568: aload_2
++569: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++572: ldc_w #CP // String : expected a positive size
++575: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++578: invokevirtual #CP // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
++581: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
++584: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
++587: athrow
++588: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
++591: aload 12
++593: aload_2
++594: invokevirtual #CP // Method coursier/cache/CacheUrl$.responseLength:(Ljava/net/URLConnection;Ljava/lang/String;)Lscala/Option;
++597: astore 29
++599: iload 27
++601: ifeq 609
++604: lload 10
++606: goto 610
++609: lconst_0
++610: lstore 30
++612: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
++615: aload 12
++617: lload 30
++619: aload_2
++620: invokevirtual #CP // Method coursier/cache/CacheUrl$.contentRangeLength:(Ljava/net/URLConnection;JLjava/lang/String;)Lscala/Option;
++623: astore 32
++625: getstatic #CP // Field coursier/cache/internal/Downloader$.MODULE$:Lcoursier/cache/internal/Downloader$;
++628: aload 12
++630: invokevirtual #CP // Method coursier/cache/internal/Downloader$.coursier$cache$internal$Downloader$$contentEncoding:(Ljava/net/URLConnection;)Lscala/Option;
++633: astore 33
++635: aload 33
++637: invokevirtual #CP // Method scala/Option.toList:()Lscala/collection/immutable/List;
++640: invokedynamic #CP, 0 // InvokeDynamic #14:apply:()Lscala/Function1;
++645: invokevirtual #CP // Method scala/collection/immutable/List.flatMap:(Lscala/Function1;)Lscala/collection/immutable/List;
++648: invokedynamic #CP, 0 // InvokeDynamic #15:apply:()Lscala/Function1;
++653: invokevirtual #CP // Method scala/collection/immutable/List.map:(Lscala/Function1;)Lscala/collection/immutable/List;
++656: invokedynamic #CP, 0 // InvokeDynamic #16:apply:()Lscala/Function1;
++661: invokevirtual #CP // Method scala/collection/immutable/List.filter:(Lscala/Function1;)Lscala/collection/immutable/List;
++664: astore 34
++666: aload 34
++668: invokedynamic #CP, 0 // InvokeDynamic #17:apply:()Lscala/Function1;
++673: invokevirtual #CP // Method scala/collection/immutable/List.exists:(Lscala/Function1;)Z
++676: ifeq 733
++679: new #CP // class coursier/cache/ArtifactError$DownloadError
++682: dup
++683: new #CP // class java/lang/StringBuilder
++686: dup
++687: ldc_w #CP // int 74
++690: invokespecial #CP // Method java/lang/StringBuilder."<init>":(I)V
++693: ldc_w #CP // String Unsupported Content-Encoding \'
++696: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++699: aload 33
++701: invokevirtual #CP // Method scala/Option.get:()Ljava/lang/Object;
++704: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
++707: ldc_w #CP // String \' from
++710: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++713: aload_2
++714: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++717: ldc_w #CP // String : expected identity, gzip, or deflate
++720: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++723: invokevirtual #CP // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
++726: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
++729: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
++732: athrow
++733: aload 34
++735: invokedynamic #CP, 0 // InvokeDynamic #18:apply:()Lscala/Function1;
++740: invokevirtual #CP // Method scala/collection/immutable/List.forall:(Lscala/Function1;)Z
++743: istore 35
++745: iload 27
++747: ifeq 820
++750: iload 35
++752: ifne 820
++755: new #CP // class coursier/cache/ArtifactError$DownloadError
++758: dup
++759: new #CP // class java/lang/StringBuilder
++762: dup
++763: ldc_w #CP // int 104
++766: invokespecial #CP // Method java/lang/StringBuilder."<init>":(I)V
++769: ldc_w #CP // String Cannot resume encoded response from
++772: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++775: aload_2
++776: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++779: ldc_w #CP // String : expected identity encoding for saved prefix of
++782: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++785: lload 10
++787: invokevirtual #CP // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
++790: ldc_w #CP // String  bytes, received \'
++793: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++796: aload 33
++798: invokevirtual #CP // Method scala/Option.get:()Ljava/lang/Object;
++801: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
++804: ldc_w #CP // String \'
++807: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++810: invokevirtual #CP // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
++813: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
++816: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
++819: athrow
++820: iload 35
++822: ifeq 840
++825: aload 32
++827: aload 29
++829: invokedynamic #CP, 0 // InvokeDynamic #19:apply:(Lscala/Option;)Lscala/Function0;
++834: invokevirtual #CP // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
++837: goto 843
++840: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
++843: astore 36
++845: aload 32
++847: aload 29
++849: invokedynamic #CP, 0 // InvokeDynamic #20:apply:(Lscala/Option;)Lscala/Function0;
++854: invokevirtual #CP // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
++857: aload_0
++858: aload_2
++859: lload 30
++861: invokedynamic #CP, 0 // InvokeDynamic #21:apply$mcVJ$sp:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;J)Lscala/runtime/java8/JFunction1$mcVJ$sp;
++866: invokevirtual #CP // Method scala/Option.foreach:(Lscala/Function1;)V
++869: aload 12
++871: astore 38
++873: aload 38
++875: instanceof #CP // class java/net/HttpURLConnection
++878: ifeq 914
++881: aload 38
++883: checkcast #CP // class java/net/HttpURLConnection
++886: astore 39
++888: iload_3
++889: ifeq 911
++892: aload 39
++894: invokestatic #CP // Method entries$1:(Ljava/net/HttpURLConnection;)Lscala/collection/Iterator;
++897: getstatic #CP // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
++900: invokevirtual #CP // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
++903: invokeinterface #CP, 2 // InterfaceMethod scala/collection/Iterator.toMap:(Lscala/$less$colon$less;)Lscala/collection/immutable/Map;
++908: goto 935
++911: goto 917
++914: goto 917
++917: getstatic #CP // Field scala/Predef$.MODULE$:Lscala/Predef$;
++920: invokevirtual #CP // Method scala/Predef$.Map:()Lscala/collection/immutable/Map$;
++923: getstatic #CP // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
++926: invokevirtual #CP // Method scala/collection/immutable/Map$.apply:(Lscala/collection/immutable/Seq;)Ljava/lang/Object;
++929: checkcast #CP // class scala/collection/immutable/Map
++932: goto 935
++935: astore 37
++937: getstatic #CP // Field scala/Option$.MODULE$:Lscala/Option$;
++940: aload 12
++942: invokevirtual #CP // Method java/net/URLConnection.getLastModified:()J
++945: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
++948: invokevirtual #CP // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
++951: invokedynamic #CP, 0 // InvokeDynamic #22:apply$mcZJ$sp:()Lscala/runtime/java8/JFunction1$mcZJ$sp;
++956: invokevirtual #CP // Method scala/Option.filter:(Lscala/Function1;)Lscala/Option;
++959: astore 40
++961: aload 36
++963: aload_0
++964: invokedynamic #CP, 0 // InvokeDynamic #23:apply$mcI$sp:(Lcoursier/cache/internal/Downloader$Blocking$;)Lscala/runtime/java8/JFunction0$mcI$sp;
++969: aload_0
++970: invokedynamic #CP, 0 // InvokeDynamic #24:apply$mcIJ$sp:(Lcoursier/cache/internal/Downloader$Blocking$;)Lscala/runtime/java8/JFunction1$mcIJ$sp;
++975: invokevirtual #CP // Method scala/Option.fold:(Lscala/Function0;Lscala/Function1;)Ljava/lang/Object;
++978: invokestatic #CP // Method scala/runtime/BoxesRunTime.unboxToInt:(Ljava/lang/Object;)I
++981: istore 41
++983: new #CP // class coursier/cache/internal/Downloader$ResponseInputStream
++986: dup
++987: aload 12
++989: invokevirtual #CP // Method java/net/URLConnection.getInputStream:()Ljava/io/InputStream;
++992: aload_2
++993: aload 32
++995: aload 29
++997: invokedynamic #CP, 0 // InvokeDynamic #25:apply:(Lscala/Option;)Lscala/Function0;
++1002: invokevirtual #CP // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
++1005: aload 29
++1007: invokevirtual #CP // Method scala/Option.nonEmpty:()Z
++1010: getstatic #CP // Field scala/Option$.MODULE$:Lscala/Option$;
++1013: aload 12
++1015: ldc_w #CP // String Transfer-Encoding
++1018: invokevirtual #CP // Method java/net/URLConnection.getHeaderField:(Ljava/lang/String;)Ljava/lang/String;
++1021: invokevirtual #CP // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
++1024: invokedynamic #CP, 0 // InvokeDynamic #26:apply:()Lscala/Function1;
++1029: invokevirtual #CP // Method scala/Option.exists:(Lscala/Function1;)Z
++1032: invokespecial #CP // Method coursier/cache/internal/Downloader$ResponseInputStream."<init>":(Ljava/io/InputStream;Ljava/lang/String;Lscala/Option;ZZ)V
++1035: astore 42
++1037: aload 42
++1039: invokestatic #CP // Method scala/runtime/ObjectRef.create:(Ljava/lang/Object;)Lscala/runtime/ObjectRef;
++1042: astore 43
++1044: aload 34
++1046: invokevirtual #CP // Method scala/collection/immutable/List.reverse:()Lscala/collection/immutable/List;
++1049: aload 43
++1051: aload 33
++1053: aload_2
++1054: aload 42
++1056: iload 41
++1058: invokedynamic #CP, 0 // InvokeDynamic #27:apply:(Lscala/runtime/ObjectRef;Lscala/Option;Ljava/lang/String;Lcoursier/cache/internal/Downloader$ResponseInputStream;I)Lscala/Function1;
++1063: invokevirtual #CP // Method scala/collection/immutable/List.foreach:(Lscala/Function1;)V
++1066: iload 35
++1068: ifne 1105
++1071: aload 43
++1073: new #CP // class coursier/cache/internal/Downloader$DecodingInputStream
++1076: dup
++1077: aload 43
++1079: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++1082: checkcast #CP // class java/io/InputStream
++1085: aload 33
++1087: invokevirtual #CP // Method scala/Option.get:()Ljava/lang/Object;
++1090: checkcast #CP // class java/lang/String
++1093: aload_2
++1094: aload 42
++1096: invokespecial #CP // Method coursier/cache/internal/Downloader$DecodingInputStream."<init>":(Ljava/io/InputStream;Ljava/lang/String;Ljava/lang/String;Lcoursier/cache/internal/Downloader$ResponseInputStream;)V
++1099: putfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++1102: goto 1105
++1105: iload 35
++1107: ifeq 1143
++1110: aload 36
++1112: invokevirtual #CP // Method scala/Option.isEmpty:()Z
++1115: ifeq 1143
++1118: aload 43
++1120: new #CP // class java/io/BufferedInputStream
++1123: dup
++1124: aload 43
++1126: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++1129: checkcast #CP // class java/io/InputStream
++1132: iload 41
++1134: invokespecial #CP // Method java/io/BufferedInputStream."<init>":(Ljava/io/InputStream;I)V
++1137: putfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++1140: goto 1143
++1143: getstatic #CP // Field coursier/cache/CacheLocks$.MODULE$:Lcoursier/cache/CacheLocks$;
++1146: aload_0
++1147: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++1150: invokevirtual #CP // Method coursier/cache/internal/Downloader.location:()Ljava/io/File;
++1153: aload 5
++1155: iload 27
++1157: invokedynamic #CP, 0 // InvokeDynamic #28:apply:(Ljava/io/File;Z)Lscala/Function0;
++1162: invokevirtual #CP // Method coursier/cache/CacheLocks$.withStructureLock:(Ljava/io/File;Lscala/Function0;)Ljava/lang/Object;
++1165: checkcast #CP // class java/io/OutputStream
++1168: astore 45
++1170: getstatic #CP // Field coursier/cache/internal/Downloader$.MODULE$:Lcoursier/cache/internal/Downloader$;
++1173: aload 43
++1175: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++1178: checkcast #CP // class java/io/InputStream
++1181: aload 45
++1183: aload_0
++1184: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++1187: invokevirtual #CP // Method coursier/cache/internal/Downloader.logger:()Lcoursier/cache/CacheLogger;
++1190: aload_2
++1191: lload 30
++1193: iload 41
++1195: aload 36
++1197: invokevirtual #CP // Method coursier/cache/internal/Downloader$.coursier$cache$internal$Downloader$$readFullyTo:(Ljava/io/InputStream;Ljava/io/OutputStream;Lcoursier/cache/CacheLogger;Ljava/lang/String;JILscala/Option;)V
++1200: aload 42
++1202: iload 41
++1204: invokevirtual #CP // Method coursier/cache/internal/Downloader$ResponseInputStream.finish:(I)V
++1207: getstatic #CP // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
++1210: goto 1223
++1213: astore 46
++1215: aload 45
++1217: invokevirtual #CP // Method java/io/OutputStream.close:()V
++1220: aload 46
++1222: athrow
++1223: aload 45
++1225: invokevirtual #CP // Method java/io/OutputStream.close:()V
++1228: goto 1247
++1231: astore 47
++1233: aload 43
++1235: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++1238: checkcast #CP // class java/io/InputStream
++1241: invokevirtual #CP // Method java/io/InputStream.close:()V
++1244: aload 47
++1246: athrow
++1247: aload 43
++1249: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++1252: checkcast #CP // class java/io/InputStream
++1255: invokevirtual #CP // Method java/io/InputStream.close:()V
++1258: astore 44
++1260: getstatic #CP // Field coursier/cache/FileCache$.MODULE$:Lcoursier/cache/FileCache$;
++1263: aload_1
++1264: invokevirtual #CP // Method coursier/cache/FileCache$.clearAuxiliaryFiles:(Ljava/io/File;)V
++1267: aload 37
++1269: invokedynamic #CP, 0 // InvokeDynamic #29:apply:()Lscala/Function1;
++1274: invokeinterface #CP, 2 // InterfaceMethod scala/collection/immutable/Map.withFilter:(Lscala/Function1;)Lscala/collection/MapOps$WithFilter;
++1279: aload_1
++1280: aload 40
++1282: invokedynamic #CP, 0 // InvokeDynamic #30:apply:(Ljava/io/File;Lscala/Option;)Lscala/Function1;
++1287: invokevirtual #CP // Method scala/collection/MapOps$WithFilter.foreach:(Lscala/Function1;)V
++1290: getstatic #CP // Field coursier/cache/CacheLocks$.MODULE$:Lcoursier/cache/CacheLocks$;
++1293: aload_0
++1294: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++1297: invokevirtual #CP // Method coursier/cache/internal/Downloader.location:()Ljava/io/File;
++1300: aload_1
++1301: aload 5
++1303: invokedynamic #CP, 0 // InvokeDynamic #31:apply:(Ljava/io/File;Ljava/io/File;)Lscala/Function0;
++1308: invokevirtual #CP // Method coursier/cache/CacheLocks$.withStructureLock:(Ljava/io/File;Lscala/Function0;)Ljava/lang/Object;
++1311: pop
++1312: aload 40
++1314: aload_1
++1315: invokedynamic #CP, 0 // InvokeDynamic #32:apply$mcZJ$sp:(Ljava/io/File;)Lscala/runtime/java8/JFunction1$mcZJ$sp;
++1320: invokevirtual #CP // Method scala/Option.foreach:(Lscala/Function1;)V
++1323: aload_0
++1324: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++1327: invokevirtual #CP // Method coursier/cache/internal/Downloader.coursier$cache$internal$Downloader$$Blocking:()Lcoursier/cache/internal/Downloader$Blocking$;
++1330: aload_1
++1331: aload_2
++1332: iconst_1
++1333: invokevirtual #CP // Method doTouchCheckFile:(Ljava/io/File;Ljava/lang/String;Z)V
++1336: iconst_1
++1337: istore 13
++1339: new #CP // class scala/util/Right
++1342: dup
++1343: aload 44
++1345: invokespecial #CP // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
++1348: goto 1452
++1351: astore 48
++1353: new #CP // class scala/util/Left
++1356: dup
++1357: aload 48
++1359: invokespecial #CP // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
++1362: goto 1452
++1365: astore 49
++1367: aload 12
++1369: ifnull 1383
++1372: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
++1375: aload 12
++1377: invokevirtual #CP // Method coursier/cache/CacheUrl$.closeConn:(Ljava/net/URLConnection;)V
++1380: goto 1383
++1383: goto 1420
++1386: astore 50
++1388: iload 13
++1390: ifne 1417
++1393: getstatic #CP // Field coursier/cache/CacheLocks$.MODULE$:Lcoursier/cache/CacheLocks$;
++1396: aload_0
++1397: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++1400: invokevirtual #CP // Method coursier/cache/internal/Downloader.location:()Ljava/io/File;
++1403: aload 5
++1405: invokedynamic #CP, 0 // InvokeDynamic #33:apply$mcZ$sp:(Ljava/io/File;)Lscala/runtime/java8/JFunction0$mcZ$sp;
++1410: invokevirtual #CP // Method coursier/cache/CacheLocks$.withStructureLock:(Ljava/io/File;Lscala/Function0;)Ljava/lang/Object;
++1413: pop
++1414: goto 1417
++1417: aload 50
++1419: athrow
++1420: iload 13
++1422: ifne 1449
++1425: getstatic #CP // Field coursier/cache/CacheLocks$.MODULE$:Lcoursier/cache/CacheLocks$;
++1428: aload_0
++1429: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++1432: invokevirtual #CP // Method coursier/cache/internal/Downloader.location:()Ljava/io/File;
++1435: aload 5
++1437: invokedynamic #CP, 0 // InvokeDynamic #33:apply$mcZ$sp:(Ljava/io/File;)Lscala/runtime/java8/JFunction0$mcZ$sp;
++1442: invokevirtual #CP // Method coursier/cache/CacheLocks$.withStructureLock:(Ljava/io/File;Lscala/Function0;)Ljava/lang/Object;
++1445: pop
++1446: goto 1449
++1449: aload 49
++1451: athrow
++1452: astore 21
++1454: aload 12
++1456: ifnull 1470
++1459: getstatic #CP // Field coursier/cache/CacheUrl$.MODULE$:Lcoursier/cache/CacheUrl$;
++1462: aload 12
++1464: invokevirtual #CP // Method coursier/cache/CacheUrl$.closeConn:(Ljava/net/URLConnection;)V
++1467: goto 1470
++1470: goto 1507
++1473: astore 51
++1475: iload 13
++1477: ifne 1504
++1480: getstatic #CP // Field coursier/cache/CacheLocks$.MODULE$:Lcoursier/cache/CacheLocks$;
++1483: aload_0
++1484: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++1487: invokevirtual #CP // Method coursier/cache/internal/Downloader.location:()Ljava/io/File;
++1490: aload 5
++1492: invokedynamic #CP, 0 // InvokeDynamic #33:apply$mcZ$sp:(Ljava/io/File;)Lscala/runtime/java8/JFunction0$mcZ$sp;
++1497: invokevirtual #CP // Method coursier/cache/CacheLocks$.withStructureLock:(Ljava/io/File;Lscala/Function0;)Ljava/lang/Object;
++1500: pop
++1501: goto 1504
++1504: aload 51
++1506: athrow
++1507: iload 13
++1509: ifne 1536
++1512: getstatic #CP // Field coursier/cache/CacheLocks$.MODULE$:Lcoursier/cache/CacheLocks$;
++1515: aload_0
++1516: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++1519: invokevirtual #CP // Method coursier/cache/internal/Downloader.location:()Ljava/io/File;
++1522: aload 5
++1524: invokedynamic #CP, 0 // InvokeDynamic #33:apply$mcZ$sp:(Ljava/io/File;)Lscala/runtime/java8/JFunction0$mcZ$sp;
++1529: invokevirtual #CP // Method coursier/cache/CacheLocks$.withStructureLock:(Ljava/io/File;Lscala/Function0;)Ljava/lang/Object;
++1532: pop
++1533: goto 1536
++1536: aload 21
++1538: areturn
+ Exception table:
+ from to target type
+-725 767 767 any
+-698 785 785 any
+-183 890 890 any
++1170 1213 1213 any
++1044 1231 1231 any
++186 1348 1351 Class coursier/cache/ArtifactError$DownloadError
++186 1365 1365 any
++1367 1386 1386 any
++1454 1473 1473 any
+ 
+ public scala.Option<scala.util.Either<coursier.cache.ArtifactError, scala.runtime.BoxedUnit>> checkDownload(java.io.File, java.lang.String, scala.collection.immutable.Seq<coursier.credentials.DirectCredentials>, java.io.File);
+ descriptor: (Ljava/io/File;Ljava/lang/String;Lscala/collection/immutable/Seq;Ljava/io/File;)Lscala/Option;
+@@ -882,13 +1120,13 @@
+ 46: iload_3
+ 47: aload 4
+ 49: aload 6
+-51: invokedynamic #CP, 0 // InvokeDynamic #20:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/io/File;Lscala/Function0;Ljava/lang/String;ZLscala/collection/immutable/Seq;Ljava/io/File;)Lscala/Function0;
++51: invokedynamic #CP, 0 // InvokeDynamic #34:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/io/File;Lscala/Function0;Ljava/lang/String;ZLscala/collection/immutable/Seq;Ljava/io/File;)Lscala/Function0;
+ 56: aload_0
+ 57: aload_1
+ 58: aload_2
+ 59: aload 4
+ 61: aload 6
+-63: invokedynamic #CP, 0 // InvokeDynamic #21:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/io/File;Ljava/lang/String;Lscala/collection/immutable/Seq;Ljava/io/File;)Lscala/Function0;
++63: invokedynamic #CP, 0 // InvokeDynamic #35:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/io/File;Ljava/lang/String;Lscala/collection/immutable/Seq;Ljava/io/File;)Lscala/Function0;
+ 68: invokevirtual #CP // Method coursier/cache/internal/Downloader$.coursier$cache$internal$Downloader$$downloading:(Ljava/lang/String;Ljava/io/File;Lcoursier/cache/internal/Retry;Lscala/Function0;Lscala/Function0;)Lscala/util/Either;
+ 71: astore 8
+ 73: aload 8
+@@ -1055,40 +1293,175 @@
+ 1: invokevirtual #CP // Method coursier/credentials/DirectCredentials.matchHost:()Z
+ 4: ireturn
+ 
+-public static final boolean $anonfun$doDownload$5(long);
+-descriptor: (J)Z
+-Code:
+-0: lload_0
+-1: lconst_0
+-2: lcmp
+-3: iflt 10
+-6: iconst_1
+-7: goto 11
+-10: iconst_0
+-11: ireturn
+-
+-public static final void $anonfun$doDownload$6(coursier.cache.internal.Downloader$Blocking$, boolean, long, java.lang.String, long);
+-descriptor: (Lcoursier/cache/internal/Downloader$Blocking$;ZJLjava/lang/String;J)V
+-Code:
+-0: lload 5
+-2: iload_1
+-3: ifeq 10
+-6: lload_2
+-7: goto 11
+-10: lconst_0
++public static final boolean $anonfun$doDownload$5(int);
++descriptor: (I)Z
++Code:
++0: iload_0
++1: bipush 100
++3: idiv
++4: iconst_1
++5: if_icmpeq 29
++8: iload_0
++9: sipush 204
++12: if_icmpeq 29
++15: iload_0
++16: sipush 205
++19: if_icmpeq 29
++22: iload_0
++23: sipush 304
++26: if_icmpne 33
++29: iconst_1
++30: goto 34
++33: iconst_0
++34: ireturn
++
++public static final scala.runtime.Nothing$ $anonfun$doDownload$6(java.lang.String, int);
++descriptor: (Ljava/lang/String;I)Lscala/runtime/Nothing$;
++Code:
++0: new #CP // class coursier/cache/ArtifactError$DownloadError
++3: dup
++4: new #CP // class java/lang/StringBuilder
++7: dup
++8: ldc_w #CP // int 72
++11: invokespecial #CP // Method java/lang/StringBuilder."<init>":(I)V
++14: ldc_w #CP // String Unexpected HTTP status
++17: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++20: iload_1
++21: invokevirtual #CP // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
++24: ldc_w #CP // String  from
++27: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++30: aload_0
++31: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++34: ldc_w #CP // String : expected a response with an artifact body
++37: invokevirtual #CP // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
++40: invokevirtual #CP // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
++43: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
++46: invokespecial #CP // Method coursier/cache/ArtifactError$DownloadError."<init>":(Ljava/lang/String;Lscala/Option;)V
++49: athrow
++
++public static final scala.collection.mutable.ArraySeq$ofRef $anonfun$doDownload$7(java.lang.String);
++descriptor: (Ljava/lang/String;)Lscala/collection/mutable/ArraySeq$ofRef;
++Code:
++0: getstatic #CP // Field scala/Predef$.MODULE$:Lscala/Predef$;
++3: aload_0
++4: ldc_w #CP // String ,
++7: iconst_m1
++8: invokevirtual #CP // Method java/lang/String.split:(Ljava/lang/String;I)[Ljava/lang/String;
++11: checkcast #CP // class "[Ljava/lang/Object;"
++14: invokevirtual #CP // Method scala/Predef$.wrapRefArray:([Ljava/lang/Object;)Lscala/collection/mutable/ArraySeq$ofRef;
++17: areturn
++
++public static final java.lang.String $anonfun$doDownload$8(java.lang.String);
++descriptor: (Ljava/lang/String;)Ljava/lang/String;
++Code:
++0: aload_0
++1: invokevirtual #CP // Method java/lang/String.trim:()Ljava/lang/String;
++4: getstatic #CP // Field java/util/Locale.ROOT:Ljava/util/Locale;
++7: invokevirtual #CP // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
++10: areturn
++
++public static final boolean $anonfun$doDownload$9(java.lang.String);
++descriptor: (Ljava/lang/String;)Z
++Code:
++0: getstatic #CP // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
++3: getstatic #CP // Field scala/Predef$.MODULE$:Lscala/Predef$;
++6: aload_0
++7: invokevirtual #CP // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
++10: invokevirtual #CP // Method scala/collection/StringOps$.nonEmpty$extension:(Ljava/lang/String;)Z
++13: ireturn
++
++public static final boolean $anonfun$doDownload$10(java.lang.String);
++descriptor: (Ljava/lang/String;)Z
++Code:
++0: aload_0
++1: ldc_w #CP // String identity
++4: astore_1
++5: dup
++6: ifnonnull 17
++9: pop
++10: aload_1
++11: ifnull 76
++14: goto 24
++17: aload_1
++18: invokevirtual #CP // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
++21: ifne 76
++24: aload_0
++25: ldc_w #CP // String gzip
++28: astore_2
++29: dup
++30: ifnonnull 41
++33: pop
++34: aload_2
++35: ifnull 76
++38: goto 48
++41: aload_2
++42: invokevirtual #CP // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
++45: ifne 76
++48: aload_0
++49: ldc_w #CP // String deflate
++52: astore_3
++53: dup
++54: ifnonnull 65
++57: pop
++58: aload_3
++59: ifnull 76
++62: goto 72
++65: aload_3
++66: invokevirtual #CP // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
++69: ifne 76
++72: iconst_1
++73: goto 77
++76: iconst_0
++77: ireturn
++
++public static final boolean $anonfun$doDownload$11(java.lang.String);
++descriptor: (Ljava/lang/String;)Z
++Code:
++0: aload_0
++1: ldc_w #CP // String identity
++4: astore_1
++5: dup
++6: ifnonnull 17
++9: pop
++10: aload_1
++11: ifnull 24
++14: goto 28
++17: aload_1
++18: invokevirtual #CP // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
++21: ifeq 28
++24: iconst_1
++25: goto 29
++28: iconst_0
++29: ireturn
++
++public static final scala.Option $anonfun$doDownload$12(scala.Option);
++descriptor: (Lscala/Option;)Lscala/Option;
++Code:
++0: aload_0
++1: areturn
++
++public static final scala.Option $anonfun$doDownload$13(scala.Option);
++descriptor: (Lscala/Option;)Lscala/Option;
++Code:
++0: aload_0
++1: areturn
++
++public static final void $anonfun$doDownload$14(coursier.cache.internal.Downloader$Blocking$, java.lang.String, long, long);
++descriptor: (Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;JJ)V
++Code:
++0: aload_0
++1: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++4: invokevirtual #CP // Method coursier/cache/internal/Downloader.logger:()Lcoursier/cache/CacheLogger;
++7: aload_1
++8: lload 4
++10: lload_2
+ 11: ladd
+-12: lstore 7
+-14: aload_0
+-15: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
+-18: invokevirtual #CP // Method coursier/cache/internal/Downloader.logger:()Lcoursier/cache/CacheLogger;
+-21: aload 4
+-23: lload 7
+-25: lload_2
+-26: iconst_0
+-27: invokeinterface #CP, 7 // InterfaceMethod coursier/cache/CacheLogger.downloadLength:(Ljava/lang/String;JJZ)V
+-32: return
+-
+-public static final scala.Tuple2 $anonfun$doDownload$8(java.lang.String, java.lang.String);
++12: lload_2
++13: iconst_0
++14: invokeinterface #CP, 7 // InterfaceMethod coursier/cache/CacheLogger.downloadLength:(Ljava/lang/String;JJZ)V
++19: return
++
++public static final scala.Tuple2 $anonfun$doDownload$16(java.lang.String, java.lang.String);
+ descriptor: (Ljava/lang/String;Ljava/lang/String;)Lscala/Tuple2;
+ Code:
+ 0: new #CP // class scala/Tuple2
+@@ -1100,7 +1473,7 @@
+ 12: invokespecial #CP // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+ 15: areturn
+ 
+-public static final scala.collection.Iterator $anonfun$doDownload$7(java.net.HttpURLConnection, java.lang.String);
++public static final scala.collection.Iterator $anonfun$doDownload$15(java.net.HttpURLConnection, java.lang.String);
+ descriptor: (Ljava/net/HttpURLConnection;Ljava/lang/String;)Lscala/collection/Iterator;
+ Code:
+ 0: getstatic #CP // Field scala/Option$.MODULE$:Lscala/Option$;
+@@ -1118,7 +1491,7 @@
+ 30: invokevirtual #CP // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+ 33: invokevirtual #CP // Method scala/Option.iterator:()Lscala/collection/Iterator;
+ 36: aload_1
+-37: invokedynamic #CP, 0 // InvokeDynamic #22:apply:(Ljava/lang/String;)Lscala/Function1;
++37: invokedynamic #CP, 0 // InvokeDynamic #36:apply:(Ljava/lang/String;)Lscala/Function1;
+ 42: invokeinterface #CP, 2 // InterfaceMethod scala/collection/Iterator.map:(Lscala/Function1;)Lscala/collection/Iterator;
+ 47: areturn
+ 
+@@ -1129,11 +1502,11 @@
+ 3: invokevirtual #CP // Method coursier/cache/internal/Downloader$.coursier$cache$internal$Downloader$$checksumHeader:()Lscala/collection/immutable/Seq;
+ 6: invokeinterface #CP, 1 // InterfaceMethod scala/collection/immutable/Seq.iterator:()Lscala/collection/Iterator;
+ 11: aload_0
+-12: invokedynamic #CP, 0 // InvokeDynamic #23:apply:(Ljava/net/HttpURLConnection;)Lscala/Function1;
++12: invokedynamic #CP, 0 // InvokeDynamic #37:apply:(Ljava/net/HttpURLConnection;)Lscala/Function1;
+ 17: invokeinterface #CP, 2 // InterfaceMethod scala/collection/Iterator.flatMap:(Lscala/Function1;)Lscala/collection/Iterator;
+ 22: areturn
+ 
+-public static final boolean $anonfun$doDownload$9(long);
++public static final boolean $anonfun$doDownload$17(long);
+ descriptor: (J)Z
+ Code:
+ 0: lload_0
+@@ -1145,7 +1518,127 @@
+ 10: iconst_0
+ 11: ireturn
+ 
+-public static final java.io.OutputStream $anonfun$doDownload$10(java.io.File, boolean);
++public static final int $anonfun$doDownload$18(coursier.cache.internal.Downloader$Blocking$);
++descriptor: (Lcoursier/cache/internal/Downloader$Blocking$;)I
++Code:
++0: aload_0
++1: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++4: invokevirtual #CP // Method coursier/cache/internal/Downloader.bufferSize:()I
++7: ireturn
++
++public static final int $anonfun$doDownload$19(coursier.cache.internal.Downloader$Blocking$, long);
++descriptor: (Lcoursier/cache/internal/Downloader$Blocking$;J)I
++Code:
++0: getstatic #CP // Field scala/math/package$.MODULE$:Lscala/math/package$;
++3: aload_0
++4: getfield #CP // Field $outer:Lcoursier/cache/internal/Downloader;
++7: invokevirtual #CP // Method coursier/cache/internal/Downloader.bufferSize:()I
++10: i2l
++11: getstatic #CP // Field scala/math/package$.MODULE$:Lscala/math/package$;
++14: lconst_1
++15: lload_1
++16: invokevirtual #CP // Method scala/math/package$.max:(JJ)J
++19: invokevirtual #CP // Method scala/math/package$.min:(JJ)J
++22: l2i
++23: ireturn
++
++public static final scala.Option $anonfun$doDownload$20(scala.Option);
++descriptor: (Lscala/Option;)Lscala/Option;
++Code:
++0: aload_0
++1: areturn
++
++public static final boolean $anonfun$doDownload$22(java.lang.String);
++descriptor: (Ljava/lang/String;)Z
++Code:
++0: aload_0
++1: invokevirtual #CP // Method java/lang/String.trim:()Ljava/lang/String;
++4: ldc_w #CP // String chunked
++7: invokevirtual #CP // Method java/lang/String.equalsIgnoreCase:(Ljava/lang/String;)Z
++10: ireturn
++
++public static final boolean $anonfun$doDownload$21(java.lang.String);
++descriptor: (Ljava/lang/String;)Z
++Code:
++0: getstatic #CP // Field scala/collection/ArrayOps$.MODULE$:Lscala/collection/ArrayOps$;
++3: getstatic #CP // Field scala/Predef$.MODULE$:Lscala/Predef$;
++6: aload_0
++7: ldc_w #CP // String ,
++10: invokevirtual #CP // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
++13: checkcast #CP // class "[Ljava/lang/Object;"
++16: invokevirtual #CP // Method scala/Predef$.refArrayOps:([Ljava/lang/Object;)Ljava/lang/Object;
++19: invokedynamic #CP, 0 // InvokeDynamic #38:apply:()Lscala/Function1;
++24: invokevirtual #CP // Method scala/collection/ArrayOps$.exists$extension:(Ljava/lang/Object;Lscala/Function1;)Z
++27: ireturn
++
++public static final java.io.InputStream $anonfun$doDownload$24(java.lang.String, scala.runtime.ObjectRef, int);
++descriptor: (Ljava/lang/String;Lscala/runtime/ObjectRef;I)Ljava/io/InputStream;
++Code:
++0: aload_0
++1: astore 4
++3: aload 4
++5: ifnonnull 12
++8: iconst_0
++9: goto 17
++12: aload 4
++14: invokevirtual #CP // Method java/lang/String.hashCode:()I
++17: lookupswitch { // 2
++3189082: 44
++1545112619: 74
++default: 104
++}
++44: ldc_w #CP // String gzip
++47: aload 4
++49: invokevirtual #CP // Method java/lang/String.equals:(Ljava/lang/Object;)Z
++52: ifeq 71
++55: new #CP // class coursier/cache/internal/GzipInputStream
++58: dup
++59: aload_1
++60: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++63: checkcast #CP // class java/io/InputStream
++66: iload_2
++67: invokespecial #CP // Method coursier/cache/internal/GzipInputStream."<init>":(Ljava/io/InputStream;I)V
++70: areturn
++71: goto 107
++74: ldc_w #CP // String deflate
++77: aload 4
++79: invokevirtual #CP // Method java/lang/String.equals:(Ljava/lang/Object;)Z
++82: ifeq 101
++85: new #CP // class coursier/cache/internal/Downloader$DeflateInputStream
++88: dup
++89: aload_1
++90: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++93: checkcast #CP // class java/io/InputStream
++96: iload_2
++97: invokespecial #CP // Method coursier/cache/internal/Downloader$DeflateInputStream."<init>":(Ljava/io/InputStream;I)V
++100: areturn
++101: goto 107
++104: goto 107
++107: aload_1
++108: getfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++111: checkcast #CP // class java/io/InputStream
++114: areturn
++
++public static final void $anonfun$doDownload$23(scala.runtime.ObjectRef, scala.Option, java.lang.String, coursier.cache.internal.Downloader$ResponseInputStream, int, java.lang.String);
++descriptor: (Lscala/runtime/ObjectRef;Lscala/Option;Ljava/lang/String;Lcoursier/cache/internal/Downloader$ResponseInputStream;ILjava/lang/String;)V
++Code:
++0: aload_0
++1: getstatic #CP // Field coursier/cache/internal/Downloader$.MODULE$:Lcoursier/cache/internal/Downloader$;
++4: aload_1
++5: invokevirtual #CP // Method scala/Option.get:()Ljava/lang/Object;
++8: checkcast #CP // class java/lang/String
++11: aload_2
++12: aload_3
++13: aload 5
++15: aload_0
++16: iload 4
++18: invokedynamic #CP, 0 // InvokeDynamic #39:apply:(Ljava/lang/String;Lscala/runtime/ObjectRef;I)Lscala/Function0;
++23: invokevirtual #CP // Method coursier/cache/internal/Downloader$.coursier$cache$internal$Downloader$$withDecodingError:(Ljava/lang/String;Ljava/lang/String;Lcoursier/cache/internal/Downloader$ResponseInputStream;Lscala/Function0;)Ljava/lang/Object;
++26: checkcast #CP // class java/io/InputStream
++29: putfield #CP // Field scala/runtime/ObjectRef.elem:Ljava/lang/Object;
++32: return
++
++public static final java.io.OutputStream $anonfun$doDownload$25(java.io.File, boolean);
+ descriptor: (Ljava/io/File;Z)Ljava/io/OutputStream;
+ Code:
+ 0: aload_0
+@@ -1171,7 +1664,7 @@
+ 42: invokestatic #CP // Method java/nio/file/Files.newOutputStream:(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/io/OutputStream;
+ 45: areturn
+ 
+-public static final boolean $anonfun$doDownload$11(scala.Tuple2);
++public static final boolean $anonfun$doDownload$26(scala.Tuple2);
+ descriptor: (Lscala/Tuple2;)Z
+ Code:
+ 0: aload_0
+@@ -1184,7 +1677,7 @@
+ 11: iconst_0
+ 12: ireturn
+ 
+-public static final boolean $anonfun$doDownload$13(java.io.File, long);
++public static final boolean $anonfun$doDownload$28(java.io.File, long);
+ descriptor: (Ljava/io/File;J)Z
+ Code:
+ 0: aload_0
+@@ -1192,7 +1685,7 @@
+ 2: invokevirtual #CP // Method java/io/File.setLastModified:(J)Z
+ 5: ireturn
+ 
+-public static final java.nio.file.Path $anonfun$doDownload$12(java.io.File, scala.Option, scala.Tuple2);
++public static final java.nio.file.Path $anonfun$doDownload$27(java.io.File, scala.Option, scala.Tuple2);
+ descriptor: (Ljava/io/File;Lscala/Option;Lscala/Tuple2;)Ljava/nio/file/Path;
+ Code:
+ 0: aload_2
+@@ -1228,7 +1721,7 @@
+ 73: pop
+ 74: aload_1
+ 75: aload 8
+-77: invokedynamic #CP, 0 // InvokeDynamic #24:apply$mcZJ$sp:(Ljava/io/File;)Lscala/runtime/java8/JFunction1$mcZJ$sp;
++77: invokedynamic #CP, 0 // InvokeDynamic #40:apply$mcZJ$sp:(Ljava/io/File;)Lscala/runtime/java8/JFunction1$mcZJ$sp;
+ 82: invokevirtual #CP // Method scala/Option.foreach:(Lscala/Function1;)V
+ 85: aload 7
+ 87: invokevirtual #CP // Method java/io/File.toPath:()Ljava/nio/file/Path;
+@@ -1253,7 +1746,7 @@
+ 131: invokespecial #CP // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+ 134: athrow
+ 
+-public static final java.nio.file.Path $anonfun$doDownload$14(java.io.File, java.io.File);
++public static final java.nio.file.Path $anonfun$doDownload$29(java.io.File, java.io.File);
+ descriptor: (Ljava/io/File;Ljava/io/File;)Ljava/nio/file/Path;
+ Code:
+ 0: aload_0
+@@ -1273,13 +1766,21 @@
+ 30: invokestatic #CP // Method java/nio/file/Files.move:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+ 33: areturn
+ 
+-public static final boolean $anonfun$doDownload$15(java.io.File, long);
++public static final boolean $anonfun$doDownload$30(java.io.File, long);
+ descriptor: (Ljava/io/File;J)Z
+ Code:
+ 0: aload_0
+ 1: lload_1
+ 2: invokevirtual #CP // Method java/io/File.setLastModified:(J)Z
+ 5: ireturn
++
++public static final boolean $anonfun$doDownload$31(java.io.File);
++descriptor: (Ljava/io/File;)Z
++Code:
++0: aload_0
++1: invokevirtual #CP // Method java/io/File.toPath:()Ljava/nio/file/Path;
++4: invokestatic #CP // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
++7: ireturn
+ 
+ public static final void $anonfun$checkDownload$2(coursier.cache.internal.Downloader$Blocking$, java.lang.String, long, long);
+ descriptor: (Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;JJ)V
+@@ -1301,7 +1802,7 @@
+ 2: aload_0
+ 3: aload_1
+ 4: lload_2
+-5: invokedynamic #CP, 0 // InvokeDynamic #25:apply$mcVJ$sp:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;J)Lscala/runtime/java8/JFunction1$mcVJ$sp;
++5: invokedynamic #CP, 0 // InvokeDynamic #41:apply$mcVJ$sp:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;J)Lscala/runtime/java8/JFunction1$mcVJ$sp;
+ 10: invokevirtual #CP // Method scala/Option.foreach:(Lscala/Function1;)V
+ 13: return
+ 
+@@ -1357,7 +1858,7 @@
+ 112: aload_0
+ 113: aload 4
+ 115: lload_1
+-116: invokedynamic #CP, 0 // InvokeDynamic #26:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;J)Lscala/Function1;
++116: invokedynamic #CP, 0 // InvokeDynamic #42:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;J)Lscala/Function1;
+ 121: invokevirtual #CP // Method scala/Option.foreach:(Lscala/Function1;)V
+ 124: return
+ 125: aload_0
+@@ -1387,7 +1888,7 @@
+ 0: aload_2
+ 1: aload_0
+ 2: aload_1
+-3: invokedynamic #CP, 0 // InvokeDynamic #27:apply$mcVJ$sp:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;)Lscala/runtime/java8/JFunction1$mcVJ$sp;
++3: invokedynamic #CP, 0 // InvokeDynamic #43:apply$mcVJ$sp:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;)Lscala/runtime/java8/JFunction1$mcVJ$sp;
+ 8: invokevirtual #CP // Method scala/Option.foreach:(Lscala/Function1;)V
+ 11: return
+ 
+@@ -1408,7 +1909,7 @@
+ 0: aload_2
+ 1: aload_0
+ 2: aload_1
+-3: invokedynamic #CP, 0 // InvokeDynamic #28:apply$mcVJ$sp:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;)Lscala/runtime/java8/JFunction1$mcVJ$sp;
++3: invokedynamic #CP, 0 // InvokeDynamic #44:apply$mcVJ$sp:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;)Lscala/runtime/java8/JFunction1$mcVJ$sp;
+ 8: invokevirtual #CP // Method scala/Option.foreach:(Lscala/Function1;)V
+ 11: return
+ 
+@@ -1463,7 +1964,7 @@
+ 107: checkcast #CP // class scala/Option
+ 110: aload_0
+ 111: aload_2
+-112: invokedynamic #CP, 0 // InvokeDynamic #29:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;)Lscala/Function1;
++112: invokedynamic #CP, 0 // InvokeDynamic #45:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;)Lscala/Function1;
+ 117: invokevirtual #CP // Method scala/Option.foreach:(Lscala/Function1;)V
+ 120: return
+ 121: aload_1
+@@ -1471,7 +1972,7 @@
+ 125: checkcast #CP // class scala/Option
+ 128: aload_0
+ 129: aload_2
+-130: invokedynamic #CP, 0 // InvokeDynamic #30:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;)Lscala/Function1;
++130: invokedynamic #CP, 0 // InvokeDynamic #46:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/lang/String;)Lscala/Function1;
+ 135: invokevirtual #CP // Method scala/Option.foreach:(Lscala/Function1;)V
+ 138: return
+ 
+@@ -1524,13 +2025,13 @@
+ 22: iload 4
+ 24: aload 5
+ 26: aload 6
+-28: invokedynamic #CP, 0 // InvokeDynamic #31:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Lscala/Function0;Ljava/io/File;Ljava/lang/String;ZLscala/collection/immutable/Seq;Ljava/io/File;)Lscala/Function0;
++28: invokedynamic #CP, 0 // InvokeDynamic #47:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Lscala/Function0;Ljava/io/File;Ljava/lang/String;ZLscala/collection/immutable/Seq;Ljava/io/File;)Lscala/Function0;
+ 33: aload_0
+ 34: aload_1
+ 35: aload_3
+ 36: aload 5
+ 38: aload 6
+-40: invokedynamic #CP, 0 // InvokeDynamic #32:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/io/File;Ljava/lang/String;Lscala/collection/immutable/Seq;Ljava/io/File;)Lscala/Function0;
++40: invokedynamic #CP, 0 // InvokeDynamic #48:apply:(Lcoursier/cache/internal/Downloader$Blocking$;Ljava/io/File;Ljava/lang/String;Lscala/collection/immutable/Seq;Ljava/io/File;)Lscala/Function0;
+ 45: invokevirtual #CP // Method coursier/cache/CacheLocks$.withLockOr:(Ljava/io/File;Ljava/io/File;Lcoursier/cache/internal/Retry;Lscala/Function0;Lscala/Function0;)Ljava/lang/Object;
+ 48: checkcast #CP // class scala/util/Either
+ 51: areturn
+@@ -1602,11 +2103,73 @@
+ 4: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+ 7: areturn
+ 
+-public static final java.lang.Object $anonfun$doDownload$11$adapted(scala.Tuple2);
++public static final scala.runtime.Nothing$ $anonfun$doDownload$6$adapted(java.lang.String, java.lang.Object);
++descriptor: (Ljava/lang/String;Ljava/lang/Object;)Lscala/runtime/Nothing$;
++Code:
++0: aload_0
++1: aload_1
++2: invokestatic #CP // Method scala/runtime/BoxesRunTime.unboxToInt:(Ljava/lang/Object;)I
++5: invokestatic #CP // Method $anonfun$doDownload$6:(Ljava/lang/String;I)Lscala/runtime/Nothing$;
++8: areturn
++
++public static final java.lang.Object $anonfun$doDownload$9$adapted(java.lang.String);
++descriptor: (Ljava/lang/String;)Ljava/lang/Object;
++Code:
++0: aload_0
++1: invokestatic #CP // Method $anonfun$doDownload$9:(Ljava/lang/String;)Z
++4: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++7: areturn
++
++public static final java.lang.Object $anonfun$doDownload$10$adapted(java.lang.String);
++descriptor: (Ljava/lang/String;)Ljava/lang/Object;
++Code:
++0: aload_0
++1: invokestatic #CP // Method $anonfun$doDownload$10:(Ljava/lang/String;)Z
++4: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++7: areturn
++
++public static final java.lang.Object $anonfun$doDownload$11$adapted(java.lang.String);
++descriptor: (Ljava/lang/String;)Ljava/lang/Object;
++Code:
++0: aload_0
++1: invokestatic #CP // Method $anonfun$doDownload$11:(Ljava/lang/String;)Z
++4: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++7: areturn
++
++public static final java.lang.Object $anonfun$doDownload$21$adapted(java.lang.String);
++descriptor: (Ljava/lang/String;)Ljava/lang/Object;
++Code:
++0: aload_0
++1: invokestatic #CP // Method $anonfun$doDownload$21:(Ljava/lang/String;)Z
++4: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++7: areturn
++
++public static final java.lang.Object $anonfun$doDownload$23$adapted(scala.runtime.ObjectRef, scala.Option, java.lang.String, coursier.cache.internal.Downloader$ResponseInputStream, int, java.lang.String);
++descriptor: (Lscala/runtime/ObjectRef;Lscala/Option;Ljava/lang/String;Lcoursier/cache/internal/Downloader$ResponseInputStream;ILjava/lang/String;)Ljava/lang/Object;
++Code:
++0: aload_0
++1: aload_1
++2: aload_2
++3: aload_3
++4: iload 4
++6: aload 5
++8: invokestatic #CP // Method $anonfun$doDownload$23:(Lscala/runtime/ObjectRef;Lscala/Option;Ljava/lang/String;Lcoursier/cache/internal/Downloader$ResponseInputStream;ILjava/lang/String;)V
++11: getstatic #CP // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
++14: areturn
++
++public static final java.lang.Object $anonfun$doDownload$26$adapted(scala.Tuple2);
+ descriptor: (Lscala/Tuple2;)Ljava/lang/Object;
+ Code:
+ 0: aload_0
+-1: invokestatic #CP // Method $anonfun$doDownload$11:(Lscala/Tuple2;)Z
++1: invokestatic #CP // Method $anonfun$doDownload$26:(Lscala/Tuple2;)Z
++4: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++7: areturn
++
++public static final java.lang.Object $anonfun$doDownload$22$adapted(java.lang.String);
++descriptor: (Ljava/lang/String;)Ljava/lang/Object;
++Code:
++0: aload_0
++1: invokestatic #CP // Method $anonfun$doDownload$22:(Ljava/lang/String;)Z
+ 4: invokestatic #CP // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+ 7: areturn
+ 
+@@ -1645,6 +2208,6 @@
+ descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+ Code:
+ 0: aload_0
+-1: invokedynamic #CP, 0 // InvokeDynamic #33:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
++1: invokedynamic #CP, 0 // InvokeDynamic #49:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+ 6: areturn
+ }

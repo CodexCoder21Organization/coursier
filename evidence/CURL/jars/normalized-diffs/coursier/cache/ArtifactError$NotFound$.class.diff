@@ -1,0 +1,15 @@
+--- 2.1.30/coursier/cache/ArtifactError$NotFound$.class
++++ 2.1.31/coursier/cache/ArtifactError$NotFound$.class
+@@ -13,6 +13,12 @@
+ 10: return
+ 
+ public scala.Option<java.lang.Object> $lessinit$greater$default$2();
++descriptor: ()Lscala/Option;
++Code:
++0: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;
++3: areturn
++
++public scala.Option<java.lang.Throwable> $lessinit$greater$default$3();
+ descriptor: ()Lscala/Option;
+ Code:
+ 0: getstatic #CP // Field scala/None$.MODULE$:Lscala/None$;

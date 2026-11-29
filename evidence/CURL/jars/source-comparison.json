@@ -1,0 +1,611 @@
+[
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/ArtifactError.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/ArtifactError.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/AuthenticatedURLConnection.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/AuthenticatedURLConnection.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/CacheChecksum.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CacheChecksum.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/CacheDefaults.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CacheDefaults.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/CacheEnv.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CacheEnv.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/CacheLocks.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CacheLocks.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/CachePolicy.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CachePolicy.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/CacheUrl.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CacheUrl.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": false
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/ConnectionBuilder.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/ConnectionBuilder.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/DigestArtifact.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/DigestArtifact.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/DigestBasedCache.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/DigestBasedCache.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/FileCache.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/FileCache.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/MockCache.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/MockCache.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/PlatformCache.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/PlatformCache.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/PlatformCacheCompanion.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/PlatformCacheCompanion.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/parse/CachePolicyParser.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/parse/CachePolicyParser.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/util/PlatformSync.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/util/PlatformSync.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/util/PlatformSyncCompanion.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/util/PlatformSyncCompanion.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/util/PlatformTaskCompanion.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/util/PlatformTaskCompanion.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/internal/ConsoleDim.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/ConsoleDim.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/internal/DownloadResult.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/DownloadResult.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/internal/Downloader.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/Downloader.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/internal/FileUtil.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/FileUtil.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/internal/Retry.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/Retry.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/internal/Terminal.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/Terminal.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/internal/ThreadUtil.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/ThreadUtil.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/internal/TmpConfig.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/TmpConfig.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/loggers/FallbackRefreshDisplay.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/FallbackRefreshDisplay.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/loggers/FileTypeRefreshDisplay.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/FileTypeRefreshDisplay.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/loggers/ProgressBarRefreshDisplay.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/ProgressBarRefreshDisplay.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/loggers/RefreshDisplay.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/RefreshDisplay.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/loggers/RefreshInfo.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/RefreshInfo.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/loggers/RefreshLogger.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/RefreshLogger.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/loggers/SingleLineRefreshDisplay.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/SingleLineRefreshDisplay.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/util/Cpu.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/util/Cpu.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/util/Os.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/util/Os.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/internal/SigWinchNativeWindows.java",
+    "git_path": "modules/cache/jvm/src/main/java/coursier/cache/internal/SigWinchNativeWindows.java",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/Cache.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/cache/Cache.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/CacheLogger.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/cache/CacheLogger.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/util/Sync.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/util/Sync.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/util/Task.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/util/Task.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/util/TaskSync.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/util/TaskSync.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.30",
+    "name": "coursier/cache/internal/MockCacheEscape.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/cache/internal/MockCacheEscape.scala",
+    "ref": "b97ac6a1595b5439be28539d47cbd1f00f2e88b1",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/ArtifactError.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/ArtifactError.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/AuthenticatedURLConnection.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/AuthenticatedURLConnection.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/CacheChecksum.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CacheChecksum.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/CacheDefaults.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CacheDefaults.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/CacheEnv.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CacheEnv.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/CacheLocks.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CacheLocks.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/CachePolicy.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CachePolicy.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/CacheUrl.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/CacheUrl.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/ConnectionBuilder.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/ConnectionBuilder.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/DigestArtifact.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/DigestArtifact.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/DigestBasedCache.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/DigestBasedCache.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/FileCache.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/FileCache.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/MockCache.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/MockCache.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/PlatformCache.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/PlatformCache.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/PlatformCacheCompanion.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/PlatformCacheCompanion.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/parse/CachePolicyParser.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/parse/CachePolicyParser.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/util/PlatformSync.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/util/PlatformSync.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/util/PlatformSyncCompanion.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/util/PlatformSyncCompanion.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/util/PlatformTaskCompanion.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/util/PlatformTaskCompanion.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/internal/ConsoleDim.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/ConsoleDim.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/internal/DownloadResult.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/DownloadResult.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/internal/Downloader.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/Downloader.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/internal/FileUtil.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/FileUtil.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/internal/GzipInputStream.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/GzipInputStream.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/internal/Retry.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/Retry.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/internal/Terminal.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/Terminal.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/internal/ThreadUtil.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/ThreadUtil.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/internal/TmpConfig.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/internal/TmpConfig.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/loggers/FallbackRefreshDisplay.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/FallbackRefreshDisplay.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/loggers/FileTypeRefreshDisplay.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/FileTypeRefreshDisplay.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/loggers/ProgressBarRefreshDisplay.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/ProgressBarRefreshDisplay.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/loggers/RefreshDisplay.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/RefreshDisplay.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/loggers/RefreshInfo.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/RefreshInfo.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/loggers/RefreshLogger.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/RefreshLogger.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/loggers/SingleLineRefreshDisplay.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/loggers/SingleLineRefreshDisplay.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/util/Cpu.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/util/Cpu.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/util/Os.scala",
+    "git_path": "modules/cache/jvm/src/main/scala/coursier/cache/util/Os.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/internal/SigWinchNativeWindows.java",
+    "git_path": "modules/cache/jvm/src/main/java/coursier/cache/internal/SigWinchNativeWindows.java",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/Cache.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/cache/Cache.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/CacheLogger.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/cache/CacheLogger.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/util/Sync.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/util/Sync.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/util/Task.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/util/Task.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/util/TaskSync.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/util/TaskSync.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  },
+  {
+    "version": "2.1.31",
+    "name": "coursier/cache/internal/MockCacheEscape.scala",
+    "git_path": "modules/cache/shared/src/main/scala/coursier/cache/internal/MockCacheEscape.scala",
+    "ref": "1425cfa23949c92149694074db704b5c4004ff8e",
+    "equal": true
+  }
+]

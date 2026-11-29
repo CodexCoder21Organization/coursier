@@ -1,0 +1,42 @@
+Compiled from "ArtifactError.scala"
+public class coursier.cache.ArtifactError$NotFound$ implements java.io.Serializable {
+  public static final coursier.cache.ArtifactError$NotFound$ MODULE$;
+    descriptor: Lcoursier/cache/ArtifactError$NotFound$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/ArtifactError$NotFound$
+       3: dup
+       4: invokespecial #17                 // Method "<init>":()V
+       7: putstatic     #19                 // Field MODULE$:Lcoursier/cache/ArtifactError$NotFound$;
+      10: return
+
+  public scala.Option<java.lang.Object> $lessinit$greater$default$2();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #27                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<java.lang.Throwable> $lessinit$greater$default$3();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #27                 // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  private java.lang.Object writeReplace();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: new           #34                 // class scala/runtime/ModuleSerializationProxy
+       3: dup
+       4: ldc           #2                  // class coursier/cache/ArtifactError$NotFound$
+       6: invokespecial #37                 // Method scala/runtime/ModuleSerializationProxy."<init>":(Ljava/lang/Class;)V
+       9: areturn
+
+  public coursier.cache.ArtifactError$NotFound$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #38                 // Method java/lang/Object."<init>":()V
+       4: return
+}

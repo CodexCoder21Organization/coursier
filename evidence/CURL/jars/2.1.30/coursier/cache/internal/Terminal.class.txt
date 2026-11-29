@@ -1,0 +1,40 @@
+Compiled from "Terminal.scala"
+public final class coursier.cache.internal.Terminal {
+  public static boolean ttyAvailable();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #22                 // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+       3: invokevirtual #24                 // Method coursier/cache/internal/Terminal$.ttyAvailable:()Z
+       6: ireturn
+
+  public static java.io.Writer Ansi(java.io.Writer);
+    descriptor: (Ljava/io/Writer;)Ljava/io/Writer;
+    Code:
+       0: getstatic     #22                 // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+       3: aload_0
+       4: invokevirtual #28                 // Method coursier/cache/internal/Terminal$.Ansi:(Ljava/io/Writer;)Ljava/io/Writer;
+       7: areturn
+
+  public static scala.Tuple2<java.lang.Object, java.lang.Object> consoleDims();
+    descriptor: ()Lscala/Tuple2;
+    Code:
+       0: getstatic     #22                 // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+       3: invokevirtual #34                 // Method coursier/cache/internal/Terminal$.consoleDims:()Lscala/Tuple2;
+       6: areturn
+
+  public static int consoleDimOrThrow(java.lang.String);
+    descriptor: (Ljava/lang/String;)I
+    Code:
+       0: getstatic     #22                 // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+       3: aload_0
+       4: invokevirtual #39                 // Method coursier/cache/internal/Terminal$.consoleDimOrThrow:(Ljava/lang/String;)I
+       7: ireturn
+
+  public static scala.Option<java.lang.Object> consoleDim(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: getstatic     #22                 // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+       3: aload_0
+       4: invokevirtual #45                 // Method coursier/cache/internal/Terminal$.consoleDim:(Ljava/lang/String;)Lscala/Option;
+       7: areturn
+}

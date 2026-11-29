@@ -1,0 +1,54 @@
+Compiled from "ThreadUtil.scala"
+public final class coursier.cache.internal.ThreadUtil$$anon$1 implements java.util.concurrent.ThreadFactory {
+  private final java.util.concurrent.atomic.AtomicInteger threadNumber$1;
+    descriptor: Ljava/util/concurrent/atomic/AtomicInteger;
+
+  private final java.lang.String name0$1;
+    descriptor: Ljava/lang/String;
+
+  public java.lang.Thread newThread(java.lang.Runnable);
+    descriptor: (Ljava/lang/Runnable;)Ljava/lang/Thread;
+    Code:
+       0: aload_0
+       1: getfield      #21                 // Field threadNumber$1:Ljava/util/concurrent/atomic/AtomicInteger;
+       4: invokevirtual #27                 // Method java/util/concurrent/atomic/AtomicInteger.getAndIncrement:()I
+       7: istore_2
+       8: new           #29                 // class java/lang/Thread
+      11: dup
+      12: aload_1
+      13: new           #31                 // class java/lang/StringBuilder
+      16: dup
+      17: ldc           #32                 // int 8
+      19: invokespecial #36                 // Method java/lang/StringBuilder."<init>":(I)V
+      22: aload_0
+      23: getfield      #38                 // Field name0$1:Ljava/lang/String;
+      26: invokevirtual #42                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      29: ldc           #44                 // String -thread-
+      31: invokevirtual #42                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      34: iload_2
+      35: invokevirtual #47                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      38: invokevirtual #51                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      41: invokespecial #54                 // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;Ljava/lang/String;)V
+      44: astore_3
+      45: aload_3
+      46: iconst_1
+      47: invokevirtual #58                 // Method java/lang/Thread.setDaemon:(Z)V
+      50: aload_3
+      51: iconst_5
+      52: invokevirtual #61                 // Method java/lang/Thread.setPriority:(I)V
+      55: aload_3
+      56: areturn
+
+  public coursier.cache.internal.ThreadUtil$$anon$1(java.util.concurrent.atomic.AtomicInteger, java.lang.String);
+    descriptor: (Ljava/util/concurrent/atomic/AtomicInteger;Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #21                 // Field threadNumber$1:Ljava/util/concurrent/atomic/AtomicInteger;
+       5: aload_0
+       6: aload_2
+       7: putfield      #38                 // Field name0$1:Ljava/lang/String;
+      10: aload_0
+      11: invokespecial #72                 // Method java/lang/Object."<init>":()V
+      14: return
+}

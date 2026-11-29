@@ -1,0 +1,41 @@
+--- b97ac6a1595b5439be28539d47cbd1f00f2e88b1/modules/cache/jvm/src/main/scala/coursier/cache/CacheUrl.scala
++++ 2.1.30/coursier/cache/CacheUrl.scala
+@@ -73,18 +73,17 @@
+             }
+         }
+ 
+-        val handlerOpt = handlerFactoryOpt.flatMap {
+-          factory =>
+-            try Some(factory.createURLStreamHandler(protocol))
+-            catch {
+-              case NonFatal(e) =>
+-                scala.Console.err.println(
+-                  s"Cannot get handler for $protocol from $clsName: " +
+-                    e.toString +
+-                    Option(e.getMessage).fold("")(" (" + _ + ")")
+-                )
+-                None
+-            }
++        val handlerOpt = handlerFactoryOpt.flatMap { factory =>
++          try Option(factory.createURLStreamHandler(protocol))
++          catch {
++            case NonFatal(e) =>
++              scala.Console.err.println(
++                s"Cannot get handler for $protocol from $clsName: " +
++                  e.toString +
++                  Option(e.getMessage).fold("")(" (" + _ + ")")
++              )
++              None
++          }
+         }
+ 
+         val prevOpt = Option(handlerClsCache.putIfAbsent(protocol, handlerOpt))
+@@ -118,7 +117,7 @@
+     
+     // Try custom handler factory first
+     val customHandler = customHandlerFactory.flatMap { factory =>
+-      try Some(factory.createURLStreamHandler(protocol))
++      try Option(factory.createURLStreamHandler(protocol))
+       catch {
+         case _: Exception => None
+       }

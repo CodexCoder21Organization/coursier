@@ -1,0 +1,2179 @@
+Compiled from "CacheUrl.scala"
+public final class coursier.cache.CacheUrl$ {
+  public static final coursier.cache.CacheUrl$ MODULE$;
+    descriptor: Lcoursier/cache/CacheUrl$;
+
+  private static final java.util.concurrent.ConcurrentHashMap<java.lang.String, scala.Option<java.net.URLStreamHandler>> handlerClsCache;
+    descriptor: Ljava/util/concurrent/ConcurrentHashMap;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/CacheUrl$
+       3: dup
+       4: invokespecial #39                 // Method "<init>":()V
+       7: putstatic     #41                 // Field MODULE$:Lcoursier/cache/CacheUrl$;
+      10: new           #43                 // class java/util/concurrent/ConcurrentHashMap
+      13: dup
+      14: invokespecial #44                 // Method java/util/concurrent/ConcurrentHashMap."<init>":()V
+      17: putstatic     #46                 // Field handlerClsCache:Ljava/util/concurrent/ConcurrentHashMap;
+      20: return
+
+  private java.util.concurrent.ConcurrentHashMap<java.lang.String, scala.Option<java.net.URLStreamHandler>> handlerClsCache();
+    descriptor: ()Ljava/util/concurrent/ConcurrentHashMap;
+    Code:
+       0: getstatic     #46                 // Field handlerClsCache:Ljava/util/concurrent/ConcurrentHashMap;
+       3: areturn
+
+  private scala.Option<java.net.URLStreamHandler> handlerFor(java.lang.String, scala.collection.immutable.Seq<java.lang.ClassLoader>);
+    descriptor: (Ljava/lang/String;Lscala/collection/immutable/Seq;)Lscala/Option;
+    Code:
+       0: getstatic     #59                 // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+       3: getstatic     #64                 // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       6: aload_1
+       7: invokevirtual #68                 // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      10: invokedynamic #86,  0             // InvokeDynamic #0:apply:()Lscala/Function1;
+      15: invokevirtual #90                 // Method scala/collection/StringOps$.takeWhile$extension:(Ljava/lang/String;Lscala/Function1;)Ljava/lang/String;
+      18: astore        4
+      20: getstatic     #95                 // Field scala/Option$.MODULE$:Lscala/Option$;
+      23: aload_0
+      24: invokespecial #97                 // Method handlerClsCache:()Ljava/util/concurrent/ConcurrentHashMap;
+      27: aload         4
+      29: invokevirtual #100                // Method java/util/concurrent/ConcurrentHashMap.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      32: invokevirtual #103                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+      35: astore        5
+      37: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      40: aload         5
+      42: invokevirtual #112                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      45: ifeq          235
+      48: new           #114                // class scala/collection/immutable/$colon$colon
+      51: dup
+      52: ldc           #116                // String coursier
+      54: new           #114                // class scala/collection/immutable/$colon$colon
+      57: dup
+      58: ldc           #118                // String cache
+      60: new           #114                // class scala/collection/immutable/$colon$colon
+      63: dup
+      64: ldc           #120                // String protocol
+      66: new           #114                // class scala/collection/immutable/$colon$colon
+      69: dup
+      70: new           #122                // class java/lang/StringBuilder
+      73: dup
+      74: ldc           #123                // int 7
+      76: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      79: getstatic     #59                 // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+      82: getstatic     #64                 // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      85: aload         4
+      87: invokevirtual #68                 // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      90: invokevirtual #129                // Method scala/collection/StringOps$.capitalize$extension:(Ljava/lang/String;)Ljava/lang/String;
+      93: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      96: ldc           #135                // String Handler
+      98: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     101: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     104: getstatic     #144                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+     107: invokespecial #147                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+     110: invokespecial #147                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+     113: invokespecial #147                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+     116: invokespecial #147                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+     119: ldc           #149                // String .
+     121: invokevirtual #152                // Method scala/collection/immutable/$colon$colon.mkString:(Ljava/lang/String;)Ljava/lang/String;
+     124: astore        6
+     126: aload_2
+     127: invokeinterface #158,  1          // InterfaceMethod scala/collection/immutable/Seq.iterator:()Lscala/collection/Iterator;
+     132: invokedynamic #169,  0            // InvokeDynamic #1:apply:()Lscala/Function0;
+     137: invokeinterface #175,  2          // InterfaceMethod scala/collection/Iterator.$plus$plus:(Lscala/Function0;)Lscala/collection/Iterator;
+     142: astore        8
+     144: aload         8
+     146: aload         6
+     148: invokedynamic #185,  0            // InvokeDynamic #2:apply:(Ljava/lang/String;)Lscala/Function1;
+     153: invokeinterface #189,  2          // InterfaceMethod scala/collection/Iterator.flatMap:(Lscala/Function1;)Lscala/collection/Iterator;
+     158: invokedynamic #196,  0            // InvokeDynamic #3:apply:()Lscala/Function1;
+     163: invokeinterface #200,  2          // InterfaceMethod scala/collection/Iterator.find:(Lscala/Function1;)Lscala/Option;
+     168: astore        7
+     170: aload         7
+     172: aload         6
+     174: invokedynamic #208,  0            // InvokeDynamic #4:apply:(Ljava/lang/String;)Lscala/Function1;
+     179: invokevirtual #212                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+     182: astore        9
+     184: aload         9
+     186: aload         4
+     188: aload         6
+     190: invokedynamic #222,  0            // InvokeDynamic #5:apply:(Ljava/lang/String;Ljava/lang/String;)Lscala/Function1;
+     195: invokevirtual #212                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+     198: astore        10
+     200: getstatic     #95                 // Field scala/Option$.MODULE$:Lscala/Option$;
+     203: aload_0
+     204: invokespecial #97                 // Method handlerClsCache:()Ljava/util/concurrent/ConcurrentHashMap;
+     207: aload         4
+     209: aload         10
+     211: invokevirtual #226                // Method java/util/concurrent/ConcurrentHashMap.putIfAbsent:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     214: invokevirtual #103                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+     217: astore        11
+     219: aload         11
+     221: aload         10
+     223: invokedynamic #236,  0            // InvokeDynamic #6:apply:(Lscala/Option;)Lscala/Function0;
+     228: invokevirtual #240                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+     231: checkcast     #210                // class scala/Option
+     234: areturn
+     235: goto          238
+     238: aload         5
+     240: instanceof    #242                // class scala/Some
+     243: ifeq          266
+     246: aload         5
+     248: checkcast     #242                // class scala/Some
+     251: astore        12
+     253: aload         12
+     255: invokevirtual #245                // Method scala/Some.value:()Ljava/lang/Object;
+     258: checkcast     #210                // class scala/Option
+     261: astore        13
+     263: aload         13
+     265: areturn
+     266: goto          269
+     269: new           #247                // class scala/MatchError
+     272: dup
+     273: aload         5
+     275: invokespecial #250                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     278: athrow
+
+  public java.net.URL url(java.lang.String, scala.collection.immutable.Seq<java.lang.ClassLoader>);
+    descriptor: (Ljava/lang/String;Lscala/collection/immutable/Seq;)Ljava/net/URL;
+    Code:
+       0: new           #267                // class java/net/URL
+       3: dup
+       4: aconst_null
+       5: aload_1
+       6: aload_0
+       7: aload_1
+       8: aload_2
+       9: invokespecial #269                // Method handlerFor:(Ljava/lang/String;Lscala/collection/immutable/Seq;)Lscala/Option;
+      12: getstatic     #274                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+      15: invokevirtual #278                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      18: invokevirtual #282                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      21: checkcast     #284                // class java/net/URLStreamHandler
+      24: invokespecial #287                // Method java/net/URL."<init>":(Ljava/net/URL;Ljava/lang/String;Ljava/net/URLStreamHandler;)V
+      27: areturn
+
+  public java.net.URL url(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/net/URL;
+    Code:
+       0: new           #267                // class java/net/URL
+       3: dup
+       4: aconst_null
+       5: aload_1
+       6: aload_0
+       7: aload_1
+       8: getstatic     #144                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      11: invokespecial #269                // Method handlerFor:(Ljava/lang/String;Lscala/collection/immutable/Seq;)Lscala/Option;
+      14: getstatic     #274                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+      17: invokevirtual #278                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      20: invokevirtual #282                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      23: checkcast     #284                // class java/net/URLStreamHandler
+      26: invokespecial #287                // Method java/net/URL."<init>":(Ljava/net/URL;Ljava/lang/String;Ljava/net/URLStreamHandler;)V
+      29: areturn
+
+  public java.net.URL url(java.lang.String, scala.Option<java.net.URLStreamHandlerFactory>, scala.collection.immutable.Seq<java.lang.ClassLoader>);
+    descriptor: (Ljava/lang/String;Lscala/Option;Lscala/collection/immutable/Seq;)Ljava/net/URL;
+    Code:
+       0: getstatic     #59                 // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+       3: getstatic     #64                 // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       6: aload_1
+       7: invokevirtual #68                 // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      10: invokedynamic #296,  0            // InvokeDynamic #7:apply:()Lscala/Function1;
+      15: invokevirtual #90                 // Method scala/collection/StringOps$.takeWhile$extension:(Ljava/lang/String;Lscala/Function1;)Ljava/lang/String;
+      18: astore        4
+      20: aload_2
+      21: aload         4
+      23: invokedynamic #302,  0            // InvokeDynamic #8:apply:(Ljava/lang/String;)Lscala/Function1;
+      28: invokevirtual #212                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+      31: astore        5
+      33: aload         5
+      35: aload_1
+      36: aload_3
+      37: invokedynamic #309,  0            // InvokeDynamic #9:apply:(Ljava/lang/String;Lscala/collection/immutable/Seq;)Lscala/Function0;
+      42: invokevirtual #313                // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
+      45: astore        6
+      47: new           #267                // class java/net/URL
+      50: dup
+      51: aconst_null
+      52: aload_1
+      53: aload         6
+      55: getstatic     #274                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+      58: invokevirtual #278                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      61: invokevirtual #282                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      64: checkcast     #284                // class java/net/URLStreamHandler
+      67: invokespecial #287                // Method java/net/URL."<init>":(Ljava/net/URL;Ljava/lang/String;Ljava/net/URLStreamHandler;)V
+      70: areturn
+
+  public scala.collection.immutable.Seq<java.lang.ClassLoader> url$default$3();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #144                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+       3: areturn
+
+  public java.lang.String basicAuthenticationEncode(java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: invokestatic  #326                // Method java/util/Base64.getEncoder:()Ljava/util/Base64$Encoder;
+       3: new           #122                // class java/lang/StringBuilder
+       6: dup
+       7: ldc           #75                 // int 1
+       9: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      12: aload_1
+      13: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      16: ldc_w         #328                // String :
+      19: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      22: aload_2
+      23: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: getstatic     #334                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+      32: invokevirtual #338                // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+      35: invokevirtual #342                // Method java/util/Base64$Encoder.encodeToString:([B)Ljava/lang/String;
+      38: areturn
+
+  private int partialContentResponseCode();
+    descriptor: ()I
+    Code:
+       0: sipush        206
+       3: ireturn
+
+  private int invalidPartialContentResponseCode();
+    descriptor: ()I
+    Code:
+       0: sipush        416
+       3: ireturn
+
+  private void initialize(java.net.URLConnection, scala.Option<coursier.core.Authentication>, scala.Option<javax.net.ssl.SSLSocketFactory>, scala.Option<javax.net.ssl.HostnameVerifier>, java.lang.String);
+    descriptor: (Ljava/net/URLConnection;Lscala/Option;Lscala/Option;Lscala/Option;Ljava/lang/String;)V
+    Code:
+       0: aload_1
+       1: astore        8
+       3: aload         8
+       5: instanceof    #355                // class java/net/HttpURLConnection
+       8: ifeq          150
+      11: aload         8
+      13: checkcast     #355                // class java/net/HttpURLConnection
+      16: astore        9
+      18: aload         5
+      20: ldc_w         #357                // String GET
+      23: astore        10
+      25: dup
+      26: ifnonnull     38
+      29: pop
+      30: aload         10
+      32: ifnull        56
+      35: goto          46
+      38: aload         10
+      40: invokevirtual #112                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      43: ifne          56
+      46: aload         9
+      48: aload         5
+      50: invokevirtual #361                // Method java/net/HttpURLConnection.setRequestMethod:(Ljava/lang/String;)V
+      53: goto          56
+      56: aload         9
+      58: iconst_0
+      59: invokevirtual #365                // Method java/net/HttpURLConnection.setInstanceFollowRedirects:(Z)V
+      62: aload         9
+      64: ldc_w         #367                // String User-Agent
+      67: ldc_w         #369                // String Coursier/2.0
+      70: invokevirtual #373                // Method java/net/HttpURLConnection.setRequestProperty:(Ljava/lang/String;Ljava/lang/String;)V
+      73: aload         9
+      75: ldc_w         #375                // String Accept
+      78: ldc_w         #377                // String */*
+      81: invokevirtual #373                // Method java/net/HttpURLConnection.setRequestProperty:(Ljava/lang/String;Ljava/lang/String;)V
+      84: aload         9
+      86: astore        11
+      88: aload         11
+      90: instanceof    #379                // class javax/net/ssl/HttpsURLConnection
+      93: ifeq          133
+      96: aload         11
+      98: checkcast     #379                // class javax/net/ssl/HttpsURLConnection
+     101: astore        12
+     103: aload_3
+     104: aload         12
+     106: invokedynamic #389,  0            // InvokeDynamic #10:apply:(Ljavax/net/ssl/HttpsURLConnection;)Lscala/Function1;
+     111: invokevirtual #393                // Method scala/Option.foreach:(Lscala/Function1;)V
+     114: aload         4
+     116: aload         12
+     118: invokedynamic #401,  0            // InvokeDynamic #11:apply:(Ljavax/net/ssl/HttpsURLConnection;)Lscala/Function1;
+     123: invokevirtual #393                // Method scala/Option.foreach:(Lscala/Function1;)V
+     126: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+     129: pop
+     130: goto          143
+     133: goto          136
+     136: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+     139: pop
+     140: goto          143
+     143: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+     146: pop
+     147: goto          160
+     150: goto          153
+     153: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+     156: pop
+     157: goto          160
+     160: aload_2
+     161: aload_1
+     162: invokedynamic #417,  0            // InvokeDynamic #12:apply:(Ljava/net/URLConnection;)Lscala/Function1;
+     167: invokevirtual #393                // Method scala/Option.foreach:(Lscala/Function1;)V
+     170: return
+
+  private scala.Option<java.lang.String> redirectTo(java.net.URLConnection);
+    descriptor: (Ljava/net/URLConnection;)Lscala/Option;
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: instanceof    #355                // class java/net/HttpURLConnection
+       6: ifeq          89
+       9: aload_3
+      10: checkcast     #355                // class java/net/HttpURLConnection
+      13: astore        4
+      15: aload         4
+      17: invokevirtual #426                // Method java/net/HttpURLConnection.getResponseCode:()I
+      20: istore        5
+      22: iload         5
+      24: sipush        301
+      27: if_icmpeq     70
+      30: iload         5
+      32: sipush        302
+      35: if_icmpeq     70
+      38: iload         5
+      40: sipush        303
+      43: if_icmpeq     70
+      46: iload         5
+      48: sipush        304
+      51: if_icmpeq     70
+      54: iload         5
+      56: sipush        307
+      59: if_icmpeq     70
+      62: iload         5
+      64: sipush        308
+      67: if_icmpne     85
+      70: getstatic     #95                 // Field scala/Option$.MODULE$:Lscala/Option$;
+      73: aload         4
+      75: ldc_w         #428                // String Location
+      78: invokevirtual #431                // Method java/net/HttpURLConnection.getHeaderField:(Ljava/lang/String;)Ljava/lang/String;
+      81: invokevirtual #103                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+      84: areturn
+      85: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      88: areturn
+      89: goto          92
+      92: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      95: areturn
+
+  private scala.Option<java.lang.String> redirect(java.lang.String, java.net.URLConnection, boolean, boolean);
+    descriptor: (Ljava/lang/String;Ljava/net/URLConnection;ZZ)Lscala/Option;
+    Code:
+       0: aload_0
+       1: aload_2
+       2: invokespecial #440                // Method redirectTo:(Ljava/net/URLConnection;)Lscala/Option;
+       5: aload_1
+       6: invokedynamic #446,  0            // InvokeDynamic #13:apply:(Ljava/lang/String;)Lscala/Function1;
+      11: invokevirtual #449                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+      14: aload_1
+      15: iload_3
+      16: iload         4
+      18: invokedynamic #459,  0            // InvokeDynamic #14:apply:(Ljava/lang/String;ZZ)Lscala/Function1;
+      23: invokevirtual #462                // Method scala/Option.filter:(Lscala/Function1;)Lscala/Option;
+      26: areturn
+
+  private scala.Option<java.lang.Object> rangeResOpt(java.net.URLConnection, long);
+    descriptor: (Ljava/net/URLConnection;J)Lscala/Option;
+    Code:
+       0: lload_2
+       1: lconst_0
+       2: lcmp
+       3: ifle          153
+       6: aload_1
+       7: astore        5
+       9: aload         5
+      11: instanceof    #355                // class java/net/HttpURLConnection
+      14: ifeq          146
+      17: aload         5
+      19: checkcast     #355                // class java/net/HttpURLConnection
+      22: astore        6
+      24: aload         6
+      26: ldc_w         #469                // String Range
+      29: new           #122                // class java/lang/StringBuilder
+      32: dup
+      33: ldc           #123                // int 7
+      35: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      38: ldc_w         #471                // String bytes=
+      41: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      44: lload_2
+      45: invokevirtual #474                // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
+      48: ldc_w         #476                // String -
+      51: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      54: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      57: invokevirtual #373                // Method java/net/HttpURLConnection.setRequestProperty:(Ljava/lang/String;Ljava/lang/String;)V
+      60: aload         6
+      62: invokevirtual #426                // Method java/net/HttpURLConnection.getResponseCode:()I
+      65: aload_0
+      66: invokespecial #478                // Method partialContentResponseCode:()I
+      69: if_icmpeq     84
+      72: aload         6
+      74: invokevirtual #426                // Method java/net/HttpURLConnection.getResponseCode:()I
+      77: aload_0
+      78: invokespecial #480                // Method invalidPartialContentResponseCode:()I
+      81: if_icmpne     88
+      84: iconst_1
+      85: goto          89
+      88: iconst_0
+      89: istore        8
+      91: iload         8
+      93: ifeq          130
+      96: getstatic     #95                 // Field scala/Option$.MODULE$:Lscala/Option$;
+      99: aload         6
+     101: ldc_w         #482                // String Content-Range
+     104: invokevirtual #431                // Method java/net/HttpURLConnection.getHeaderField:(Ljava/lang/String;)Ljava/lang/String;
+     107: invokevirtual #103                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+     110: lload_2
+     111: invokedynamic #490,  0            // InvokeDynamic #15:apply:(J)Lscala/Function1;
+     116: invokevirtual #494                // Method scala/Option.exists:(Lscala/Function1;)Z
+     119: istore        9
+     121: iload         9
+     123: ifne          130
+     126: iconst_1
+     127: goto          131
+     130: iconst_0
+     131: istore        7
+     133: new           #242                // class scala/Some
+     136: dup
+     137: iload         7
+     139: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+     142: invokespecial #501                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     145: areturn
+     146: goto          149
+     149: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+     152: areturn
+     153: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+     156: areturn
+
+  private boolean is4xx(java.net.URLConnection);
+    descriptor: (Ljava/net/URLConnection;)Z
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: instanceof    #355                // class java/net/HttpURLConnection
+       6: ifeq          37
+       9: aload_3
+      10: checkcast     #355                // class java/net/HttpURLConnection
+      13: astore        4
+      15: aload         4
+      17: invokevirtual #426                // Method java/net/HttpURLConnection.getResponseCode:()I
+      20: istore        5
+      22: iload         5
+      24: bipush        100
+      26: idiv
+      27: iconst_4
+      28: if_icmpne     35
+      31: iconst_1
+      32: goto          36
+      35: iconst_0
+      36: ireturn
+      37: goto          40
+      40: iconst_0
+      41: ireturn
+
+  public java.net.URLConnection urlConnection(java.lang.String, scala.Option<coursier.core.Authentication>, boolean, boolean, scala.collection.immutable.Seq<coursier.credentials.DirectCredentials>, scala.Option<javax.net.ssl.SSLSocketFactory>, scala.Option<javax.net.ssl.HostnameVerifier>, java.lang.String, scala.Option<java.lang.Object>);
+    descriptor: (Ljava/lang/String;Lscala/Option;ZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;)Ljava/net/URLConnection;
+    Code:
+       0: getstatic     #518                // Field coursier/cache/ConnectionBuilder$.MODULE$:Lcoursier/cache/ConnectionBuilder$;
+       3: aload_1
+       4: aload_2
+       5: lconst_0
+       6: iload_3
+       7: iload         4
+       9: aload         5
+      11: aload         6
+      13: aload         7
+      15: aload         8
+      17: aload         9
+      19: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      22: getstatic     #144                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      25: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      28: invokevirtual #521                // Method coursier/cache/ConnectionBuilder$.apply:(Ljava/lang/String;Lscala/Option;JZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/collection/immutable/Seq;Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+      31: invokevirtual #527                // Method coursier/cache/ConnectionBuilder.connection:()Ljava/net/URLConnection;
+      34: areturn
+
+  public boolean urlConnection$default$3();
+    descriptor: ()Z
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public boolean urlConnection$default$4();
+    descriptor: ()Z
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public scala.collection.immutable.Seq<coursier.credentials.DirectCredentials> urlConnection$default$5();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #144                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+       3: areturn
+
+  public scala.Option<javax.net.ssl.SSLSocketFactory> urlConnection$default$6();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public scala.Option<javax.net.ssl.HostnameVerifier> urlConnection$default$7();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public java.lang.String urlConnection$default$8();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc_w         #357                // String GET
+       3: areturn
+
+  public scala.Option<java.lang.Object> urlConnection$default$9();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: new           #242                // class scala/Some
+       3: dup
+       4: bipush        20
+       6: invokestatic  #543                // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+       9: invokespecial #501                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      12: areturn
+
+  public scala.Tuple2<java.net.URLConnection, java.lang.Object> urlConnectionMaybePartial(java.lang.String, scala.Option<coursier.core.Authentication>, long, boolean, boolean, scala.collection.immutable.Seq<coursier.credentials.DirectCredentials>, scala.Option<javax.net.ssl.SSLSocketFactory>, scala.Option<javax.net.ssl.HostnameVerifier>, java.lang.String, scala.Option<java.lang.Object>);
+    descriptor: (Ljava/lang/String;Lscala/Option;JZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;)Lscala/Tuple2;
+    Code:
+       0: getstatic     #518                // Field coursier/cache/ConnectionBuilder$.MODULE$:Lcoursier/cache/ConnectionBuilder$;
+       3: aload_1
+       4: aload_2
+       5: lload_3
+       6: iload         5
+       8: iload         6
+      10: aload         7
+      12: aload         8
+      14: aload         9
+      16: aload         10
+      18: aload         11
+      20: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      23: getstatic     #144                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      26: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      29: invokevirtual #521                // Method coursier/cache/ConnectionBuilder$.apply:(Ljava/lang/String;Lscala/Option;JZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/collection/immutable/Seq;Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+      32: invokevirtual #551                // Method coursier/cache/ConnectionBuilder.connectionMaybePartial:()Lscala/Tuple2;
+      35: areturn
+
+  public scala.Tuple2<java.net.URLConnection, java.lang.Object> urlConnectionMaybePartial(coursier.cache.CacheUrl$Args);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;)Lscala/Tuple2;
+    Code:
+       0: aconst_null
+       1: astore        8
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #558                // Method coursier/cache/CacheUrl$Args.url0:()Ljava/lang/String;
+       8: aload_1
+       9: invokevirtual #560                // Method coursier/cache/CacheUrl$Args.customHandlerFactory:()Lscala/Option;
+      12: aload_1
+      13: invokevirtual #562                // Method coursier/cache/CacheUrl$Args.classLoaders:()Lscala/collection/immutable/Seq;
+      16: invokevirtual #564                // Method url:(Ljava/lang/String;Lscala/Option;Lscala/collection/immutable/Seq;)Ljava/net/URL;
+      19: astore        10
+      21: aload_1
+      22: invokevirtual #567                // Method coursier/cache/CacheUrl$Args.proxyOpt:()Lscala/Option;
+      25: astore        11
+      27: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      30: aload         11
+      32: invokevirtual #112                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      35: ifeq          46
+      38: aload         10
+      40: invokevirtual #570                // Method java/net/URL.openConnection:()Ljava/net/URLConnection;
+      43: goto          97
+      46: goto          49
+      49: aload         11
+      51: instanceof    #242                // class scala/Some
+      54: ifeq          84
+      57: aload         11
+      59: checkcast     #242                // class scala/Some
+      62: astore        12
+      64: aload         12
+      66: invokevirtual #245                // Method scala/Some.value:()Ljava/lang/Object;
+      69: checkcast     #572                // class java/net/Proxy
+      72: astore        13
+      74: aload         10
+      76: aload         13
+      78: invokevirtual #575                // Method java/net/URL.openConnection:(Ljava/net/Proxy;)Ljava/net/URLConnection;
+      81: goto          97
+      84: goto          87
+      87: new           #247                // class scala/MatchError
+      90: dup
+      91: aload         11
+      93: invokespecial #250                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      96: athrow
+      97: astore        8
+      99: aload_1
+     100: invokevirtual #577                // Method coursier/cache/CacheUrl$Args.authentication:()Lscala/Option;
+     103: aload_1
+     104: invokedynamic #585,  0            // InvokeDynamic #16:apply:(Lcoursier/cache/CacheUrl$Args;)Lscala/Function1;
+     109: invokevirtual #462                // Method scala/Option.filter:(Lscala/Function1;)Lscala/Option;
+     112: astore        14
+     114: aload_0
+     115: aload         8
+     117: aload         14
+     119: aload_1
+     120: invokevirtual #587                // Method coursier/cache/CacheUrl$Args.sslSocketFactoryOpt:()Lscala/Option;
+     123: aload_1
+     124: invokevirtual #589                // Method coursier/cache/CacheUrl$Args.hostnameVerifierOpt:()Lscala/Option;
+     127: aload_1
+     128: invokevirtual #591                // Method coursier/cache/CacheUrl$Args.method:()Ljava/lang/String;
+     131: invokespecial #593                // Method initialize:(Ljava/net/URLConnection;Lscala/Option;Lscala/Option;Lscala/Option;Ljava/lang/String;)V
+     134: aload_0
+     135: aload         8
+     137: aload_1
+     138: invokevirtual #596                // Method coursier/cache/CacheUrl$Args.alreadyDownloaded:()J
+     141: invokespecial #598                // Method rangeResOpt:(Ljava/net/URLConnection;J)Lscala/Option;
+     144: astore        15
+     146: aload         15
+     148: astore        16
+     150: aload         16
+     152: instanceof    #242                // class scala/Some
+     155: ifeq          328
+     158: aload         16
+     160: checkcast     #242                // class scala/Some
+     163: astore        17
+     165: aload         17
+     167: invokevirtual #245                // Method scala/Some.value:()Ljava/lang/Object;
+     170: invokestatic  #601                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+     173: istore        18
+     175: iconst_1
+     176: iload         18
+     178: if_icmpne     325
+     181: aload_0
+     182: aload         8
+     184: invokevirtual #605                // Method closeConn:(Ljava/net/URLConnection;)V
+     187: new           #607                // class scala/util/Left
+     190: dup
+     191: lconst_0
+     192: lstore        19
+     194: aload_1
+     195: invokevirtual #610                // Method coursier/cache/CacheUrl$Args.copy$default$1:()Ljava/lang/String;
+     198: astore        21
+     200: aload_1
+     201: invokevirtual #613                // Method coursier/cache/CacheUrl$Args.copy$default$2:()Ljava/lang/String;
+     204: astore        22
+     206: aload_1
+     207: invokevirtual #616                // Method coursier/cache/CacheUrl$Args.copy$default$3:()Lscala/Option;
+     210: astore        23
+     212: aload_1
+     213: invokevirtual #619                // Method coursier/cache/CacheUrl$Args.copy$default$5:()Z
+     216: istore        24
+     218: aload_1
+     219: invokevirtual #622                // Method coursier/cache/CacheUrl$Args.copy$default$6:()Z
+     222: istore        25
+     224: aload_1
+     225: invokevirtual #625                // Method coursier/cache/CacheUrl$Args.copy$default$7:()Lscala/collection/immutable/Seq;
+     228: astore        26
+     230: aload_1
+     231: invokevirtual #628                // Method coursier/cache/CacheUrl$Args.copy$default$8:()Lscala/Option;
+     234: astore        27
+     236: aload_1
+     237: invokevirtual #631                // Method coursier/cache/CacheUrl$Args.copy$default$9:()Lscala/Option;
+     240: astore        28
+     242: aload_1
+     243: invokevirtual #634                // Method coursier/cache/CacheUrl$Args.copy$default$10:()Lscala/Option;
+     246: astore        29
+     248: aload_1
+     249: invokevirtual #637                // Method coursier/cache/CacheUrl$Args.copy$default$11:()Ljava/lang/String;
+     252: astore        30
+     254: aload_1
+     255: invokevirtual #640                // Method coursier/cache/CacheUrl$Args.copy$default$12:()Lscala/Option;
+     258: astore        31
+     260: aload_1
+     261: invokevirtual #643                // Method coursier/cache/CacheUrl$Args.copy$default$13:()I
+     264: istore        32
+     266: aload_1
+     267: invokevirtual #646                // Method coursier/cache/CacheUrl$Args.copy$default$14:()Lscala/Option;
+     270: astore        33
+     272: aload_1
+     273: invokevirtual #649                // Method coursier/cache/CacheUrl$Args.copy$default$15:()Lscala/collection/immutable/Seq;
+     276: astore        34
+     278: aload_1
+     279: invokevirtual #652                // Method coursier/cache/CacheUrl$Args.copy$default$16:()Lscala/Option;
+     282: astore        35
+     284: aload_1
+     285: aload         21
+     287: aload         22
+     289: aload         23
+     291: lconst_0
+     292: iload         24
+     294: iload         25
+     296: aload         26
+     298: aload         27
+     300: aload         28
+     302: aload         29
+     304: aload         30
+     306: aload         31
+     308: iload         32
+     310: aload         33
+     312: aload         34
+     314: aload         35
+     316: invokevirtual #656                // Method coursier/cache/CacheUrl$Args.copy:(Ljava/lang/String;Ljava/lang/String;Lscala/Option;JZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;ILscala/Option;Lscala/collection/immutable/Seq;Lscala/Option;)Lcoursier/cache/CacheUrl$Args;
+     319: invokespecial #657                // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+     322: goto          1003
+     325: goto          331
+     328: goto          331
+     331: aload         15
+     333: invokevirtual #660                // Method scala/Option.nonEmpty:()Z
+     336: istore        36
+     338: aload_0
+     339: aload_1
+     340: invokevirtual #558                // Method coursier/cache/CacheUrl$Args.url0:()Ljava/lang/String;
+     343: aload         8
+     345: aload_1
+     346: invokevirtual #662                // Method coursier/cache/CacheUrl$Args.followHttpToHttpsRedirections:()Z
+     349: aload_1
+     350: invokevirtual #664                // Method coursier/cache/CacheUrl$Args.followHttpsToHttpRedirections:()Z
+     353: invokespecial #666                // Method redirect:(Ljava/lang/String;Ljava/net/URLConnection;ZZ)Lscala/Option;
+     356: astore        37
+     358: aload         37
+     360: astore        38
+     362: aload         38
+     364: instanceof    #242                // class scala/Some
+     367: ifeq          628
+     370: aload         38
+     372: checkcast     #242                // class scala/Some
+     375: astore        39
+     377: aload         39
+     379: invokevirtual #245                // Method scala/Some.value:()Ljava/lang/Object;
+     382: checkcast     #262                // class java/lang/String
+     385: astore        40
+     387: aload_0
+     388: aload         8
+     390: invokevirtual #605                // Method closeConn:(Ljava/net/URLConnection;)V
+     393: aload_1
+     394: invokevirtual #668                // Method coursier/cache/CacheUrl$Args.maxRedirectionsOpt:()Lscala/Option;
+     397: aload_1
+     398: invokedynamic #679,  0            // InvokeDynamic #17:apply$mcZI$sp:(Lcoursier/cache/CacheUrl$Args;)Lscala/runtime/java8/JFunction1$mcZI$sp;
+     403: invokevirtual #494                // Method scala/Option.exists:(Lscala/Function1;)Z
+     406: ifeq          462
+     409: new           #681                // class java/lang/Exception
+     412: dup
+     413: new           #122                // class java/lang/StringBuilder
+     416: dup
+     417: ldc_w         #682                // int 52
+     420: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+     423: ldc_w         #684                // String Too many redirections for
+     426: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     429: aload_1
+     430: invokevirtual #687                // Method coursier/cache/CacheUrl$Args.initialUrl:()Ljava/lang/String;
+     433: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     436: ldc_w         #689                // String  (more than
+     439: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     442: aload_1
+     443: invokevirtual #692                // Method coursier/cache/CacheUrl$Args.redirectionCount:()I
+     446: invokevirtual #695                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     449: ldc_w         #697                // String  redirections)
+     452: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     455: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     458: invokespecial #699                // Method java/lang/Exception."<init>":(Ljava/lang/String;)V
+     461: athrow
+     462: aload_1
+     463: invokevirtual #577                // Method coursier/cache/CacheUrl$Args.authentication:()Lscala/Option;
+     466: aload         40
+     468: invokedynamic #705,  0            // InvokeDynamic #18:apply:(Ljava/lang/String;)Lscala/Function1;
+     473: invokevirtual #462                // Method scala/Option.filter:(Lscala/Function1;)Lscala/Option;
+     476: aload_1
+     477: aload         40
+     479: invokedynamic #713,  0            // InvokeDynamic #19:apply:(Lcoursier/cache/CacheUrl$Args;Ljava/lang/String;)Lscala/Function0;
+     484: invokevirtual #313                // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
+     487: astore        41
+     489: new           #607                // class scala/util/Left
+     492: dup
+     493: aload         40
+     495: astore        42
+     497: aload         41
+     499: astore        43
+     501: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+     504: astore        44
+     506: aload_1
+     507: invokevirtual #692                // Method coursier/cache/CacheUrl$Args.redirectionCount:()I
+     510: iconst_1
+     511: iadd
+     512: istore        45
+     514: aload_1
+     515: invokevirtual #610                // Method coursier/cache/CacheUrl$Args.copy$default$1:()Ljava/lang/String;
+     518: astore        46
+     520: aload_1
+     521: invokevirtual #716                // Method coursier/cache/CacheUrl$Args.copy$default$4:()J
+     524: lstore        47
+     526: aload_1
+     527: invokevirtual #619                // Method coursier/cache/CacheUrl$Args.copy$default$5:()Z
+     530: istore        49
+     532: aload_1
+     533: invokevirtual #622                // Method coursier/cache/CacheUrl$Args.copy$default$6:()Z
+     536: istore        50
+     538: aload_1
+     539: invokevirtual #625                // Method coursier/cache/CacheUrl$Args.copy$default$7:()Lscala/collection/immutable/Seq;
+     542: astore        51
+     544: aload_1
+     545: invokevirtual #628                // Method coursier/cache/CacheUrl$Args.copy$default$8:()Lscala/Option;
+     548: astore        52
+     550: aload_1
+     551: invokevirtual #631                // Method coursier/cache/CacheUrl$Args.copy$default$9:()Lscala/Option;
+     554: astore        53
+     556: aload_1
+     557: invokevirtual #634                // Method coursier/cache/CacheUrl$Args.copy$default$10:()Lscala/Option;
+     560: astore        54
+     562: aload_1
+     563: invokevirtual #637                // Method coursier/cache/CacheUrl$Args.copy$default$11:()Ljava/lang/String;
+     566: astore        55
+     568: aload_1
+     569: invokevirtual #646                // Method coursier/cache/CacheUrl$Args.copy$default$14:()Lscala/Option;
+     572: astore        56
+     574: aload_1
+     575: invokevirtual #649                // Method coursier/cache/CacheUrl$Args.copy$default$15:()Lscala/collection/immutable/Seq;
+     578: astore        57
+     580: aload_1
+     581: invokevirtual #652                // Method coursier/cache/CacheUrl$Args.copy$default$16:()Lscala/Option;
+     584: astore        58
+     586: aload_1
+     587: aload         46
+     589: aload         42
+     591: aload         43
+     593: lload         47
+     595: iload         49
+     597: iload         50
+     599: aload         51
+     601: aload         52
+     603: aload         53
+     605: aload         54
+     607: aload         55
+     609: aload         44
+     611: iload         45
+     613: aload         56
+     615: aload         57
+     617: aload         58
+     619: invokevirtual #656                // Method coursier/cache/CacheUrl$Args.copy:(Ljava/lang/String;Ljava/lang/String;Lscala/Option;JZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;ILscala/Option;Lscala/collection/immutable/Seq;Lscala/Option;)Lcoursier/cache/CacheUrl$Args;
+     622: invokespecial #657                // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+     625: goto          1003
+     628: goto          631
+     631: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+     634: aload         38
+     636: invokevirtual #112                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     639: ifeq          990
+     642: aload_0
+     643: aload         8
+     645: invokespecial #718                // Method is4xx:(Ljava/net/URLConnection;)Z
+     648: ifeq          966
+     651: aload_0
+     652: aload         8
+     654: invokevirtual #721                // Method realm:(Ljava/net/URLConnection;)Lscala/Option;
+     657: astore        59
+     659: aload_1
+     660: invokevirtual #577                // Method coursier/cache/CacheUrl$Args.authentication:()Lscala/Option;
+     663: invokedynamic #728,  0            // InvokeDynamic #20:apply:()Lscala/Function1;
+     668: invokevirtual #449                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+     671: aload_1
+     672: aload         59
+     674: invokedynamic #736,  0            // InvokeDynamic #21:apply:(Lcoursier/cache/CacheUrl$Args;Lscala/Option;)Lscala/Function0;
+     679: invokevirtual #313                // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
+     682: astore        60
+     684: aload         60
+     686: aload_1
+     687: invokevirtual #577                // Method coursier/cache/CacheUrl$Args.authentication:()Lscala/Option;
+     690: astore        61
+     692: dup
+     693: ifnonnull     705
+     696: pop
+     697: aload         61
+     699: ifnull        713
+     702: goto          751
+     705: aload         61
+     707: invokevirtual #112                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     710: ifeq          751
+     713: aload         59
+     715: aload_1
+     716: invokedynamic #742,  0            // InvokeDynamic #22:apply:(Lcoursier/cache/CacheUrl$Args;)Lscala/Function1;
+     721: invokevirtual #745                // Method scala/Option.forall:(Lscala/Function1;)Z
+     724: ifeq          751
+     727: new           #747                // class scala/util/Right
+     730: dup
+     731: new           #749                // class scala/Tuple2
+     734: dup
+     735: aload         8
+     737: iload         36
+     739: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+     742: invokespecial #752                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+     745: invokespecial #753                // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     748: goto          1003
+     751: aload_0
+     752: aload         8
+     754: invokevirtual #605                // Method closeConn:(Ljava/net/URLConnection;)V
+     757: aload_1
+     758: invokevirtual #668                // Method coursier/cache/CacheUrl$Args.maxRedirectionsOpt:()Lscala/Option;
+     761: aload_1
+     762: invokedynamic #758,  0            // InvokeDynamic #23:apply$mcZI$sp:(Lcoursier/cache/CacheUrl$Args;)Lscala/runtime/java8/JFunction1$mcZI$sp;
+     767: invokevirtual #494                // Method scala/Option.exists:(Lscala/Function1;)Z
+     770: ifeq          826
+     773: new           #681                // class java/lang/Exception
+     776: dup
+     777: new           #122                // class java/lang/StringBuilder
+     780: dup
+     781: ldc_w         #682                // int 52
+     784: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+     787: ldc_w         #684                // String Too many redirections for
+     790: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     793: aload_1
+     794: invokevirtual #687                // Method coursier/cache/CacheUrl$Args.initialUrl:()Ljava/lang/String;
+     797: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     800: ldc_w         #689                // String  (more than
+     803: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     806: aload_1
+     807: invokevirtual #692                // Method coursier/cache/CacheUrl$Args.redirectionCount:()I
+     810: invokevirtual #695                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     813: ldc_w         #697                // String  redirections)
+     816: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     819: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     822: invokespecial #699                // Method java/lang/Exception."<init>":(Ljava/lang/String;)V
+     825: athrow
+     826: new           #607                // class scala/util/Left
+     829: dup
+     830: aload         60
+     832: astore        62
+     834: aload         59
+     836: astore        63
+     838: aload_1
+     839: invokevirtual #692                // Method coursier/cache/CacheUrl$Args.redirectionCount:()I
+     842: iconst_1
+     843: iadd
+     844: istore        64
+     846: aload_1
+     847: invokevirtual #610                // Method coursier/cache/CacheUrl$Args.copy$default$1:()Ljava/lang/String;
+     850: astore        65
+     852: aload_1
+     853: invokevirtual #613                // Method coursier/cache/CacheUrl$Args.copy$default$2:()Ljava/lang/String;
+     856: astore        66
+     858: aload_1
+     859: invokevirtual #716                // Method coursier/cache/CacheUrl$Args.copy$default$4:()J
+     862: lstore        67
+     864: aload_1
+     865: invokevirtual #619                // Method coursier/cache/CacheUrl$Args.copy$default$5:()Z
+     868: istore        69
+     870: aload_1
+     871: invokevirtual #622                // Method coursier/cache/CacheUrl$Args.copy$default$6:()Z
+     874: istore        70
+     876: aload_1
+     877: invokevirtual #625                // Method coursier/cache/CacheUrl$Args.copy$default$7:()Lscala/collection/immutable/Seq;
+     880: astore        71
+     882: aload_1
+     883: invokevirtual #628                // Method coursier/cache/CacheUrl$Args.copy$default$8:()Lscala/Option;
+     886: astore        72
+     888: aload_1
+     889: invokevirtual #631                // Method coursier/cache/CacheUrl$Args.copy$default$9:()Lscala/Option;
+     892: astore        73
+     894: aload_1
+     895: invokevirtual #634                // Method coursier/cache/CacheUrl$Args.copy$default$10:()Lscala/Option;
+     898: astore        74
+     900: aload_1
+     901: invokevirtual #637                // Method coursier/cache/CacheUrl$Args.copy$default$11:()Ljava/lang/String;
+     904: astore        75
+     906: aload_1
+     907: invokevirtual #646                // Method coursier/cache/CacheUrl$Args.copy$default$14:()Lscala/Option;
+     910: astore        76
+     912: aload_1
+     913: invokevirtual #649                // Method coursier/cache/CacheUrl$Args.copy$default$15:()Lscala/collection/immutable/Seq;
+     916: astore        77
+     918: aload_1
+     919: invokevirtual #652                // Method coursier/cache/CacheUrl$Args.copy$default$16:()Lscala/Option;
+     922: astore        78
+     924: aload_1
+     925: aload         65
+     927: aload         66
+     929: aload         62
+     931: lload         67
+     933: iload         69
+     935: iload         70
+     937: aload         71
+     939: aload         72
+     941: aload         73
+     943: aload         74
+     945: aload         75
+     947: aload         63
+     949: iload         64
+     951: aload         76
+     953: aload         77
+     955: aload         78
+     957: invokevirtual #656                // Method coursier/cache/CacheUrl$Args.copy:(Ljava/lang/String;Ljava/lang/String;Lscala/Option;JZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;ILscala/Option;Lscala/collection/immutable/Seq;Lscala/Option;)Lcoursier/cache/CacheUrl$Args;
+     960: invokespecial #657                // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+     963: goto          1003
+     966: new           #747                // class scala/util/Right
+     969: dup
+     970: new           #749                // class scala/Tuple2
+     973: dup
+     974: aload         8
+     976: iload         36
+     978: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+     981: invokespecial #752                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+     984: invokespecial #753                // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+     987: goto          1003
+     990: goto          993
+     993: new           #247                // class scala/MatchError
+     996: dup
+     997: aload         38
+     999: invokespecial #250                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+    1002: athrow
+    1003: goto          1058
+    1006: astore        79
+    1008: aload         79
+    1010: astore        80
+    1012: aload         80
+    1014: ifnull        1052
+    1017: aload         80
+    1019: astore        81
+    1021: getstatic     #763                // Field scala/util/control/NonFatal$.MODULE$:Lscala/util/control/NonFatal$;
+    1024: aload         81
+    1026: invokevirtual #766                // Method scala/util/control/NonFatal$.apply:(Ljava/lang/Throwable;)Z
+    1029: ifeq          1049
+    1032: aload         8
+    1034: ifnull        1046
+    1037: aload_0
+    1038: aload         8
+    1040: invokevirtual #605                // Method closeConn:(Ljava/net/URLConnection;)V
+    1043: goto          1046
+    1046: aload         81
+    1048: athrow
+    1049: goto          1055
+    1052: goto          1055
+    1055: aload         79
+    1057: athrow
+    1058: astore        9
+    1060: aload         9
+    1062: astore        82
+    1064: aload         82
+    1066: instanceof    #607                // class scala/util/Left
+    1069: ifeq          1095
+    1072: aload         82
+    1074: checkcast     #607                // class scala/util/Left
+    1077: astore        83
+    1079: aload         83
+    1081: invokevirtual #767                // Method scala/util/Left.value:()Ljava/lang/Object;
+    1084: checkcast     #11                 // class coursier/cache/CacheUrl$Args
+    1087: astore        84
+    1089: aload         84
+    1091: astore_1
+    1092: goto          0
+    1095: goto          1098
+    1098: aload         82
+    1100: instanceof    #747                // class scala/util/Right
+    1103: ifeq          1126
+    1106: aload         82
+    1108: checkcast     #747                // class scala/util/Right
+    1111: astore        85
+    1113: aload         85
+    1115: invokevirtual #768                // Method scala/util/Right.value:()Ljava/lang/Object;
+    1118: checkcast     #749                // class scala/Tuple2
+    1121: astore        86
+    1123: aload         86
+    1125: areturn
+    1126: goto          1129
+    1129: new           #247                // class scala/MatchError
+    1132: dup
+    1133: aload         82
+    1135: invokespecial #250                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+    1138: athrow
+    Exception table:
+       from    to  target type
+           3  1003  1006   Class java/lang/Throwable
+
+  public scala.Option<java.lang.Object> responseCode(java.net.URLConnection);
+    descriptor: (Ljava/net/URLConnection;)Lscala/Option;
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: instanceof    #355                // class java/net/HttpURLConnection
+       6: ifeq          31
+       9: aload_3
+      10: checkcast     #355                // class java/net/HttpURLConnection
+      13: astore        4
+      15: new           #242                // class scala/Some
+      18: dup
+      19: aload         4
+      21: invokevirtual #426                // Method java/net/HttpURLConnection.getResponseCode:()I
+      24: invokestatic  #543                // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+      27: invokespecial #501                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      30: areturn
+      31: goto          34
+      34: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      37: areturn
+
+  public scala.Option<java.lang.String> realm(java.net.URLConnection);
+    descriptor: (Ljava/net/URLConnection;)Lscala/Option;
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: instanceof    #355                // class java/net/HttpURLConnection
+       6: ifeq          40
+       9: aload_3
+      10: checkcast     #355                // class java/net/HttpURLConnection
+      13: astore        4
+      15: getstatic     #95                 // Field scala/Option$.MODULE$:Lscala/Option$;
+      18: aload         4
+      20: ldc_w         #840                // String WWW-Authenticate
+      23: invokevirtual #431                // Method java/net/HttpURLConnection.getHeaderField:(Ljava/lang/String;)Ljava/lang/String;
+      26: invokevirtual #103                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+      29: new           #9                  // class coursier/cache/CacheUrl$$anonfun$realm$1
+      32: dup
+      33: invokespecial #841                // Method coursier/cache/CacheUrl$$anonfun$realm$1."<init>":()V
+      36: invokevirtual #845                // Method scala/Option.collect:(Lscala/PartialFunction;)Lscala/Option;
+      39: areturn
+      40: goto          43
+      43: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      46: areturn
+
+  public void closeConn(java.net.URLConnection);
+    descriptor: (Ljava/net/URLConnection;)V
+    Code:
+       0: getstatic     #850                // Field scala/util/Try$.MODULE$:Lscala/util/Try$;
+       3: aload_1
+       4: invokedynamic #860,  0            // InvokeDynamic #24:apply:(Ljava/net/URLConnection;)Lscala/Function0;
+       9: invokevirtual #863                // Method scala/util/Try$.apply:(Lscala/Function0;)Lscala/util/Try;
+      12: invokevirtual #868                // Method scala/util/Try.toOption:()Lscala/Option;
+      15: invokedynamic #875,  0            // InvokeDynamic #25:apply:()Lscala/Function1;
+      20: invokevirtual #462                // Method scala/Option.filter:(Lscala/Function1;)Lscala/Option;
+      23: invokedynamic #880,  0            // InvokeDynamic #26:apply:()Lscala/Function1;
+      28: invokevirtual #393                // Method scala/Option.foreach:(Lscala/Function1;)V
+      31: aload_1
+      32: astore_3
+      33: aload_3
+      34: instanceof    #355                // class java/net/HttpURLConnection
+      37: ifeq          88
+      40: aload_3
+      41: checkcast     #355                // class java/net/HttpURLConnection
+      44: astore        4
+      46: getstatic     #850                // Field scala/util/Try$.MODULE$:Lscala/util/Try$;
+      49: aload         4
+      51: invokedynamic #888,  0            // InvokeDynamic #27:apply:(Ljava/net/HttpURLConnection;)Lscala/Function0;
+      56: invokevirtual #863                // Method scala/util/Try$.apply:(Lscala/Function0;)Lscala/util/Try;
+      59: invokevirtual #868                // Method scala/util/Try.toOption:()Lscala/Option;
+      62: invokedynamic #893,  0            // InvokeDynamic #28:apply:()Lscala/Function1;
+      67: invokevirtual #462                // Method scala/Option.filter:(Lscala/Function1;)Lscala/Option;
+      70: invokedynamic #898,  0            // InvokeDynamic #29:apply:()Lscala/Function1;
+      75: invokevirtual #393                // Method scala/Option.foreach:(Lscala/Function1;)V
+      78: aload         4
+      80: invokevirtual #901                // Method java/net/HttpURLConnection.disconnect:()V
+      83: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      86: pop
+      87: return
+      88: goto          91
+      91: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      94: pop
+      95: return
+
+  public void setupProxyAuth(scala.collection.immutable.Map<scala.Tuple3<java.lang.String, java.lang.String, java.lang.String>, scala.Tuple2<java.lang.String, java.lang.String>>);
+    descriptor: (Lscala/collection/immutable/Map;)V
+    Code:
+       0: new           #7                  // class coursier/cache/CacheUrl$$anon$1
+       3: dup
+       4: aload_1
+       5: invokespecial #906                // Method coursier/cache/CacheUrl$$anon$1."<init>":(Lscala/collection/immutable/Map;)V
+       8: invokestatic  #912                // Method java/net/Authenticator.setDefault:(Ljava/net/Authenticator;)V
+      11: ldc_w         #914                // String jdk.http.auth.tunneling.disabledSchemes
+      14: invokestatic  #919                // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      17: ifnonnull     31
+      20: ldc_w         #914                // String jdk.http.auth.tunneling.disabledSchemes
+      23: ldc_w         #921                // String
+      26: invokestatic  #924                // Method java/lang/System.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      29: pop
+      30: return
+      31: return
+
+  public void setupProxyAuth();
+    descriptor: ()V
+    Code:
+       0: ldc_w         #927                // String http
+       3: invokestatic  #931                // Method authOpt$1:(Ljava/lang/String;)Lscala/Option;
+       6: astore_1
+       7: ldc_w         #933                // String https
+      10: invokestatic  #931                // Method authOpt$1:(Ljava/lang/String;)Lscala/Option;
+      13: astore_2
+      14: aload_1
+      15: invokevirtual #934                // Method scala/Option.iterator:()Lscala/collection/Iterator;
+      18: aload_2
+      19: invokedynamic #940,  0            // InvokeDynamic #30:apply:(Lscala/Option;)Lscala/Function0;
+      24: invokeinterface #175,  2          // InterfaceMethod scala/collection/Iterator.$plus$plus:(Lscala/Function0;)Lscala/collection/Iterator;
+      29: getstatic     #274                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+      32: invokevirtual #278                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      35: invokeinterface #944,  2          // InterfaceMethod scala/collection/Iterator.toMap:(Lscala/$less$colon$less;)Lscala/collection/immutable/Map;
+      40: astore_3
+      41: aload_3
+      42: invokeinterface #947,  1          // InterfaceMethod scala/collection/immutable/Map.nonEmpty:()Z
+      47: ifeq          56
+      50: aload_0
+      51: aload_3
+      52: invokevirtual #949                // Method setupProxyAuth:(Lscala/collection/immutable/Map;)V
+      55: return
+      56: return
+
+  public void disableProxyAuth();
+    descriptor: ()V
+    Code:
+       0: aconst_null
+       1: invokestatic  #912                // Method java/net/Authenticator.setDefault:(Ljava/net/Authenticator;)V
+       4: return
+
+  public static final boolean $anonfun$handlerFor$1(char);
+    descriptor: (C)Z
+    Code:
+       0: iload_0
+       1: bipush        58
+       3: if_icmpeq     10
+       6: iconst_1
+       7: goto          11
+      10: iconst_0
+      11: ireturn
+
+  private static final scala.Option clsOpt$1(java.lang.ClassLoader, java.lang.String);
+    descriptor: (Ljava/lang/ClassLoader;Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: new           #242                // class scala/Some
+       3: dup
+       4: aload_1
+       5: iconst_0
+       6: aload_0
+       7: invokestatic  #967                // Method java/lang/Class.forName:(Ljava/lang/String;ZLjava/lang/ClassLoader;)Ljava/lang/Class;
+      10: invokespecial #501                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      13: goto          23
+      16: pop
+      17: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      20: goto          23
+      23: areturn
+    Exception table:
+       from    to  target type
+           0    13    16   Class java/lang/ClassNotFoundException
+
+  public static final scala.collection.Iterator $anonfun$handlerFor$2();
+    descriptor: ()Lscala/collection/Iterator;
+    Code:
+       0: getstatic     #973                // Field scala/package$.MODULE$:Lscala/package$;
+       3: invokevirtual #977                // Method scala/package$.Iterator:()Lscala/collection/Iterator$;
+       6: getstatic     #982                // Field scala/runtime/ScalaRunTime$.MODULE$:Lscala/runtime/ScalaRunTime$;
+       9: iconst_2
+      10: anewarray     #984                // class java/lang/ClassLoader
+      13: dup
+      14: iconst_0
+      15: invokestatic  #990                // Method java/lang/Thread.currentThread:()Ljava/lang/Thread;
+      18: invokevirtual #994                // Method java/lang/Thread.getContextClassLoader:()Ljava/lang/ClassLoader;
+      21: aastore
+      22: dup
+      23: iconst_1
+      24: getstatic     #41                 // Field MODULE$:Lcoursier/cache/CacheUrl$;
+      27: invokevirtual #998                // Method getClass:()Ljava/lang/Class;
+      30: invokevirtual #1001               // Method java/lang/Class.getClassLoader:()Ljava/lang/ClassLoader;
+      33: aastore
+      34: checkcast     #1003               // class "[Ljava/lang/Object;"
+      37: invokevirtual #1007               // Method scala/runtime/ScalaRunTime$.wrapRefArray:([Ljava/lang/Object;)Lscala/collection/immutable/ArraySeq;
+      40: invokevirtual #1012               // Method scala/collection/Iterator$.apply:(Lscala/collection/immutable/Seq;)Lscala/collection/Iterator;
+      43: areturn
+
+  public static final scala.collection.Iterator $anonfun$handlerFor$3(java.lang.String, java.lang.ClassLoader);
+    descriptor: (Ljava/lang/String;Ljava/lang/ClassLoader;)Lscala/collection/Iterator;
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokestatic  #1014               // Method clsOpt$1:(Ljava/lang/ClassLoader;Ljava/lang/String;)Lscala/Option;
+       5: invokevirtual #934                // Method scala/Option.iterator:()Lscala/collection/Iterator;
+       8: areturn
+
+  public static final boolean $anonfun$handlerFor$4(java.lang.Class);
+    descriptor: (Ljava/lang/Class;)Z
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public static final java.lang.String $anonfun$handlerFor$5();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc_w         #921                // String
+       3: areturn
+
+  public static final java.lang.String $anonfun$handlerFor$6(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: new           #122                // class java/lang/StringBuilder
+       3: dup
+       4: ldc_w         #1020               // int 3
+       7: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      10: ldc_w         #1022               // String  (
+      13: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      16: aload_0
+      17: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: ldc_w         #1024               // String )
+      23: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: areturn
+
+  private static final void printError$1(java.lang.Exception, java.lang.String);
+    descriptor: (Ljava/lang/Exception;Ljava/lang/String;)V
+    Code:
+       0: getstatic     #1032               // Field scala/Console$.MODULE$:Lscala/Console$;
+       3: invokevirtual #1036               // Method scala/Console$.err:()Ljava/io/PrintStream;
+       6: new           #122                // class java/lang/StringBuilder
+       9: dup
+      10: ldc_w         #1037               // int 21
+      13: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      16: ldc_w         #1039               // String Cannot instantiate
+      19: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      22: aload_1
+      23: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: ldc_w         #1041               // String :
+      29: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      32: aload_0
+      33: invokevirtual #1044               // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      36: getstatic     #95                 // Field scala/Option$.MODULE$:Lscala/Option$;
+      39: aload_0
+      40: invokevirtual #1047               // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+      43: invokevirtual #103                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+      46: invokedynamic #1052,  0           // InvokeDynamic #31:apply:()Lscala/Function0;
+      51: invokedynamic #1056,  0           // InvokeDynamic #32:apply:()Lscala/Function1;
+      56: invokevirtual #1060               // Method scala/Option.fold:(Lscala/Function0;Lscala/Function1;)Ljava/lang/Object;
+      59: invokevirtual #1044               // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      62: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      65: invokevirtual #1065               // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      68: return
+
+  public static final scala.Option $anonfun$handlerFor$7(java.lang.String, java.lang.Class);
+    descriptor: (Ljava/lang/String;Ljava/lang/Class;)Lscala/Option;
+    Code:
+       0: new           #242                // class scala/Some
+       3: dup
+       4: aload_1
+       5: iconst_0
+       6: anewarray     #963                // class java/lang/Class
+       9: invokevirtual #1077               // Method java/lang/Class.getDeclaredConstructor:([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+      12: iconst_0
+      13: anewarray     #4                  // class java/lang/Object
+      16: invokevirtual #1083               // Method java/lang/reflect/Constructor.newInstance:([Ljava/lang/Object;)Ljava/lang/Object;
+      19: checkcast     #1085               // class java/net/URLStreamHandlerFactory
+      22: invokespecial #501                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      25: goto          66
+      28: astore_2
+      29: aload_2
+      30: aload_0
+      31: invokestatic  #1087               // Method printError$1:(Ljava/lang/Exception;Ljava/lang/String;)V
+      34: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      37: goto          66
+      40: astore_3
+      41: aload_3
+      42: aload_0
+      43: invokestatic  #1087               // Method printError$1:(Ljava/lang/Exception;Ljava/lang/String;)V
+      46: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      49: goto          66
+      52: astore        4
+      54: aload         4
+      56: aload_0
+      57: invokestatic  #1087               // Method printError$1:(Ljava/lang/Exception;Ljava/lang/String;)V
+      60: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      63: goto          66
+      66: areturn
+    Exception table:
+       from    to  target type
+           0    25    28   Class java/lang/InstantiationException
+           0    25    40   Class java/lang/IllegalAccessException
+           0    25    52   Class java/lang/ClassCastException
+
+  public static final java.lang.String $anonfun$handlerFor$9();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc_w         #921                // String
+       3: areturn
+
+  public static final java.lang.String $anonfun$handlerFor$10(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: new           #122                // class java/lang/StringBuilder
+       3: dup
+       4: ldc_w         #1020               // int 3
+       7: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      10: ldc_w         #1022               // String  (
+      13: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      16: aload_0
+      17: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: ldc_w         #1024               // String )
+      23: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: areturn
+
+  public static final scala.Option $anonfun$handlerFor$8(java.lang.String, java.lang.String, java.net.URLStreamHandlerFactory);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/net/URLStreamHandlerFactory;)Lscala/Option;
+    Code:
+       0: getstatic     #95                 // Field scala/Option$.MODULE$:Lscala/Option$;
+       3: aload_2
+       4: aload_0
+       5: invokeinterface #1098,  2         // InterfaceMethod java/net/URLStreamHandlerFactory.createURLStreamHandler:(Ljava/lang/String;)Ljava/net/URLStreamHandler;
+      10: invokevirtual #103                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+      13: goto          143
+      16: astore        4
+      18: aload         4
+      20: astore        5
+      22: aload         5
+      24: ifnull        134
+      27: aload         5
+      29: astore        6
+      31: getstatic     #763                // Field scala/util/control/NonFatal$.MODULE$:Lscala/util/control/NonFatal$;
+      34: aload         6
+      36: invokevirtual #766                // Method scala/util/control/NonFatal$.apply:(Ljava/lang/Throwable;)Z
+      39: ifeq          131
+      42: getstatic     #1032               // Field scala/Console$.MODULE$:Lscala/Console$;
+      45: invokevirtual #1036               // Method scala/Console$.err:()Ljava/io/PrintStream;
+      48: new           #122                // class java/lang/StringBuilder
+      51: dup
+      52: ldc_w         #1099               // int 31
+      55: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      58: ldc_w         #1101               // String Cannot get handler for
+      61: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      64: aload_0
+      65: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      68: ldc_w         #1103               // String  from
+      71: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      74: aload_1
+      75: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      78: ldc_w         #1041               // String :
+      81: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      84: aload         6
+      86: invokevirtual #1104               // Method java/lang/Throwable.toString:()Ljava/lang/String;
+      89: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      92: getstatic     #95                 // Field scala/Option$.MODULE$:Lscala/Option$;
+      95: aload         6
+      97: invokevirtual #1105               // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
+     100: invokevirtual #103                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+     103: invokedynamic #1109,  0           // InvokeDynamic #33:apply:()Lscala/Function0;
+     108: invokedynamic #1113,  0           // InvokeDynamic #34:apply:()Lscala/Function1;
+     113: invokevirtual #1060               // Method scala/Option.fold:(Lscala/Function0;Lscala/Function1;)Ljava/lang/Object;
+     116: invokevirtual #1044               // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     119: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     122: invokevirtual #1065               // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     125: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+     128: goto          140
+     131: goto          137
+     134: goto          137
+     137: aload         4
+     139: athrow
+     140: goto          143
+     143: areturn
+    Exception table:
+       from    to  target type
+           0    13    16   Class java/lang/Throwable
+
+  public static final scala.Option $anonfun$handlerFor$11(scala.Option);
+    descriptor: (Lscala/Option;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: areturn
+
+  public static final boolean $anonfun$url$1(char);
+    descriptor: (C)Z
+    Code:
+       0: iload_0
+       1: bipush        58
+       3: if_icmpeq     10
+       6: iconst_1
+       7: goto          11
+      10: iconst_0
+      11: ireturn
+
+  public static final scala.Option $anonfun$url$2(java.lang.String, java.net.URLStreamHandlerFactory);
+    descriptor: (Ljava/lang/String;Ljava/net/URLStreamHandlerFactory;)Lscala/Option;
+    Code:
+       0: getstatic     #95                 // Field scala/Option$.MODULE$:Lscala/Option$;
+       3: aload_1
+       4: aload_0
+       5: invokeinterface #1098,  2         // InterfaceMethod java/net/URLStreamHandlerFactory.createURLStreamHandler:(Ljava/lang/String;)Ljava/net/URLStreamHandler;
+      10: invokevirtual #103                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+      13: goto          23
+      16: pop
+      17: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+      20: goto          23
+      23: areturn
+    Exception table:
+       from    to  target type
+           0    13    16   Class java/lang/Exception
+
+  public static final scala.Option $anonfun$url$3(java.lang.String, scala.collection.immutable.Seq);
+    descriptor: (Ljava/lang/String;Lscala/collection/immutable/Seq;)Lscala/Option;
+    Code:
+       0: getstatic     #41                 // Field MODULE$:Lcoursier/cache/CacheUrl$;
+       3: aload_0
+       4: aload_1
+       5: invokespecial #269                // Method handlerFor:(Ljava/lang/String;Lscala/collection/immutable/Seq;)Lscala/Option;
+       8: areturn
+
+  public static final void $anonfun$initialize$1(javax.net.ssl.HttpsURLConnection, javax.net.ssl.SSLSocketFactory);
+    descriptor: (Ljavax/net/ssl/HttpsURLConnection;Ljavax/net/ssl/SSLSocketFactory;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #1127               // Method javax/net/ssl/HttpsURLConnection.setSSLSocketFactory:(Ljavax/net/ssl/SSLSocketFactory;)V
+       5: return
+
+  public static final void $anonfun$initialize$2(javax.net.ssl.HttpsURLConnection, javax.net.ssl.HostnameVerifier);
+    descriptor: (Ljavax/net/ssl/HttpsURLConnection;Ljavax/net/ssl/HostnameVerifier;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #1136               // Method javax/net/ssl/HttpsURLConnection.setHostnameVerifier:(Ljavax/net/ssl/HostnameVerifier;)V
+       5: return
+
+  public static final boolean $anonfun$initialize$4(scala.Tuple2);
+    descriptor: (Lscala/Tuple2;)Z
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: ifnull        8
+       6: iconst_1
+       7: ireturn
+       8: goto          11
+      11: iconst_0
+      12: ireturn
+
+  public static final void $anonfun$initialize$5(java.net.HttpURLConnection, scala.Tuple2);
+    descriptor: (Ljava/net/HttpURLConnection;Lscala/Tuple2;)V
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: ifnull        37
+       6: aload_3
+       7: invokevirtual #1146               // Method scala/Tuple2._1:()Ljava/lang/Object;
+      10: checkcast     #262                // class java/lang/String
+      13: astore        4
+      15: aload_3
+      16: invokevirtual #1149               // Method scala/Tuple2._2:()Ljava/lang/Object;
+      19: checkcast     #262                // class java/lang/String
+      22: astore        5
+      24: aload_0
+      25: aload         4
+      27: aload         5
+      29: invokevirtual #373                // Method java/net/HttpURLConnection.setRequestProperty:(Ljava/lang/String;Ljava/lang/String;)V
+      32: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      35: pop
+      36: return
+      37: goto          40
+      40: new           #247                // class scala/MatchError
+      43: dup
+      44: aload_3
+      45: invokespecial #250                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      48: athrow
+
+  public static final void $anonfun$initialize$3(java.net.URLConnection, coursier.core.Authentication);
+    descriptor: (Ljava/net/URLConnection;Lcoursier/core/Authentication;)V
+    Code:
+       0: aload_0
+       1: astore_3
+       2: aload_3
+       3: instanceof    #1157               // class coursier/cache/AuthenticatedURLConnection
+       6: ifeq          28
+       9: aload_3
+      10: checkcast     #1157               // class coursier/cache/AuthenticatedURLConnection
+      13: astore        4
+      15: aload         4
+      17: aload_1
+      18: invokeinterface #1161,  2         // InterfaceMethod coursier/cache/AuthenticatedURLConnection.authenticate:(Lcoursier/core/Authentication;)V
+      23: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      26: pop
+      27: return
+      28: goto          31
+      31: aload_3
+      32: instanceof    #355                // class java/net/HttpURLConnection
+      35: ifeq          73
+      38: aload_3
+      39: checkcast     #355                // class java/net/HttpURLConnection
+      42: astore        5
+      44: aload_1
+      45: invokevirtual #1166               // Method coursier/core/Authentication.allHttpHeaders:()Lscala/collection/immutable/Seq;
+      48: invokedynamic #1173,  0           // InvokeDynamic #35:apply:()Lscala/Function1;
+      53: invokeinterface #1177,  2         // InterfaceMethod scala/collection/immutable/Seq.withFilter:(Lscala/Function1;)Lscala/collection/WithFilter;
+      58: aload         5
+      60: invokedynamic #1185,  0           // InvokeDynamic #36:apply:(Ljava/net/HttpURLConnection;)Lscala/Function1;
+      65: invokevirtual #1188               // Method scala/collection/WithFilter.foreach:(Lscala/Function1;)V
+      68: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      71: pop
+      72: return
+      73: goto          76
+      76: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      79: pop
+      80: return
+
+  public static final java.lang.String $anonfun$redirect$1(java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: new           #1192               // class java/net/URI
+       3: dup
+       4: aload_0
+       5: invokespecial #1193               // Method java/net/URI."<init>":(Ljava/lang/String;)V
+       8: aload_1
+       9: invokevirtual #1197               // Method java/net/URI.resolve:(Ljava/lang/String;)Ljava/net/URI;
+      12: invokevirtual #1200               // Method java/net/URI.toASCIIString:()Ljava/lang/String;
+      15: areturn
+
+  public static final boolean $anonfun$redirect$2(java.lang.String, boolean, boolean, java.lang.String);
+    descriptor: (Ljava/lang/String;ZZLjava/lang/String;)Z
+    Code:
+       0: aload_0
+       1: ldc_w         #1207               // String http://
+       4: invokevirtual #1211               // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+       7: istore        4
+       9: aload_0
+      10: ldc_w         #1213               // String https://
+      13: invokevirtual #1211               // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      16: istore        5
+      18: aload_3
+      19: ldc_w         #1207               // String http://
+      22: invokevirtual #1211               // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      25: istore        6
+      27: aload_3
+      28: ldc_w         #1213               // String https://
+      31: invokevirtual #1211               // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      34: istore        7
+      36: iload         4
+      38: ifeq          46
+      41: iload         6
+      43: ifne          84
+      46: iload         5
+      48: ifeq          56
+      51: iload         7
+      53: ifne          84
+      56: iload_1
+      57: ifeq          70
+      60: iload         4
+      62: ifeq          70
+      65: iload         7
+      67: ifne          84
+      70: iload_2
+      71: ifeq          88
+      74: iload         5
+      76: ifeq          88
+      79: iload         6
+      81: ifeq          88
+      84: iconst_1
+      85: goto          89
+      88: iconst_0
+      89: ireturn
+
+  public static final boolean $anonfun$rangeResOpt$1(long, java.lang.String);
+    descriptor: (JLjava/lang/String;)Z
+    Code:
+       0: aload_2
+       1: new           #122                // class java/lang/StringBuilder
+       4: dup
+       5: ldc           #123                // int 7
+       7: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      10: ldc_w         #1222               // String bytes
+      13: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      16: lload_0
+      17: invokevirtual #474                // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
+      20: ldc_w         #476                // String -
+      23: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: invokevirtual #1211               // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      32: ireturn
+
+  public static final boolean $anonfun$urlConnectionMaybePartial$2(coursier.cache.CacheUrl$Args, java.lang.Object);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;Ljava/lang/Object;)Z
+    Code:
+       0: aload_0
+       1: invokevirtual #1229               // Method coursier/cache/CacheUrl$Args.authRealm:()Lscala/Option;
+       4: aload_1
+       5: invokevirtual #1232               // Method scala/Option.contains:(Ljava/lang/Object;)Z
+       8: ireturn
+
+  public static final boolean $anonfun$urlConnectionMaybePartial$1(coursier.cache.CacheUrl$Args, coursier.core.Authentication);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;Lcoursier/core/Authentication;)Z
+    Code:
+       0: aload_1
+       1: invokevirtual #1238               // Method coursier/core/Authentication.realmOpt:()Lscala/Option;
+       4: aload_0
+       5: invokedynamic #1243,  0           // InvokeDynamic #37:apply:(Lcoursier/cache/CacheUrl$Args;)Lscala/Function1;
+      10: invokevirtual #745                // Method scala/Option.forall:(Lscala/Function1;)Z
+      13: ifeq          27
+      16: aload_1
+      17: invokevirtual #1246               // Method coursier/core/Authentication.optional:()Z
+      20: ifne          27
+      23: iconst_1
+      24: goto          28
+      27: iconst_0
+      28: ireturn
+
+  public static final boolean $anonfun$urlConnectionMaybePartial$3(coursier.cache.CacheUrl$Args, int);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;I)Z
+    Code:
+       0: iload_1
+       1: aload_0
+       2: invokevirtual #692                // Method coursier/cache/CacheUrl$Args.redirectionCount:()I
+       5: if_icmpgt     12
+       8: iconst_1
+       9: goto          13
+      12: iconst_0
+      13: ireturn
+
+  public static final boolean $anonfun$urlConnectionMaybePartial$4(java.lang.String, coursier.core.Authentication);
+    descriptor: (Ljava/lang/String;Lcoursier/core/Authentication;)Z
+    Code:
+       0: aload_1
+       1: invokevirtual #1252               // Method coursier/core/Authentication.passOnRedirect:()Z
+       4: ifeq          38
+       7: aload_0
+       8: ldc_w         #1213               // String https://
+      11: invokevirtual #1211               // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      14: ifne          34
+      17: aload_0
+      18: ldc_w         #1207               // String http://
+      21: invokevirtual #1211               // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      24: ifeq          38
+      27: aload_1
+      28: invokevirtual #1255               // Method coursier/core/Authentication.httpsOnly:()Z
+      31: ifne          38
+      34: iconst_1
+      35: goto          39
+      38: iconst_0
+      39: ireturn
+
+  public static final boolean $anonfun$urlConnectionMaybePartial$6(java.lang.String, coursier.credentials.DirectCredentials);
+    descriptor: (Ljava/lang/String;Lcoursier/credentials/DirectCredentials;)Z
+    Code:
+       0: aload_1
+       1: aload_0
+       2: getstatic     #108                // Field scala/None$.MODULE$:Lscala/None$;
+       5: invokevirtual #1263               // Method coursier/credentials/DirectCredentials.autoMatches:(Ljava/lang/String;Lscala/Option;)Z
+       8: ireturn
+
+  public static final coursier.core.Authentication $anonfun$urlConnectionMaybePartial$7(coursier.credentials.DirectCredentials);
+    descriptor: (Lcoursier/credentials/DirectCredentials;)Lcoursier/core/Authentication;
+    Code:
+       0: aload_0
+       1: invokevirtual #1269               // Method coursier/credentials/DirectCredentials.authentication:()Lcoursier/core/Authentication;
+       4: areturn
+
+  public static final scala.Option $anonfun$urlConnectionMaybePartial$5(coursier.cache.CacheUrl$Args, java.lang.String);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokevirtual #1271               // Method coursier/cache/CacheUrl$Args.autoCredentials:()Lscala/collection/immutable/Seq;
+       4: aload_1
+       5: invokedynamic #1279,  0           // InvokeDynamic #38:apply:(Ljava/lang/String;)Lscala/Function1;
+      10: invokeinterface #1280,  2         // InterfaceMethod scala/collection/immutable/Seq.find:(Lscala/Function1;)Lscala/Option;
+      15: invokedynamic #1285,  0           // InvokeDynamic #39:apply:()Lscala/Function1;
+      20: invokevirtual #449                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+      23: areturn
+
+  public static final coursier.core.Authentication $anonfun$urlConnectionMaybePartial$8(coursier.core.Authentication);
+    descriptor: (Lcoursier/core/Authentication;)Lcoursier/core/Authentication;
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: invokevirtual #1289               // Method coursier/core/Authentication.withOptional:(Z)Lcoursier/core/Authentication;
+       5: areturn
+
+  public static final boolean $anonfun$urlConnectionMaybePartial$10(coursier.cache.CacheUrl$Args, scala.Option, coursier.credentials.DirectCredentials);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;Lscala/Option;Lcoursier/credentials/DirectCredentials;)Z
+    Code:
+       0: aload_2
+       1: aload_0
+       2: invokevirtual #558                // Method coursier/cache/CacheUrl$Args.url0:()Ljava/lang/String;
+       5: aload_1
+       6: invokevirtual #1263               // Method coursier/credentials/DirectCredentials.autoMatches:(Ljava/lang/String;Lscala/Option;)Z
+       9: ireturn
+
+  public static final coursier.core.Authentication $anonfun$urlConnectionMaybePartial$11(coursier.credentials.DirectCredentials);
+    descriptor: (Lcoursier/credentials/DirectCredentials;)Lcoursier/core/Authentication;
+    Code:
+       0: aload_0
+       1: invokevirtual #1269               // Method coursier/credentials/DirectCredentials.authentication:()Lcoursier/core/Authentication;
+       4: areturn
+
+  public static final scala.Option $anonfun$urlConnectionMaybePartial$9(coursier.cache.CacheUrl$Args, scala.Option);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;Lscala/Option;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokevirtual #1271               // Method coursier/cache/CacheUrl$Args.autoCredentials:()Lscala/collection/immutable/Seq;
+       4: aload_0
+       5: aload_1
+       6: invokedynamic #1301,  0           // InvokeDynamic #40:apply:(Lcoursier/cache/CacheUrl$Args;Lscala/Option;)Lscala/Function1;
+      11: invokeinterface #1280,  2         // InterfaceMethod scala/collection/immutable/Seq.find:(Lscala/Function1;)Lscala/Option;
+      16: invokedynamic #1305,  0           // InvokeDynamic #41:apply:()Lscala/Function1;
+      21: invokevirtual #449                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+      24: areturn
+
+  public static final boolean $anonfun$urlConnectionMaybePartial$12(coursier.cache.CacheUrl$Args, java.lang.Object);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;Ljava/lang/Object;)Z
+    Code:
+       0: aload_0
+       1: invokevirtual #1229               // Method coursier/cache/CacheUrl$Args.authRealm:()Lscala/Option;
+       4: aload_1
+       5: invokevirtual #1232               // Method scala/Option.contains:(Ljava/lang/Object;)Z
+       8: ireturn
+
+  public static final boolean $anonfun$urlConnectionMaybePartial$13(coursier.cache.CacheUrl$Args, int);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;I)Z
+    Code:
+       0: iload_1
+       1: aload_0
+       2: invokevirtual #692                // Method coursier/cache/CacheUrl$Args.redirectionCount:()I
+       5: if_icmpgt     12
+       8: iconst_1
+       9: goto          13
+      12: iconst_0
+      13: ireturn
+
+  public static final java.io.InputStream $anonfun$closeConn$1(java.net.URLConnection);
+    descriptor: (Ljava/net/URLConnection;)Ljava/io/InputStream;
+    Code:
+       0: aload_0
+       1: invokevirtual #1310               // Method java/net/URLConnection.getInputStream:()Ljava/io/InputStream;
+       4: areturn
+
+  public static final boolean $anonfun$closeConn$2(java.io.InputStream);
+    descriptor: (Ljava/io/InputStream;)Z
+    Code:
+       0: aload_0
+       1: ifnull        8
+       4: iconst_1
+       5: goto          9
+       8: iconst_0
+       9: ireturn
+
+  public static final void $anonfun$closeConn$3(java.io.InputStream);
+    descriptor: (Ljava/io/InputStream;)V
+    Code:
+       0: aload_0
+       1: invokevirtual #1320               // Method java/io/InputStream.close:()V
+       4: return
+
+  public static final java.io.InputStream $anonfun$closeConn$4(java.net.HttpURLConnection);
+    descriptor: (Ljava/net/HttpURLConnection;)Ljava/io/InputStream;
+    Code:
+       0: aload_0
+       1: invokevirtual #1324               // Method java/net/HttpURLConnection.getErrorStream:()Ljava/io/InputStream;
+       4: areturn
+
+  public static final boolean $anonfun$closeConn$5(java.io.InputStream);
+    descriptor: (Ljava/io/InputStream;)Z
+    Code:
+       0: aload_0
+       1: ifnull        8
+       4: iconst_1
+       5: goto          9
+       8: iconst_0
+       9: ireturn
+
+  public static final void $anonfun$closeConn$6(java.io.InputStream);
+    descriptor: (Ljava/io/InputStream;)V
+    Code:
+       0: aload_0
+       1: invokevirtual #1320               // Method java/io/InputStream.close:()V
+       4: return
+
+  public static final scala.Tuple2 $anonfun$setupProxyAuth$4(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lscala/Tuple2;
+    Code:
+       0: getstatic     #1335               // Field scala/Predef$ArrowAssoc$.MODULE$:Lscala/Predef$ArrowAssoc$;
+       3: getstatic     #64                 // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       6: new           #1337               // class scala/Tuple3
+       9: dup
+      10: aload_0
+      11: aload_1
+      12: aload_2
+      13: invokespecial #1340               // Method scala/Tuple3."<init>":(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+      16: invokevirtual #1343               // Method scala/Predef$.ArrowAssoc:(Ljava/lang/Object;)Ljava/lang/Object;
+      19: new           #749                // class scala/Tuple2
+      22: dup
+      23: aload_3
+      24: aload         4
+      26: invokespecial #752                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+      29: invokevirtual #1347               // Method scala/Predef$ArrowAssoc$.$minus$greater$extension:(Ljava/lang/Object;Ljava/lang/Object;)Lscala/Tuple2;
+      32: areturn
+
+  public static final scala.Option $anonfun$setupProxyAuth$3(java.lang.String, java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: getstatic     #1354               // Field scala/sys/package$.MODULE$:Lscala/sys/package$;
+       3: invokevirtual #1358               // Method scala/sys/package$.props:()Lscala/sys/SystemProperties;
+       6: new           #122                // class java/lang/StringBuilder
+       9: dup
+      10: ldc_w         #1359               // int 14
+      13: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      16: aload_0
+      17: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: ldc_w         #1361               // String .proxyPassword
+      23: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: invokevirtual #1365               // Method scala/sys/SystemProperties.get:(Ljava/lang/String;)Lscala/Option;
+      32: aload_0
+      33: aload_1
+      34: aload_2
+      35: aload_3
+      36: invokedynamic #1373,  0           // InvokeDynamic #42:apply:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lscala/Function1;
+      41: invokevirtual #449                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+      44: areturn
+
+  public static final scala.Option $anonfun$setupProxyAuth$2(java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: getstatic     #1354               // Field scala/sys/package$.MODULE$:Lscala/sys/package$;
+       3: invokevirtual #1358               // Method scala/sys/package$.props:()Lscala/sys/SystemProperties;
+       6: new           #122                // class java/lang/StringBuilder
+       9: dup
+      10: ldc_w         #1377               // int 10
+      13: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      16: aload_0
+      17: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: ldc_w         #1379               // String .proxyUser
+      23: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: invokevirtual #1365               // Method scala/sys/SystemProperties.get:(Ljava/lang/String;)Lscala/Option;
+      32: aload_0
+      33: aload_1
+      34: aload_2
+      35: invokedynamic #1386,  0           // InvokeDynamic #43:apply:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lscala/Function1;
+      40: invokevirtual #212                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+      43: areturn
+
+  public static final scala.Option $anonfun$setupProxyAuth$1(java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: getstatic     #1354               // Field scala/sys/package$.MODULE$:Lscala/sys/package$;
+       3: invokevirtual #1358               // Method scala/sys/package$.props:()Lscala/sys/SystemProperties;
+       6: new           #122                // class java/lang/StringBuilder
+       9: dup
+      10: ldc_w         #1377               // int 10
+      13: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      16: aload_0
+      17: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: ldc_w         #1391               // String .proxyPort
+      23: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: invokevirtual #1365               // Method scala/sys/SystemProperties.get:(Ljava/lang/String;)Lscala/Option;
+      32: aload_0
+      33: aload_1
+      34: invokedynamic #1395,  0           // InvokeDynamic #44:apply:(Ljava/lang/String;Ljava/lang/String;)Lscala/Function1;
+      39: invokevirtual #212                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+      42: areturn
+
+  private static final scala.Option authOpt$1(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: getstatic     #1354               // Field scala/sys/package$.MODULE$:Lscala/sys/package$;
+       3: invokevirtual #1358               // Method scala/sys/package$.props:()Lscala/sys/SystemProperties;
+       6: new           #122                // class java/lang/StringBuilder
+       9: dup
+      10: ldc_w         #1377               // int 10
+      13: invokespecial #126                // Method java/lang/StringBuilder."<init>":(I)V
+      16: aload_0
+      17: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: ldc_w         #1398               // String .proxyHost
+      23: invokevirtual #133                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      26: invokevirtual #139                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      29: invokevirtual #1365               // Method scala/sys/SystemProperties.get:(Ljava/lang/String;)Lscala/Option;
+      32: aload_0
+      33: invokedynamic #1402,  0           // InvokeDynamic #45:apply:(Ljava/lang/String;)Lscala/Function1;
+      38: invokevirtual #212                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+      41: areturn
+
+  public static final scala.collection.Iterator $anonfun$setupProxyAuth$5(scala.Option);
+    descriptor: (Lscala/Option;)Lscala/collection/Iterator;
+    Code:
+       0: aload_0
+       1: invokevirtual #934                // Method scala/Option.iterator:()Lscala/collection/Iterator;
+       4: areturn
+
+  private coursier.cache.CacheUrl$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #1404               // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static final java.lang.Object $anonfun$handlerFor$1$adapted(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #1408               // Method scala/runtime/BoxesRunTime.unboxToChar:(Ljava/lang/Object;)C
+       4: invokestatic  #1410               // Method $anonfun$handlerFor$1:(C)Z
+       7: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      10: areturn
+
+  public static final java.lang.Object $anonfun$handlerFor$4$adapted(java.lang.Class);
+    descriptor: (Ljava/lang/Class;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #1412               // Method $anonfun$handlerFor$4:(Ljava/lang/Class;)Z
+       4: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       7: areturn
+
+  public static final java.lang.Object $anonfun$url$1$adapted(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #1408               // Method scala/runtime/BoxesRunTime.unboxToChar:(Ljava/lang/Object;)C
+       4: invokestatic  #1414               // Method $anonfun$url$1:(C)Z
+       7: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      10: areturn
+
+  public static final java.lang.Object $anonfun$initialize$1$adapted(javax.net.ssl.HttpsURLConnection, javax.net.ssl.SSLSocketFactory);
+    descriptor: (Ljavax/net/ssl/HttpsURLConnection;Ljavax/net/ssl/SSLSocketFactory;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #1416               // Method $anonfun$initialize$1:(Ljavax/net/ssl/HttpsURLConnection;Ljavax/net/ssl/SSLSocketFactory;)V
+       5: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$initialize$2$adapted(javax.net.ssl.HttpsURLConnection, javax.net.ssl.HostnameVerifier);
+    descriptor: (Ljavax/net/ssl/HttpsURLConnection;Ljavax/net/ssl/HostnameVerifier;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #1418               // Method $anonfun$initialize$2:(Ljavax/net/ssl/HttpsURLConnection;Ljavax/net/ssl/HostnameVerifier;)V
+       5: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$initialize$3$adapted(java.net.URLConnection, coursier.core.Authentication);
+    descriptor: (Ljava/net/URLConnection;Lcoursier/core/Authentication;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #1420               // Method $anonfun$initialize$3:(Ljava/net/URLConnection;Lcoursier/core/Authentication;)V
+       5: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$redirect$2$adapted(java.lang.String, boolean, boolean, java.lang.String);
+    descriptor: (Ljava/lang/String;ZZLjava/lang/String;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: iload_1
+       2: iload_2
+       3: aload_3
+       4: invokestatic  #1422               // Method $anonfun$redirect$2:(Ljava/lang/String;ZZLjava/lang/String;)Z
+       7: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      10: areturn
+
+  public static final java.lang.Object $anonfun$rangeResOpt$1$adapted(long, java.lang.String);
+    descriptor: (JLjava/lang/String;)Ljava/lang/Object;
+    Code:
+       0: lload_0
+       1: aload_2
+       2: invokestatic  #1424               // Method $anonfun$rangeResOpt$1:(JLjava/lang/String;)Z
+       5: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$urlConnectionMaybePartial$1$adapted(coursier.cache.CacheUrl$Args, coursier.core.Authentication);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;Lcoursier/core/Authentication;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #1426               // Method $anonfun$urlConnectionMaybePartial$1:(Lcoursier/cache/CacheUrl$Args;Lcoursier/core/Authentication;)Z
+       5: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$urlConnectionMaybePartial$4$adapted(java.lang.String, coursier.core.Authentication);
+    descriptor: (Ljava/lang/String;Lcoursier/core/Authentication;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #1428               // Method $anonfun$urlConnectionMaybePartial$4:(Ljava/lang/String;Lcoursier/core/Authentication;)Z
+       5: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$urlConnectionMaybePartial$12$adapted(coursier.cache.CacheUrl$Args, java.lang.Object);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #1430               // Method $anonfun$urlConnectionMaybePartial$12:(Lcoursier/cache/CacheUrl$Args;Ljava/lang/Object;)Z
+       5: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$closeConn$2$adapted(java.io.InputStream);
+    descriptor: (Ljava/io/InputStream;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #1432               // Method $anonfun$closeConn$2:(Ljava/io/InputStream;)Z
+       4: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       7: areturn
+
+  public static final java.lang.Object $anonfun$closeConn$3$adapted(java.io.InputStream);
+    descriptor: (Ljava/io/InputStream;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #1434               // Method $anonfun$closeConn$3:(Ljava/io/InputStream;)V
+       4: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+       7: areturn
+
+  public static final java.lang.Object $anonfun$closeConn$5$adapted(java.io.InputStream);
+    descriptor: (Ljava/io/InputStream;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #1436               // Method $anonfun$closeConn$5:(Ljava/io/InputStream;)Z
+       4: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       7: areturn
+
+  public static final java.lang.Object $anonfun$closeConn$6$adapted(java.io.InputStream);
+    descriptor: (Ljava/io/InputStream;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #1438               // Method $anonfun$closeConn$6:(Ljava/io/InputStream;)V
+       4: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+       7: areturn
+
+  public static final java.lang.Object $anonfun$initialize$4$adapted(scala.Tuple2);
+    descriptor: (Lscala/Tuple2;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #1440               // Method $anonfun$initialize$4:(Lscala/Tuple2;)Z
+       4: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       7: areturn
+
+  public static final java.lang.Object $anonfun$initialize$5$adapted(java.net.HttpURLConnection, scala.Tuple2);
+    descriptor: (Ljava/net/HttpURLConnection;Lscala/Tuple2;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #1442               // Method $anonfun$initialize$5:(Ljava/net/HttpURLConnection;Lscala/Tuple2;)V
+       5: getstatic     #407                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$urlConnectionMaybePartial$2$adapted(coursier.cache.CacheUrl$Args, java.lang.Object);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #1444               // Method $anonfun$urlConnectionMaybePartial$2:(Lcoursier/cache/CacheUrl$Args;Ljava/lang/Object;)Z
+       5: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$urlConnectionMaybePartial$6$adapted(java.lang.String, coursier.credentials.DirectCredentials);
+    descriptor: (Ljava/lang/String;Lcoursier/credentials/DirectCredentials;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #1446               // Method $anonfun$urlConnectionMaybePartial$6:(Ljava/lang/String;Lcoursier/credentials/DirectCredentials;)Z
+       5: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$urlConnectionMaybePartial$10$adapted(coursier.cache.CacheUrl$Args, scala.Option, coursier.credentials.DirectCredentials);
+    descriptor: (Lcoursier/cache/CacheUrl$Args;Lscala/Option;Lcoursier/credentials/DirectCredentials;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #1448               // Method $anonfun$urlConnectionMaybePartial$10:(Lcoursier/cache/CacheUrl$Args;Lscala/Option;Lcoursier/credentials/DirectCredentials;)Z
+       6: invokestatic  #500                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       9: areturn
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #1460,  0           // InvokeDynamic #46:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

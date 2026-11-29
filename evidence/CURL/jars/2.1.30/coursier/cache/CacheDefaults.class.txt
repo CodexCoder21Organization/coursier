@@ -1,0 +1,151 @@
+Compiled from "CacheDefaults.scala"
+public final class coursier.cache.CacheDefaults {
+  public static int sslRetryCount();
+    descriptor: ()I
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #18                 // Method coursier/cache/CacheDefaults$.sslRetryCount:()I
+       6: ireturn
+
+  public static scala.collection.immutable.Seq<coursier.cache.CachePolicy> cachePolicies();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #23                 // Method coursier/cache/CacheDefaults$.cachePolicies:()Lscala/collection/immutable/Seq;
+       6: areturn
+
+  public static scala.collection.immutable.Seq<coursier.cache.CachePolicy> noEnvCachePolicies();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #26                 // Method coursier/cache/CacheDefaults$.noEnvCachePolicies:()Lscala/collection/immutable/Seq;
+       6: areturn
+
+  public static scala.collection.immutable.Seq<coursier.credentials.Credentials> credentialsFromConfig(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: aload_0
+       4: invokevirtual #32                 // Method coursier/cache/CacheDefaults$.credentialsFromConfig:(Ljava/nio/file/Path;)Lscala/collection/immutable/Seq;
+       7: areturn
+
+  public static scala.collection.immutable.Seq<coursier.credentials.Credentials> credentials();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #37                 // Method coursier/cache/CacheDefaults$.credentials:()Lscala/collection/immutable/Seq;
+       6: areturn
+
+  public static int bufferSize();
+    descriptor: ()I
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #40                 // Method coursier/cache/CacheDefaults$.bufferSize:()I
+       6: ireturn
+
+  public static scala.Option<java.lang.Object> maxRedirections();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #45                 // Method coursier/cache/CacheDefaults$.maxRedirections:()Lscala/Option;
+       6: areturn
+
+  public static double retryBackoffMultiplier();
+    descriptor: ()D
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #49                 // Method coursier/cache/CacheDefaults$.retryBackoffMultiplier:()D
+       6: dreturn
+
+  public static scala.concurrent.duration.FiniteDuration retryBackoffInitialDelay();
+    descriptor: ()Lscala/concurrent/duration/FiniteDuration;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #53                 // Method coursier/cache/CacheDefaults$.retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       6: areturn
+
+  public static int retryCount();
+    descriptor: ()I
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #56                 // Method coursier/cache/CacheDefaults$.retryCount:()I
+       6: ireturn
+
+  public static int defaultRetryCount();
+    descriptor: ()I
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #59                 // Method coursier/cache/CacheDefaults$.defaultRetryCount:()I
+       6: ireturn
+
+  public static scala.collection.immutable.Seq<scala.Option<java.lang.String>> checksums();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #63                 // Method coursier/cache/CacheDefaults$.checksums:()Lscala/collection/immutable/Seq;
+       6: areturn
+
+  public static scala.Option<scala.concurrent.duration.Duration> ttl();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #67                 // Method coursier/cache/CacheDefaults$.ttl:()Lscala/Option;
+       6: areturn
+
+  public static scala.util.Either<java.lang.Throwable, scala.concurrent.duration.Duration> parseDuration(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/util/Either;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: aload_0
+       4: invokevirtual #73                 // Method coursier/cache/CacheDefaults$.parseDuration:(Ljava/lang/String;)Lscala/util/Either;
+       7: areturn
+
+  public static java.util.concurrent.ExecutorService pool();
+    descriptor: ()Ljava/util/concurrent/ExecutorService;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #78                 // Method coursier/cache/CacheDefaults$.pool:()Ljava/util/concurrent/ExecutorService;
+       6: areturn
+
+  public static int concurrentDownloadCount();
+    descriptor: ()I
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #81                 // Method coursier/cache/CacheDefaults$.concurrentDownloadCount:()I
+       6: ireturn
+
+  public static void warnLegacyCacheLocation();
+    descriptor: ()V
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #85                 // Method coursier/cache/CacheDefaults$.warnLegacyCacheLocation:()V
+       6: return
+
+  public static java.io.File digestBasedCacheLocation();
+    descriptor: ()Ljava/io/File;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #89                 // Method coursier/cache/CacheDefaults$.digestBasedCacheLocation:()Ljava/io/File;
+       6: areturn
+
+  public static java.io.File priviledgedArchiveCacheLocation();
+    descriptor: ()Ljava/io/File;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #92                 // Method coursier/cache/CacheDefaults$.priviledgedArchiveCacheLocation:()Ljava/io/File;
+       6: areturn
+
+  public static java.io.File archiveCacheLocation();
+    descriptor: ()Ljava/io/File;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #95                 // Method coursier/cache/CacheDefaults$.archiveCacheLocation:()Ljava/io/File;
+       6: areturn
+
+  public static java.io.File location();
+    descriptor: ()Ljava/io/File;
+    Code:
+       0: getstatic     #16                 // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       3: invokevirtual #98                 // Method coursier/cache/CacheDefaults$.location:()Ljava/io/File;
+       6: areturn
+}

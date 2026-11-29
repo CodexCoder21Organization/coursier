@@ -1,0 +1,5 @@
+Compiled from "AuthenticatedURLConnection.scala"
+public interface coursier.cache.AuthenticatedURLConnection {
+  public abstract void authenticate(coursier.core.Authentication);
+    descriptor: (Lcoursier/core/Authentication;)V
+}

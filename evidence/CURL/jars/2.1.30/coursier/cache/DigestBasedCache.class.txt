@@ -1,0 +1,553 @@
+Compiled from "DigestBasedCache.scala"
+public final class coursier.cache.DigestBasedCache<F> implements scala.Product, java.io.Serializable {
+  private final java.nio.file.Path location;
+    descriptor: Ljava/nio/file/Path;
+
+  private final coursier.cache.internal.Retry retry;
+    descriptor: Lcoursier/cache/internal/Retry;
+
+  private final coursier.util.Sync<F> sync;
+    descriptor: Lcoursier/util/Sync;
+
+  public static <F> coursier.cache.DigestBasedCache<F> apply(java.nio.file.Path, coursier.cache.internal.Retry, coursier.util.Sync<F>);
+    descriptor: (Ljava/nio/file/Path;Lcoursier/cache/internal/Retry;Lcoursier/util/Sync;)Lcoursier/cache/DigestBasedCache;
+    Code:
+       0: getstatic     #34                 // Field coursier/cache/DigestBasedCache$.MODULE$:Lcoursier/cache/DigestBasedCache$;
+       3: aload_0
+       4: aload_1
+       5: aload_2
+       6: invokevirtual #36                 // Method coursier/cache/DigestBasedCache$.apply:(Ljava/nio/file/Path;Lcoursier/cache/internal/Retry;Lcoursier/util/Sync;)Lcoursier/cache/DigestBasedCache;
+       9: areturn
+
+  public static <F> coursier.cache.DigestBasedCache<F> apply(java.nio.file.Path, coursier.util.Sync<F>);
+    descriptor: (Ljava/nio/file/Path;Lcoursier/util/Sync;)Lcoursier/cache/DigestBasedCache;
+    Code:
+       0: getstatic     #34                 // Field coursier/cache/DigestBasedCache$.MODULE$:Lcoursier/cache/DigestBasedCache$;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #40                 // Method coursier/cache/DigestBasedCache$.apply:(Ljava/nio/file/Path;Lcoursier/util/Sync;)Lcoursier/cache/DigestBasedCache;
+       8: areturn
+
+  public static coursier.cache.DigestBasedCache<coursier.util.Task> apply();
+    descriptor: ()Lcoursier/cache/DigestBasedCache;
+    Code:
+       0: getstatic     #34                 // Field coursier/cache/DigestBasedCache$.MODULE$:Lcoursier/cache/DigestBasedCache$;
+       3: invokevirtual #44                 // Method coursier/cache/DigestBasedCache$.apply:()Lcoursier/cache/DigestBasedCache;
+       6: areturn
+
+  public scala.collection.Iterator<java.lang.Object> productIterator();
+    descriptor: ()Lscala/collection/Iterator;
+    Code:
+       0: aload_0
+       1: invokestatic  #51                 // InterfaceMethod scala/Product.productIterator$:(Lscala/Product;)Lscala/collection/Iterator;
+       4: areturn
+
+  public scala.collection.Iterator<java.lang.String> productElementNames();
+    descriptor: ()Lscala/collection/Iterator;
+    Code:
+       0: aload_0
+       1: invokestatic  #58                 // InterfaceMethod scala/Product.productElementNames$:(Lscala/Product;)Lscala/collection/Iterator;
+       4: areturn
+
+  public java.nio.file.Path location();
+    descriptor: ()Ljava/nio/file/Path;
+    Code:
+       0: aload_0
+       1: getfield      #61                 // Field location:Ljava/nio/file/Path;
+       4: areturn
+
+  public coursier.cache.internal.Retry retry();
+    descriptor: ()Lcoursier/cache/internal/Retry;
+    Code:
+       0: aload_0
+       1: getfield      #64                 // Field retry:Lcoursier/cache/internal/Retry;
+       4: areturn
+
+  public coursier.util.Sync<F> sync();
+    descriptor: ()Lcoursier/util/Sync;
+    Code:
+       0: aload_0
+       1: getfield      #68                 // Field sync:Lcoursier/util/Sync;
+       4: areturn
+
+  private java.nio.file.Path pathFor(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/nio/file/Path;
+    Code:
+       0: getstatic     #76                 // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       3: aload_1
+       4: invokevirtual #82                 // Method java/lang/String.length:()I
+       7: iconst_2
+       8: if_icmple     15
+      11: iconst_1
+      12: goto          16
+      15: iconst_0
+      16: invokevirtual #86                 // Method scala/Predef$.assert:(Z)V
+      19: aload_0
+      20: invokevirtual #88                 // Method location:()Ljava/nio/file/Path;
+      23: new           #90                 // class java/lang/StringBuilder
+      26: dup
+      27: ldc           #91                 // int 1
+      29: invokespecial #95                 // Method java/lang/StringBuilder."<init>":(I)V
+      32: getstatic     #100                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+      35: getstatic     #76                 // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      38: aload_1
+      39: invokevirtual #104                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      42: iconst_2
+      43: invokevirtual #108                // Method scala/collection/StringOps$.take$extension:(Ljava/lang/String;I)Ljava/lang/String;
+      46: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      49: ldc           #114                // String /
+      51: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      54: getstatic     #100                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+      57: getstatic     #76                 // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      60: aload_1
+      61: invokevirtual #104                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      64: iconst_2
+      65: invokevirtual #117                // Method scala/collection/StringOps$.drop$extension:(Ljava/lang/String;I)Ljava/lang/String;
+      68: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      71: invokevirtual #121                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      74: invokeinterface #126,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      79: areturn
+
+  public java.nio.file.Path import(coursier.cache.DigestArtifact);
+    descriptor: (Lcoursier/cache/DigestArtifact;)Ljava/nio/file/Path;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #134                // Method coursier/cache/DigestArtifact.digest:()Ljava/lang/String;
+       5: invokespecial #136                // Method pathFor:(Ljava/lang/String;)Ljava/nio/file/Path;
+       8: astore_2
+       9: aload_2
+      10: iconst_0
+      11: anewarray     #138                // class java/nio/file/LinkOption
+      14: invokestatic  #144                // Method java/nio/file/Files.exists:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      17: ifeq          22
+      20: aload_2
+      21: areturn
+      22: getstatic     #149                // Field coursier/cache/CacheLocks$.MODULE$:Lcoursier/cache/CacheLocks$;
+      25: aload_0
+      26: invokevirtual #88                 // Method location:()Ljava/nio/file/Path;
+      29: invokeinterface #153,  1          // InterfaceMethod java/nio/file/Path.toFile:()Ljava/io/File;
+      34: aload_2
+      35: invokeinterface #153,  1          // InterfaceMethod java/nio/file/Path.toFile:()Ljava/io/File;
+      40: aload_0
+      41: invokevirtual #155                // Method retry:()Lcoursier/cache/internal/Retry;
+      44: aload_2
+      45: aload_1
+      46: invokedynamic #174,  0            // InvokeDynamic #0:apply:(Ljava/nio/file/Path;Lcoursier/cache/DigestArtifact;)Lscala/Function0;
+      51: invokedynamic #183,  0            // InvokeDynamic #1:apply:()Lscala/Function0;
+      56: invokevirtual #187                // Method coursier/cache/CacheLocks$.withLockOr:(Ljava/io/File;Ljava/io/File;Lcoursier/cache/internal/Retry;Lscala/Function0;Lscala/Function0;)Ljava/lang/Object;
+      59: checkcast     #123                // class java/nio/file/Path
+      62: areturn
+
+  public scala.Option<java.nio.file.Path> get(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #136                // Method pathFor:(Ljava/lang/String;)Ljava/nio/file/Path;
+       5: astore_2
+       6: aload_2
+       7: iconst_0
+       8: anewarray     #138                // class java/nio/file/LinkOption
+      11: invokestatic  #144                // Method java/nio/file/Files.exists:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      14: ifeq          26
+      17: new           #194                // class scala/Some
+      20: dup
+      21: aload_2
+      22: invokespecial #197                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      25: areturn
+      26: getstatic     #202                // Field scala/None$.MODULE$:Lscala/None$;
+      29: areturn
+
+  public coursier.cache.DigestBasedCache<F> withLocation(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Lcoursier/cache/DigestBasedCache;
+    Code:
+       0: new           #2                  // class coursier/cache/DigestBasedCache
+       3: dup
+       4: aload_1
+       5: aload_0
+       6: invokevirtual #155                // Method retry:()Lcoursier/cache/internal/Retry;
+       9: aload_0
+      10: invokevirtual #207                // Method sync:()Lcoursier/util/Sync;
+      13: invokespecial #210                // Method "<init>":(Ljava/nio/file/Path;Lcoursier/cache/internal/Retry;Lcoursier/util/Sync;)V
+      16: areturn
+
+  public coursier.cache.DigestBasedCache<F> withRetry(coursier.cache.internal.Retry);
+    descriptor: (Lcoursier/cache/internal/Retry;)Lcoursier/cache/DigestBasedCache;
+    Code:
+       0: new           #2                  // class coursier/cache/DigestBasedCache
+       3: dup
+       4: aload_0
+       5: invokevirtual #88                 // Method location:()Ljava/nio/file/Path;
+       8: aload_1
+       9: aload_0
+      10: invokevirtual #207                // Method sync:()Lcoursier/util/Sync;
+      13: invokespecial #210                // Method "<init>":(Ljava/nio/file/Path;Lcoursier/cache/internal/Retry;Lcoursier/util/Sync;)V
+      16: areturn
+
+  public coursier.cache.DigestBasedCache<F> withSync(coursier.util.Sync<F>);
+    descriptor: (Lcoursier/util/Sync;)Lcoursier/cache/DigestBasedCache;
+    Code:
+       0: new           #2                  // class coursier/cache/DigestBasedCache
+       3: dup
+       4: aload_0
+       5: invokevirtual #88                 // Method location:()Ljava/nio/file/Path;
+       8: aload_0
+       9: invokevirtual #155                // Method retry:()Lcoursier/cache/internal/Retry;
+      12: aload_1
+      13: invokespecial #210                // Method "<init>":(Ljava/nio/file/Path;Lcoursier/cache/internal/Retry;Lcoursier/util/Sync;)V
+      16: areturn
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: new           #90                 // class java/lang/StringBuilder
+       3: dup
+       4: ldc           #218                // String DigestBasedCache(
+       6: invokespecial #221                // Method java/lang/StringBuilder."<init>":(Ljava/lang/String;)V
+       9: astore_1
+      10: aload_1
+      11: aload_0
+      12: invokevirtual #88                 // Method location:()Ljava/nio/file/Path;
+      15: invokestatic  #225                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      18: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      21: pop
+      22: aload_1
+      23: ldc           #227                // String ,
+      25: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      28: pop
+      29: aload_1
+      30: aload_0
+      31: invokevirtual #155                // Method retry:()Lcoursier/cache/internal/Retry;
+      34: invokestatic  #225                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      37: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      40: pop
+      41: aload_1
+      42: ldc           #227                // String ,
+      44: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      47: pop
+      48: aload_1
+      49: aload_0
+      50: invokevirtual #207                // Method sync:()Lcoursier/util/Sync;
+      53: invokestatic  #225                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      56: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      59: pop
+      60: aload_1
+      61: ldc           #229                // String )
+      63: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      66: pop
+      67: aload_1
+      68: invokevirtual #121                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      71: areturn
+
+  public boolean canEqual(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_1
+       1: ifnull        19
+       4: aload_1
+       5: instanceof    #2                  // class coursier/cache/DigestBasedCache
+       8: ifeq          19
+      11: iconst_1
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    Code:
+       0: aload_0
+       1: aload_1
+       2: if_acmpeq     112
+       5: aload_0
+       6: aload_1
+       7: invokevirtual #238                // Method canEqual:(Ljava/lang/Object;)Z
+      10: ifeq          116
+      13: aload_1
+      14: checkcast     #2                  // class coursier/cache/DigestBasedCache
+      17: astore_2
+      18: iconst_1
+      19: ifeq          116
+      22: aload_0
+      23: invokevirtual #88                 // Method location:()Ljava/nio/file/Path;
+      26: aload_2
+      27: invokevirtual #88                 // Method location:()Ljava/nio/file/Path;
+      30: astore_3
+      31: dup
+      32: ifnonnull     43
+      35: pop
+      36: aload_3
+      37: ifnull        50
+      40: goto          116
+      43: aload_3
+      44: invokevirtual #240                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      47: ifeq          116
+      50: aload_0
+      51: invokevirtual #155                // Method retry:()Lcoursier/cache/internal/Retry;
+      54: aload_2
+      55: invokevirtual #155                // Method retry:()Lcoursier/cache/internal/Retry;
+      58: astore        4
+      60: dup
+      61: ifnonnull     73
+      64: pop
+      65: aload         4
+      67: ifnull        81
+      70: goto          116
+      73: aload         4
+      75: invokevirtual #240                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      78: ifeq          116
+      81: aload_0
+      82: invokevirtual #207                // Method sync:()Lcoursier/util/Sync;
+      85: aload_2
+      86: invokevirtual #207                // Method sync:()Lcoursier/util/Sync;
+      89: astore        5
+      91: dup
+      92: ifnonnull     104
+      95: pop
+      96: aload         5
+      98: ifnull        112
+     101: goto          116
+     104: aload         5
+     106: invokevirtual #240                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     109: ifeq          116
+     112: iconst_1
+     113: goto          117
+     116: iconst_0
+     117: ireturn
+
+  public int hashCode();
+    descriptor: ()I
+    Code:
+       0: bipush        17
+       2: ldc           #248                // String DigestBasedCache
+       4: invokestatic  #254                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+       7: iadd
+       8: istore_1
+       9: bipush        37
+      11: iload_1
+      12: imul
+      13: aload_0
+      14: invokevirtual #88                 // Method location:()Ljava/nio/file/Path;
+      17: invokestatic  #254                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      20: iadd
+      21: istore_1
+      22: bipush        37
+      24: iload_1
+      25: imul
+      26: aload_0
+      27: invokevirtual #155                // Method retry:()Lcoursier/cache/internal/Retry;
+      30: invokestatic  #254                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      33: iadd
+      34: istore_1
+      35: bipush        37
+      37: iload_1
+      38: imul
+      39: aload_0
+      40: invokevirtual #207                // Method sync:()Lcoursier/util/Sync;
+      43: invokestatic  #254                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      46: iadd
+      47: istore_1
+      48: bipush        37
+      50: iload_1
+      51: imul
+      52: ireturn
+
+  private scala.Tuple3<java.nio.file.Path, coursier.cache.internal.Retry, coursier.util.Sync<F>> tuple();
+    descriptor: ()Lscala/Tuple3;
+    Code:
+       0: new           #261                // class scala/Tuple3
+       3: dup
+       4: aload_0
+       5: invokevirtual #88                 // Method location:()Ljava/nio/file/Path;
+       8: aload_0
+       9: invokevirtual #155                // Method retry:()Lcoursier/cache/internal/Retry;
+      12: aload_0
+      13: invokevirtual #207                // Method sync:()Lcoursier/util/Sync;
+      16: invokespecial #264                // Method scala/Tuple3."<init>":(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+      19: areturn
+
+  public java.lang.String productPrefix();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc           #248                // String DigestBasedCache
+       2: areturn
+
+  public int productArity();
+    descriptor: ()I
+    Code:
+       0: iconst_3
+       1: ireturn
+
+  public java.lang.Object productElement(int);
+    descriptor: (I)Ljava/lang/Object;
+    Code:
+       0: iload_1
+       1: istore_2
+       2: iload_2
+       3: tableswitch   { // 0 to 2
+                     0: 28
+                     1: 33
+                     2: 38
+               default: 43
+          }
+      28: aload_0
+      29: invokevirtual #88                 // Method location:()Ljava/nio/file/Path;
+      32: areturn
+      33: aload_0
+      34: invokevirtual #155                // Method retry:()Lcoursier/cache/internal/Retry;
+      37: areturn
+      38: aload_0
+      39: invokevirtual #207                // Method sync:()Lcoursier/util/Sync;
+      42: areturn
+      43: new           #271                // class java/lang/IndexOutOfBoundsException
+      46: dup
+      47: iload_2
+      48: invokestatic  #276                // Method java/lang/Integer.toString:(I)Ljava/lang/String;
+      51: invokespecial #277                // Method java/lang/IndexOutOfBoundsException."<init>":(Ljava/lang/String;)V
+      54: athrow
+
+  public java.lang.String productElementName(int);
+    descriptor: (I)Ljava/lang/String;
+    Code:
+       0: iload_1
+       1: istore_2
+       2: iload_2
+       3: tableswitch   { // 0 to 2
+                     0: 28
+                     1: 32
+                     2: 36
+               default: 40
+          }
+      28: ldc_w         #279                // String location
+      31: areturn
+      32: ldc_w         #280                // String retry
+      35: areturn
+      36: ldc_w         #281                // String sync
+      39: areturn
+      40: new           #271                // class java/lang/IndexOutOfBoundsException
+      43: dup
+      44: iload_2
+      45: invokestatic  #276                // Method java/lang/Integer.toString:(I)Ljava/lang/String;
+      48: invokespecial #277                // Method java/lang/IndexOutOfBoundsException."<init>":(Ljava/lang/String;)V
+      51: athrow
+
+  public static final java.nio.file.Path $anonfun$import$1(java.nio.file.Path, coursier.cache.DigestArtifact);
+    descriptor: (Ljava/nio/file/Path;Lcoursier/cache/DigestArtifact;)Ljava/nio/file/Path;
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: anewarray     #138                // class java/nio/file/LinkOption
+       5: invokestatic  #144                // Method java/nio/file/Files.exists:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+       8: ifne          125
+      11: aload_0
+      12: invokeinterface #286,  1          // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+      17: iconst_0
+      18: anewarray     #288                // class java/nio/file/attribute/FileAttribute
+      21: invokestatic  #292                // Method java/nio/file/Files.createDirectories:(Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+      24: pop
+      25: aload_0
+      26: invokeinterface #286,  1          // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+      31: new           #90                 // class java/lang/StringBuilder
+      34: dup
+      35: ldc           #164                // int 5
+      37: invokespecial #95                 // Method java/lang/StringBuilder."<init>":(I)V
+      40: ldc_w         #294                // String .
+      43: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      46: aload_0
+      47: invokeinterface #297,  1          // InterfaceMethod java/nio/file/Path.getFileName:()Ljava/nio/file/Path;
+      52: invokevirtual #298                // Method java/lang/Object.toString:()Ljava/lang/String;
+      55: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      58: ldc_w         #300                // String .tmp
+      61: invokevirtual #112                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      64: invokevirtual #121                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      67: invokeinterface #126,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      72: astore_2
+      73: aload_2
+      74: invokestatic  #304                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+      77: pop
+      78: aload_1
+      79: invokevirtual #306                // Method coursier/cache/DigestArtifact.path:()Ljava/nio/file/Path;
+      82: aload_2
+      83: iconst_0
+      84: anewarray     #308                // class java/nio/file/CopyOption
+      87: invokestatic  #312                // Method java/nio/file/Files.copy:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+      90: pop
+      91: aload_2
+      92: aload_0
+      93: iconst_1
+      94: anewarray     #308                // class java/nio/file/CopyOption
+      97: dup
+      98: iconst_0
+      99: getstatic     #318                // Field java/nio/file/StandardCopyOption.ATOMIC_MOVE:Ljava/nio/file/StandardCopyOption;
+     102: aastore
+     103: invokestatic  #321                // Method java/nio/file/Files.move:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+     106: goto          117
+     109: astore_3
+     110: aload_2
+     111: invokestatic  #304                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     114: pop
+     115: aload_3
+     116: athrow
+     117: aload_2
+     118: invokestatic  #304                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     121: pop
+     122: goto          128
+     125: getstatic     #327                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+     128: pop
+     129: aload_0
+     130: areturn
+    Exception table:
+       from    to  target type
+          73   109   109   any
+
+  public static final scala.None$ $anonfun$import$2();
+    descriptor: ()Lscala/None$;
+    Code:
+       0: getstatic     #202                // Field scala/None$.MODULE$:Lscala/None$;
+       3: areturn
+
+  public coursier.cache.DigestBasedCache(java.nio.file.Path, coursier.cache.internal.Retry, coursier.util.Sync<F>);
+    descriptor: (Ljava/nio/file/Path;Lcoursier/cache/internal/Retry;Lcoursier/util/Sync;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #61                 // Field location:Ljava/nio/file/Path;
+       5: aload_0
+       6: aload_2
+       7: putfield      #64                 // Field retry:Lcoursier/cache/internal/Retry;
+      10: aload_0
+      11: aload_3
+      12: putfield      #68                 // Field sync:Lcoursier/util/Sync;
+      15: aload_0
+      16: invokespecial #334                // Method java/lang/Object."<init>":()V
+      19: aload_0
+      20: invokestatic  #338                // InterfaceMethod scala/Product.$init$:(Lscala/Product;)V
+      23: return
+
+  public coursier.cache.DigestBasedCache(java.nio.file.Path, coursier.util.Sync<F>);
+    descriptor: (Ljava/nio/file/Path;Lcoursier/util/Sync;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: new           #243                // class coursier/cache/internal/Retry
+       5: dup
+       6: getstatic     #345                // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+       9: invokevirtual #348                // Method coursier/cache/CacheDefaults$.retryCount:()I
+      12: getstatic     #345                // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+      15: invokevirtual #352                // Method coursier/cache/CacheDefaults$.retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+      18: getstatic     #345                // Field coursier/cache/CacheDefaults$.MODULE$:Lcoursier/cache/CacheDefaults$;
+      21: invokevirtual #356                // Method coursier/cache/CacheDefaults$.retryBackoffMultiplier:()D
+      24: invokespecial #359                // Method coursier/cache/internal/Retry."<init>":(ILscala/concurrent/duration/FiniteDuration;D)V
+      27: aload_2
+      28: invokespecial #210                // Method "<init>":(Ljava/nio/file/Path;Lcoursier/cache/internal/Retry;Lcoursier/util/Sync;)V
+      31: return
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #371,  0            // InvokeDynamic #2:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

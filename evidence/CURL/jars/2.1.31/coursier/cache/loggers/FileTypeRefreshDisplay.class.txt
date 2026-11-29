@@ -1,0 +1,1089 @@
+Compiled from "FileTypeRefreshDisplay.scala"
+public class coursier.cache.loggers.FileTypeRefreshDisplay implements coursier.cache.loggers.RefreshDisplay {
+  private final boolean keepOnScreen;
+    descriptor: Z
+
+  private final scala.Function0<scala.runtime.BoxedUnit> beforeOutput;
+    descriptor: Lscala/Function0;
+
+  private final scala.Function0<scala.runtime.BoxedUnit> afterOutput;
+    descriptor: Lscala/Function0;
+
+  private final scala.concurrent.duration.Duration refreshInterval;
+    descriptor: Lscala/concurrent/duration/Duration;
+
+  private int currentHeight;
+    descriptor: I
+
+  private scala.Option<java.lang.Object> sizeHintOpt;
+    descriptor: Lscala/Option;
+
+  private scala.Option<java.lang.Object> printedAnything0;
+    descriptor: Lscala/Option;
+
+  private scala.collection.immutable.Map<java.lang.String, coursier.cache.loggers.RefreshInfo> done;
+    descriptor: Lscala/collection/immutable/Map;
+
+  private scala.collection.immutable.Map<java.lang.String, coursier.cache.loggers.RefreshInfo> ongoing;
+    descriptor: Lscala/collection/immutable/Map;
+
+  public static coursier.cache.loggers.FileTypeRefreshDisplay create(boolean, scala.Function0<scala.runtime.BoxedUnit>, scala.Function0<scala.runtime.BoxedUnit>);
+    descriptor: (ZLscala/Function0;Lscala/Function0;)Lcoursier/cache/loggers/FileTypeRefreshDisplay;
+    Code:
+       0: getstatic     #67                 // Field coursier/cache/loggers/FileTypeRefreshDisplay$.MODULE$:Lcoursier/cache/loggers/FileTypeRefreshDisplay$;
+       3: iload_0
+       4: aload_1
+       5: aload_2
+       6: invokevirtual #69                 // Method coursier/cache/loggers/FileTypeRefreshDisplay$.create:(ZLscala/Function0;Lscala/Function0;)Lcoursier/cache/loggers/FileTypeRefreshDisplay;
+       9: areturn
+
+  public static coursier.cache.loggers.FileTypeRefreshDisplay create(boolean);
+    descriptor: (Z)Lcoursier/cache/loggers/FileTypeRefreshDisplay;
+    Code:
+       0: getstatic     #67                 // Field coursier/cache/loggers/FileTypeRefreshDisplay$.MODULE$:Lcoursier/cache/loggers/FileTypeRefreshDisplay$;
+       3: iload_0
+       4: invokevirtual #72                 // Method coursier/cache/loggers/FileTypeRefreshDisplay$.create:(Z)Lcoursier/cache/loggers/FileTypeRefreshDisplay;
+       7: areturn
+
+  public static coursier.cache.loggers.FileTypeRefreshDisplay create();
+    descriptor: ()Lcoursier/cache/loggers/FileTypeRefreshDisplay;
+    Code:
+       0: getstatic     #67                 // Field coursier/cache/loggers/FileTypeRefreshDisplay$.MODULE$:Lcoursier/cache/loggers/FileTypeRefreshDisplay$;
+       3: invokevirtual #75                 // Method coursier/cache/loggers/FileTypeRefreshDisplay$.create:()Lcoursier/cache/loggers/FileTypeRefreshDisplay;
+       6: areturn
+
+  public void newEntry(java.io.Writer, java.lang.String, coursier.cache.loggers.RefreshInfo);
+    descriptor: (Ljava/io/Writer;Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: invokestatic  #84                 // InterfaceMethod coursier/cache/loggers/RefreshDisplay.newEntry$:(Lcoursier/cache/loggers/RefreshDisplay;Ljava/io/Writer;Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;)V
+       7: return
+
+  public void removeEntry(java.io.Writer, java.lang.String, coursier.cache.loggers.RefreshInfo);
+    descriptor: (Ljava/io/Writer;Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: invokestatic  #93                 // InterfaceMethod coursier/cache/loggers/RefreshDisplay.removeEntry$:(Lcoursier/cache/loggers/RefreshDisplay;Ljava/io/Writer;Ljava/lang/String;Lcoursier/cache/loggers/RefreshInfo;)V
+       7: return
+
+  public boolean keepOnScreen();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: getfield      #96                 // Field keepOnScreen:Z
+       4: ireturn
+
+  public scala.concurrent.duration.Duration refreshInterval();
+    descriptor: ()Lscala/concurrent/duration/Duration;
+    Code:
+       0: aload_0
+       1: getfield      #99                 // Field refreshInterval:Lscala/concurrent/duration/Duration;
+       4: areturn
+
+  private int currentHeight();
+    descriptor: ()I
+    Code:
+       0: aload_0
+       1: getfield      #102                // Field currentHeight:I
+       4: ireturn
+
+  private void currentHeight_$eq(int);
+    descriptor: (I)V
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #102                // Field currentHeight:I
+       5: return
+
+  private scala.Option<java.lang.Object> sizeHintOpt();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: getfield      #109                // Field sizeHintOpt:Lscala/Option;
+       4: areturn
+
+  private void sizeHintOpt_$eq(scala.Option<java.lang.Object>);
+    descriptor: (Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #109                // Field sizeHintOpt:Lscala/Option;
+       5: return
+
+  private scala.Option<java.lang.Object> printedAnything0();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: getfield      #114                // Field printedAnything0:Lscala/Option;
+       4: areturn
+
+  private void printedAnything0_$eq(scala.Option<java.lang.Object>);
+    descriptor: (Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #114                // Field printedAnything0:Lscala/Option;
+       5: return
+
+  private scala.collection.immutable.Map<java.lang.String, coursier.cache.loggers.RefreshInfo> done();
+    descriptor: ()Lscala/collection/immutable/Map;
+    Code:
+       0: aload_0
+       1: getfield      #119                // Field done:Lscala/collection/immutable/Map;
+       4: areturn
+
+  private void done_$eq(scala.collection.immutable.Map<java.lang.String, coursier.cache.loggers.RefreshInfo>);
+    descriptor: (Lscala/collection/immutable/Map;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #119                // Field done:Lscala/collection/immutable/Map;
+       5: return
+
+  private scala.collection.immutable.Map<java.lang.String, coursier.cache.loggers.RefreshInfo> ongoing();
+    descriptor: ()Lscala/collection/immutable/Map;
+    Code:
+       0: aload_0
+       1: getfield      #124                // Field ongoing:Lscala/collection/immutable/Map;
+       4: areturn
+
+  private void ongoing_$eq(scala.collection.immutable.Map<java.lang.String, coursier.cache.loggers.RefreshInfo>);
+    descriptor: (Lscala/collection/immutable/Map;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #124                // Field ongoing:Lscala/collection/immutable/Map;
+       5: return
+
+  public void sizeHint(int);
+    descriptor: (I)V
+    Code:
+       0: aload_0
+       1: new           #129                // class scala/Some
+       4: dup
+       5: iload_1
+       6: invokestatic  #135                // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+       9: invokespecial #139                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      12: invokespecial #141                // Method sizeHintOpt_$eq:(Lscala/Option;)V
+      15: return
+
+  public void stop(java.io.Writer);
+    descriptor: (Ljava/io/Writer;)V
+    Code:
+       0: aload_0
+       1: invokevirtual #145                // Method keepOnScreen:()Z
+       4: ifeq          40
+       7: aload_0
+       8: getstatic     #150                // Field scala/None$.MODULE$:Lscala/None$;
+      11: invokespecial #141                // Method sizeHintOpt_$eq:(Lscala/Option;)V
+      14: aload_0
+      15: aload_1
+      16: iconst_1
+      17: invokespecial #154                // Method refresh:(Ljava/io/Writer;Z)V
+      20: getstatic     #157                // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+      23: getstatic     #162                // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+      26: aload_1
+      27: invokevirtual #166                // Method coursier/cache/internal/Terminal$.Ansi:(Ljava/io/Writer;)Ljava/io/Writer;
+      30: aload_0
+      31: invokespecial #168                // Method currentHeight:()I
+      34: invokevirtual #172                // Method coursier/cache/internal/Terminal$Ansi$.down$extension:(Ljava/io/Writer;I)V
+      37: goto          83
+      40: getstatic     #177                // Field scala/runtime/RichInt$.MODULE$:Lscala/runtime/RichInt$;
+      43: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      46: iconst_0
+      47: invokevirtual #186                // Method scala/Predef$.intWrapper:(I)I
+      50: aload_0
+      51: invokespecial #168                // Method currentHeight:()I
+      54: invokevirtual #190                // Method scala/runtime/RichInt$.until$extension:(II)Lscala/collection/immutable/Range;
+      57: aload_1
+      58: invokedynamic #207,  0            // InvokeDynamic #0:apply$mcVI$sp:(Ljava/io/Writer;)Lscala/runtime/java8/JFunction1$mcVI$sp;
+      63: invokevirtual #213                // Method scala/collection/immutable/Range.foreach$mVc$sp:(Lscala/Function1;)V
+      66: getstatic     #157                // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+      69: getstatic     #162                // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+      72: aload_1
+      73: invokevirtual #166                // Method coursier/cache/internal/Terminal$.Ansi:(Ljava/io/Writer;)Ljava/io/Writer;
+      76: aload_0
+      77: invokespecial #168                // Method currentHeight:()I
+      80: invokevirtual #216                // Method coursier/cache/internal/Terminal$Ansi$.up$extension:(Ljava/io/Writer;I)V
+      83: aload_1
+      84: invokevirtual #222                // Method java/io/Writer.flush:()V
+      87: aload_0
+      88: invokespecial #224                // Method printedAnything0:()Lscala/Option;
+      91: invokevirtual #229                // Method scala/Option.nonEmpty:()Z
+      94: ifeq          116
+      97: aload_0
+      98: getfield      #231                // Field afterOutput:Lscala/Function0;
+     101: invokeinterface #236,  1          // InterfaceMethod scala/Function0.apply$mcV$sp:()V
+     106: aload_0
+     107: getstatic     #150                // Field scala/None$.MODULE$:Lscala/None$;
+     110: invokespecial #238                // Method printedAnything0_$eq:(Lscala/Option;)V
+     113: goto          116
+     116: aload_0
+     117: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     120: invokevirtual #242                // Method scala/Predef$.Map:()Lscala/collection/immutable/Map$;
+     123: invokevirtual #247                // Method scala/collection/immutable/Map$.empty:()Lscala/collection/immutable/Map;
+     126: invokespecial #249                // Method done_$eq:(Lscala/collection/immutable/Map;)V
+     129: aload_0
+     130: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     133: invokevirtual #242                // Method scala/Predef$.Map:()Lscala/collection/immutable/Map$;
+     136: invokevirtual #247                // Method scala/collection/immutable/Map$.empty:()Lscala/collection/immutable/Map;
+     139: invokespecial #251                // Method ongoing_$eq:(Lscala/collection/immutable/Map;)V
+     142: aload_0
+     143: iconst_0
+     144: invokespecial #253                // Method currentHeight_$eq:(I)V
+     147: aload_0
+     148: getstatic     #150                // Field scala/None$.MODULE$:Lscala/None$;
+     151: invokespecial #141                // Method sizeHintOpt_$eq:(Lscala/Option;)V
+     154: return
+
+  private void truncatedPrintln(java.io.Writer, java.lang.String, int);
+    descriptor: (Ljava/io/Writer;Ljava/lang/String;I)V
+    Code:
+       0: getstatic     #157                // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+       3: getstatic     #162                // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+       6: aload_1
+       7: invokevirtual #166                // Method coursier/cache/internal/Terminal$.Ansi:(Ljava/io/Writer;)Ljava/io/Writer;
+      10: iconst_2
+      11: invokevirtual #260                // Method coursier/cache/internal/Terminal$Ansi$.clearLine$extension:(Ljava/io/Writer;I)V
+      14: aload_1
+      15: getstatic     #265                // Field coursier/cache/loggers/RefreshDisplay$.MODULE$:Lcoursier/cache/loggers/RefreshDisplay$;
+      18: aload_2
+      19: iload_3
+      20: invokevirtual #269                // Method coursier/cache/loggers/RefreshDisplay$.truncated:(Ljava/lang/String;I)Ljava/lang/String;
+      23: invokevirtual #273                // Method java/io/Writer.write:(Ljava/lang/String;)V
+      26: aload_1
+      27: bipush        10
+      29: invokevirtual #275                // Method java/io/Writer.write:(I)V
+      32: return
+
+  private java.lang.String extension(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: aload_1
+       1: bipush        46
+       3: invokevirtual #282                // Method java/lang/String.lastIndexOf:(I)I
+       6: istore_2
+       7: iload_2
+       8: iconst_0
+       9: if_icmpge     16
+      12: ldc_w         #284                // String unknown
+      15: areturn
+      16: aload_1
+      17: iload_2
+      18: iconst_1
+      19: iadd
+      20: invokevirtual #288                // Method java/lang/String.substring:(I)Ljava/lang/String;
+      23: areturn
+
+  private boolean excluded(java.lang.String);
+    descriptor: (Ljava/lang/String;)Z
+    Code:
+       0: aload_1
+       1: ldc_w         #293                // String .sha1
+       4: invokevirtual #296                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+       7: ifne          40
+      10: aload_1
+      11: ldc_w         #298                // String .sha256
+      14: invokevirtual #296                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      17: ifne          40
+      20: aload_1
+      21: ldc_w         #300                // String .md5
+      24: invokevirtual #296                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      27: ifne          40
+      30: aload_1
+      31: ldc_w         #302                // String /
+      34: invokevirtual #296                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      37: ifeq          44
+      40: iconst_1
+      41: goto          45
+      44: iconst_0
+      45: ireturn
+
+  private void refresh(java.io.Writer, boolean);
+    descriptor: (Ljava/io/Writer;Z)V
+    Code:
+       0: getstatic     #308                // Field coursier/cache/internal/ConsoleDim$.MODULE$:Lcoursier/cache/internal/ConsoleDim$;
+       3: invokevirtual #310                // Method coursier/cache/internal/ConsoleDim$.width:()I
+       6: istore        4
+       8: iconst_0
+       9: istore        5
+      11: aload_0
+      12: invokespecial #312                // Method done:()Lscala/collection/immutable/Map;
+      15: aload_0
+      16: invokedynamic #326,  0            // InvokeDynamic #1:apply:(Lcoursier/cache/loggers/FileTypeRefreshDisplay;)Lscala/Function1;
+      21: invokeinterface #332,  2          // InterfaceMethod scala/collection/immutable/Map.filter:(Lscala/Function1;)Ljava/lang/Object;
+      26: checkcast     #334                // class scala/collection/IterableOps
+      29: aload_0
+      30: invokedynamic #342,  0            // InvokeDynamic #2:apply:(Lcoursier/cache/loggers/FileTypeRefreshDisplay;)Lscala/Function1;
+      35: invokeinterface #346,  2          // InterfaceMethod scala/collection/IterableOps.groupBy:(Lscala/Function1;)Lscala/collection/immutable/Map;
+      40: invokeinterface #350,  1          // InterfaceMethod scala/collection/immutable/Map.view:()Lscala/collection/MapView;
+      45: invokedynamic #359,  0            // InvokeDynamic #3:apply:()Lscala/Function1;
+      50: invokeinterface #365,  2          // InterfaceMethod scala/collection/MapView.mapValues:(Lscala/Function1;)Lscala/collection/MapView;
+      55: invokeinterface #369,  1          // InterfaceMethod scala/collection/MapView.toVector:()Lscala/collection/immutable/Vector;
+      60: invokedynamic #374,  0            // InvokeDynamic #4:apply:()Lscala/Function1;
+      65: getstatic     #377                // Field scala/math/Ordering$Int$.MODULE$:Lscala/math/Ordering$Int$;
+      68: invokevirtual #383                // Method scala/collection/immutable/Vector.sortBy:(Lscala/Function1;Lscala/math/Ordering;)Ljava/lang/Object;
+      71: checkcast     #379                // class scala/collection/immutable/Vector
+      74: astore        6
+      76: aload         6
+      78: invokevirtual #384                // Method scala/collection/immutable/Vector.nonEmpty:()Z
+      81: ifeq          728
+      84: aload_0
+      85: invokespecial #224                // Method printedAnything0:()Lscala/Option;
+      88: invokevirtual #387                // Method scala/Option.isEmpty:()Z
+      91: ifeq          123
+      94: aload_0
+      95: getfield      #389                // Field beforeOutput:Lscala/Function0;
+      98: invokeinterface #236,  1          // InterfaceMethod scala/Function0.apply$mcV$sp:()V
+     103: aload_0
+     104: new           #129                // class scala/Some
+     107: dup
+     108: invokestatic  #395                // Method java/lang/System.currentTimeMillis:()J
+     111: invokestatic  #399                // Method scala/runtime/BoxesRunTime.boxToLong:(J)Ljava/lang/Long;
+     114: invokespecial #139                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     117: invokespecial #238                // Method printedAnything0_$eq:(Lscala/Option;)V
+     120: goto          123
+     123: aload         6
+     125: invokedynamic #404,  0            // InvokeDynamic #5:apply:()Lscala/Function1;
+     130: invokevirtual #407                // Method scala/collection/immutable/Vector.map:(Lscala/Function1;)Ljava/lang/Object;
+     133: checkcast     #409                // class scala/collection/IterableOnceOps
+     136: getstatic     #412                // Field scala/math/Numeric$IntIsIntegral$.MODULE$:Lscala/math/Numeric$IntIsIntegral$;
+     139: invokeinterface #416,  2          // InterfaceMethod scala/collection/IterableOnceOps.sum:(Lscala/math/Numeric;)Ljava/lang/Object;
+     144: invokestatic  #420                // Method scala/runtime/BoxesRunTime.unboxToInt:(Ljava/lang/Object;)I
+     147: istore        7
+     149: aload         6
+     151: invokedynamic #425,  0            // InvokeDynamic #6:apply:()Lscala/Function1;
+     156: invokevirtual #407                // Method scala/collection/immutable/Vector.map:(Lscala/Function1;)Ljava/lang/Object;
+     159: checkcast     #409                // class scala/collection/IterableOnceOps
+     162: ldc_w         #427                // String Downloaded
+     165: ldc_w         #429                // String ,
+     168: aload_0
+     169: invokespecial #431                // Method sizeHintOpt:()Lscala/Option;
+     172: iload         7
+     174: invokedynamic #442,  0            // InvokeDynamic #7:apply$mcZI$sp:(I)Lscala/runtime/java8/JFunction1$mcZI$sp;
+     179: invokevirtual #445                // Method scala/Option.filter:(Lscala/Function1;)Lscala/Option;
+     182: invokedynamic #456,  0            // InvokeDynamic #8:apply:()Lscala/Function0;
+     187: invokedynamic #463,  0            // InvokeDynamic #9:apply:()Lscala/Function1;
+     192: invokevirtual #467                // Method scala/Option.fold:(Lscala/Function0;Lscala/Function1;)Ljava/lang/Object;
+     195: checkcast     #279                // class java/lang/String
+     198: invokeinterface #471,  4          // InterfaceMethod scala/collection/IterableOnceOps.mkString:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     203: astore        8
+     205: iload_2
+     206: ifeq          257
+     209: new           #473                // class java/lang/StringBuilder
+     212: dup
+     213: ldc_w         #474                // int 4
+     216: invokespecial #476                // Method java/lang/StringBuilder."<init>":(I)V
+     219: ldc_w         #478                // String  [
+     222: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     225: getstatic     #487                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+     228: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     231: ldc_w         #489                // String #
+     234: invokevirtual #492                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+     237: bipush        10
+     239: invokevirtual #495                // Method scala/collection/StringOps$.$times$extension:(Ljava/lang/String;I)Ljava/lang/String;
+     242: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     245: ldc_w         #497                // String ]
+     248: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     251: invokevirtual #500                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     254: goto          558
+     257: aload_0
+     258: invokespecial #431                // Method sizeHintOpt:()Lscala/Option;
+     261: astore        10
+     263: getstatic     #150                // Field scala/None$.MODULE$:Lscala/None$;
+     266: aload         10
+     268: invokevirtual #504                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     271: ifeq          392
+     274: aload_0
+     275: invokespecial #312                // Method done:()Lscala/collection/immutable/Map;
+     278: aload_0
+     279: invokedynamic #509,  0            // InvokeDynamic #10:apply:(Lcoursier/cache/loggers/FileTypeRefreshDisplay;)Lscala/Function1;
+     284: invokeinterface #513,  2          // InterfaceMethod scala/collection/immutable/Map.count:(Lscala/Function1;)I
+     289: iconst_4
+     290: idiv
+     291: bipush        19
+     293: irem
+     294: istore        11
+     296: iload         11
+     298: bipush        10
+     300: if_icmpge     308
+     303: iload         11
+     305: goto          313
+     308: bipush        18
+     310: iload         11
+     312: isub
+     313: istore        12
+     315: new           #473                // class java/lang/StringBuilder
+     318: dup
+     319: ldc_w         #322                // int 5
+     322: invokespecial #476                // Method java/lang/StringBuilder."<init>":(I)V
+     325: ldc_w         #478                // String  [
+     328: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     331: getstatic     #487                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+     334: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     337: ldc_w         #515                // String
+     340: invokevirtual #492                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+     343: iload         12
+     345: invokevirtual #495                // Method scala/collection/StringOps$.$times$extension:(Ljava/lang/String;I)Ljava/lang/String;
+     348: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     351: ldc_w         #489                // String #
+     354: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     357: getstatic     #487                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+     360: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     363: ldc_w         #515                // String
+     366: invokevirtual #492                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+     369: bipush        9
+     371: iload         12
+     373: isub
+     374: invokevirtual #495                // Method scala/collection/StringOps$.$times$extension:(Ljava/lang/String;I)Ljava/lang/String;
+     377: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     380: ldc_w         #497                // String ]
+     383: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     386: invokevirtual #500                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     389: goto          558
+     392: goto          395
+     395: aload         10
+     397: instanceof    #129                // class scala/Some
+     400: ifeq          545
+     403: aload         10
+     405: checkcast     #129                // class scala/Some
+     408: astore        13
+     410: aload         13
+     412: invokevirtual #518                // Method scala/Some.value:()Ljava/lang/Object;
+     415: invokestatic  #420                // Method scala/runtime/BoxesRunTime.unboxToInt:(Ljava/lang/Object;)I
+     418: istore        14
+     420: aload_0
+     421: invokespecial #312                // Method done:()Lscala/collection/immutable/Map;
+     424: aload_0
+     425: invokedynamic #523,  0            // InvokeDynamic #11:apply:(Lcoursier/cache/loggers/FileTypeRefreshDisplay;)Lscala/Function1;
+     430: invokeinterface #513,  2          // InterfaceMethod scala/collection/immutable/Map.count:(Lscala/Function1;)I
+     435: istore        15
+     437: bipush        10
+     439: getstatic     #177                // Field scala/runtime/RichInt$.MODULE$:Lscala/runtime/RichInt$;
+     442: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     445: getstatic     #177                // Field scala/runtime/RichInt$.MODULE$:Lscala/runtime/RichInt$;
+     448: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     451: iload         15
+     453: invokevirtual #186                // Method scala/Predef$.intWrapper:(I)I
+     456: iconst_0
+     457: invokevirtual #527                // Method scala/runtime/RichInt$.max$extension:(II)I
+     460: invokevirtual #186                // Method scala/Predef$.intWrapper:(I)I
+     463: iload         14
+     465: invokevirtual #530                // Method scala/runtime/RichInt$.min$extension:(II)I
+     468: imul
+     469: iload         14
+     471: idiv
+     472: istore        16
+     474: new           #473                // class java/lang/StringBuilder
+     477: dup
+     478: ldc_w         #474                // int 4
+     481: invokespecial #476                // Method java/lang/StringBuilder."<init>":(I)V
+     484: ldc_w         #478                // String  [
+     487: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     490: getstatic     #487                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+     493: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     496: ldc_w         #489                // String #
+     499: invokevirtual #492                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+     502: iload         16
+     504: invokevirtual #495                // Method scala/collection/StringOps$.$times$extension:(Ljava/lang/String;I)Ljava/lang/String;
+     507: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     510: getstatic     #487                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+     513: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     516: ldc_w         #515                // String
+     519: invokevirtual #492                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+     522: bipush        10
+     524: iload         16
+     526: isub
+     527: invokevirtual #495                // Method scala/collection/StringOps$.$times$extension:(Ljava/lang/String;I)Ljava/lang/String;
+     530: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     533: ldc_w         #497                // String ]
+     536: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     539: invokevirtual #500                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     542: goto          558
+     545: goto          548
+     548: new           #532                // class scala/MatchError
+     551: dup
+     552: aload         10
+     554: invokespecial #533                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     557: athrow
+     558: astore        9
+     560: iload_2
+     561: ifeq          587
+     564: aload_0
+     565: invokespecial #224                // Method printedAnything0:()Lscala/Option;
+     568: invokedynamic #538,  0            // InvokeDynamic #12:apply:()Lscala/Function0;
+     573: invokedynamic #543,  0            // InvokeDynamic #13:apply:()Lscala/Function1;
+     578: invokevirtual #467                // Method scala/Option.fold:(Lscala/Function0;Lscala/Function1;)Ljava/lang/Object;
+     581: checkcast     #279                // class java/lang/String
+     584: goto          679
+     587: aload_0
+     588: invokespecial #431                // Method sizeHintOpt:()Lscala/Option;
+     591: invokevirtual #387                // Method scala/Option.isEmpty:()Z
+     594: ifeq          603
+     597: ldc_w         #545                // String
+     600: goto          679
+     603: aload_0
+     604: invokespecial #547                // Method ongoing:()Lscala/collection/immutable/Map;
+     607: new           #17                 // class coursier/cache/loggers/FileTypeRefreshDisplay$$anonfun$1
+     610: dup
+     611: aconst_null
+     612: invokespecial #550                // Method coursier/cache/loggers/FileTypeRefreshDisplay$$anonfun$1."<init>":(Lcoursier/cache/loggers/FileTypeRefreshDisplay;)V
+     615: invokeinterface #554,  2          // InterfaceMethod scala/collection/immutable/Map.collect:(Lscala/PartialFunction;)Ljava/lang/Object;
+     620: checkcast     #409                // class scala/collection/IterableOnceOps
+     623: getstatic     #557                // Field scala/math/Numeric$DoubleIsFractional$.MODULE$:Lscala/math/Numeric$DoubleIsFractional$;
+     626: invokeinterface #416,  2          // InterfaceMethod scala/collection/IterableOnceOps.sum:(Lscala/math/Numeric;)Ljava/lang/Object;
+     631: invokestatic  #561                // Method scala/runtime/BoxesRunTime.unboxToDouble:(Ljava/lang/Object;)D
+     634: dstore        18
+     636: new           #473                // class java/lang/StringBuilder
+     639: dup
+     640: ldc_w         #562                // int 7
+     643: invokespecial #476                // Method java/lang/StringBuilder."<init>":(I)V
+     646: ldc_w         #564                // String  (
+     649: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     652: getstatic     #569                // Field coursier/cache/loggers/ProgressBarRefreshDisplay$.MODULE$:Lcoursier/cache/loggers/ProgressBarRefreshDisplay$;
+     655: dload         18
+     657: d2l
+     658: getstatic     #569                // Field coursier/cache/loggers/ProgressBarRefreshDisplay$.MODULE$:Lcoursier/cache/loggers/ProgressBarRefreshDisplay$;
+     661: invokevirtual #572                // Method coursier/cache/loggers/ProgressBarRefreshDisplay$.byteCount$default$2:()Z
+     664: invokevirtual #576                // Method coursier/cache/loggers/ProgressBarRefreshDisplay$.byteCount:(JZ)Ljava/lang/String;
+     667: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     670: ldc_w         #578                // String  / s)
+     673: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     676: invokevirtual #500                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     679: astore        17
+     681: aload_0
+     682: aload_1
+     683: new           #473                // class java/lang/StringBuilder
+     686: dup
+     687: ldc_w         #579                // int 2
+     690: invokespecial #476                // Method java/lang/StringBuilder."<init>":(I)V
+     693: aload         9
+     695: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     698: ldc_w         #581                // String
+     701: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     704: aload         8
+     706: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     709: aload         17
+     711: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     714: invokevirtual #500                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     717: iload         4
+     719: invokespecial #583                // Method truncatedPrintln:(Ljava/io/Writer;Ljava/lang/String;I)V
+     722: iinc          5, 1
+     725: goto          728
+     728: iload         5
+     730: aload_0
+     731: invokespecial #168                // Method currentHeight:()I
+     734: if_icmpge     800
+     737: getstatic     #177                // Field scala/runtime/RichInt$.MODULE$:Lscala/runtime/RichInt$;
+     740: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     743: iload         5
+     745: invokevirtual #186                // Method scala/Predef$.intWrapper:(I)I
+     748: aload_0
+     749: invokespecial #168                // Method currentHeight:()I
+     752: invokevirtual #190                // Method scala/runtime/RichInt$.until$extension:(II)Lscala/collection/immutable/Range;
+     755: aload_1
+     756: invokedynamic #588,  0            // InvokeDynamic #14:apply$mcVI$sp:(Ljava/io/Writer;)Lscala/runtime/java8/JFunction1$mcVI$sp;
+     761: invokevirtual #213                // Method scala/collection/immutable/Range.foreach$mVc$sp:(Lscala/Function1;)V
+     764: getstatic     #157                // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+     767: getstatic     #162                // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+     770: aload_1
+     771: invokevirtual #166                // Method coursier/cache/internal/Terminal$.Ansi:(Ljava/io/Writer;)Ljava/io/Writer;
+     774: getstatic     #177                // Field scala/runtime/RichInt$.MODULE$:Lscala/runtime/RichInt$;
+     777: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     780: aload_0
+     781: invokespecial #168                // Method currentHeight:()I
+     784: iload         5
+     786: isub
+     787: invokevirtual #186                // Method scala/Predef$.intWrapper:(I)I
+     790: iconst_0
+     791: invokevirtual #527                // Method scala/runtime/RichInt$.max$extension:(II)I
+     794: invokevirtual #216                // Method coursier/cache/internal/Terminal$Ansi$.up$extension:(Ljava/io/Writer;I)V
+     797: goto          800
+     800: getstatic     #157                // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+     803: getstatic     #162                // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+     806: aload_1
+     807: invokevirtual #166                // Method coursier/cache/internal/Terminal$.Ansi:(Ljava/io/Writer;)Ljava/io/Writer;
+     810: iload         5
+     812: invokevirtual #216                // Method coursier/cache/internal/Terminal$Ansi$.up$extension:(Ljava/io/Writer;I)V
+     815: getstatic     #157                // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+     818: getstatic     #162                // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+     821: aload_1
+     822: invokevirtual #166                // Method coursier/cache/internal/Terminal$.Ansi:(Ljava/io/Writer;)Ljava/io/Writer;
+     825: sipush        10000
+     828: invokevirtual #591                // Method coursier/cache/internal/Terminal$Ansi$.left$extension:(Ljava/io/Writer;I)V
+     831: aload_1
+     832: invokevirtual #222                // Method java/io/Writer.flush:()V
+     835: aload_0
+     836: iload         5
+     838: invokespecial #253                // Method currentHeight_$eq:(I)V
+     841: return
+
+  private boolean refresh$default$2();
+    descriptor: ()Z
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public void update(java.io.Writer, scala.collection.immutable.Seq<scala.Tuple2<java.lang.String, coursier.cache.loggers.RefreshInfo>>, scala.collection.immutable.Seq<scala.Tuple2<java.lang.String, coursier.cache.loggers.RefreshInfo>>, boolean);
+    descriptor: (Ljava/io/Writer;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Z)V
+    Code:
+       0: iload         4
+       2: ifeq          63
+       5: aload_0
+       6: aload_0
+       7: invokespecial #312                // Method done:()Lscala/collection/immutable/Map;
+      10: aload_2
+      11: invokeinterface #613,  2          // InterfaceMethod scala/collection/immutable/Map.$plus$plus:(Lscala/collection/IterableOnce;)Lscala/collection/IterableOps;
+      16: checkcast     #328                // class scala/collection/immutable/Map
+      19: invokespecial #249                // Method done_$eq:(Lscala/collection/immutable/Map;)V
+      22: aload_0
+      23: aload_0
+      24: invokespecial #547                // Method ongoing:()Lscala/collection/immutable/Map;
+      27: aload_0
+      28: invokedynamic #618,  0            // InvokeDynamic #15:apply:(Lcoursier/cache/loggers/FileTypeRefreshDisplay;)Lscala/Function1;
+      33: invokeinterface #621,  2          // InterfaceMethod scala/collection/immutable/Map.filterNot:(Lscala/Function1;)Ljava/lang/Object;
+      38: checkcast     #623                // class scala/collection/MapOps
+      41: aload_3
+      42: invokeinterface #624,  2          // InterfaceMethod scala/collection/MapOps.$plus$plus:(Lscala/collection/IterableOnce;)Lscala/collection/IterableOps;
+      47: checkcast     #328                // class scala/collection/immutable/Map
+      50: invokespecial #251                // Method ongoing_$eq:(Lscala/collection/immutable/Map;)V
+      53: aload_0
+      54: aload_1
+      55: aload_0
+      56: invokespecial #626                // Method refresh$default$2:()Z
+      59: invokespecial #154                // Method refresh:(Ljava/io/Writer;Z)V
+      62: return
+      63: return
+
+  public static final void $anonfun$stop$1(java.io.Writer, int);
+    descriptor: (Ljava/io/Writer;I)V
+    Code:
+       0: iload_1
+       1: istore_3
+       2: getstatic     #157                // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+       5: getstatic     #162                // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+       8: aload_0
+       9: invokevirtual #166                // Method coursier/cache/internal/Terminal$.Ansi:(Ljava/io/Writer;)Ljava/io/Writer;
+      12: iconst_2
+      13: invokevirtual #260                // Method coursier/cache/internal/Terminal$Ansi$.clearLine$extension:(Ljava/io/Writer;I)V
+      16: getstatic     #157                // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+      19: getstatic     #162                // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+      22: aload_0
+      23: invokevirtual #166                // Method coursier/cache/internal/Terminal$.Ansi:(Ljava/io/Writer;)Ljava/io/Writer;
+      26: iconst_1
+      27: invokevirtual #172                // Method coursier/cache/internal/Terminal$Ansi$.down$extension:(Ljava/io/Writer;I)V
+      30: getstatic     #634                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      33: pop
+      34: return
+
+  public static final boolean $anonfun$refresh$1(coursier.cache.loggers.FileTypeRefreshDisplay, scala.Tuple2);
+    descriptor: (Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Z
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: ifnull        30
+       6: aload_3
+       7: invokevirtual #643                // Method scala/Tuple2._1:()Ljava/lang/Object;
+      10: checkcast     #279                // class java/lang/String
+      13: astore        4
+      15: aload_0
+      16: aload         4
+      18: invokespecial #645                // Method excluded:(Ljava/lang/String;)Z
+      21: ifne          28
+      24: iconst_1
+      25: goto          29
+      28: iconst_0
+      29: ireturn
+      30: goto          33
+      33: new           #532                // class scala/MatchError
+      36: dup
+      37: aload_3
+      38: invokespecial #533                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      41: athrow
+
+  public static final java.lang.String $anonfun$refresh$2(coursier.cache.loggers.FileTypeRefreshDisplay, scala.Tuple2);
+    descriptor: (Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Ljava/lang/String;
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: ifnull        22
+       6: aload_3
+       7: invokevirtual #643                // Method scala/Tuple2._1:()Ljava/lang/Object;
+      10: checkcast     #279                // class java/lang/String
+      13: astore        4
+      15: aload_0
+      16: aload         4
+      18: invokespecial #649                // Method extension:(Ljava/lang/String;)Ljava/lang/String;
+      21: areturn
+      22: goto          25
+      25: new           #532                // class scala/MatchError
+      28: dup
+      29: aload_3
+      30: invokespecial #533                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      33: athrow
+
+  public static final int $anonfun$refresh$3(scala.collection.immutable.Map);
+    descriptor: (Lscala/collection/immutable/Map;)I
+    Code:
+       0: aload_0
+       1: invokeinterface #655,  1          // InterfaceMethod scala/collection/immutable/Map.size:()I
+       6: ireturn
+
+  public static final int $anonfun$refresh$4(scala.Tuple2);
+    descriptor: (Lscala/Tuple2;)I
+    Code:
+       0: aload_0
+       1: invokevirtual #661                // Method scala/Tuple2._2$mcI$sp:()I
+       4: ineg
+       5: ireturn
+
+  public static final int $anonfun$refresh$5(scala.Tuple2);
+    descriptor: (Lscala/Tuple2;)I
+    Code:
+       0: aload_0
+       1: invokevirtual #661                // Method scala/Tuple2._2$mcI$sp:()I
+       4: ireturn
+
+  public static final java.lang.String $anonfun$refresh$6(scala.Tuple2);
+    descriptor: (Lscala/Tuple2;)Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: ifnull        77
+       6: aload_2
+       7: invokevirtual #643                // Method scala/Tuple2._1:()Ljava/lang/Object;
+      10: checkcast     #279                // class java/lang/String
+      13: astore_3
+      14: aload_2
+      15: invokevirtual #661                // Method scala/Tuple2._2$mcI$sp:()I
+      18: istore        4
+      20: aload_3
+      21: invokevirtual #667                // Method java/lang/String.length:()I
+      24: iconst_3
+      25: if_icmpgt     38
+      28: aload_3
+      29: getstatic     #673                // Field java/util/Locale.ROOT:Ljava/util/Locale;
+      32: invokevirtual #677                // Method java/lang/String.toUpperCase:(Ljava/util/Locale;)Ljava/lang/String;
+      35: goto          39
+      38: aload_3
+      39: astore        5
+      41: new           #473                // class java/lang/StringBuilder
+      44: dup
+      45: ldc_w         #562                // int 7
+      48: invokespecial #476                // Method java/lang/StringBuilder."<init>":(I)V
+      51: iload         4
+      53: invokevirtual #680                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      56: ldc_w         #515                // String
+      59: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      62: aload         5
+      64: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      67: ldc_w         #682                // String  files
+      70: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      73: invokevirtual #500                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      76: areturn
+      77: goto          80
+      80: new           #532                // class scala/MatchError
+      83: dup
+      84: aload_2
+      85: invokespecial #533                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      88: athrow
+
+  public static final boolean $anonfun$refresh$7(int, int);
+    descriptor: (II)Z
+    Code:
+       0: iload_1
+       1: iload_0
+       2: if_icmplt     9
+       5: iconst_1
+       6: goto          10
+       9: iconst_0
+      10: ireturn
+
+  public static final java.lang.String $anonfun$refresh$8();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc_w         #545                // String
+       3: areturn
+
+  public static final java.lang.String $anonfun$refresh$9(int);
+    descriptor: (I)Ljava/lang/String;
+    Code:
+       0: new           #473                // class java/lang/StringBuilder
+       3: dup
+       4: ldc_w         #689                // int 3
+       7: invokespecial #476                // Method java/lang/StringBuilder."<init>":(I)V
+      10: ldc_w         #691                // String  /
+      13: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      16: iload_0
+      17: invokevirtual #680                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      20: invokevirtual #500                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      23: areturn
+
+  public static final boolean $anonfun$refresh$10(coursier.cache.loggers.FileTypeRefreshDisplay, scala.Tuple2);
+    descriptor: (Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Z
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: ifnull        30
+       6: aload_3
+       7: invokevirtual #643                // Method scala/Tuple2._1:()Ljava/lang/Object;
+      10: checkcast     #279                // class java/lang/String
+      13: astore        4
+      15: aload_0
+      16: aload         4
+      18: invokespecial #645                // Method excluded:(Ljava/lang/String;)Z
+      21: ifne          28
+      24: iconst_1
+      25: goto          29
+      28: iconst_0
+      29: ireturn
+      30: goto          33
+      33: new           #532                // class scala/MatchError
+      36: dup
+      37: aload_3
+      38: invokespecial #533                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      41: athrow
+
+  public static final boolean $anonfun$refresh$11(coursier.cache.loggers.FileTypeRefreshDisplay, scala.Tuple2);
+    descriptor: (Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Z
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: ifnull        30
+       6: aload_3
+       7: invokevirtual #643                // Method scala/Tuple2._1:()Ljava/lang/Object;
+      10: checkcast     #279                // class java/lang/String
+      13: astore        4
+      15: aload_0
+      16: aload         4
+      18: invokespecial #645                // Method excluded:(Ljava/lang/String;)Z
+      21: ifne          28
+      24: iconst_1
+      25: goto          29
+      28: iconst_0
+      29: ireturn
+      30: goto          33
+      33: new           #532                // class scala/MatchError
+      36: dup
+      37: aload_3
+      38: invokespecial #533                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      41: athrow
+
+  public static final java.lang.String $anonfun$refresh$12();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: ldc_w         #545                // String
+       3: areturn
+
+  public static final java.lang.String $anonfun$refresh$13(long);
+    descriptor: (J)Ljava/lang/String;
+    Code:
+       0: invokestatic  #395                // Method java/lang/System.currentTimeMillis:()J
+       3: lstore_2
+       4: lload_2
+       5: lload_0
+       6: lsub
+       7: ldc2_w        #699                // long 500l
+      10: ladd
+      11: ldc2_w        #701                // long 1000l
+      14: ldiv
+      15: lstore        4
+      17: new           #473                // class java/lang/StringBuilder
+      20: dup
+      21: ldc_w         #703                // int 6
+      24: invokespecial #476                // Method java/lang/StringBuilder."<init>":(I)V
+      27: ldc_w         #705                // String  in
+      30: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      33: lload         4
+      35: invokevirtual #708                // Method java/lang/StringBuilder.append:(J)Ljava/lang/StringBuilder;
+      38: ldc_w         #710                // String  s
+      41: invokevirtual #482                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      44: invokevirtual #500                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      47: areturn
+
+  public static final void $anonfun$refresh$14(java.io.Writer, int);
+    descriptor: (Ljava/io/Writer;I)V
+    Code:
+       0: iload_1
+       1: istore_3
+       2: getstatic     #157                // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+       5: getstatic     #162                // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+       8: aload_0
+       9: invokevirtual #166                // Method coursier/cache/internal/Terminal$.Ansi:(Ljava/io/Writer;)Ljava/io/Writer;
+      12: iconst_2
+      13: invokevirtual #260                // Method coursier/cache/internal/Terminal$Ansi$.clearLine$extension:(Ljava/io/Writer;I)V
+      16: getstatic     #157                // Field coursier/cache/internal/Terminal$Ansi$.MODULE$:Lcoursier/cache/internal/Terminal$Ansi$;
+      19: getstatic     #162                // Field coursier/cache/internal/Terminal$.MODULE$:Lcoursier/cache/internal/Terminal$;
+      22: aload_0
+      23: invokevirtual #166                // Method coursier/cache/internal/Terminal$.Ansi:(Ljava/io/Writer;)Ljava/io/Writer;
+      26: iconst_1
+      27: invokevirtual #172                // Method coursier/cache/internal/Terminal$Ansi$.down$extension:(Ljava/io/Writer;I)V
+      30: getstatic     #634                // Field scala/runtime/BoxedUnit.UNIT:Lscala/runtime/BoxedUnit;
+      33: pop
+      34: return
+
+  public static final boolean $anonfun$update$1(coursier.cache.loggers.FileTypeRefreshDisplay, scala.Tuple2);
+    descriptor: (Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Z
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: ifnull        27
+       6: aload_3
+       7: invokevirtual #643                // Method scala/Tuple2._1:()Ljava/lang/Object;
+      10: checkcast     #279                // class java/lang/String
+      13: astore        4
+      15: aload_0
+      16: invokespecial #312                // Method done:()Lscala/collection/immutable/Map;
+      19: aload         4
+      21: invokeinterface #719,  2          // InterfaceMethod scala/collection/immutable/Map.contains:(Ljava/lang/Object;)Z
+      26: ireturn
+      27: goto          30
+      30: new           #532                // class scala/MatchError
+      33: dup
+      34: aload_3
+      35: invokespecial #533                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      38: athrow
+
+  public coursier.cache.loggers.FileTypeRefreshDisplay(boolean, scala.Function0<scala.runtime.BoxedUnit>, scala.Function0<scala.runtime.BoxedUnit>);
+    descriptor: (ZLscala/Function0;Lscala/Function0;)V
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #96                 // Field keepOnScreen:Z
+       5: aload_0
+       6: aload_2
+       7: putfield      #389                // Field beforeOutput:Lscala/Function0;
+      10: aload_0
+      11: aload_3
+      12: putfield      #231                // Field afterOutput:Lscala/Function0;
+      15: aload_0
+      16: invokespecial #724                // Method java/lang/Object."<init>":()V
+      19: aload_0
+      20: invokestatic  #728                // InterfaceMethod coursier/cache/loggers/RefreshDisplay.$init$:(Lcoursier/cache/loggers/RefreshDisplay;)V
+      23: aload_0
+      24: new           #24                 // class scala/concurrent/duration/package$DurationInt
+      27: dup
+      28: getstatic     #733                // Field scala/concurrent/duration/package$.MODULE$:Lscala/concurrent/duration/package$;
+      31: bipush        20
+      33: invokevirtual #735                // Method scala/concurrent/duration/package$.DurationInt:(I)I
+      36: invokespecial #736                // Method scala/concurrent/duration/package$DurationInt."<init>":(I)V
+      39: invokevirtual #740                // Method scala/concurrent/duration/package$DurationInt.millis:()Lscala/concurrent/duration/FiniteDuration;
+      42: putfield      #99                 // Field refreshInterval:Lscala/concurrent/duration/Duration;
+      45: aload_0
+      46: iconst_0
+      47: putfield      #102                // Field currentHeight:I
+      50: aload_0
+      51: getstatic     #745                // Field scala/Option$.MODULE$:Lscala/Option$;
+      54: invokevirtual #747                // Method scala/Option$.empty:()Lscala/Option;
+      57: putfield      #109                // Field sizeHintOpt:Lscala/Option;
+      60: aload_0
+      61: getstatic     #745                // Field scala/Option$.MODULE$:Lscala/Option$;
+      64: invokevirtual #747                // Method scala/Option$.empty:()Lscala/Option;
+      67: putfield      #114                // Field printedAnything0:Lscala/Option;
+      70: aload_0
+      71: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      74: invokevirtual #242                // Method scala/Predef$.Map:()Lscala/collection/immutable/Map$;
+      77: invokevirtual #247                // Method scala/collection/immutable/Map$.empty:()Lscala/collection/immutable/Map;
+      80: putfield      #119                // Field done:Lscala/collection/immutable/Map;
+      83: aload_0
+      84: getstatic     #182                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      87: invokevirtual #242                // Method scala/Predef$.Map:()Lscala/collection/immutable/Map$;
+      90: invokevirtual #247                // Method scala/collection/immutable/Map$.empty:()Lscala/collection/immutable/Map;
+      93: putfield      #124                // Field ongoing:Lscala/collection/immutable/Map;
+      96: return
+
+  public static final java.lang.Object $anonfun$refresh$1$adapted(coursier.cache.loggers.FileTypeRefreshDisplay, scala.Tuple2);
+    descriptor: (Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #749                // Method $anonfun$refresh$1:(Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Z
+       5: invokestatic  #753                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$refresh$3$adapted(scala.collection.immutable.Map);
+    descriptor: (Lscala/collection/immutable/Map;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #755                // Method $anonfun$refresh$3:(Lscala/collection/immutable/Map;)I
+       4: invokestatic  #135                // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+       7: areturn
+
+  public static final java.lang.Object $anonfun$refresh$4$adapted(scala.Tuple2);
+    descriptor: (Lscala/Tuple2;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #757                // Method $anonfun$refresh$4:(Lscala/Tuple2;)I
+       4: invokestatic  #135                // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+       7: areturn
+
+  public static final java.lang.Object $anonfun$refresh$5$adapted(scala.Tuple2);
+    descriptor: (Lscala/Tuple2;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #759                // Method $anonfun$refresh$5:(Lscala/Tuple2;)I
+       4: invokestatic  #135                // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+       7: areturn
+
+  public static final java.lang.String $anonfun$refresh$9$adapted(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: invokestatic  #420                // Method scala/runtime/BoxesRunTime.unboxToInt:(Ljava/lang/Object;)I
+       4: invokestatic  #761                // Method $anonfun$refresh$9:(I)Ljava/lang/String;
+       7: areturn
+
+  public static final java.lang.Object $anonfun$refresh$10$adapted(coursier.cache.loggers.FileTypeRefreshDisplay, scala.Tuple2);
+    descriptor: (Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #764                // Method $anonfun$refresh$10:(Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Z
+       5: invokestatic  #753                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       8: areturn
+
+  public static final java.lang.Object $anonfun$refresh$11$adapted(coursier.cache.loggers.FileTypeRefreshDisplay, scala.Tuple2);
+    descriptor: (Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #766                // Method $anonfun$refresh$11:(Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Z
+       5: invokestatic  #753                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       8: areturn
+
+  public static final java.lang.String $anonfun$refresh$13$adapted(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: invokestatic  #770                // Method scala/runtime/BoxesRunTime.unboxToLong:(Ljava/lang/Object;)J
+       4: invokestatic  #772                // Method $anonfun$refresh$13:(J)Ljava/lang/String;
+       7: areturn
+
+  public static final java.lang.Object $anonfun$update$1$adapted(coursier.cache.loggers.FileTypeRefreshDisplay, scala.Tuple2);
+    descriptor: (Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #774                // Method $anonfun$update$1:(Lcoursier/cache/loggers/FileTypeRefreshDisplay;Lscala/Tuple2;)Z
+       5: invokestatic  #753                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       8: areturn
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #786,  0            // InvokeDynamic #16:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

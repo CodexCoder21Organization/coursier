@@ -1,0 +1,1975 @@
+--- 2.1.30/coursier/cache/FileCache.class
++++ 2.1.31/coursier/cache/FileCache.class
+@@ -682,42 +682,48 @@
+       69: aload_0
+       70: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       73: aload_0
+-      74: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-      77: invokevirtual #483                // Method coursier/cache/internal/Downloader$.apply:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;Ljava/io/File;Lscala/collection/immutable/Seq;Ljava/lang/Object;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;ILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lcoursier/util/Sync;)Lcoursier/cache/internal/Downloader;
+-      80: invokevirtual #487                // Method coursier/cache/internal/Downloader.download:()Ljava/lang/Object;
+-      83: areturn
++      74: invokevirtual #468                // Method retry:()I
++      77: aload_0
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      81: aload_0
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
++      85: aload_0
++      86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
++      89: invokevirtual #487                // Method coursier/cache/internal/Downloader$.apply:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;Ljava/io/File;Lscala/collection/immutable/Seq;Ljava/lang/Object;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;ILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;ILscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)Lcoursier/cache/internal/Downloader;
++      92: invokevirtual #491                // Method coursier/cache/internal/Downloader.download:()Ljava/lang/Object;
++      95: areturn
+ 
+   public coursier.util.EitherT<F, coursier.cache.ArtifactError, scala.runtime.BoxedUnit> validateChecksum(coursier.util.Artifact, java.lang.String);
+     descriptor: (Lcoursier/util/Artifact;Ljava/lang/String;)Lcoursier/util/EitherT;
+     Code:
+        0: aload_0
+        1: aload_1
+-       2: invokevirtual #497                // Method coursier/util/Artifact.url:()Ljava/lang/String;
++       2: invokevirtual #501                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+        5: aload_1
+-       6: invokevirtual #500                // Method coursier/util/Artifact.authentication:()Lscala/Option;
+-       9: invokedynamic #507,  0            // InvokeDynamic #3:apply:()Lscala/Function1;
+-      14: invokevirtual #512                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+-      17: invokevirtual #514                // Method localFile:(Ljava/lang/String;Lscala/Option;)Ljava/io/File;
++       6: invokevirtual #504                // Method coursier/util/Artifact.authentication:()Lscala/Option;
++       9: invokedynamic #511,  0            // InvokeDynamic #3:apply:()Lscala/Function1;
++      14: invokevirtual #516                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
++      17: invokevirtual #518                // Method localFile:(Ljava/lang/String;Lscala/Option;)Ljava/io/File;
+       20: astore_3
+-      21: new           #516                // class scala/collection/immutable/$colon$colon
++      21: new           #520                // class scala/collection/immutable/$colon$colon
+       24: dup
+       25: getstatic     #124                // Field coursier/cache/FileCache$.MODULE$:Lcoursier/cache/FileCache$;
+       28: aload_3
+       29: aload_2
+-      30: invokevirtual #520                // Method coursier/cache/FileCache$.auxiliaryFile:(Ljava/io/File;Ljava/lang/String;)Ljava/io/File;
++      30: invokevirtual #524                // Method coursier/cache/FileCache$.auxiliaryFile:(Ljava/io/File;Ljava/lang/String;)Ljava/io/File;
+       33: getstatic     #344                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+-      36: invokespecial #523                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
++      36: invokespecial #527                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+       39: astore        4
+       41: aload_1
+-      42: invokevirtual #527                // Method coursier/util/Artifact.checksumUrls:()Lscala/collection/immutable/Map;
++      42: invokevirtual #531                // Method coursier/util/Artifact.checksumUrls:()Lscala/collection/immutable/Map;
+       45: aload_2
+-      46: invokeinterface #533,  2          // InterfaceMethod scala/collection/immutable/Map.get:(Ljava/lang/Object;)Lscala/Option;
++      46: invokeinterface #537,  2          // InterfaceMethod scala/collection/immutable/Map.get:(Ljava/lang/Object;)Lscala/Option;
+       51: aload_0
+       52: aload_1
+-      53: invokedynamic #543,  0            // InvokeDynamic #4:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;)Lscala/Function1;
+-      58: invokevirtual #546                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
++      53: invokedynamic #547,  0            // InvokeDynamic #4:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;)Lscala/Function1;
++      58: invokevirtual #550                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+       61: astore        5
+-      63: new           #548                // class coursier/util/EitherT
++      63: new           #552                // class coursier/util/EitherT
+       66: dup
+       67: aload_0
+       68: invokespecial #309                // Method S:()Lcoursier/util/Sync;
+@@ -728,75 +734,75 @@
+       78: aload         5
+       80: aload_2
+       81: aload_3
+-      82: invokedynamic #558,  0            // InvokeDynamic #5:apply:(Lcoursier/cache/FileCache;Lscala/collection/immutable/Seq;Lscala/Option;Ljava/lang/String;Ljava/io/File;)Lscala/Function0;
+-      87: invokeinterface #562,  3          // InterfaceMethod coursier/util/Sync.schedule:(Ljava/util/concurrent/ExecutorService;Lscala/Function0;)Ljava/lang/Object;
+-      92: invokespecial #563                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
++      82: invokedynamic #562,  0            // InvokeDynamic #5:apply:(Lcoursier/cache/FileCache;Lscala/collection/immutable/Seq;Lscala/Option;Ljava/lang/String;Ljava/io/File;)Lscala/Function0;
++      87: invokeinterface #566,  3          // InterfaceMethod coursier/util/Sync.schedule:(Ljava/util/concurrent/ExecutorService;Lscala/Function0;)Ljava/lang/Object;
++      92: invokespecial #567                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+       95: areturn
+ 
+   private coursier.util.EitherT<F, coursier.cache.ArtifactError, java.io.File> filePerPolicy(coursier.util.Artifact, coursier.cache.CachePolicy, int);
+     descriptor: (Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;I)Lcoursier/util/EitherT;
+     Code:
+-       0: getstatic     #572                // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
++       0: getstatic     #576                // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+        3: aload_0
+        4: invokevirtual #456                // Method allCredentials:()Ljava/lang/Object;
+        7: aload_0
+        8: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-      11: invokevirtual #576                // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
++      11: invokevirtual #580                // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+       14: aload_1
+-      15: invokedynamic #586,  0            // InvokeDynamic #6:apply:(Lcoursier/util/Artifact;)Lscala/Function1;
+-      20: invokeinterface #588,  2          // InterfaceMethod coursier/util/Monad$AllOps.map:(Lscala/Function1;)Ljava/lang/Object;
++      15: invokedynamic #590,  0            // InvokeDynamic #6:apply:(Lcoursier/util/Artifact;)Lscala/Function1;
++      20: invokeinterface #592,  2          // InterfaceMethod coursier/util/Monad$AllOps.map:(Lscala/Function1;)Ljava/lang/Object;
+       25: astore        4
+-      27: new           #548                // class coursier/util/EitherT
++      27: new           #552                // class coursier/util/EitherT
+       30: dup
+-      31: getstatic     #572                // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
++      31: getstatic     #576                // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+       34: aload         4
+       36: aload_0
+       37: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-      40: invokevirtual #576                // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+-      43: invokedynamic #595,  0            // InvokeDynamic #7:apply:()Lscala/Function1;
+-      48: invokeinterface #588,  2          // InterfaceMethod coursier/util/Monad$AllOps.map:(Lscala/Function1;)Ljava/lang/Object;
+-      53: invokespecial #563                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
++      40: invokevirtual #580                // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
++      43: invokedynamic #599,  0            // InvokeDynamic #7:apply:()Lscala/Function1;
++      48: invokeinterface #592,  2          // InterfaceMethod coursier/util/Monad$AllOps.map:(Lscala/Function1;)Ljava/lang/Object;
++      53: invokespecial #567                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+       56: aload_0
+       57: aload_2
+       58: iload_3
+-      59: invokedynamic #605,  0            // InvokeDynamic #8:apply:(Lcoursier/cache/FileCache;Lcoursier/cache/CachePolicy;I)Lscala/Function1;
++      59: invokedynamic #609,  0            // InvokeDynamic #8:apply:(Lcoursier/cache/FileCache;Lcoursier/cache/CachePolicy;I)Lscala/Function1;
+       64: aload_0
+       65: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-      68: invokevirtual #608                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
++      68: invokevirtual #612                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+       71: areturn
+ 
+   private coursier.util.EitherT<F, coursier.cache.ArtifactError, java.io.File> filePerPolicy0(coursier.util.Artifact, coursier.cache.CachePolicy, int);
+     descriptor: (Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;I)Lcoursier/util/EitherT;
+     Code:
+-       0: new           #548                // class coursier/util/EitherT
++       0: new           #552                // class coursier/util/EitherT
+        3: dup
+-       4: getstatic     #572                // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
++       4: getstatic     #576                // Field coursier/util/Monad$ops$.MODULE$:Lcoursier/util/Monad$ops$;
+        7: aload_0
+        8: aload_1
+        9: aload_2
+-      10: invokespecial #613                // Method download:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;)Ljava/lang/Object;
++      10: invokespecial #617                // Method download:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;)Ljava/lang/Object;
+       13: aload_0
+       14: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-      17: invokevirtual #576                // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
++      17: invokevirtual #580                // Method coursier/util/Monad$ops$.toAllMonadOps:(Ljava/lang/Object;Lcoursier/util/Monad;)Lcoursier/util/Monad$AllOps;
+       20: aload_0
+       21: aload_1
+-      22: invokedynamic #621,  0            // InvokeDynamic #9:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;)Lscala/Function1;
+-      27: invokeinterface #588,  2          // InterfaceMethod coursier/util/Monad$AllOps.map:(Lscala/Function1;)Ljava/lang/Object;
+-      32: invokespecial #563                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
++      22: invokedynamic #625,  0            // InvokeDynamic #9:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;)Lscala/Function1;
++      27: invokeinterface #592,  2          // InterfaceMethod coursier/util/Monad$AllOps.map:(Lscala/Function1;)Ljava/lang/Object;
++      32: invokespecial #567                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+       35: aload_0
+       36: aload_1
+-      37: invokedynamic #629,  0            // InvokeDynamic #10:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;)Lscala/Function1;
++      37: invokedynamic #633,  0            // InvokeDynamic #10:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;)Lscala/Function1;
+       42: aload_0
+       43: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-      46: invokevirtual #608                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
++      46: invokevirtual #612                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+       49: aload_0
+       50: aload_1
+       51: iload_3
+       52: aload_2
+-      53: invokedynamic #639,  0            // InvokeDynamic #11:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;ILcoursier/cache/CachePolicy;)Lscala/Function1;
++      53: invokedynamic #643,  0            // InvokeDynamic #11:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;ILcoursier/cache/CachePolicy;)Lscala/Function1;
+       58: aload_0
+       59: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-      62: invokevirtual #642                // Method coursier/util/EitherT.leftFlatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
++      62: invokevirtual #646                // Method coursier/util/EitherT.leftFlatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+       65: areturn
+ 
+   public coursier.util.EitherT<F, coursier.cache.ArtifactError, java.io.File> file(coursier.util.Artifact);
+@@ -806,21 +812,21 @@
+        1: aload_1
+        2: aload_0
+        3: invokevirtual #468                // Method retry:()I
+-       6: invokevirtual #647                // Method file:(Lcoursier/util/Artifact;I)Lcoursier/util/EitherT;
++       6: invokevirtual #651                // Method file:(Lcoursier/util/Artifact;I)Lcoursier/util/EitherT;
+        9: areturn
+ 
+   public coursier.util.EitherT<F, coursier.cache.ArtifactError, java.io.File> file(coursier.util.Artifact, int);
+     descriptor: (Lcoursier/util/Artifact;I)Lcoursier/util/EitherT;
+     Code:
+        0: aload_0
+-       1: invokespecial #652                // Method ensureLoggerIsInitialized:()Lcoursier/util/EitherT;
++       1: invokespecial #656                // Method ensureLoggerIsInitialized:()Lcoursier/util/EitherT;
+        4: aload_0
+        5: aload_1
+        6: iload_2
+-       7: invokedynamic #662,  0            // InvokeDynamic #12:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;I)Lscala/Function1;
++       7: invokedynamic #666,  0            // InvokeDynamic #12:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;I)Lscala/Function1;
+       12: aload_0
+       13: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-      16: invokevirtual #608                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
++      16: invokevirtual #612                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+       19: areturn
+ 
+   private int filePerPolicy$default$3();
+@@ -834,109 +840,109 @@
+     descriptor: (Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;)Lcoursier/util/EitherT;
+     Code:
+        0: aload_1
+-       1: invokevirtual #497                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+-       4: ldc_w         #668                // String /.links
+-       7: invokevirtual #674                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
++       1: invokevirtual #501                // Method coursier/util/Artifact.url:()Ljava/lang/String;
++       4: ldc_w         #672                // String /.links
++       7: invokevirtual #678                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+       10: ifeq          50
+-      13: new           #676                // class scala/Tuple2
++      13: new           #680                // class scala/Tuple2
+       16: dup
+       17: aload_1
+-      18: getstatic     #681                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+-      21: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++      18: getstatic     #685                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
++      21: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       24: aload_1
+-      25: invokevirtual #497                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+-      28: invokevirtual #690                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+-      31: ldc_w         #692                // String .links
+-      34: invokevirtual #696                // Method scala/collection/StringOps$.stripSuffix$extension:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+-      37: invokevirtual #700                // Method coursier/util/Artifact.withUrl:(Ljava/lang/String;)Lcoursier/util/Artifact;
++      25: invokevirtual #501                // Method coursier/util/Artifact.url:()Ljava/lang/String;
++      28: invokevirtual #694                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
++      31: ldc_w         #696                // String .links
++      34: invokevirtual #700                // Method scala/collection/StringOps$.stripSuffix$extension:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
++      37: invokevirtual #704                // Method coursier/util/Artifact.withUrl:(Ljava/lang/String;)Lcoursier/util/Artifact;
+       40: iconst_1
+-      41: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+-      44: invokespecial #707                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
++      41: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++      44: invokespecial #711                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+       47: goto          62
+-      50: new           #676                // class scala/Tuple2
++      50: new           #680                // class scala/Tuple2
+       53: dup
+       54: aload_1
+       55: iconst_0
+-      56: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+-      59: invokespecial #707                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
++      56: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++      59: invokespecial #711                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+       62: astore        5
+       64: aload         5
+       66: ifnull        103
+       69: aload         5
+-      71: invokevirtual #710                // Method scala/Tuple2._1:()Ljava/lang/Object;
+-      74: checkcast     #495                // class coursier/util/Artifact
++      71: invokevirtual #714                // Method scala/Tuple2._1:()Ljava/lang/Object;
++      74: checkcast     #499                // class coursier/util/Artifact
+       77: astore        6
+       79: aload         5
+-      81: invokevirtual #713                // Method scala/Tuple2._2$mcZ$sp:()Z
++      81: invokevirtual #717                // Method scala/Tuple2._2$mcZ$sp:()Z
+       84: istore        7
+-      86: new           #676                // class scala/Tuple2
++      86: new           #680                // class scala/Tuple2
+       89: dup
+       90: aload         6
+       92: iload         7
+-      94: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+-      97: invokespecial #707                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
++      94: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++      97: invokespecial #711                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+      100: goto          116
+      103: goto          106
+-     106: new           #715                // class scala/MatchError
++     106: new           #719                // class scala/MatchError
+      109: dup
+      110: aload         5
+-     112: invokespecial #716                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
++     112: invokespecial #720                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      115: athrow
+      116: astore        4
+      118: aload         4
+-     120: invokevirtual #710                // Method scala/Tuple2._1:()Ljava/lang/Object;
+-     123: checkcast     #495                // class coursier/util/Artifact
++     120: invokevirtual #714                // Method scala/Tuple2._1:()Ljava/lang/Object;
++     123: checkcast     #499                // class coursier/util/Artifact
+      126: astore        8
+      128: aload         4
+-     130: invokevirtual #713                // Method scala/Tuple2._2$mcZ$sp:()Z
++     130: invokevirtual #717                // Method scala/Tuple2._2$mcZ$sp:()Z
+      133: istore        9
+      135: aload_0
+      136: aload         8
+      138: aload_2
+      139: aload_0
+-     140: invokespecial #718                // Method filePerPolicy$default$3:()I
+-     143: invokespecial #720                // Method filePerPolicy:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;I)Lcoursier/util/EitherT;
+-     146: invokedynamic #727,  0            // InvokeDynamic #13:apply:()Lscala/Function1;
++     140: invokespecial #722                // Method filePerPolicy$default$3:()I
++     143: invokespecial #724                // Method filePerPolicy:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;I)Lcoursier/util/EitherT;
++     146: invokedynamic #731,  0            // InvokeDynamic #13:apply:()Lscala/Function1;
+      151: aload_0
+      152: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-     155: invokevirtual #730                // Method coursier/util/EitherT.leftMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
++     155: invokevirtual #734                // Method coursier/util/EitherT.leftMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+      158: aload_0
+      159: iload         9
+      161: aload         8
+-     163: invokedynamic #740,  0            // InvokeDynamic #14:apply:(Lcoursier/cache/FileCache;ZLcoursier/util/Artifact;)Lscala/Function1;
++     163: invokedynamic #744,  0            // InvokeDynamic #14:apply:(Lcoursier/cache/FileCache;ZLcoursier/util/Artifact;)Lscala/Function1;
+      168: aload_0
+      169: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-     172: invokevirtual #608                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
++     172: invokevirtual #612                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+      175: areturn
+ 
+   private <L> coursier.util.EitherT<F, L, scala.runtime.BoxedUnit> ensureLoggerIsInitialized();
+     descriptor: ()Lcoursier/util/EitherT;
+     Code:
+-       0: new           #548                // class coursier/util/EitherT
++       0: new           #552                // class coursier/util/EitherT
+        3: dup
+        4: aload_0
+        5: invokespecial #309                // Method S:()Lcoursier/util/Sync;
+        8: aload_0
+-       9: invokedynamic #752,  0            // InvokeDynamic #15:apply:(Lcoursier/cache/FileCache;)Lscala/Function0;
++       9: invokedynamic #756,  0            // InvokeDynamic #15:apply:(Lcoursier/cache/FileCache;)Lscala/Function0;
+       14: invokeinterface #324,  2          // InterfaceMethod coursier/util/Sync.delay:(Lscala/Function0;)Ljava/lang/Object;
+-      19: invokespecial #563                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
++      19: invokespecial #567                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+       22: areturn
+ 
+   public scala.Function1<coursier.util.Artifact, coursier.util.EitherT<F, java.lang.String, java.lang.String>> fetch();
+     descriptor: ()Lscala/Function1;
+     Code:
+        0: aload_0
+-       1: invokedynamic #762,  0            // InvokeDynamic #16:apply:(Lcoursier/cache/FileCache;)Lscala/Function1;
++       1: invokedynamic #766,  0            // InvokeDynamic #16:apply:(Lcoursier/cache/FileCache;)Lscala/Function1;
+        6: areturn
+ 
+   public scala.collection.immutable.Seq<scala.Function1<coursier.util.Artifact, coursier.util.EitherT<F, java.lang.String, java.lang.String>>> fetchs();
+     descriptor: ()Lscala/collection/immutable/Seq;
+     Code:
+        0: aload_0
+-       1: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       1: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+        4: aload_0
+-       5: invokedynamic #774,  0            // InvokeDynamic #17:apply:(Lcoursier/cache/FileCache;)Lscala/Function1;
+-      10: invokeinterface #775,  2          // InterfaceMethod scala/collection/immutable/Seq.map:(Lscala/Function1;)Ljava/lang/Object;
++       5: invokedynamic #778,  0            // InvokeDynamic #17:apply:(Lcoursier/cache/FileCache;)Lscala/Function1;
++      10: invokeinterface #779,  2          // InterfaceMethod scala/collection/immutable/Seq.map:(Lscala/Function1;)Ljava/lang/Object;
+       15: checkcast     #295                // class scala/collection/immutable/Seq
+       18: areturn
+ 
+@@ -955,11 +961,11 @@
+       11: iconst_0
+       12: if_icmpne     40
+       15: aload_0
+-      16: getstatic     #782                // Field scala/concurrent/ExecutionContext$.MODULE$:Lscala/concurrent/ExecutionContext$;
++      16: getstatic     #786                // Field scala/concurrent/ExecutionContext$.MODULE$:Lscala/concurrent/ExecutionContext$;
+       19: aload_0
+       20: invokevirtual #458                // Method pool:()Ljava/util/concurrent/ExecutorService;
+-      23: invokevirtual #786                // Method scala/concurrent/ExecutionContext$.fromExecutorService:(Ljava/util/concurrent/ExecutorService;)Lscala/concurrent/ExecutionContextExecutorService;
+-      26: putfield      #788                // Field ec:Lscala/concurrent/ExecutionContextExecutorService;
++      23: invokevirtual #790                // Method scala/concurrent/ExecutionContext$.fromExecutorService:(Ljava/util/concurrent/ExecutorService;)Lscala/concurrent/ExecutionContextExecutorService;
++      26: putfield      #792                // Field ec:Lscala/concurrent/ExecutionContextExecutorService;
+       29: aload_0
+       30: aload_0
+       31: getfield      #280                // Field bitmap$0:B
+@@ -974,7 +980,7 @@
+       46: monitorexit
+       47: athrow
+       48: aload_0
+-      49: getfield      #788                // Field ec:Lscala/concurrent/ExecutionContextExecutorService;
++      49: getfield      #792                // Field ec:Lscala/concurrent/ExecutionContextExecutorService;
+       52: areturn
+     Exception table:
+        from    to  target type
+@@ -991,10 +997,10 @@
+        7: iconst_0
+        8: if_icmpne     16
+       11: aload_0
+-      12: invokespecial #790                // Method ec$lzycompute:()Lscala/concurrent/ExecutionContextExecutorService;
++      12: invokespecial #794                // Method ec$lzycompute:()Lscala/concurrent/ExecutionContextExecutorService;
+       15: areturn
+       16: aload_0
+-      17: getfield      #788                // Field ec:Lscala/concurrent/ExecutionContextExecutorService;
++      17: getfield      #792                // Field ec:Lscala/concurrent/ExecutionContextExecutorService;
+       20: areturn
+ 
+   public coursier.cache.FileCache<F> withLocation(java.io.File);
+@@ -1004,9 +1010,9 @@
+        3: dup
+        4: aload_1
+        5: aload_0
+-       6: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       6: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+        9: aload_0
+-      10: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      10: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       13: aload_0
+       14: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       17: aload_0
+@@ -1024,7 +1030,7 @@
+       41: aload_0
+       42: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       45: aload_0
+-      46: invokevirtual #794                // Method sslRetry:()I
++      46: invokevirtual #798                // Method sslRetry:()I
+       49: aload_0
+       50: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       53: aload_0
+@@ -1040,9 +1046,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1057,7 +1063,7 @@
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_1
+        9: aload_0
+-      10: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      10: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       13: aload_0
+       14: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       17: aload_0
+@@ -1075,7 +1081,7 @@
+       41: aload_0
+       42: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       45: aload_0
+-      46: invokevirtual #794                // Method sslRetry:()I
++      46: invokevirtual #798                // Method sslRetry:()I
+       49: aload_0
+       50: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       53: aload_0
+@@ -1091,9 +1097,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1107,7 +1113,7 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_1
+       13: aload_0
+       14: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+@@ -1126,7 +1132,7 @@
+       41: aload_0
+       42: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       45: aload_0
+-      46: invokevirtual #794                // Method sslRetry:()I
++      46: invokevirtual #798                // Method sslRetry:()I
+       49: aload_0
+       50: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       53: aload_0
+@@ -1142,9 +1148,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1158,9 +1164,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_1
+       17: aload_0
+       18: invokevirtual #437                // Method logger:()Lcoursier/cache/CacheLogger;
+@@ -1177,7 +1183,7 @@
+       41: aload_0
+       42: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       45: aload_0
+-      46: invokevirtual #794                // Method sslRetry:()I
++      46: invokevirtual #798                // Method sslRetry:()I
+       49: aload_0
+       50: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       53: aload_0
+@@ -1193,9 +1199,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1209,9 +1215,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_1
+@@ -1228,7 +1234,7 @@
+       41: aload_0
+       42: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       45: aload_0
+-      46: invokevirtual #794                // Method sslRetry:()I
++      46: invokevirtual #798                // Method sslRetry:()I
+       49: aload_0
+       50: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       53: aload_0
+@@ -1244,9 +1250,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1260,9 +1266,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1279,7 +1285,7 @@
+       41: aload_0
+       42: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       45: aload_0
+-      46: invokevirtual #794                // Method sslRetry:()I
++      46: invokevirtual #798                // Method sslRetry:()I
+       49: aload_0
+       50: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       53: aload_0
+@@ -1295,9 +1301,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1311,9 +1317,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1330,7 +1336,7 @@
+       41: aload_0
+       42: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       45: aload_0
+-      46: invokevirtual #794                // Method sslRetry:()I
++      46: invokevirtual #798                // Method sslRetry:()I
+       49: aload_0
+       50: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       53: aload_0
+@@ -1346,9 +1352,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1362,9 +1368,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1381,7 +1387,7 @@
+       41: aload_0
+       42: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       45: aload_0
+-      46: invokevirtual #794                // Method sslRetry:()I
++      46: invokevirtual #798                // Method sslRetry:()I
+       49: aload_0
+       50: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       53: aload_0
+@@ -1397,9 +1403,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1413,9 +1419,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1432,7 +1438,7 @@
+       41: aload_0
+       42: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       45: aload_0
+-      46: invokevirtual #794                // Method sslRetry:()I
++      46: invokevirtual #798                // Method sslRetry:()I
+       49: aload_0
+       50: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       53: aload_0
+@@ -1448,9 +1454,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1464,9 +1470,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1483,7 +1489,7 @@
+       41: aload_0
+       42: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       45: aload_0
+-      46: invokevirtual #794                // Method sslRetry:()I
++      46: invokevirtual #798                // Method sslRetry:()I
+       49: aload_0
+       50: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       53: aload_0
+@@ -1499,9 +1505,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1515,9 +1521,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1534,7 +1540,7 @@
+       41: invokevirtual #464                // Method followHttpsToHttpRedirections:()Z
+       44: aload_1
+       45: aload_0
+-      46: invokevirtual #794                // Method sslRetry:()I
++      46: invokevirtual #798                // Method sslRetry:()I
+       49: aload_0
+       50: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       53: aload_0
+@@ -1550,9 +1556,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1566,9 +1572,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1601,9 +1607,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1617,9 +1623,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1637,7 +1643,7 @@
+       44: aload_0
+       45: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       48: aload_0
+-      49: invokevirtual #794                // Method sslRetry:()I
++      49: invokevirtual #798                // Method sslRetry:()I
+       52: aload_1
+       53: aload_0
+       54: invokevirtual #472                // Method hostnameVerifierOpt:()Lscala/Option;
+@@ -1652,9 +1658,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1668,9 +1674,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1688,7 +1694,7 @@
+       44: aload_0
+       45: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       48: aload_0
+-      49: invokevirtual #794                // Method sslRetry:()I
++      49: invokevirtual #798                // Method sslRetry:()I
+       52: aload_0
+       53: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       56: aload_1
+@@ -1703,9 +1709,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1719,9 +1725,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1739,7 +1745,7 @@
+       44: aload_0
+       45: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       48: aload_0
+-      49: invokevirtual #794                // Method sslRetry:()I
++      49: invokevirtual #798                // Method sslRetry:()I
+       52: aload_0
+       53: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       56: aload_0
+@@ -1754,9 +1760,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1770,9 +1776,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1790,7 +1796,7 @@
+       44: aload_0
+       45: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       48: aload_0
+-      49: invokevirtual #794                // Method sslRetry:()I
++      49: invokevirtual #798                // Method sslRetry:()I
+       52: aload_0
+       53: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       56: aload_0
+@@ -1805,9 +1811,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1821,9 +1827,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1841,7 +1847,7 @@
+       44: aload_0
+       45: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       48: aload_0
+-      49: invokevirtual #794                // Method sslRetry:()I
++      49: invokevirtual #798                // Method sslRetry:()I
+       52: aload_0
+       53: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       56: aload_0
+@@ -1856,9 +1862,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1872,9 +1878,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1892,7 +1898,7 @@
+       44: aload_0
+       45: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       48: aload_0
+-      49: invokevirtual #794                // Method sslRetry:()I
++      49: invokevirtual #798                // Method sslRetry:()I
+       52: aload_0
+       53: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       56: aload_0
+@@ -1907,9 +1913,9 @@
+       73: aload_0
+       74: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1923,9 +1929,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1943,7 +1949,7 @@
+       44: aload_0
+       45: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       48: aload_0
+-      49: invokevirtual #794                // Method sslRetry:()I
++      49: invokevirtual #798                // Method sslRetry:()I
+       52: aload_0
+       53: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       56: aload_0
+@@ -1958,9 +1964,9 @@
+       73: invokevirtual #478                // Method customHandlerFactory:()Lscala/Option;
+       76: aload_1
+       77: aload_0
+-      78: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      78: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -1974,9 +1980,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -1994,7 +2000,7 @@
+       44: aload_0
+       45: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       48: aload_0
+-      49: invokevirtual #794                // Method sslRetry:()I
++      49: invokevirtual #798                // Method sslRetry:()I
+       52: aload_0
+       53: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       56: aload_0
+@@ -2011,7 +2017,7 @@
+       77: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       80: aload_1
+       81: aload_0
+-      82: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      82: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+@@ -2025,9 +2031,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -2045,7 +2051,7 @@
+       44: aload_0
+       45: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       48: aload_0
+-      49: invokevirtual #794                // Method sslRetry:()I
++      49: invokevirtual #798                // Method sslRetry:()I
+       52: aload_0
+       53: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       56: aload_0
+@@ -2061,7 +2067,7 @@
+       76: aload_0
+       77: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       80: aload_0
+-      81: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      81: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       84: dload_1
+       85: aload_0
+       86: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+@@ -2076,9 +2082,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -2096,7 +2102,7 @@
+       44: aload_0
+       45: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       48: aload_0
+-      49: invokevirtual #794                // Method sslRetry:()I
++      49: invokevirtual #798                // Method sslRetry:()I
+       52: aload_0
+       53: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+       56: aload_0
+@@ -2112,9 +2118,9 @@
+       76: aload_0
+       77: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       80: aload_0
+-      81: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      81: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+       84: aload_0
+-      85: invokevirtual #798                // Method retryBackoffMultiplier:()D
++      85: invokevirtual #484                // Method retryBackoffMultiplier:()D
+       88: aload_1
+       89: invokespecial #801                // Method "<init>":(Ljava/io/File;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lscala/collection/immutable/Seq;Lcoursier/cache/CacheLogger;Ljava/util/concurrent/ExecutorService;Lscala/Option;ZZZLscala/Option;ILscala/Option;Lscala/Option;IILscala/collection/immutable/Seq;Lscala/Option;Ljava/time/Clock;Lscala/concurrent/duration/FiniteDuration;DLcoursier/util/Sync;)V
+       92: areturn
+@@ -2139,7 +2145,7 @@
+       30: pop
+       31: aload_1
+       32: aload_0
+-      33: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++      33: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       36: invokestatic  #848                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       39: invokevirtual #852                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+       42: pop
+@@ -2149,7 +2155,7 @@
+       50: pop
+       51: aload_1
+       52: aload_0
+-      53: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      53: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       56: invokestatic  #848                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       59: invokevirtual #852                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+       62: pop
+@@ -2239,7 +2245,7 @@
+      230: pop
+      231: aload_1
+      232: aload_0
+-     233: invokevirtual #794                // Method sslRetry:()I
++     233: invokevirtual #798                // Method sslRetry:()I
+      236: invokestatic  #860                // Method java/lang/String.valueOf:(I)Ljava/lang/String;
+      239: invokevirtual #852                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      242: pop
+@@ -2319,7 +2325,7 @@
+      390: pop
+      391: aload_1
+      392: aload_0
+-     393: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++     393: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+      396: invokestatic  #848                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      399: invokevirtual #852                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      402: pop
+@@ -2329,7 +2335,7 @@
+      410: pop
+      411: aload_1
+      412: aload_0
+-     413: invokevirtual #798                // Method retryBackoffMultiplier:()D
++     413: invokevirtual #484                // Method retryBackoffMultiplier:()D
+      416: invokestatic  #863                // Method java/lang/String.valueOf:(D)Ljava/lang/String;
+      419: invokevirtual #852                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      422: pop
+@@ -2396,9 +2402,9 @@
+       44: invokevirtual #879                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+       47: ifeq          566
+       50: aload_0
+-      51: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++      51: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       54: aload_2
+-      55: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++      55: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       58: astore        4
+       60: dup
+       61: ifnonnull     73
+@@ -2410,9 +2416,9 @@
+       75: invokevirtual #879                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+       78: ifeq          566
+       81: aload_0
+-      82: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      82: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       85: aload_2
+-      86: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      86: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       89: astore        5
+       91: dup
+       92: ifnonnull     104
+@@ -2509,9 +2515,9 @@
+      294: invokevirtual #879                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      297: ifeq          566
+      300: aload_0
+-     301: invokevirtual #794                // Method sslRetry:()I
++     301: invokevirtual #798                // Method sslRetry:()I
+      304: aload_2
+-     305: invokevirtual #794                // Method sslRetry:()I
++     305: invokevirtual #798                // Method sslRetry:()I
+      308: if_icmpne     566
+      311: aload_0
+      312: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+@@ -2594,9 +2600,9 @@
+      482: invokevirtual #879                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      485: ifeq          566
+      488: aload_0
+-     489: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++     489: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+      492: aload_2
+-     493: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++     493: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+      496: astore        16
+      498: dup
+      499: ifnonnull     511
+@@ -2608,9 +2614,9 @@
+      513: invokevirtual #879                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      516: ifeq          566
+      519: aload_0
+-     520: invokevirtual #798                // Method retryBackoffMultiplier:()D
++     520: invokevirtual #484                // Method retryBackoffMultiplier:()D
+      523: aload_2
+-     524: invokevirtual #798                // Method retryBackoffMultiplier:()D
++     524: invokevirtual #484                // Method retryBackoffMultiplier:()D
+      527: dcmpl
+      528: ifne          566
+      531: aload_0
+@@ -2652,7 +2658,7 @@
+       25: iload_1
+       26: imul
+       27: aload_0
+-      28: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++      28: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       31: invokestatic  #897                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+       34: iadd
+       35: istore_1
+@@ -2660,7 +2666,7 @@
+       38: iload_1
+       39: imul
+       40: aload_0
+-      41: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      41: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       44: invokestatic  #897                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+       47: iadd
+       48: istore_1
+@@ -2741,7 +2747,7 @@
+      182: iload_1
+      183: imul
+      184: aload_0
+-     185: invokevirtual #794                // Method sslRetry:()I
++     185: invokevirtual #798                // Method sslRetry:()I
+      188: iadd
+      189: istore_1
+      190: bipush        37
+@@ -2802,7 +2808,7 @@
+      277: iload_1
+      278: imul
+      279: aload_0
+-     280: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++     280: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+      283: invokestatic  #897                // Method scala/runtime/Statics.anyHash:(Ljava/lang/Object;)I
+      286: iadd
+      287: istore_1
+@@ -2810,7 +2816,7 @@
+      290: iload_1
+      291: imul
+      292: aload_0
+-     293: invokevirtual #798                // Method retryBackoffMultiplier:()D
++     293: invokevirtual #484                // Method retryBackoffMultiplier:()D
+      296: invokestatic  #901                // Method scala/runtime/Statics.doubleHash:(D)I
+      299: iadd
+      300: istore_1
+@@ -2835,9 +2841,9 @@
+        4: aload_0
+        5: invokevirtual #419                // Method location:()Ljava/io/File;
+        8: aload_0
+-       9: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       9: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       12: aload_0
+-      13: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++      13: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+       16: aload_0
+       17: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+       20: aload_0
+@@ -2848,17 +2854,17 @@
+       29: invokevirtual #460                // Method ttl:()Lscala/Option;
+       32: aload_0
+       33: invokevirtual #421                // Method localArtifactsShouldBeCached:()Z
+-      36: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++      36: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       39: aload_0
+       40: invokevirtual #462                // Method followHttpToHttpsRedirections:()Z
+-      43: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++      43: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       46: aload_0
+       47: invokevirtual #464                // Method followHttpsToHttpRedirections:()Z
+-      50: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++      50: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       53: aload_0
+       54: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+       57: aload_0
+-      58: invokevirtual #794                // Method sslRetry:()I
++      58: invokevirtual #798                // Method sslRetry:()I
+       61: invokestatic  #410                // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+       64: aload_0
+       65: invokevirtual #470                // Method sslSocketFactoryOpt:()Lscala/Option;
+@@ -2877,9 +2883,9 @@
+       94: aload_0
+       95: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+       98: aload_0
+-      99: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++      99: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+      102: aload_0
+-     103: invokevirtual #798                // Method retryBackoffMultiplier:()D
++     103: invokevirtual #484                // Method retryBackoffMultiplier:()D
+      106: invokestatic  #911                // Method scala/runtime/BoxesRunTime.boxToDouble:(D)Ljava/lang/Double;
+      109: aload_0
+      110: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+@@ -2933,10 +2939,10 @@
+      105: invokevirtual #419                // Method location:()Ljava/io/File;
+      108: areturn
+      109: aload_0
+-     110: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++     110: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+      113: areturn
+      114: aload_0
+-     115: invokevirtual #792                // Method checksums:()Lscala/collection/immutable/Seq;
++     115: invokevirtual #796                // Method checksums:()Lscala/collection/immutable/Seq;
+      118: areturn
+      119: aload_0
+      120: invokevirtual #282                // Method credentials:()Lscala/collection/immutable/Seq;
+@@ -2952,21 +2958,21 @@
+      138: areturn
+      139: aload_0
+      140: invokevirtual #421                // Method localArtifactsShouldBeCached:()Z
+-     143: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++     143: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      146: areturn
+      147: aload_0
+      148: invokevirtual #462                // Method followHttpToHttpsRedirections:()Z
+-     151: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++     151: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      154: areturn
+      155: aload_0
+      156: invokevirtual #464                // Method followHttpsToHttpRedirections:()Z
+-     159: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++     159: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      162: areturn
+      163: aload_0
+      164: invokevirtual #466                // Method maxRedirections:()Lscala/Option;
+      167: areturn
+      168: aload_0
+-     169: invokevirtual #794                // Method sslRetry:()I
++     169: invokevirtual #798                // Method sslRetry:()I
+      172: invokestatic  #410                // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+      175: areturn
+      176: aload_0
+@@ -2993,10 +2999,10 @@
+      213: invokevirtual #480                // Method clock:()Ljava/time/Clock;
+      216: areturn
+      217: aload_0
+-     218: invokevirtual #796                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
++     218: invokevirtual #482                // Method retryBackoffInitialDelay:()Lscala/concurrent/duration/FiniteDuration;
+      221: areturn
+      222: aload_0
+-     223: invokevirtual #798                // Method retryBackoffMultiplier:()D
++     223: invokevirtual #484                // Method retryBackoffMultiplier:()D
+      226: invokestatic  #911                // Method scala/runtime/BoxesRunTime.boxToDouble:(D)Ljava/lang/Double;
+      229: areturn
+      230: aload_0
+@@ -3155,10 +3161,10 @@
+        0: aload_0
+        1: aload_2
+        2: aload_1
+-       3: invokevirtual #500                // Method coursier/util/Artifact.authentication:()Lscala/Option;
++       3: invokevirtual #504                // Method coursier/util/Artifact.authentication:()Lscala/Option;
+        6: invokedynamic #1000,  0           // InvokeDynamic #18:apply:()Lscala/Function1;
+-      11: invokevirtual #512                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+-      14: invokevirtual #514                // Method localFile:(Ljava/lang/String;Lscala/Option;)Ljava/io/File;
++      11: invokevirtual #516                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
++      14: invokevirtual #518                // Method localFile:(Ljava/lang/String;Lscala/Option;)Ljava/io/File;
+       17: areturn
+ 
+   public static final boolean $anonfun$validateChecksum$5(java.io.File);
+@@ -3262,10 +3268,10 @@
+      215: invokespecial #1048               // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+      218: areturn
+      219: goto          222
+-     222: new           #715                // class scala/MatchError
++     222: new           #719                // class scala/MatchError
+      225: dup
+      226: aload         11
+-     228: invokespecial #716                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
++     228: invokespecial #720                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      231: athrow
+      232: goto          235
+      235: getstatic     #432                // Field scala/None$.MODULE$:Lscala/None$;
+@@ -3285,10 +3291,10 @@
+      267: invokespecial #1048               // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+      270: areturn
+      271: goto          274
+-     274: new           #715                // class scala/MatchError
++     274: new           #719                // class scala/MatchError
+      277: dup
+      278: aload         7
+-     280: invokespecial #716                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
++     280: invokespecial #720                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      283: athrow
+ 
+   public static final boolean $anonfun$filePerPolicy$2(coursier.util.Artifact, coursier.credentials.DirectCredentials);
+@@ -3296,7 +3302,7 @@
+     Code:
+        0: aload_1
+        1: aload_0
+-       2: invokevirtual #497                // Method coursier/util/Artifact.url:()Ljava/lang/String;
++       2: invokevirtual #501                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+        5: getstatic     #432                // Field scala/None$.MODULE$:Lscala/None$;
+        8: invokevirtual #1089               // Method coursier/credentials/DirectCredentials.autoMatches:(Ljava/lang/String;Lscala/Option;)Z
+       11: ireturn
+@@ -3312,7 +3318,7 @@
+     descriptor: (Lcoursier/util/Artifact;Lscala/collection/immutable/Seq;)Lcoursier/util/Artifact;
+     Code:
+        0: aload_0
+-       1: invokevirtual #500                // Method coursier/util/Artifact.authentication:()Lscala/Option;
++       1: invokevirtual #504                // Method coursier/util/Artifact.authentication:()Lscala/Option;
+        4: invokevirtual #1099               // Method scala/Option.isEmpty:()Z
+        7: ifeq          37
+       10: aload_1
+@@ -3320,7 +3326,7 @@
+       12: invokedynamic #1107,  0           // InvokeDynamic #20:apply:(Lcoursier/util/Artifact;)Lscala/Function1;
+       17: invokeinterface #1108,  2         // InterfaceMethod scala/collection/immutable/Seq.find:(Lscala/Function1;)Lscala/Option;
+       22: invokedynamic #1113,  0           // InvokeDynamic #21:apply:()Lscala/Function1;
+-      27: invokevirtual #546                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
++      27: invokevirtual #550                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+       30: astore_2
+       31: aload_0
+       32: aload_2
+@@ -3354,7 +3360,7 @@
+        0: aload_0
+        1: astore_2
+        2: getstatic     #1130               // Field scala/Predef$ArrowAssoc$.MODULE$:Lscala/Predef$ArrowAssoc$;
+-       5: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++       5: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+        8: aload_2
+        9: invokevirtual #1133               // Method coursier/cache/internal/DownloadResult.url:()Ljava/lang/String;
+       12: invokevirtual #1136               // Method scala/Predef$.ArrowAssoc:(Ljava/lang/Object;)Ljava/lang/Object;
+@@ -3382,16 +3388,16 @@
+        4: ldc           #254                // int 1
+        6: invokespecial #1155               // Method java/lang/StringBuilder."<init>":(I)V
+        9: aload_0
+-      10: invokevirtual #497                // Method coursier/util/Artifact.url:()Ljava/lang/String;
++      10: invokevirtual #501                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+       13: invokevirtual #852                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+       16: ldc_w         #1157               // String .
+       19: invokevirtual #852                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+-      22: getstatic     #681                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+-      25: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++      22: getstatic     #685                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
++      25: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       28: aload_1
+       29: getstatic     #1163               // Field java/util/Locale.ROOT:Ljava/util/Locale;
+       32: invokevirtual #1167               // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+-      35: invokevirtual #690                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
++      35: invokevirtual #694                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+       38: invokedynamic #1172,  0           // InvokeDynamic #22:apply:()Lscala/Function1;
+       43: invokevirtual #1176               // Method scala/collection/StringOps$.filter$extension:(Ljava/lang/String;Lscala/Function1;)Ljava/lang/String;
+       46: invokevirtual #852                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+@@ -3418,16 +3424,16 @@
+       34: astore        5
+       36: aload         5
+       38: invokevirtual #1025               // Method scala/Some.value:()Ljava/lang/Object;
+-      41: checkcast     #670                // class java/lang/String
++      41: checkcast     #674                // class java/lang/String
+       44: astore        6
+       46: aload_0
+-      47: invokevirtual #527                // Method coursier/util/Artifact.checksumUrls:()Lscala/collection/immutable/Map;
++      47: invokevirtual #531                // Method coursier/util/Artifact.checksumUrls:()Lscala/collection/immutable/Map;
+       50: aload         6
+       52: aload_0
+       53: aload         6
+       55: invokedynamic #1187,  0           // InvokeDynamic #23:apply:(Lcoursier/util/Artifact;Ljava/lang/String;)Lscala/Function0;
+       60: invokeinterface #1191,  3         // InterfaceMethod scala/collection/immutable/Map.getOrElse:(Ljava/lang/Object;Lscala/Function0;)Ljava/lang/Object;
+-      65: checkcast     #670                // class java/lang/String
++      65: checkcast     #674                // class java/lang/String
+       68: astore        7
+       70: new           #377                // class scala/Some
+       73: dup
+@@ -3437,15 +3443,15 @@
+       80: aload         7
+       82: aload_1
+       83: aload         7
+-      85: invokeinterface #533,  2          // InterfaceMethod scala/collection/immutable/Map.get:(Ljava/lang/Object;)Lscala/Option;
++      85: invokeinterface #537,  2          // InterfaceMethod scala/collection/immutable/Map.get:(Ljava/lang/Object;)Lscala/Option;
+       90: invokespecial #1196               // Method scala/Tuple3."<init>":(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+       93: invokespecial #380                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+       96: areturn
+       97: goto          100
+-     100: new           #715                // class scala/MatchError
++     100: new           #719                // class scala/MatchError
+      103: dup
+      104: aload         4
+-     106: invokespecial #716                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
++     106: invokespecial #720                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      109: athrow
+ 
+   private static final scala.collection.immutable.Seq checksumErrors$1(scala.collection.immutable.Seq);
+@@ -3492,23 +3498,23 @@
+       49: astore        6
+       51: aload         6
+       53: invokevirtual #1025               // Method scala/Some.value:()Ljava/lang/Object;
+-      56: checkcast     #509                // class scala/Option
++      56: checkcast     #513                // class scala/Option
+       59: astore        7
+       61: new           #1060               // class scala/util/Right
+       64: dup
+-      65: new           #676                // class scala/Tuple2
++      65: new           #680                // class scala/Tuple2
+       68: dup
+       69: aload_1
+       70: invokevirtual #1220               // Method coursier/cache/internal/DownloadResult.file:()Ljava/io/File;
+       73: aload         7
+-      75: invokespecial #707                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
++      75: invokespecial #711                // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+       78: invokespecial #1067               // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+       81: areturn
+       82: goto          85
+-      85: new           #715                // class scala/MatchError
++      85: new           #719                // class scala/MatchError
+       88: dup
+       89: aload         5
+-      91: invokespecial #716                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
++      91: invokespecial #720                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+       94: athrow
+ 
+   public static final scala.util.Either $anonfun$filePerPolicy0$1(coursier.cache.FileCache, coursier.util.Artifact, scala.collection.immutable.Seq);
+@@ -3516,7 +3522,7 @@
+     Code:
+        0: aload_2
+        1: invokedynamic #1226,  0           // InvokeDynamic #24:apply:()Lscala/Function1;
+-       6: invokeinterface #775,  2          // InterfaceMethod scala/collection/immutable/Seq.map:(Lscala/Function1;)Ljava/lang/Object;
++       6: invokeinterface #779,  2          // InterfaceMethod scala/collection/immutable/Seq.map:(Lscala/Function1;)Ljava/lang/Object;
+       11: checkcast     #1012               // class scala/collection/IterableOnceOps
+       14: getstatic     #1231               // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+       17: invokevirtual #1235               // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+@@ -3527,7 +3533,7 @@
+       30: aload_1
+       31: aload_3
+       32: invokedynamic #1249,  0           // InvokeDynamic #25:apply:(Lcoursier/util/Artifact;Lscala/collection/immutable/Map;)Lscala/Function1;
+-      37: invokeinterface #775,  2          // InterfaceMethod scala/collection/immutable/Seq.map:(Lscala/Function1;)Ljava/lang/Object;
++      37: invokeinterface #779,  2          // InterfaceMethod scala/collection/immutable/Seq.map:(Lscala/Function1;)Ljava/lang/Object;
+       42: checkcast     #295                // class scala/collection/immutable/Seq
+       45: astore        4
+       47: aload         4
+@@ -3566,18 +3572,18 @@
+        3: aload         4
+        5: ifnull        68
+        8: aload         4
+-      10: invokevirtual #710                // Method scala/Tuple2._1:()Ljava/lang/Object;
++      10: invokevirtual #714                // Method scala/Tuple2._1:()Ljava/lang/Object;
+       13: checkcast     #329                // class java/io/File
+       16: astore        5
+       18: aload         4
+       20: invokevirtual #1294               // Method scala/Tuple2._2:()Ljava/lang/Object;
+-      23: checkcast     #509                // class scala/Option
++      23: checkcast     #513                // class scala/Option
+       26: astore        6
+       28: getstatic     #432                // Field scala/None$.MODULE$:Lscala/None$;
+       31: aload         6
+       33: invokevirtual #879                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+       36: ifeq          65
+-      39: new           #548                // class coursier/util/EitherT
++      39: new           #552                // class coursier/util/EitherT
+       42: dup
+       43: aload_0
+       44: invokespecial #309                // Method S:()Lcoursier/util/Sync;
+@@ -3586,19 +3592,19 @@
+       51: aload         5
+       53: invokespecial #1067               // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+       56: invokeinterface #1297,  2         // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
+-      61: invokespecial #563                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
++      61: invokespecial #567                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+       64: areturn
+       65: goto          71
+       68: goto          71
+       71: aload         4
+       73: ifnull        146
+       76: aload         4
+-      78: invokevirtual #710                // Method scala/Tuple2._1:()Ljava/lang/Object;
++      78: invokevirtual #714                // Method scala/Tuple2._1:()Ljava/lang/Object;
+       81: checkcast     #329                // class java/io/File
+       84: astore        7
+       86: aload         4
+       88: invokevirtual #1294               // Method scala/Tuple2._2:()Ljava/lang/Object;
+-      91: checkcast     #509                // class scala/Option
++      91: checkcast     #513                // class scala/Option
+       94: astore        8
+       96: aload         8
+       98: instanceof    #377                // class scala/Some
+@@ -3608,7 +3614,7 @@
+      109: astore        9
+      111: aload         9
+      113: invokevirtual #1025               // Method scala/Some.value:()Ljava/lang/Object;
+-     116: checkcast     #670                // class java/lang/String
++     116: checkcast     #674                // class java/lang/String
+      119: astore        10
+      121: aload_0
+      122: aload_1
+@@ -3622,10 +3628,10 @@
+      142: areturn
+      143: goto          149
+      146: goto          149
+-     149: new           #715                // class scala/MatchError
++     149: new           #719                // class scala/MatchError
+      152: dup
+      153: aload         4
+-     155: invokespecial #716                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
++     155: invokespecial #720                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      158: athrow
+ 
+   public static final scala.Option $anonfun$filePerPolicy0$11(coursier.core.Authentication);
+@@ -3638,7 +3644,7 @@
+   public static final scala.util.Right $anonfun$filePerPolicy0$12(coursier.cache.FileCache, boolean, java.io.File, java.io.File, coursier.util.Artifact, coursier.cache.ArtifactError$WrongChecksum);
+     descriptor: (Lcoursier/cache/FileCache;ZLjava/io/File;Ljava/io/File;Lcoursier/util/Artifact;Lcoursier/cache/ArtifactError$WrongChecksum;)Lscala/util/Right;
+     Code:
+-       0: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++       0: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+        3: iload_1
+        4: invokevirtual #1323               // Method scala/Predef$.assert:(Z)V
+        7: aload_2
+@@ -3653,7 +3659,7 @@
+       24: aload_0
+       25: invokevirtual #437                // Method logger:()Lcoursier/cache/CacheLogger;
+       28: aload         4
+-      30: invokevirtual #497                // Method coursier/util/Artifact.url:()Ljava/lang/String;
++      30: invokevirtual #501                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+       33: new           #377                // class scala/Some
+       36: dup
+       37: aload         5
+@@ -3691,12 +3697,12 @@
+       17: astore        7
+       19: aload_0
+       20: aload_1
+-      21: invokevirtual #497                // Method coursier/util/Artifact.url:()Ljava/lang/String;
++      21: invokevirtual #501                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+       24: aload_1
+-      25: invokevirtual #500                // Method coursier/util/Artifact.authentication:()Lscala/Option;
++      25: invokevirtual #504                // Method coursier/util/Artifact.authentication:()Lscala/Option;
+       28: invokedynamic #1348,  0           // InvokeDynamic #29:apply:()Lscala/Function1;
+-      33: invokevirtual #512                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+-      36: invokevirtual #514                // Method localFile:(Ljava/lang/String;Lscala/Option;)Ljava/io/File;
++      33: invokevirtual #516                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
++      36: invokevirtual #518                // Method localFile:(Ljava/lang/String;Lscala/Option;)Ljava/io/File;
+       39: astore        8
+       41: new           #329                // class java/io/File
+       44: dup
+@@ -3708,14 +3714,14 @@
+       58: dup
+       59: ldc_w         #1351               // int 0
+       62: invokespecial #1155               // Method java/lang/StringBuilder."<init>":(I)V
+-      65: getstatic     #681                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+-      68: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++      65: getstatic     #685                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
++      68: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       71: aload_0
+       72: invokevirtual #419                // Method location:()Ljava/io/File;
+       75: invokevirtual #1354               // Method java/io/File.getCanonicalPath:()Ljava/lang/String;
+-      78: invokevirtual #690                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
++      78: invokevirtual #694                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+       81: getstatic     #1357               // Field java/io/File.separator:Ljava/lang/String;
+-      84: invokevirtual #696                // Method scala/collection/StringOps$.stripSuffix$extension:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
++      84: invokevirtual #700                // Method scala/collection/StringOps$.stripSuffix$extension:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       87: invokevirtual #852                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+       90: getstatic     #1357               // Field java/io/File.separator:Ljava/lang/String;
+       93: invokevirtual #852                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+@@ -3740,7 +3746,7 @@
+      136: if_icmple     144
+      139: iload         10
+      141: ifne          170
+-     144: new           #548                // class coursier/util/EitherT
++     144: new           #552                // class coursier/util/EitherT
+      147: dup
+      148: aload_0
+      149: invokespecial #309                // Method S:()Lcoursier/util/Sync;
+@@ -3749,9 +3755,9 @@
+      156: aload         7
+      158: invokespecial #1048               // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+      161: invokeinterface #1297,  2         // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
+-     166: invokespecial #563                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
++     166: invokespecial #567                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+      169: areturn
+-     170: new           #548                // class coursier/util/EitherT
++     170: new           #552                // class coursier/util/EitherT
+      173: dup
+      174: aload_0
+      175: invokespecial #309                // Method S:()Lcoursier/util/Sync;
+@@ -3764,8 +3770,8 @@
+      189: aload_1
+      190: aload         7
+      192: invokedynamic #1366,  0           // InvokeDynamic #30:apply:(Lcoursier/cache/FileCache;ZLjava/io/File;Ljava/io/File;Lcoursier/util/Artifact;Lcoursier/cache/ArtifactError$WrongChecksum;)Lscala/Function0;
+-     197: invokeinterface #562,  3          // InterfaceMethod coursier/util/Sync.schedule:(Ljava/util/concurrent/ExecutorService;Lscala/Function0;)Ljava/lang/Object;
+-     202: invokespecial #563                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
++     197: invokeinterface #566,  3          // InterfaceMethod coursier/util/Sync.schedule:(Ljava/util/concurrent/ExecutorService;Lscala/Function0;)Ljava/lang/Object;
++     202: invokespecial #567                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+      205: aload_0
+      206: aload_1
+      207: aload_3
+@@ -3773,7 +3779,7 @@
+      209: invokedynamic #1372,  0           // InvokeDynamic #31:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;I)Lscala/Function1;
+      214: aload_0
+      215: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-     218: invokevirtual #608                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
++     218: invokevirtual #612                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+      221: areturn
+      222: goto          225
+      225: aload         6
+@@ -3785,7 +3791,7 @@
+      240: iload_2
+      241: iconst_0
+      242: if_icmpgt     271
+-     245: new           #548                // class coursier/util/EitherT
++     245: new           #552                // class coursier/util/EitherT
+      248: dup
+      249: aload_0
+      250: invokespecial #309                // Method S:()Lcoursier/util/Sync;
+@@ -3794,7 +3800,7 @@
+      257: aload         12
+      259: invokespecial #1048               // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+      262: invokeinterface #1297,  2         // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
+-     267: invokespecial #563                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
++     267: invokespecial #567                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+      270: areturn
+      271: aload_0
+      272: aload_1
+@@ -3805,7 +3811,7 @@
+      277: invokespecial #1124               // Method filePerPolicy0:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;I)Lcoursier/util/EitherT;
+      280: areturn
+      281: goto          284
+-     284: new           #548                // class coursier/util/EitherT
++     284: new           #552                // class coursier/util/EitherT
+      287: dup
+      288: aload_0
+      289: invokespecial #309                // Method S:()Lcoursier/util/Sync;
+@@ -3814,7 +3820,7 @@
+      296: aload         6
+      298: invokespecial #1048               // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+      301: invokeinterface #1297,  2         // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
+-     306: invokespecial #563                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
++     306: invokespecial #567                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+      309: areturn
+ 
+   public static final coursier.util.EitherT $anonfun$file$2(coursier.cache.FileCache, coursier.util.Artifact, int, coursier.cache.CachePolicy);
+@@ -3824,7 +3830,7 @@
+        1: aload_1
+        2: aload_3
+        3: iload_2
+-       4: invokespecial #720                // Method filePerPolicy:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;I)Lcoursier/util/EitherT;
++       4: invokespecial #724                // Method filePerPolicy:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;I)Lcoursier/util/EitherT;
+        7: areturn
+ 
+   public static final coursier.util.EitherT $anonfun$file$4(coursier.util.EitherT);
+@@ -3848,7 +3854,7 @@
+     descriptor: (Lcoursier/cache/FileCache;Lcoursier/util/Artifact;ILscala/runtime/BoxedUnit;)Lcoursier/util/EitherT;
+     Code:
+        0: aload_0
+-       1: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       1: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+        4: invokeinterface #1405,  1         // InterfaceMethod scala/collection/immutable/Seq.tail:()Ljava/lang/Object;
+        9: checkcast     #1407               // class scala/collection/IterableOps
+       12: aload_0
+@@ -3860,15 +3866,15 @@
+       28: aload_0
+       29: aload_1
+       30: aload_0
+-      31: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++      31: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       34: invokeinterface #1257,  1         // InterfaceMethod scala/collection/immutable/Seq.head:()Ljava/lang/Object;
+-      39: checkcast     #743                // class coursier/cache/CachePolicy
++      39: checkcast     #747                // class coursier/cache/CachePolicy
+       42: iload_2
+-      43: invokespecial #720                // Method filePerPolicy:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;I)Lcoursier/util/EitherT;
++      43: invokespecial #724                // Method filePerPolicy:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;I)Lcoursier/util/EitherT;
+       46: aload_0
+       47: invokedynamic #1424,  0           // InvokeDynamic #34:apply:(Lcoursier/cache/FileCache;)Lscala/Function2;
+       52: invokeinterface #1428,  3         // InterfaceMethod scala/collection/IterableOnceOps.foldLeft:(Ljava/lang/Object;Lscala/Function2;)Ljava/lang/Object;
+-      57: checkcast     #548                // class coursier/util/EitherT
++      57: checkcast     #552                // class coursier/util/EitherT
+       60: areturn
+ 
+   public static final java.lang.String $anonfun$fetchPerPolicy$1(coursier.cache.ArtifactError);
+@@ -3904,7 +3910,7 @@
+        4: getstatic     #124                // Field coursier/cache/FileCache$.MODULE$:Lcoursier/cache/FileCache$;
+        7: aload_1
+        8: ldc_w         #1440               // String links
+-      11: invokevirtual #520                // Method coursier/cache/FileCache$.auxiliaryFile:(Ljava/io/File;Ljava/lang/String;)Ljava/io/File;
++      11: invokevirtual #524                // Method coursier/cache/FileCache$.auxiliaryFile:(Ljava/io/File;Ljava/lang/String;)Ljava/io/File;
+       14: astore        6
+       16: aload_1
+       17: invokevirtual #1443               // Method java/io/File.getName:()Ljava/lang/String;
+@@ -3922,7 +3928,7 @@
+       46: aload         6
+       48: invokevirtual #1448               // Method java/io/File.isFile:()Z
+       51: ifeq          76
+-      54: new           #670                // class java/lang/String
++      54: new           #674                // class java/lang/String
+       57: dup
+       58: aload_0
+       59: aload         6
+@@ -3933,8 +3939,8 @@
+       73: goto          133
+       76: getstatic     #1462               // Field coursier/util/WebPage$.MODULE$:Lcoursier/util/WebPage$;
+       79: aload_3
+-      80: invokevirtual #497                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+-      83: new           #670                // class java/lang/String
++      80: invokevirtual #501                // Method coursier/util/Artifact.url:()Ljava/lang/String;
++      83: new           #674                // class java/lang/String
+       86: dup
+       87: aload_0
+       88: aload_1
+@@ -3946,7 +3952,7 @@
+      104: ldc_w         #1468               // String \n
+      107: invokeinterface #1473,  2         // InterfaceMethod scala/collection/Iterator.mkString:(Ljava/lang/String;)Ljava/lang/String;
+      112: goto          133
+-     115: new           #670                // class java/lang/String
++     115: new           #674                // class java/lang/String
+      118: dup
+      119: aload_0
+      120: aload_1
+@@ -4074,24 +4080,24 @@
+        8: invokevirtual #1496               // Method java/io/File.isDirectory:()Z
+       11: ifeq          340
+       14: aload_2
+-      15: invokevirtual #497                // Method coursier/util/Artifact.url:()Ljava/lang/String;
++      15: invokevirtual #501                // Method coursier/util/Artifact.url:()Ljava/lang/String;
+       18: ldc_w         #1510               // String file:
+       21: invokevirtual #1360               // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+       24: ifeq          250
+       27: iload_1
+       28: ifeq          100
+-      31: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++      31: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       34: getstatic     #1515               // Field scala/collection/ArrayOps$.MODULE$:Lscala/collection/ArrayOps$;
+-      37: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++      37: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       40: getstatic     #1515               // Field scala/collection/ArrayOps$.MODULE$:Lscala/collection/ArrayOps$;
+-      43: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++      43: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       46: aload_3
+       47: invokevirtual #1519               // Method java/io/File.listFiles:()[Ljava/io/File;
+       50: checkcast     #1521               // class "[Ljava/lang/Object;"
+       53: invokevirtual #1525               // Method scala/Predef$.refArrayOps:([Ljava/lang/Object;)Ljava/lang/Object;
+       56: invokedynamic #1530,  0           // InvokeDynamic #35:apply:()Lscala/Function1;
+       61: getstatic     #1535               // Field scala/reflect/ClassTag$.MODULE$:Lscala/reflect/ClassTag$;
+-      64: ldc_w         #670                // class java/lang/String
++      64: ldc_w         #674                // class java/lang/String
+       67: invokevirtual #1538               // Method scala/reflect/ClassTag$.apply:(Ljava/lang/Class;)Lscala/reflect/ClassTag;
+       70: invokevirtual #1542               // Method scala/collection/ArrayOps$.map$extension:(Ljava/lang/Object;Lscala/Function1;Lscala/reflect/ClassTag;)Ljava/lang/Object;
+       73: checkcast     #1521               // class "[Ljava/lang/Object;"
+@@ -4103,20 +4109,20 @@
+       91: ldc_w         #1468               // String \n
+       94: invokevirtual #1554               // Method scala/collection/mutable/ArraySeq$ofRef.mkString:(Ljava/lang/String;)Ljava/lang/String;
+       97: goto          236
+-     100: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++     100: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      103: getstatic     #1515               // Field scala/collection/ArrayOps$.MODULE$:Lscala/collection/ArrayOps$;
+-     106: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++     106: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      109: getstatic     #1515               // Field scala/collection/ArrayOps$.MODULE$:Lscala/collection/ArrayOps$;
+-     112: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++     112: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      115: getstatic     #1515               // Field scala/collection/ArrayOps$.MODULE$:Lscala/collection/ArrayOps$;
+-     118: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++     118: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      121: aload_3
+      122: invokevirtual #1519               // Method java/io/File.listFiles:()[Ljava/io/File;
+      125: checkcast     #1521               // class "[Ljava/lang/Object;"
+      128: invokevirtual #1525               // Method scala/Predef$.refArrayOps:([Ljava/lang/Object;)Ljava/lang/Object;
+      131: invokedynamic #1558,  0           // InvokeDynamic #36:apply:()Lscala/Function1;
+      136: getstatic     #1535               // Field scala/reflect/ClassTag$.MODULE$:Lscala/reflect/ClassTag$;
+-     139: ldc_w         #670                // class java/lang/String
++     139: ldc_w         #674                // class java/lang/String
+      142: invokevirtual #1538               // Method scala/reflect/ClassTag$.apply:(Ljava/lang/Class;)Lscala/reflect/ClassTag;
+      145: invokevirtual #1542               // Method scala/collection/ArrayOps$.map$extension:(Ljava/lang/Object;Lscala/Function1;Lscala/reflect/ClassTag;)Ljava/lang/Object;
+      148: checkcast     #1521               // class "[Ljava/lang/Object;"
+@@ -4127,15 +4133,15 @@
+      163: invokevirtual #1525               // Method scala/Predef$.refArrayOps:([Ljava/lang/Object;)Ljava/lang/Object;
+      166: invokedynamic #1563,  0           // InvokeDynamic #37:apply:()Lscala/Function1;
+      171: getstatic     #1535               // Field scala/reflect/ClassTag$.MODULE$:Lscala/reflect/ClassTag$;
+-     174: ldc_w         #670                // class java/lang/String
++     174: ldc_w         #674                // class java/lang/String
+      177: invokevirtual #1538               // Method scala/reflect/ClassTag$.apply:(Ljava/lang/Class;)Lscala/reflect/ClassTag;
+      180: invokevirtual #1542               // Method scala/collection/ArrayOps$.map$extension:(Ljava/lang/Object;Lscala/Function1;Lscala/reflect/ClassTag;)Ljava/lang/Object;
+      183: checkcast     #1521               // class "[Ljava/lang/Object;"
+      186: invokevirtual #1553               // Method scala/Predef$.wrapRefArray:([Ljava/lang/Object;)Lscala/collection/mutable/ArraySeq$ofRef;
+      189: invokevirtual #1565               // Method scala/collection/mutable/ArraySeq$ofRef.mkString:()Ljava/lang/String;
+      192: astore        6
+-     194: getstatic     #681                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+-     197: getstatic     #686                // Field scala/Predef$.MODULE$:Lscala/Predef$;
++     194: getstatic     #685                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
++     197: getstatic     #690                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      200: new           #841                // class java/lang/StringBuilder
+      203: dup
+      204: ldc_w         #1566               // int 265
+@@ -4147,7 +4153,7 @@
+      221: ldc_w         #1570               // String \n                     |</ul>\n                     |</body>\n                     |</html>\n
+      224: invokevirtual #852                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      227: invokevirtual #867                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+-     230: invokevirtual #690                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
++     230: invokevirtual #694                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      233: invokevirtual #1573               // Method scala/collection/StringOps$.stripMargin$extension:(Ljava/lang/String;)Ljava/lang/String;
+      236: astore        5
+      238: new           #1060               // class scala/util/Right
+@@ -4201,13 +4207,13 @@
+      350: aload_3
+      351: invokestatic  #1585               // Method notFound$1:(Ljava/io/File;)Lscala/util/Left;
+      354: astore        4
+-     356: new           #548                // class coursier/util/EitherT
++     356: new           #552                // class coursier/util/EitherT
+      359: dup
+      360: aload_0
+      361: invokespecial #309                // Method S:()Lcoursier/util/Sync;
+      364: aload         4
+      366: invokeinterface #1297,  2         // InterfaceMethod coursier/util/Sync.point:(Ljava/lang/Object;)Ljava/lang/Object;
+-     371: invokespecial #563                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
++     371: invokespecial #567                // Method coursier/util/EitherT."<init>":(Ljava/lang/Object;)V
+      374: areturn
+ 
+   public static final scala.util.Right $anonfun$ensureLoggerIsInitialized$1(coursier.cache.FileCache);
+@@ -4248,34 +4254,34 @@
+     descriptor: (Lcoursier/cache/FileCache;Lcoursier/util/Artifact;Lscala/runtime/BoxedUnit;)Lcoursier/util/EitherT;
+     Code:
+        0: aload_0
+-       1: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++       1: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+        4: invokeinterface #1405,  1         // InterfaceMethod scala/collection/immutable/Seq.tail:()Ljava/lang/Object;
+        9: checkcast     #1012               // class scala/collection/IterableOnceOps
+       12: aload_0
+       13: aload_1
+       14: aload_0
+-      15: invokevirtual #766                // Method cachePolicies:()Lscala/collection/immutable/Seq;
++      15: invokevirtual #770                // Method cachePolicies:()Lscala/collection/immutable/Seq;
+       18: invokeinterface #1257,  1         // InterfaceMethod scala/collection/immutable/Seq.head:()Ljava/lang/Object;
+-      23: checkcast     #743                // class coursier/cache/CachePolicy
++      23: checkcast     #747                // class coursier/cache/CachePolicy
+       26: invokespecial #1597               // Method fetchPerPolicy:(Lcoursier/util/Artifact;Lcoursier/cache/CachePolicy;)Lcoursier/util/EitherT;
+       29: aload_0
+       30: aload_1
+       31: invokedynamic #1618,  0           // InvokeDynamic #39:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;)Lscala/Function2;
+       36: invokeinterface #1428,  3         // InterfaceMethod scala/collection/IterableOnceOps.foldLeft:(Ljava/lang/Object;Lscala/Function2;)Ljava/lang/Object;
+-      41: checkcast     #548                // class coursier/util/EitherT
++      41: checkcast     #552                // class coursier/util/EitherT
+       44: areturn
+ 
+   public static final coursier.util.EitherT $anonfun$fetch$1(coursier.cache.FileCache, coursier.util.Artifact);
+     descriptor: (Lcoursier/cache/FileCache;Lcoursier/util/Artifact;)Lcoursier/util/EitherT;
+     Code:
+        0: aload_0
+-       1: invokespecial #652                // Method ensureLoggerIsInitialized:()Lcoursier/util/EitherT;
++       1: invokespecial #656                // Method ensureLoggerIsInitialized:()Lcoursier/util/EitherT;
+        4: aload_0
+        5: aload_1
+        6: invokedynamic #1622,  0           // InvokeDynamic #40:apply:(Lcoursier/cache/FileCache;Lcoursier/util/Artifact;)Lscala/Function1;
+       11: aload_0
+       12: invokevirtual #236                // Method sync:()Lcoursier/util/Sync;
+-      15: invokevirtual #608                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
++      15: invokevirtual #612                // Method coursier/util/EitherT.flatMap:(Lscala/Function1;Lcoursier/util/Monad;)Lcoursier/util/EitherT;
+       18: areturn
+ 
+   public static final coursier.util.EitherT $anonfun$fetchs$2(coursier.cache.FileCache, coursier.cache.CachePolicy, coursier.util.Artifact);
+@@ -4380,11 +4386,11 @@
+      155: aload_3
+      156: invokeinterface #1642,  1         // InterfaceMethod scala/collection/immutable/Seq.isEmpty:()Z
+      161: ifeq          180
+-     164: new           #516                // class scala/collection/immutable/$colon$colon
++     164: new           #520                // class scala/collection/immutable/$colon$colon
+      167: dup
+      168: getstatic     #432                // Field scala/None$.MODULE$:Lscala/None$;
+      171: getstatic     #344                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+-     174: invokespecial #523                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
++     174: invokespecial #527                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      177: goto          181
+      180: aload_3
+      181: putfield      #439                // Field checksums0:Lscala/collection/immutable/Seq;
+@@ -4568,7 +4574,7 @@
+     Code:
+        0: aload_0
+        1: invokestatic  #1692               // Method $anonfun$validateChecksum$5:(Ljava/io/File;)Z
+-       4: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++       4: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+        7: areturn
+ 
+   public static final java.lang.Object $anonfun$filePerPolicy$2$adapted(coursier.util.Artifact, coursier.credentials.DirectCredentials);
+@@ -4577,7 +4583,7 @@
+        0: aload_0
+        1: aload_1
+        2: invokestatic  #1694               // Method $anonfun$filePerPolicy$2:(Lcoursier/util/Artifact;Lcoursier/credentials/DirectCredentials;)Z
+-       5: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++       5: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+        8: areturn
+ 
+   public static final java.lang.Object $anonfun$filePerPolicy0$5$adapted(java.lang.Object);
+@@ -4586,7 +4592,7 @@
+        0: aload_0
+        1: invokestatic  #1698               // Method scala/runtime/BoxesRunTime.unboxToChar:(Ljava/lang/Object;)C
+        4: invokestatic  #1700               // Method $anonfun$filePerPolicy0$5:(C)Z
+-       7: invokestatic  #704                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
++       7: invokestatic  #708                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       10: areturn
+ 
+   private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);

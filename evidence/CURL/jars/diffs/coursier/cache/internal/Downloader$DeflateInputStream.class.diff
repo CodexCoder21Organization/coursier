@@ -1,0 +1,112 @@
+--- 2.1.30/coursier/cache/internal/Downloader$DeflateInputStream.class
++++ 2.1.31/coursier/cache/internal/Downloader$DeflateInputStream.class
+@@ -0,0 +1,109 @@
++Compiled from "Downloader.scala"
++public final class coursier.cache.internal.Downloader$DeflateInputStream extends java.util.zip.InflaterInputStream {
++  private final java.io.InputStream underlying;
++    descriptor: Ljava/io/InputStream;
++
++  private boolean verified;
++    descriptor: Z
++
++  private boolean verified();
++    descriptor: ()Z
++    Code:
++       0: aload_0
++       1: getfield      #15                 // Field verified:Z
++       4: ireturn
++
++  private void verified_$eq(boolean);
++    descriptor: (Z)V
++    Code:
++       0: aload_0
++       1: iload_1
++       2: putfield      #15                 // Field verified:Z
++       5: return
++
++  public int read(byte[], int, int);
++    descriptor: ([BII)I
++    Code:
++       0: aload_0
++       1: aload_1
++       2: iload_2
++       3: iload_3
++       4: invokespecial #27                 // Method java/util/zip/InflaterInputStream.read:([BII)I
++       7: istore        4
++       9: iload         4
++      11: iconst_0
++      12: if_icmpge     86
++      15: aload_0
++      16: invokespecial #29                 // Method verified:()Z
++      19: ifne          86
++      22: aload_0
++      23: getfield      #33                 // Field inf:Ljava/util/zip/Inflater;
++      26: invokevirtual #38                 // Method java/util/zip/Inflater.needsDictionary:()Z
++      29: ifeq          42
++      32: new           #40                 // class java/util/zip/ZipException
++      35: dup
++      36: ldc           #42                 // String Deflate dictionary required: expected a decoded body without a preset dictionary
++      38: invokespecial #46                 // Method java/util/zip/ZipException."<init>":(Ljava/lang/String;)V
++      41: athrow
++      42: aload_0
++      43: getfield      #33                 // Field inf:Ljava/util/zip/Inflater;
++      46: invokevirtual #50                 // Method java/util/zip/Inflater.getRemaining:()I
++      49: istore        5
++      51: iload         5
++      53: iconst_0
++      54: if_icmpgt     68
++      57: aload_0
++      58: getfield      #52                 // Field underlying:Ljava/io/InputStream;
++      61: invokevirtual #56                 // Method java/io/InputStream.read:()I
++      64: iconst_0
++      65: if_icmplt     78
++      68: new           #40                 // class java/util/zip/ZipException
++      71: dup
++      72: ldc           #58                 // String Unexpected trailing deflate data: expected end of encoded layer, received additional bytes
++      74: invokespecial #46                 // Method java/util/zip/ZipException."<init>":(Ljava/lang/String;)V
++      77: athrow
++      78: aload_0
++      79: iconst_1
++      80: invokespecial #60                 // Method verified_$eq:(Z)V
++      83: goto          86
++      86: iload         4
++      88: ireturn
++
++  public void close();
++    descriptor: ()V
++    Code:
++       0: aload_0
++       1: invokespecial #68                 // Method java/util/zip/InflaterInputStream.close:()V
++       4: goto          17
++       7: astore_1
++       8: aload_0
++       9: getfield      #33                 // Field inf:Ljava/util/zip/Inflater;
++      12: invokevirtual #71                 // Method java/util/zip/Inflater.end:()V
++      15: aload_1
++      16: athrow
++      17: aload_0
++      18: getfield      #33                 // Field inf:Ljava/util/zip/Inflater;
++      21: invokevirtual #71                 // Method java/util/zip/Inflater.end:()V
++      24: return
++    Exception table:
++       from    to  target type
++           0     7     7   any
++
++  public coursier.cache.internal.Downloader$DeflateInputStream(java.io.InputStream, int);
++    descriptor: (Ljava/io/InputStream;I)V
++    Code:
++       0: aload_0
++       1: aload_1
++       2: putfield      #52                 // Field underlying:Ljava/io/InputStream;
++       5: aload_0
++       6: aload_1
++       7: new           #35                 // class java/util/zip/Inflater
++      10: dup
++      11: invokespecial #77                 // Method java/util/zip/Inflater."<init>":()V
++      14: iload_2
++      15: invokespecial #80                 // Method java/util/zip/InflaterInputStream."<init>":(Ljava/io/InputStream;Ljava/util/zip/Inflater;I)V
++      18: aload_0
++      19: iconst_0
++      20: putfield      #15                 // Field verified:Z
++      23: return
++}

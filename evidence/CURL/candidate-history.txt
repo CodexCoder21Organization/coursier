@@ -1,0 +1,52 @@
+1425cfa23949c92149694074db704b5c4004ff8e Restore CLI fetch compilation after custom handler support (#10)
+4d5a7d3d0176fbadb65f86a80ab958a37c995a6f Keep download lock files so only one process owns a download at a time (#9)
+119e39d993a0e5f96a489c9e9eddcd0e0acf9a4a Verify complete download encoding layers before cache publication (#8)
+3788263afb4b8977cfd5ebc2a557de566e0c801c Reject incomplete downloads before publishing cache files (#7)
+f7ac8c67dbe757d9129cfa453a37f2867bd1272d Size file download buffers to known response lengths (#6)
+7434805e35d9941f840c6e8c914f7d53fe852e10 Merge pull request #5 from CodexCoder21Organization/wip/coursierfetch1-work
+d5eec8d10bf59305b4263bb96e741e45408c9f85 Format cache ownership and retry regression suites
+690a4a6518b1f8a6cdcc41634c6e702fb7f634dc Forward FileCache retry settings to Downloader
+6dda2793c390869a6cb5be89425420f8e93b36ce Test explicit FileCache retry settings during same-file waiting
+5470aee6fd7b4dca3838ca92687f3ed2dd5a3da3 Supply the complete cache fixture constructor arguments
+727cf73638e49bbe8be76e76c05ebcadc3a4d7f9 Give cache ownership tests explicit inputs and a real waiter
+91c1001b4191da7c0842f41d559dab5f2afb2c5f Give each cache fixture explicit policy and retry settings
+519bb1d0c38072871d9634e1fbcf26756287bbc2 Coordinate downloads by their canonical cache destination
+21a761e083738ea47f334a53f045257dbd5b5e27 Model metadata probes separately from held HTTP bodies
+7fc738db54f6f2400daac2504dd0f80c8ef68ad8 Correct time unit names in the new cache test fixture
+f437f0bfa2cdaab936c3e50a79fad23e95b33fba Reproduce download ownership across independent cache locations
+b051ebea6dcadacf3f781687c1a97e89f4eb69f9 Merge pull request #4 from CodexCoder21Organization/wip/LH7-download-buffer
+0208d897da89515a69c3b57ecd37145cd0d80b30 Make the download CPU regression discriminate on hosts where the defect costs about 3x
+363be8202ff4da7425b87a90e6c8e5634895ed74 Verify the isolated release against deployed class files
+2edaf03e454dc40984b561360f4c1faa86cac503 Record the deployed-source release recipe
+46ec47631209f361839dc375aba52eb77e737a06 Preserve deployed cache behavior in the buffer-only artifact
+3898aa349eacb7e7ee32224235f03cacdbf28c89 Run the download CPU regression in its own C1 JVM
+e447e1405be3dd13c57b58d1147fb668965f3931 Record failing and passing public download CPU measurements
+9eeaf7bae3fc18affe70e9dedc4f50f424297b11 Allocate download buffers without generic per-byte initialization
+fc0ec51926cb1483eed810ed9fab390f24e27207 Measure small response download cost through FileCache
+cf70009514020ba51d316b4b53542f6fe4e1da6d Merge pull request #3 from CodexCoder21Organization/add-test-kdocs
+32325851bc4c384fca8a0ea5505f000137e6e9ab Add scaladoc comments to named test blocks
+a48d2beb83f75730af122ca3df463daa8108ec3d Remove Dependabot configuration
+569bd451f2a683bfeb243f3072f94e9f7995e959 Merge branch 'coursier:main' into main
+621a97ff23b93e2f28ed8ef5d162511ae676f3c1 Merge pull request #3488 from scala-steward/update/plexus-archiver-4.10.1
+044620369bc7e63b06fc2b188958dd30cc93cded Merge pull request #3487 from alexarchambault/fix-shading
+c5445398b3be7ea913ca09fe10731a15343c960c Fix Scala dependencies shading
+c92033e5e883a4b0de4b308713d9d01fac7f87a9 Take moduleDeps into account when computing JARs to shade
+1191ffa6c24c29848bbcb9e8874987ec13eb82c7 Better error message when jmods isn't found
+a2c6e96ceac7dee128893b931f0ab317a6a0381a Update jarjar-abrams-core to 1.14.1
+360e18346309e87427d45905bcb2b6a11d80f8dd Validate resulting namespaces in JARs with shading
+0bee2650ff0d993d3e884ac8308463f6283315d4 Clean-up some unused imports in build
+9ad25282fed94f74701175ab16ce417210a92437 Merge pull request #3486 from alexarchambault/fix-corrupted-archive-detection
+1eefdff364135ae07b637bab89011590752474f6 Merge commit '11322118c431548c99a73cf478b33ea59849457e'
+11322118c431548c99a73cf478b33ea59849457e Revert "Resume release"
+0196db0befe1dbe08969f0f927c29bd0b600d25e Merge pull request #3484 from alexarchambault/bump-utest
+4570faa1b9747a8b29edb1cefa522cfa2ad5bb5b Update utest to 0.9.1
+aa461cab8f04b5d5895b996c53787ae182ccf65d Get rid of deprecated utest syntax
+8ee9948884ee17bb0256b6d01280b9baa6c5a292 Update Scala.js to 1.19.0 (#3485)
+6c3bb0e0c8e18603a7ee397d83894229c6bae8f2 Resume release
+3cbf4bba3f531d8df1b89722e8772f9aeec5f79d Fix doc.generate task
+f97fe159ab8343529c4b945f385641ac806efa0c Merge pull request #3483 from alexarchambault/more-not-found-error-recalls
+2c877de98234a818946be88c834193d9f327c72a Update zstd-jni to 1.5.7-4 (#3444)
+b126515f2e019c7c76e67127d78e4975fa213703 Update mdoc to 2.7.2 (#3450)
+5ba3bf0ad640c94c623c71410d63adeef4ef29e8 Check for the integrity of archives before attempting to extract them (#3482)
+de0d81e1b7bde015a0c239c201f2e62ccf40d92c Recall more not-found errors from cache
+ae07400ae2fbff1d4c5ff041c9c336aa01935d17 Add --reference-url option to 'cs get' command

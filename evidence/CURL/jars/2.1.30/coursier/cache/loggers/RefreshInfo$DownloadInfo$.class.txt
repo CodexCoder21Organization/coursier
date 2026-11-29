@@ -1,0 +1,60 @@
+Compiled from "RefreshInfo.scala"
+public class coursier.cache.loggers.RefreshInfo$DownloadInfo$ implements java.io.Serializable {
+  public static final coursier.cache.loggers.RefreshInfo$DownloadInfo$ MODULE$;
+    descriptor: Lcoursier/cache/loggers/RefreshInfo$DownloadInfo$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo$
+       3: dup
+       4: invokespecial #20                 // Method "<init>":()V
+       7: putstatic     #22                 // Field MODULE$:Lcoursier/cache/loggers/RefreshInfo$DownloadInfo$;
+      10: return
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo apply(long, long, scala.Option<java.lang.Object>, long, boolean, boolean);
+    descriptor: (JJLscala/Option;JZZ)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+    Code:
+       0: new           #9                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+       3: dup
+       4: lload_1
+       5: lload_3
+       6: aload         5
+       8: lload         6
+      10: iload         8
+      12: iload         9
+      14: iconst_1
+      15: invokespecial #34                 // Method coursier/cache/loggers/RefreshInfo$DownloadInfo."<init>":(JJLscala/Option;JZZZ)V
+      18: areturn
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo apply(long, long, scala.Option<java.lang.Object>, long, boolean, boolean, boolean);
+    descriptor: (JJLscala/Option;JZZZ)Lcoursier/cache/loggers/RefreshInfo$DownloadInfo;
+    Code:
+       0: new           #9                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo
+       3: dup
+       4: lload_1
+       5: lload_3
+       6: aload         5
+       8: lload         6
+      10: iload         8
+      12: iload         9
+      14: iload         10
+      16: invokespecial #34                 // Method coursier/cache/loggers/RefreshInfo$DownloadInfo."<init>":(JJLscala/Option;JZZZ)V
+      19: areturn
+
+  private java.lang.Object writeReplace();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: new           #45                 // class scala/runtime/ModuleSerializationProxy
+       3: dup
+       4: ldc           #2                  // class coursier/cache/loggers/RefreshInfo$DownloadInfo$
+       6: invokespecial #48                 // Method scala/runtime/ModuleSerializationProxy."<init>":(Ljava/lang/Class;)V
+       9: areturn
+
+  public coursier.cache.loggers.RefreshInfo$DownloadInfo$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #49                 // Method java/lang/Object."<init>":()V
+       4: return
+}

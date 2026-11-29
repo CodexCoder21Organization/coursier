@@ -1,0 +1,24 @@
+Compiled from "ArtifactError.scala"
+public final class coursier.cache.ArtifactError$ForbiddenChangingArtifact extends coursier.cache.ArtifactError {
+  private final java.lang.String url;
+    descriptor: Ljava/lang/String;
+
+  public java.lang.String url();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: getfield      #11                 // Field url:Ljava/lang/String;
+       4: areturn
+
+  public coursier.cache.ArtifactError$ForbiddenChangingArtifact(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #11                 // Field url:Ljava/lang/String;
+       5: aload_0
+       6: ldc           #17                 // String changing artifact found
+       8: aload_1
+       9: invokespecial #20                 // Method coursier/cache/ArtifactError."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      12: return
+}

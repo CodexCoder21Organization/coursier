@@ -1,0 +1,31 @@
+Compiled from "ArtifactError.scala"
+public final class coursier.cache.ArtifactError$ChecksumErrors extends coursier.cache.ArtifactError {
+  private final scala.collection.immutable.Seq<scala.Tuple2<java.lang.String, java.lang.String>> errors;
+    descriptor: Lscala/collection/immutable/Seq;
+
+  public scala.collection.immutable.Seq<scala.Tuple2<java.lang.String, java.lang.String>> errors();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: aload_0
+       1: getfield      #15                 // Field errors:Lscala/collection/immutable/Seq;
+       4: areturn
+
+  public coursier.cache.ArtifactError$ChecksumErrors(scala.collection.immutable.Seq<scala.Tuple2<java.lang.String, java.lang.String>>);
+    descriptor: (Lscala/collection/immutable/Seq;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #15                 // Field errors:Lscala/collection/immutable/Seq;
+       5: aload_0
+       6: ldc           #22                 // String checksum errors
+       8: aload_1
+       9: new           #8                  // class coursier/cache/ArtifactError$ChecksumErrors$$anonfun$$lessinit$greater$3
+      12: dup
+      13: invokespecial #25                 // Method coursier/cache/ArtifactError$ChecksumErrors$$anonfun$$lessinit$greater$3."<init>":()V
+      16: invokeinterface #31,  2           // InterfaceMethod scala/collection/immutable/Seq.map:(Lscala/Function1;)Ljava/lang/Object;
+      21: checkcast     #33                 // class scala/collection/IterableOnceOps
+      24: ldc           #35                 // String ,
+      26: invokeinterface #39,  2           // InterfaceMethod scala/collection/IterableOnceOps.mkString:(Ljava/lang/String;)Ljava/lang/String;
+      31: invokespecial #42                 // Method coursier/cache/ArtifactError."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      34: return
+}

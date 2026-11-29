@@ -1,0 +1,97 @@
+Compiled from "ConnectionBuilder.scala"
+public final class coursier.cache.ConnectionBuilder$ implements java.io.Serializable {
+  public static final coursier.cache.ConnectionBuilder$ MODULE$;
+    descriptor: Lcoursier/cache/ConnectionBuilder$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/ConnectionBuilder$
+       3: dup
+       4: invokespecial #14                 // Method "<init>":()V
+       7: putstatic     #16                 // Field MODULE$:Lcoursier/cache/ConnectionBuilder$;
+      10: return
+
+  public coursier.cache.ConnectionBuilder apply(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lcoursier/cache/ConnectionBuilder;
+    Code:
+       0: new           #21                 // class coursier/cache/ConnectionBuilder
+       3: dup
+       4: aload_1
+       5: getstatic     #26                 // Field scala/None$.MODULE$:Lscala/None$;
+       8: lconst_0
+       9: iconst_0
+      10: iconst_0
+      11: getstatic     #31                 // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      14: getstatic     #26                 // Field scala/None$.MODULE$:Lscala/None$;
+      17: getstatic     #26                 // Field scala/None$.MODULE$:Lscala/None$;
+      20: ldc           #33                 // String GET
+      22: new           #35                 // class scala/Some
+      25: dup
+      26: bipush        20
+      28: invokestatic  #41                 // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+      31: invokespecial #44                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      34: getstatic     #26                 // Field scala/None$.MODULE$:Lscala/None$;
+      37: getstatic     #31                 // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      40: getstatic     #26                 // Field scala/None$.MODULE$:Lscala/None$;
+      43: invokespecial #47                 // Method coursier/cache/ConnectionBuilder."<init>":(Ljava/lang/String;Lscala/Option;JZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/collection/immutable/Seq;Lscala/Option;)V
+      46: areturn
+
+  public coursier.cache.ConnectionBuilder apply(java.lang.String, scala.Option<coursier.core.Authentication>, long, boolean, boolean, scala.collection.immutable.Seq<coursier.credentials.DirectCredentials>, scala.Option<javax.net.ssl.SSLSocketFactory>, scala.Option<javax.net.ssl.HostnameVerifier>, java.lang.String, scala.Option<java.lang.Object>, scala.Option<java.net.Proxy>);
+    descriptor: (Ljava/lang/String;Lscala/Option;JZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+    Code:
+       0: new           #21                 // class coursier/cache/ConnectionBuilder
+       3: dup
+       4: aload_1
+       5: aload_2
+       6: lload_3
+       7: iload         5
+       9: iload         6
+      11: aload         7
+      13: aload         8
+      15: aload         9
+      17: aload         10
+      19: aload         11
+      21: aload         12
+      23: getstatic     #31                 // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      26: getstatic     #26                 // Field scala/None$.MODULE$:Lscala/None$;
+      29: invokespecial #47                 // Method coursier/cache/ConnectionBuilder."<init>":(Ljava/lang/String;Lscala/Option;JZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/collection/immutable/Seq;Lscala/Option;)V
+      32: areturn
+
+  public coursier.cache.ConnectionBuilder apply(java.lang.String, scala.Option<coursier.core.Authentication>, long, boolean, boolean, scala.collection.immutable.Seq<coursier.credentials.DirectCredentials>, scala.Option<javax.net.ssl.SSLSocketFactory>, scala.Option<javax.net.ssl.HostnameVerifier>, java.lang.String, scala.Option<java.lang.Object>, scala.Option<java.net.Proxy>, scala.collection.immutable.Seq<java.lang.ClassLoader>, scala.Option<java.net.URLStreamHandlerFactory>);
+    descriptor: (Ljava/lang/String;Lscala/Option;JZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/collection/immutable/Seq;Lscala/Option;)Lcoursier/cache/ConnectionBuilder;
+    Code:
+       0: new           #21                 // class coursier/cache/ConnectionBuilder
+       3: dup
+       4: aload_1
+       5: aload_2
+       6: lload_3
+       7: iload         5
+       9: iload         6
+      11: aload         7
+      13: aload         8
+      15: aload         9
+      17: aload         10
+      19: aload         11
+      21: aload         12
+      23: aload         13
+      25: aload         14
+      27: invokespecial #47                 // Method coursier/cache/ConnectionBuilder."<init>":(Ljava/lang/String;Lscala/Option;JZZLscala/collection/immutable/Seq;Lscala/Option;Lscala/Option;Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/collection/immutable/Seq;Lscala/Option;)V
+      30: areturn
+
+  private java.lang.Object writeReplace();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: new           #73                 // class scala/runtime/ModuleSerializationProxy
+       3: dup
+       4: ldc           #2                  // class coursier/cache/ConnectionBuilder$
+       6: invokespecial #76                 // Method scala/runtime/ModuleSerializationProxy."<init>":(Ljava/lang/Class;)V
+       9: areturn
+
+  private coursier.cache.ConnectionBuilder$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #77                 // Method java/lang/Object."<init>":()V
+       4: return
+}

@@ -1,0 +1,100 @@
+Compiled from "ArtifactError.scala"
+public final class coursier.cache.ArtifactError$WrongChecksum extends coursier.cache.ArtifactError {
+  private final java.lang.String sumType;
+    descriptor: Ljava/lang/String;
+
+  private final java.lang.String got;
+    descriptor: Ljava/lang/String;
+
+  private final java.lang.String expected;
+    descriptor: Ljava/lang/String;
+
+  private final java.lang.String file;
+    descriptor: Ljava/lang/String;
+
+  private final java.lang.String sumFile;
+    descriptor: Ljava/lang/String;
+
+  public java.lang.String sumType();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: getfield      #15                 // Field sumType:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String got();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: getfield      #19                 // Field got:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String expected();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: getfield      #21                 // Field expected:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String file();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: getfield      #23                 // Field file:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String sumFile();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: getfield      #25                 // Field sumFile:Ljava/lang/String;
+       4: areturn
+
+  public coursier.cache.ArtifactError$WrongChecksum(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #15                 // Field sumType:Ljava/lang/String;
+       5: aload_0
+       6: aload_2
+       7: putfield      #19                 // Field got:Ljava/lang/String;
+      10: aload_0
+      11: aload_3
+      12: putfield      #21                 // Field expected:Ljava/lang/String;
+      15: aload_0
+      16: aload         4
+      18: putfield      #23                 // Field file:Ljava/lang/String;
+      21: aload_0
+      22: aload         5
+      24: putfield      #25                 // Field sumFile:Ljava/lang/String;
+      27: aload_0
+      28: ldc           #29                 // String wrong checksum
+      30: new           #31                 // class java/lang/StringBuilder
+      33: dup
+      34: ldc           #32                 // int 23
+      36: invokespecial #35                 // Method java/lang/StringBuilder."<init>":(I)V
+      39: aload         4
+      41: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      44: ldc           #41                 // String  (expected
+      46: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      49: aload_1
+      50: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      53: ldc           #43                 // String
+      55: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      58: aload_3
+      59: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      62: ldc           #45                 // String  in
+      64: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      67: aload         5
+      69: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      72: ldc           #47                 // String , got
+      74: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      77: aload_2
+      78: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      81: ldc           #49                 // String )
+      83: invokevirtual #39                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      86: invokevirtual #52                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      89: invokespecial #55                 // Method coursier/cache/ArtifactError."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      92: return
+}

@@ -1,0 +1,21 @@
+Compiled from "Cache.scala"
+public final class coursier.cache.Cache$ extends coursier.cache.PlatformCacheCompanion {
+  public static final coursier.cache.Cache$ MODULE$;
+    descriptor: Lcoursier/cache/Cache$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/Cache$
+       3: dup
+       4: invokespecial #12                 // Method "<init>":()V
+       7: putstatic     #14                 // Field MODULE$:Lcoursier/cache/Cache$;
+      10: return
+
+  private coursier.cache.Cache$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #15                 // Method coursier/cache/PlatformCacheCompanion."<init>":()V
+       4: return
+}

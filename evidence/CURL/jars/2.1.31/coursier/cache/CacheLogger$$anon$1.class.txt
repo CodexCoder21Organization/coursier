@@ -1,0 +1,172 @@
+Compiled from "CacheLogger.scala"
+public final class coursier.cache.CacheLogger$$anon$1 implements coursier.cache.CacheLogger {
+  public void foundLocally(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #22                 // InterfaceMethod coursier/cache/CacheLogger.foundLocally$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;)V
+       5: return
+
+  public void checkingArtifact(java.lang.String, coursier.util.Artifact);
+    descriptor: (Ljava/lang/String;Lcoursier/util/Artifact;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #32                 // InterfaceMethod coursier/cache/CacheLogger.checkingArtifact$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;Lcoursier/util/Artifact;)V
+       6: return
+
+  public void downloadingArtifact(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #37                 // InterfaceMethod coursier/cache/CacheLogger.downloadingArtifact$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;)V
+       5: return
+
+  public void downloadingArtifact(java.lang.String, coursier.util.Artifact);
+    descriptor: (Ljava/lang/String;Lcoursier/util/Artifact;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #39                 // InterfaceMethod coursier/cache/CacheLogger.downloadingArtifact$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;Lcoursier/util/Artifact;)V
+       6: return
+
+  public void downloadProgress(java.lang.String, long);
+    descriptor: (Ljava/lang/String;J)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: lload_2
+       3: invokestatic  #46                 // InterfaceMethod coursier/cache/CacheLogger.downloadProgress$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;J)V
+       6: return
+
+  public void downloadedArtifact(java.lang.String, boolean);
+    descriptor: (Ljava/lang/String;Z)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokestatic  #54                 // InterfaceMethod coursier/cache/CacheLogger.downloadedArtifact$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;Z)V
+       6: return
+
+  public void checkingUpdates(java.lang.String, scala.Option<java.lang.Object>);
+    descriptor: (Ljava/lang/String;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #63                 // InterfaceMethod coursier/cache/CacheLogger.checkingUpdates$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;Lscala/Option;)V
+       6: return
+
+  public void checkingUpdatesResult(java.lang.String, scala.Option<java.lang.Object>, scala.Option<java.lang.Object>);
+    descriptor: (Ljava/lang/String;Lscala/Option;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: invokestatic  #72                 // InterfaceMethod coursier/cache/CacheLogger.checkingUpdatesResult$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;Lscala/Option;Lscala/Option;)V
+       7: return
+
+  public void downloadLength(java.lang.String, long, long, boolean);
+    descriptor: (Ljava/lang/String;JJZ)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: lload_2
+       3: lload         4
+       5: iload         6
+       7: invokestatic  #81                 // InterfaceMethod coursier/cache/CacheLogger.downloadLength$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;JJZ)V
+      10: return
+
+  public void gettingLength(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #85                 // InterfaceMethod coursier/cache/CacheLogger.gettingLength$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;)V
+       5: return
+
+  public void gettingLengthResult(java.lang.String, scala.Option<java.lang.Object>);
+    descriptor: (Ljava/lang/String;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #90                 // InterfaceMethod coursier/cache/CacheLogger.gettingLengthResult$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;Lscala/Option;)V
+       6: return
+
+  public void removedCorruptFile(java.lang.String, scala.Option<java.lang.String>);
+    descriptor: (Ljava/lang/String;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #96                 // InterfaceMethod coursier/cache/CacheLogger.removedCorruptFile$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;Lscala/Option;)V
+       6: return
+
+  public void pickedModuleVersion(java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #104                // InterfaceMethod coursier/cache/CacheLogger.pickedModuleVersion$:(Lcoursier/cache/CacheLogger;Ljava/lang/String;Ljava/lang/String;)V
+       6: return
+
+  public void init(scala.Option<java.lang.Object>);
+    descriptor: (Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #112                // InterfaceMethod coursier/cache/CacheLogger.init$:(Lcoursier/cache/CacheLogger;Lscala/Option;)V
+       5: return
+
+  public scala.Option<java.lang.Object> init$default$1();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokestatic  #119                // InterfaceMethod coursier/cache/CacheLogger.init$default$1$:(Lcoursier/cache/CacheLogger;)Lscala/Option;
+       4: areturn
+
+  public void stop();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokestatic  #125                // InterfaceMethod coursier/cache/CacheLogger.stop$:(Lcoursier/cache/CacheLogger;)V
+       4: return
+
+  public void checkInitialized();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokestatic  #129                // InterfaceMethod coursier/cache/CacheLogger.checkInitialized$:(Lcoursier/cache/CacheLogger;)V
+       4: return
+
+  public final <T> T use(scala.Function0<T>);
+    descriptor: (Lscala/Function0;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #137                // InterfaceMethod coursier/cache/CacheLogger.use$:(Lcoursier/cache/CacheLogger;Lscala/Function0;)Ljava/lang/Object;
+       5: areturn
+
+  public final <T> coursier.cache.CacheLogger$Using<T> using();
+    descriptor: ()Lcoursier/cache/CacheLogger$Using;
+    Code:
+       0: aload_0
+       1: invokestatic  #145                // InterfaceMethod coursier/cache/CacheLogger.using$:(Lcoursier/cache/CacheLogger;)Lcoursier/cache/CacheLogger$Using;
+       4: areturn
+
+  public coursier.cache.CacheLogger$$anon$1();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #148                // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: invokestatic  #151                // InterfaceMethod coursier/cache/CacheLogger.$init$:(Lcoursier/cache/CacheLogger;)V
+       8: return
+}

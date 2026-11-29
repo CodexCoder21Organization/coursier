@@ -1,0 +1,171 @@
+Downloading mill 0.12.15 from https://repo1.maven.org/maven2/com/lihaoyi/mill-dist/0.12.15/mill-dist-0.12.15.exe ...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  1 72.6M    1  768k    0     0  1315k      0  0:00:56 --:--:--  0:00:56 1315k  5 72.6M    5 4079k    0     0  2634k      0  0:00:28  0:00:01  0:00:27 2633k 13 72.6M   13  9.7M    0     0  3911k      0  0:00:19  0:00:02  0:00:17 3911k 23 72.6M   23 16.7M    0     0  4850k      0  0:00:15  0:00:03  0:00:12 4850k 32 72.6M   32 23.5M    0     0  5291k      0  0:00:14  0:00:04  0:00:10 5291k 40 72.6M   40 29.1M    0     0  5384k      0  0:00:13  0:00:05  0:00:08 5862k 47 72.6M   47 34.1M    0     0  5348k      0  0:00:13  0:00:06  0:00:07 6190k 53 72.6M   53 38.8M    0     0  5266k      0  0:00:14  0:00:07  0:00:07 5962k 60 72.6M   60 43.9M    0     0  5253k      0  0:00:14  0:00:08  0:00:06 5537k 68 72.6M   68 49.7M    0     0  5335k      0  0:00:13  0:00:09  0:00:04 5374k 76 72.6M   76 55.3M    0     0  5364k      0  0:00:13  0:00:10  0:00:03 5342k 83 72.6M   83 60.3M    0     0  5351k      0  0:00:13  0:00:11  0:00:02 5354k 91 72.6M   91 66.3M    0     0  5411k      0  0:00:13  0:00:12  0:00:01 5629k 97 72.6M   97 70.5M    0     0  5337k      0  0:00:13  0:00:13 --:--:-- 5482k100 72.6M  100 72.6M    0     0  5347k      0  0:00:13  0:00:13 --:--:-- 5374k
+[mill-build/build.mill] [info] compiling 1 Scala source to /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/out/mill-build/mill-build/compile.dest/classes ...
+[mill-build/build.mill] [info] done compiling
+[build.mill] [info] compiling 41 Scala sources to /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/out/mill-build/compile.dest/classes ...
+[build.mill] [warn] /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/mill-build/src/coursierbuild/Shading.scala:83:39: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill] [warn]   def manifest: T[JarManifest] = Task {
+[build.mill] [warn]                                       ^
+[build.mill] [warn] /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/mill-build/src/coursierbuild/Workers.scala:18:29: constructor URL in class URL is deprecated (since 20)
+[build.mill] [warn]       val url0            = new java.net.URL(s"$url/health-check")
+[build.mill] [warn]                             ^
+[build.mill] [warn] /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/mill-build/src/coursierbuild/Workers.scala:90:29: constructor URL in class URL is deprecated (since 20)
+[build.mill] [warn]       val url0            = new java.net.URL(s"$url/com/abc/test/0.1/test-0.1.pom.sha1")
+[build.mill] [warn]                             ^
+[build.mill] [warn] /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/build.mill:846:23: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill] [warn]   def manifest = Task {
+[build.mill] [warn]                       ^
+[build.mill] [warn] four warnings found
+[build.mill] [info] done compiling
+Downloaded 1 missing file(s) / 76
+Downloaded 2 missing file(s) / 76
+Downloaded 3 missing file(s) / 76
+Downloaded 4 missing file(s) / 76
+Downloaded 5 missing file(s) / 76
+Downloaded 6 missing file(s) / 76
+Downloaded 7 missing file(s) / 76
+Downloaded 8 missing file(s) / 76
+Downloaded 9 missing file(s) / 76
+Downloaded 10 missing file(s) / 76
+Downloaded 11 missing file(s) / 76
+Downloaded 12 missing file(s) / 76
+Downloaded 13 missing file(s) / 76
+Downloaded 14 missing file(s) / 76
+Downloaded 15 missing file(s) / 76
+Downloaded 16 missing file(s) / 76
+Downloaded 17 missing file(s) / 76
+Downloaded 18 missing file(s) / 76
+Downloaded 19 missing file(s) / 76
+Downloaded 20 missing file(s) / 76
+Downloaded 21 missing file(s) / 76
+Downloaded 22 missing file(s) / 76
+Downloaded 23 missing file(s) / 76
+Downloaded 24 missing file(s) / 76
+Downloaded 25 missing file(s) / 76
+Downloaded 26 missing file(s) / 76
+Downloaded 27 missing file(s) / 76
+Downloaded 28 missing file(s) / 76
+Downloaded 29 missing file(s) / 76
+Downloaded 30 missing file(s) / 76
+Downloaded 31 missing file(s) / 76
+Downloaded 32 missing file(s) / 76
+Downloaded 33 missing file(s) / 76
+Downloaded 34 missing file(s) / 76
+Downloaded 35 missing file(s) / 76
+Downloaded 36 missing file(s) / 76
+Downloaded 37 missing file(s) / 76
+Downloaded 38 missing file(s) / 76
+Downloaded 39 missing file(s) / 76
+Downloaded 40 missing file(s) / 76
+Downloaded 41 missing file(s) / 76
+Downloaded 42 missing file(s) / 76
+Downloaded 43 missing file(s) / 76
+Downloaded 44 missing file(s) / 76
+Downloaded 45 missing file(s) / 76
+Downloaded 46 missing file(s) / 76
+Downloaded 47 missing file(s) / 76
+Downloaded 48 missing file(s) / 76
+Downloaded 49 missing file(s) / 76
+Downloaded 50 missing file(s) / 76
+Downloaded 51 missing file(s) / 76
+Downloaded 52 missing file(s) / 76
+Downloaded 53 missing file(s) / 76
+Downloaded 54 missing file(s) / 76
+Downloaded 55 missing file(s) / 76
+Downloaded 56 missing file(s) / 76
+Downloaded 57 missing file(s) / 76
+Downloaded 58 missing file(s) / 76
+Downloaded 59 missing file(s) / 76
+Downloaded 60 missing file(s) / 76
+Downloaded 61 missing file(s) / 76
+Downloaded 62 missing file(s) / 76
+Downloaded 63 missing file(s) / 76
+Downloaded 64 missing file(s) / 76
+Downloaded 65 missing file(s) / 76
+Downloaded 66 missing file(s) / 76
+Downloaded 67 missing file(s) / 76
+Downloaded 68 missing file(s) / 76
+Downloaded 69 missing file(s) / 76
+Downloaded 70 missing file(s) / 76
+Downloaded 71 missing file(s) / 76
+Downloaded 72 missing file(s) / 76
+Downloaded 73 missing file(s) / 76
+Downloaded 74 missing file(s) / 76
+Downloaded 75 missing file(s) / 76
+Downloaded 76 missing file(s) / 76
+Downloading https://github.com/coursier/jvm-index/raw/master/index.json
+Downloaded https://github.com/coursier/jvm-index/raw/master/index.json
+Downloading https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+Still downloading:
+https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (16.13 %, 16564224 / 102672241)
+
+Still downloading:
+https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (25.67 %, 26361070 / 102672241)
+
+Still downloading:
+https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (33.76 %, 34665983 / 102672241)
+
+Still downloading:
+https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (45.39 %, 46606144 / 102672241)
+
+Still downloading:
+https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (55.35 %, 56829760 / 102672241)
+
+Still downloading:
+https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (70.88 %, 72777728 / 102672241)
+
+Still downloading:
+https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (83.60 %, 85835657 / 102672241)
+
+Still downloading:
+https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (88.59 %, 90961408 / 102672241)
+
+Still downloading:
+https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (92.76 %, 95237440 / 102672241)
+
+Still downloading:
+https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (97.59 %, 100201792 / 102672241)
+
+Downloaded https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+Compiling compiler interface...
+[info] compiling 16 Scala sources to /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/out/util/jvm/2.13.16/compile.dest/classes ...
+[info] done compiling
+[info] compiling 5 Java sources to /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/out/paths/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[info] compiling 1 Java source to /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/out/cache-util/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[info] compiling 43 Scala sources and 1 Java source to /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/out/cache/jvm/2.13.16/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[info] compiling 1 Scala source to /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/out/custom-protocol-for-test/compile.dest/classes ...
+[info] done compiling
+[info] compiling 18 Scala sources and 1 Java source to /home/leslie/.claude/lane-scratch-kc1126/work/CURL/workspace/coursier/out/cache/jvm/2.13.16/test/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+-------------------------------- Running Tests --------------------------------
+[31mX[39m coursier.cache.ProtocolHandlerFactoryTests.declining custom factory uses discovered handler [2m145ms[0m 
+  [91m[4mutest.AssertionError[39m[24m: assert(result.isRight)
+  [36mresult[39m: [32mEither[39m[[32mArtifactError[39m, [32mjava[39m.[32mio[39m.[32mFile[39m] = [33mLeft[39m(
+    value = coursier.cache.ArtifactError$DownloadError: download error: Caught java.net.MalformedURLException (unknown protocol: curlfixture) while downloading curlfixture:/tmp/protocol-handler-factory-13850887071559431938/discovered%20artifact.bin. Visit https://get-coursier.io/docs/extra.html#extra-protocols to learn how to handle custom protocols.
+  )
+    [31mutest.asserts.Asserts$.[91massertImpl[39m([91mAsserts.scala[39m:[91m30[39m)
+    [31mcoursier.cache.ProtocolHandlerFactoryTests$.[91mcheck$1[39m([91mProtocolHandlerFactoryTests.scala[39m:[91m43[39m)
+    [31mcoursier.cache.ProtocolHandlerFactoryTests$.[91m$anonfun$tests$9[39m([91mProtocolHandlerFactoryTests.scala[39m:[91m58[39m)
+[32m+[39m coursier.cache.ProtocolHandlerFactoryTests.accepting custom factory wins over discovered handler [2m29ms[0m  
+[32m+[39m coursier.cache.ProtocolHandlerFactoryTests.discovered handler works without custom factory [2m5ms[0m  
+Tests: 3, Passed: 2, Failed: 1
+1 tasks failed
+cache.jvm[2.13.16].test.testOnly 1 tests failed: 
+  coursier.cache.ProtocolHandlerFactoryTests coursier.cache.ProtocolHandlerFactoryTests.declining custom factory uses discovered handler

@@ -1,0 +1,52 @@
+Compiled from "Downloader.scala"
+public class coursier.cache.internal.Downloader$UnknownProtocol$ {
+  public static final coursier.cache.internal.Downloader$UnknownProtocol$ MODULE$;
+    descriptor: Lcoursier/cache/internal/Downloader$UnknownProtocol$;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/internal/Downloader$UnknownProtocol$
+       3: dup
+       4: invokespecial #15                 // Method "<init>":()V
+       7: putstatic     #17                 // Field MODULE$:Lcoursier/cache/internal/Downloader$UnknownProtocol$;
+      10: return
+
+  public scala.Option<scala.Tuple2<java.net.MalformedURLException, java.lang.String>> unapply(java.lang.Throwable);
+    descriptor: (Ljava/lang/Throwable;)Lscala/Option;
+    Code:
+       0: aload_1
+       1: astore_3
+       2: aload_3
+       3: instanceof    #23                 // class java/net/MalformedURLException
+       6: ifeq          53
+       9: aload_3
+      10: checkcast     #23                 // class java/net/MalformedURLException
+      13: astore        4
+      15: aload         4
+      17: invokevirtual #27                 // Method java/net/MalformedURLException.getMessage:()Ljava/lang/String;
+      20: ldc           #29                 // String unknown protocol:
+      22: invokevirtual #35                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      25: ifeq          50
+      28: new           #37                 // class scala/Some
+      31: dup
+      32: new           #39                 // class scala/Tuple2
+      35: dup
+      36: aload         4
+      38: aload         4
+      40: invokevirtual #27                 // Method java/net/MalformedURLException.getMessage:()Ljava/lang/String;
+      43: invokespecial #42                 // Method scala/Tuple2."<init>":(Ljava/lang/Object;Ljava/lang/Object;)V
+      46: invokespecial #45                 // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      49: areturn
+      50: goto          56
+      53: goto          56
+      56: getstatic     #50                 // Field scala/None$.MODULE$:Lscala/None$;
+      59: areturn
+
+  public coursier.cache.internal.Downloader$UnknownProtocol$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #55                 // Method java/lang/Object."<init>":()V
+       4: return
+}

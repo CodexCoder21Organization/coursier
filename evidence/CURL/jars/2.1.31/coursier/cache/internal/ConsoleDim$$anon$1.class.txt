@@ -1,0 +1,43 @@
+Compiled from "ConsoleDim.scala"
+public final class coursier.cache.internal.ConsoleDim$$anon$1 implements java.lang.Runnable {
+  private final coursier.cache.internal.ConsoleDim $outer;
+    descriptor: Lcoursier/cache/internal/ConsoleDim;
+
+  public void run();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: getfield      #17                 // Field $outer:Lcoursier/cache/internal/ConsoleDim;
+       4: invokevirtual #21                 // Method coursier/cache/internal/ConsoleDim.coursier$cache$internal$ConsoleDim$$lock:()Ljava/lang/Object;
+       7: dup
+       8: astore_1
+       9: monitorenter
+      10: aload_0
+      11: getfield      #17                 // Field $outer:Lcoursier/cache/internal/ConsoleDim;
+      14: getstatic     #27                 // Field scala/None$.MODULE$:Lscala/None$;
+      17: invokevirtual #31                 // Method coursier/cache/internal/ConsoleDim.coursier$cache$internal$ConsoleDim$$dimsOpt_$eq:(Lscala/Option;)V
+      20: aload_1
+      21: monitorexit
+      22: goto          28
+      25: aload_1
+      26: monitorexit
+      27: athrow
+      28: return
+    Exception table:
+       from    to  target type
+          10    20    25   any
+
+  public coursier.cache.internal.ConsoleDim$$anon$1(coursier.cache.internal.ConsoleDim);
+    descriptor: (Lcoursier/cache/internal/ConsoleDim;)V
+    Code:
+       0: aload_1
+       1: ifnonnull     6
+       4: aconst_null
+       5: athrow
+       6: aload_0
+       7: aload_1
+       8: putfield      #17                 // Field $outer:Lcoursier/cache/internal/ConsoleDim;
+      11: aload_0
+      12: invokespecial #39                 // Method java/lang/Object."<init>":()V
+      15: return
+}

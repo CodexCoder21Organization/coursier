@@ -1,0 +1,24 @@
+Compiled from "FileCache.scala"
+public final class coursier.cache.FileCache$$anon$1 implements java.io.FilenameFilter {
+  private final java.lang.String prefix$1;
+    descriptor: Ljava/lang/String;
+
+  public boolean accept(java.io.File, java.lang.String);
+    descriptor: (Ljava/io/File;Ljava/lang/String;)Z
+    Code:
+       0: aload_2
+       1: aload_0
+       2: getfield      #20                 // Field prefix$1:Ljava/lang/String;
+       5: invokevirtual #26                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+       8: ireturn
+
+  public coursier.cache.FileCache$$anon$1(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #20                 // Field prefix$1:Ljava/lang/String;
+       5: aload_0
+       6: invokespecial #34                 // Method java/lang/Object."<init>":()V
+       9: return
+}

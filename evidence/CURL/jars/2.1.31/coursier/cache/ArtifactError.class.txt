@@ -1,0 +1,96 @@
+Compiled from "ArtifactError.scala"
+public abstract class coursier.cache.ArtifactError extends java.lang.Exception {
+  private final java.lang.String type;
+    descriptor: Ljava/lang/String;
+
+  private final java.lang.String message;
+    descriptor: Ljava/lang/String;
+
+  public java.lang.String type();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: getfield      #62                 // Field type:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String message();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: getfield      #66                 // Field message:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String describe();
+    descriptor: ()Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: invokevirtual #70                 // Method getMessage:()Ljava/lang/String;
+       4: areturn
+
+  public final boolean notFound();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: instanceof    #40                 // class coursier/cache/ArtifactError$NotFound
+       6: ifeq          11
+       9: iconst_1
+      10: ireturn
+      11: goto          14
+      14: iconst_0
+      15: ireturn
+
+  public final boolean forbidden();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: instanceof    #28                 // class coursier/cache/ArtifactError$Forbidden
+       6: ifeq          11
+       9: iconst_1
+      10: ireturn
+      11: goto          14
+      14: iconst_0
+      15: ireturn
+
+  public coursier.cache.ArtifactError(java.lang.String, java.lang.String, scala.Option<java.lang.Throwable>);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #62                 // Field type:Ljava/lang/String;
+       5: aload_0
+       6: aload_2
+       7: putfield      #66                 // Field message:Ljava/lang/String;
+      10: aload_0
+      11: new           #79                 // class java/lang/StringBuilder
+      14: dup
+      15: ldc           #80                 // int 2
+      17: invokespecial #83                 // Method java/lang/StringBuilder."<init>":(I)V
+      20: aload_1
+      21: invokevirtual #87                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      24: ldc           #89                 // String :
+      26: invokevirtual #87                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      29: aload_2
+      30: invokevirtual #87                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      33: invokevirtual #92                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      36: aload_3
+      37: getstatic     #98                 // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+      40: invokevirtual #102                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      43: invokevirtual #108                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      46: checkcast     #110                // class java/lang/Throwable
+      49: invokespecial #113                // Method java/lang/Exception."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+      52: return
+
+  public coursier.cache.ArtifactError(java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: getstatic     #120                // Field scala/None$.MODULE$:Lscala/None$;
+       6: invokespecial #122                // Method "<init>":(Ljava/lang/String;Ljava/lang/String;Lscala/Option;)V
+       9: return
+}

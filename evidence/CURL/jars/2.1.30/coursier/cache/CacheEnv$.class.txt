@@ -1,0 +1,1023 @@
+Compiled from "CacheEnv.scala"
+public final class coursier.cache.CacheEnv$ {
+  public static final coursier.cache.CacheEnv$ MODULE$;
+    descriptor: Lcoursier/cache/CacheEnv$;
+
+  private static final coursier.util.EnvEntry cache;
+    descriptor: Lcoursier/util/EnvEntry;
+
+  private static final coursier.util.EnvEntry archiveCache;
+    descriptor: Lcoursier/util/EnvEntry;
+
+  private static final coursier.util.EnvEntry credentials;
+    descriptor: Lcoursier/util/EnvEntry;
+
+  private static final coursier.util.EnvEntry scalaCliConfig;
+    descriptor: Lcoursier/util/EnvEntry;
+
+  private static final coursier.util.EnvEntry ttl;
+    descriptor: Lcoursier/util/EnvEntry;
+
+  private static final coursier.util.EnvEntry cachePolicy;
+    descriptor: Lcoursier/util/EnvEntry;
+
+  private static final coursier.util.EnvEntry configDir;
+    descriptor: Lcoursier/util/EnvEntry;
+
+  private static final scala.collection.immutable.Seq<coursier.cache.CachePolicy$Mixed> noEnvCachePolicies;
+    descriptor: Lscala/collection/immutable/Seq;
+
+  public static {};
+    descriptor: ()V
+    Code:
+       0: new           #2                  // class coursier/cache/CacheEnv$
+       3: dup
+       4: invokespecial #67                 // Method "<init>":()V
+       7: putstatic     #69                 // Field MODULE$:Lcoursier/cache/CacheEnv$;
+      10: new           #71                 // class coursier/util/EnvEntry
+      13: dup
+      14: ldc           #73                 // String COURSIER_CACHE
+      16: ldc           #75                 // String coursier.cache
+      18: invokespecial #78                 // Method coursier/util/EnvEntry."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      21: putstatic     #80                 // Field cache:Lcoursier/util/EnvEntry;
+      24: new           #71                 // class coursier/util/EnvEntry
+      27: dup
+      28: ldc           #82                 // String COURSIER_ARCHIVE_CACHE
+      30: ldc           #84                 // String coursier.archive.cache
+      32: invokespecial #78                 // Method coursier/util/EnvEntry."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      35: putstatic     #86                 // Field archiveCache:Lcoursier/util/EnvEntry;
+      38: new           #71                 // class coursier/util/EnvEntry
+      41: dup
+      42: ldc           #88                 // String COURSIER_CREDENTIALS
+      44: ldc           #90                 // String coursier.credentials
+      46: invokespecial #78                 // Method coursier/util/EnvEntry."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      49: putstatic     #92                 // Field credentials:Lcoursier/util/EnvEntry;
+      52: new           #71                 // class coursier/util/EnvEntry
+      55: dup
+      56: ldc           #94                 // String SCALA_CLI_CONFIG
+      58: ldc           #96                 // String scala-cli.config
+      60: invokespecial #78                 // Method coursier/util/EnvEntry."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      63: putstatic     #98                 // Field scalaCliConfig:Lcoursier/util/EnvEntry;
+      66: new           #71                 // class coursier/util/EnvEntry
+      69: dup
+      70: ldc           #100                // String COURSIER_TTL
+      72: ldc           #102                // String coursier.ttl
+      74: invokespecial #78                 // Method coursier/util/EnvEntry."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      77: putstatic     #104                // Field ttl:Lcoursier/util/EnvEntry;
+      80: new           #71                 // class coursier/util/EnvEntry
+      83: dup
+      84: ldc           #106                // String COURSIER_MODE
+      86: ldc           #108                // String coursier.mode
+      88: invokespecial #78                 // Method coursier/util/EnvEntry."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      91: putstatic     #110                // Field cachePolicy:Lcoursier/util/EnvEntry;
+      94: new           #71                 // class coursier/util/EnvEntry
+      97: dup
+      98: ldc           #112                // String COURSIER_CONFIG_DIR
+     100: ldc           #114                // String coursier.config-dir
+     102: invokespecial #78                 // Method coursier/util/EnvEntry."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+     105: putstatic     #116                // Field configDir:Lcoursier/util/EnvEntry;
+     108: new           #118                // class scala/collection/immutable/$colon$colon
+     111: dup
+     112: getstatic     #121                // Field coursier/cache/CachePolicy$LocalUpdateChanging$.MODULE$:Lcoursier/cache/CachePolicy$LocalUpdateChanging$;
+     115: new           #118                // class scala/collection/immutable/$colon$colon
+     118: dup
+     119: getstatic     #124                // Field coursier/cache/CachePolicy$FetchMissing$.MODULE$:Lcoursier/cache/CachePolicy$FetchMissing$;
+     122: getstatic     #129                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+     125: invokespecial #132                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+     128: invokespecial #132                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+     131: putstatic     #134                // Field noEnvCachePolicies:Lscala/collection/immutable/Seq;
+     134: return
+
+  public coursier.util.EnvEntry cache();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #80                 // Field cache:Lcoursier/util/EnvEntry;
+       3: areturn
+
+  public coursier.util.EnvEntry archiveCache();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #86                 // Field archiveCache:Lcoursier/util/EnvEntry;
+       3: areturn
+
+  public coursier.util.EnvEntry credentials();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #92                 // Field credentials:Lcoursier/util/EnvEntry;
+       3: areturn
+
+  public coursier.util.EnvEntry scalaCliConfig();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #98                 // Field scalaCliConfig:Lcoursier/util/EnvEntry;
+       3: areturn
+
+  public coursier.util.EnvEntry ttl();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #104                // Field ttl:Lcoursier/util/EnvEntry;
+       3: areturn
+
+  public coursier.util.EnvEntry cachePolicy();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #110                // Field cachePolicy:Lcoursier/util/EnvEntry;
+       3: areturn
+
+  public coursier.util.EnvEntry configDir();
+    descriptor: ()Lcoursier/util/EnvEntry;
+    Code:
+       0: getstatic     #116                // Field configDir:Lcoursier/util/EnvEntry;
+       3: areturn
+
+  public java.nio.file.Path defaultCacheLocation(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Ljava/nio/file/Path;
+    Code:
+       0: aload_1
+       1: invokevirtual #145                // Method coursier/util/EnvValues.env:()Lscala/Option;
+       4: getstatic     #150                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+       7: invokevirtual #154                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      10: invokevirtual #160                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      13: checkcast     #162                // class java/lang/String
+      16: aload_1
+      17: invokevirtual #165                // Method coursier/util/EnvValues.prop:()Lscala/Option;
+      20: getstatic     #150                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+      23: invokevirtual #154                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      26: invokevirtual #160                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      29: checkcast     #162                // class java/lang/String
+      32: ldc           #167                // String v1
+      34: invokestatic  #173                // Method coursier/paths/CoursierPaths.computeCacheDirectoryFrom:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      37: iconst_0
+      38: anewarray     #162                // class java/lang/String
+      41: invokestatic  #179                // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+      44: areturn
+
+  public java.nio.file.Path defaultArchiveCacheLocation(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Ljava/nio/file/Path;
+    Code:
+       0: aload_1
+       1: invokevirtual #145                // Method coursier/util/EnvValues.env:()Lscala/Option;
+       4: getstatic     #150                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+       7: invokevirtual #154                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      10: invokevirtual #160                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      13: checkcast     #162                // class java/lang/String
+      16: aload_1
+      17: invokevirtual #165                // Method coursier/util/EnvValues.prop:()Lscala/Option;
+      20: getstatic     #150                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+      23: invokevirtual #154                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      26: invokevirtual #160                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      29: checkcast     #162                // class java/lang/String
+      32: ldc           #183                // String arc
+      34: invokestatic  #173                // Method coursier/paths/CoursierPaths.computeCacheDirectoryFrom:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      37: iconst_0
+      38: anewarray     #162                // class java/lang/String
+      41: invokestatic  #179                // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+      44: areturn
+
+  private boolean isPropFile(java.lang.String);
+    descriptor: (Ljava/lang/String;)Z
+    Code:
+       0: aload_1
+       1: ldc           #188                // String /
+       3: invokevirtual #191                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+       6: ifne          18
+       9: aload_1
+      10: ldc           #193                // String file:
+      12: invokevirtual #191                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      15: ifeq          22
+      18: iconst_1
+      19: goto          23
+      22: iconst_0
+      23: ireturn
+
+  public scala.collection.immutable.Seq<coursier.credentials.Credentials> defaultCredentials(coursier.util.EnvValues, coursier.util.EnvValues, coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;Lcoursier/util/EnvValues;Lcoursier/util/EnvValues;)Lscala/collection/immutable/Seq;
+    Code:
+       0: aload_1
+       1: invokevirtual #145                // Method coursier/util/EnvValues.env:()Lscala/Option;
+       4: aload_1
+       5: invokedynamic #220,  0            // InvokeDynamic #0:apply:(Lcoursier/util/EnvValues;)Lscala/Function0;
+      10: invokevirtual #224                // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
+      13: invokedynamic #235,  0            // InvokeDynamic #1:apply:()Lscala/Function1;
+      18: invokevirtual #239                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+      21: astore        4
+      23: aload         4
+      25: invokevirtual #243                // Method scala/Option.isEmpty:()Z
+      28: ifeq          210
+      31: getstatic     #248                // Field scala/collection/ArrayOps$.MODULE$:Lscala/collection/ArrayOps$;
+      34: getstatic     #253                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      37: aload_3
+      38: invokevirtual #145                // Method coursier/util/EnvValues.env:()Lscala/Option;
+      41: getstatic     #150                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+      44: invokevirtual #154                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      47: invokevirtual #160                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      50: checkcast     #162                // class java/lang/String
+      53: aload_3
+      54: invokevirtual #165                // Method coursier/util/EnvValues.prop:()Lscala/Option;
+      57: getstatic     #150                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+      60: invokevirtual #154                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      63: invokevirtual #160                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      66: checkcast     #162                // class java/lang/String
+      69: invokestatic  #257                // Method coursier/paths/CoursierPaths.configDirectories:(Ljava/lang/String;Ljava/lang/String;)[Ljava/io/File;
+      72: checkcast     #259                // class "[Ljava/lang/Object;"
+      75: invokevirtual #263                // Method scala/Predef$.refArrayOps:([Ljava/lang/Object;)Ljava/lang/Object;
+      78: invokevirtual #267                // Method scala/collection/ArrayOps$.toSeq$extension:(Ljava/lang/Object;)Lscala/collection/immutable/Seq;
+      81: astore        6
+      83: aload         6
+      85: invokedynamic #274,  0            // InvokeDynamic #2:apply:()Lscala/Function1;
+      90: invokeinterface #279,  2          // InterfaceMethod scala/collection/immutable/Seq.map:(Lscala/Function1;)Ljava/lang/Object;
+      95: checkcast     #276                // class scala/collection/immutable/Seq
+      98: astore        7
+     100: aload         6
+     102: invokedynamic #284,  0            // InvokeDynamic #3:apply:()Lscala/Function1;
+     107: invokeinterface #279,  2          // InterfaceMethod scala/collection/immutable/Seq.map:(Lscala/Function1;)Ljava/lang/Object;
+     112: checkcast     #276                // class scala/collection/immutable/Seq
+     115: astore        9
+     117: aload         9
+     119: invokedynamic #291,  0            // InvokeDynamic #4:apply:()Lscala/Function1;
+     124: invokeinterface #294,  2          // InterfaceMethod scala/collection/immutable/Seq.flatMap:(Lscala/Function1;)Ljava/lang/Object;
+     129: checkcast     #276                // class scala/collection/immutable/Seq
+     132: astore        10
+     134: getstatic     #299                // Field scala/Option$.MODULE$:Lscala/Option$;
+     137: getstatic     #299                // Field scala/Option$.MODULE$:Lscala/Option$;
+     140: aload         10
+     142: invokevirtual #302                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+     145: invokevirtual #306                // Method scala/Option$.option2Iterable:(Lscala/Option;)Lscala/collection/Iterable;
+     148: invokeinterface #312,  1          // InterfaceMethod scala/collection/Iterable.toSeq:()Lscala/collection/immutable/Seq;
+     153: getstatic     #253                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     156: invokevirtual #315                // Method scala/Predef$.$conforms:()Lscala/Function1;
+     159: invokeinterface #318,  2          // InterfaceMethod scala/collection/immutable/Seq.flatten:(Lscala/Function1;)Ljava/lang/Object;
+     164: checkcast     #320                // class scala/collection/IterableOps
+     167: invokedynamic #327,  0            // InvokeDynamic #5:apply:()Lscala/Function1;
+     172: invokeinterface #328,  2          // InterfaceMethod scala/collection/IterableOps.map:(Lscala/Function1;)Ljava/lang/Object;
+     177: checkcast     #276                // class scala/collection/immutable/Seq
+     180: astore        8
+     182: aload         7
+     184: invokedynamic #333,  0            // InvokeDynamic #6:apply:()Lscala/Function1;
+     189: invokeinterface #279,  2          // InterfaceMethod scala/collection/immutable/Seq.map:(Lscala/Function1;)Ljava/lang/Object;
+     194: checkcast     #320                // class scala/collection/IterableOps
+     197: aload         8
+     199: invokeinterface #337,  2          // InterfaceMethod scala/collection/IterableOps.$plus$plus:(Lscala/collection/IterableOnce;)Ljava/lang/Object;
+     204: checkcast     #276                // class scala/collection/immutable/Seq
+     207: goto          236
+     210: getstatic     #299                // Field scala/Option$.MODULE$:Lscala/Option$;
+     213: aload         4
+     215: invokevirtual #306                // Method scala/Option$.option2Iterable:(Lscala/Option;)Lscala/collection/Iterable;
+     218: invokeinterface #312,  1          // InterfaceMethod scala/collection/Iterable.toSeq:()Lscala/collection/immutable/Seq;
+     223: invokedynamic #344,  0            // InvokeDynamic #7:apply:()Lscala/Function1;
+     228: invokeinterface #294,  2          // InterfaceMethod scala/collection/immutable/Seq.flatMap:(Lscala/Function1;)Ljava/lang/Object;
+     233: checkcast     #276                // class scala/collection/immutable/Seq
+     236: astore        5
+     238: aload_0
+     239: aload_2
+     240: invokevirtual #348                // Method defaultConfFiles:(Lcoursier/util/EnvValues;)Lscala/collection/immutable/Seq;
+     243: astore        11
+     245: aload         11
+     247: invokedynamic #355,  0            // InvokeDynamic #8:apply:()Lscala/Function1;
+     252: invokeinterface #294,  2          // InterfaceMethod scala/collection/immutable/Seq.flatMap:(Lscala/Function1;)Ljava/lang/Object;
+     257: checkcast     #276                // class scala/collection/immutable/Seq
+     260: astore        12
+     262: aload         12
+     264: aload         5
+     266: invokeinterface #356,  2          // InterfaceMethod scala/collection/immutable/Seq.$plus$plus:(Lscala/collection/IterableOnce;)Ljava/lang/Object;
+     271: checkcast     #276                // class scala/collection/immutable/Seq
+     274: areturn
+
+  public scala.collection.immutable.Seq<coursier.credentials.Credentials> credentialsFromConfig(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #374                // Field scala/cli/config/ConfigDb$.MODULE$:Lscala/cli/config/ConfigDb$;
+       3: aload_1
+       4: invokevirtual #378                // Method scala/cli/config/ConfigDb$.open:(Ljava/nio/file/Path;)Lscala/util/Either;
+       7: invokedynamic #385,  0            // InvokeDynamic #9:apply:()Lscala/Function1;
+      12: invokedynamic #392,  0            // InvokeDynamic #10:apply:()Lscala/Function1;
+      17: invokevirtual #398                // Method scala/util/Either.fold:(Lscala/Function1;Lscala/Function1;)Ljava/lang/Object;
+      20: checkcast     #25                 // class scala/cli/config/ConfigDb
+      23: astore_2
+      24: aload_2
+      25: getstatic     #403                // Field scala/cli/config/Keys$.MODULE$:Lscala/cli/config/Keys$;
+      28: invokevirtual #407                // Method scala/cli/config/Keys$.repositoryCredentials:()Lscala/cli/config/Key$RepositoryCredentialsEntry;
+      31: invokevirtual #410                // Method scala/cli/config/ConfigDb.get:(Lscala/cli/config/Key;)Lscala/util/Either;
+      34: invokedynamic #417,  0            // InvokeDynamic #11:apply:()Lscala/Function1;
+      39: invokedynamic #424,  0            // InvokeDynamic #12:apply:()Lscala/Function1;
+      44: invokevirtual #398                // Method scala/util/Either.fold:(Lscala/Function1;Lscala/Function1;)Ljava/lang/Object;
+      47: checkcast     #276                // class scala/collection/immutable/Seq
+      50: areturn
+
+  public scala.collection.immutable.Seq<java.nio.file.Path> defaultConfFiles(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Lscala/collection/immutable/Seq;
+    Code:
+       0: new           #118                // class scala/collection/immutable/$colon$colon
+       3: dup
+       4: aload_1
+       5: invokevirtual #145                // Method coursier/util/EnvValues.env:()Lscala/Option;
+       8: getstatic     #150                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+      11: invokevirtual #154                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      14: invokevirtual #160                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      17: checkcast     #162                // class java/lang/String
+      20: aload_1
+      21: invokevirtual #165                // Method coursier/util/EnvValues.prop:()Lscala/Option;
+      24: getstatic     #150                // Field scala/$less$colon$less$.MODULE$:Lscala/$less$colon$less$;
+      27: invokevirtual #154                // Method scala/$less$colon$less$.refl:()Lscala/$eq$colon$eq;
+      30: invokevirtual #160                // Method scala/Option.orNull:(Lscala/$less$colon$less;)Ljava/lang/Object;
+      33: checkcast     #162                // class java/lang/String
+      36: invokestatic  #432                // Method coursier/paths/CoursierPaths.scalaConfigFile:(Ljava/lang/String;Ljava/lang/String;)Ljava/nio/file/Path;
+      39: getstatic     #129                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      42: invokespecial #132                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      45: areturn
+
+  public scala.Option<scala.concurrent.duration.Duration> defaultTtl(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Lscala/Option;
+    Code:
+       0: aload_1
+       1: invokevirtual #145                // Method coursier/util/EnvValues.env:()Lscala/Option;
+       4: invokedynamic #441,  0            // InvokeDynamic #13:apply:()Lscala/Function1;
+       9: invokevirtual #443                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+      12: astore_2
+      13: aload_2
+      14: aload_1
+      15: invokedynamic #448,  0            // InvokeDynamic #14:apply:(Lcoursier/util/EnvValues;)Lscala/Function0;
+      20: invokevirtual #224                // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
+      23: invokedynamic #457,  0            // InvokeDynamic #15:apply:()Lscala/Function0;
+      28: invokevirtual #224                // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
+      31: areturn
+
+  public scala.util.Either<java.lang.Throwable, scala.concurrent.duration.Duration> parseDuration(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/util/Either;
+    Code:
+       0: getstatic     #466                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+       3: getstatic     #253                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       6: aload_1
+       7: invokevirtual #469                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      10: invokevirtual #472                // Method scala/collection/StringOps$.nonEmpty$extension:(Ljava/lang/String;)Z
+      13: ifeq          51
+      16: getstatic     #466                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+      19: getstatic     #253                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+      22: aload_1
+      23: invokevirtual #469                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      26: invokedynamic #477,  0            // InvokeDynamic #16:apply:()Lscala/Function1;
+      31: invokevirtual #481                // Method scala/collection/StringOps$.forall$extension:(Ljava/lang/String;Lscala/Function1;)Z
+      34: ifeq          51
+      37: new           #483                // class scala/util/Right
+      40: dup
+      41: getstatic     #488                // Field scala/concurrent/duration/Duration$.MODULE$:Lscala/concurrent/duration/Duration$;
+      44: invokevirtual #492                // Method scala/concurrent/duration/Duration$.Zero:()Lscala/concurrent/duration/FiniteDuration;
+      47: invokespecial #495                // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+      50: areturn
+      51: getstatic     #500                // Field scala/util/Try$.MODULE$:Lscala/util/Try$;
+      54: aload_1
+      55: invokedynamic #510,  0            // InvokeDynamic #17:apply:(Ljava/lang/String;)Lscala/Function0;
+      60: invokevirtual #513                // Method scala/util/Try$.apply:(Lscala/Function0;)Lscala/util/Try;
+      63: astore_3
+      64: aload_3
+      65: instanceof    #515                // class scala/util/Success
+      68: ifeq          97
+      71: aload_3
+      72: checkcast     #515                // class scala/util/Success
+      75: astore        4
+      77: aload         4
+      79: invokevirtual #518                // Method scala/util/Success.value:()Ljava/lang/Object;
+      82: checkcast     #520                // class scala/concurrent/duration/Duration
+      85: astore        5
+      87: new           #483                // class scala/util/Right
+      90: dup
+      91: aload         5
+      93: invokespecial #495                // Method scala/util/Right."<init>":(Ljava/lang/Object;)V
+      96: areturn
+      97: goto          100
+     100: aload_3
+     101: instanceof    #522                // class scala/util/Failure
+     104: ifeq          130
+     107: aload_3
+     108: checkcast     #522                // class scala/util/Failure
+     111: astore        6
+     113: aload         6
+     115: invokevirtual #526                // Method scala/util/Failure.exception:()Ljava/lang/Throwable;
+     118: astore        7
+     120: new           #528                // class scala/util/Left
+     123: dup
+     124: aload         7
+     126: invokespecial #529                // Method scala/util/Left."<init>":(Ljava/lang/Object;)V
+     129: areturn
+     130: goto          133
+     133: new           #531                // class scala/MatchError
+     136: dup
+     137: aload_3
+     138: invokespecial #532                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     141: athrow
+
+  public scala.collection.immutable.Seq<coursier.cache.CachePolicy$Mixed> noEnvCachePolicies();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #134                // Field noEnvCachePolicies:Lscala/collection/immutable/Seq;
+       3: areturn
+
+  public scala.collection.immutable.Seq<coursier.cache.CachePolicy> defaultCachePolicies(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Lscala/collection/immutable/Seq;
+    Code:
+       0: aload_1
+       1: invokevirtual #145                // Method coursier/util/EnvValues.env:()Lscala/Option;
+       4: new           #542                // class java/lang/StringBuilder
+       7: dup
+       8: ldc_w         #543                // int 21
+      11: invokespecial #546                // Method java/lang/StringBuilder."<init>":(I)V
+      14: aload_0
+      15: invokevirtual #548                // Method cachePolicy:()Lcoursier/util/EnvEntry;
+      18: invokevirtual #552                // Method coursier/util/EnvEntry.envName:()Ljava/lang/String;
+      21: invokevirtual #556                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      24: ldc_w         #558                // String  environment variable
+      27: invokevirtual #556                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      30: invokevirtual #561                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      33: invokestatic  #565                // Method fromOption$1:(Lscala/Option;Ljava/lang/String;)Lscala/Option;
+      36: astore_2
+      37: aload_2
+      38: aload_0
+      39: aload_1
+      40: invokedynamic #573,  0            // InvokeDynamic #18:apply:(Lcoursier/cache/CacheEnv$;Lcoursier/util/EnvValues;)Lscala/Function0;
+      45: invokevirtual #224                // Method scala/Option.orElse:(Lscala/Function0;)Lscala/Option;
+      48: invokedynamic #579,  0            // InvokeDynamic #19:apply:()Lscala/Function0;
+      53: invokevirtual #583                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+      56: checkcast     #276                // class scala/collection/immutable/Seq
+      59: areturn
+
+  public static final scala.Option $anonfun$defaultCredentials$1(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokevirtual #165                // Method coursier/util/EnvValues.prop:()Lscala/Option;
+       4: areturn
+
+  public static final boolean $anonfun$defaultCredentials$3(char);
+    descriptor: (C)Z
+    Code:
+       0: getstatic     #592                // Field scala/runtime/RichChar$.MODULE$:Lscala/runtime/RichChar$;
+       3: getstatic     #253                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       6: iload_0
+       7: invokevirtual #596                // Method scala/Predef$.charWrapper:(C)C
+      10: invokevirtual #599                // Method scala/runtime/RichChar$.isSpaceChar$extension:(C)Z
+      13: ireturn
+
+  public static final java.lang.String $anonfun$defaultCredentials$2(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: getstatic     #466                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+       3: getstatic     #253                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       6: aload_0
+       7: invokevirtual #469                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      10: invokedynamic #605,  0            // InvokeDynamic #20:apply:()Lscala/Function1;
+      15: invokevirtual #609                // Method scala/collection/StringOps$.dropWhile$extension:(Ljava/lang/String;Lscala/Function1;)Ljava/lang/String;
+      18: areturn
+
+  public static final java.io.File $anonfun$defaultCredentials$4(java.io.File);
+    descriptor: (Ljava/io/File;)Ljava/io/File;
+    Code:
+       0: new           #611                // class java/io/File
+       3: dup
+       4: aload_0
+       5: ldc_w         #613                // String credentials.properties
+       8: invokespecial #616                // Method java/io/File."<init>":(Ljava/io/File;Ljava/lang/String;)V
+      11: areturn
+
+  public static final java.io.File $anonfun$defaultCredentials$5(java.io.File);
+    descriptor: (Ljava/io/File;)Ljava/io/File;
+    Code:
+       0: new           #611                // class java/io/File
+       3: dup
+       4: aload_0
+       5: ldc_w         #618                // String credentials
+       8: invokespecial #616                // Method java/io/File."<init>":(Ljava/io/File;Ljava/lang/String;)V
+      11: areturn
+
+  public static final boolean $anonfun$defaultCredentials$7(java.io.File, java.lang.String);
+    descriptor: (Ljava/io/File;Ljava/lang/String;)Z
+    Code:
+       0: aload_1
+       1: ldc_w         #624                // String .
+       4: invokevirtual #191                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+       7: ifne          24
+      10: aload_1
+      11: ldc_w         #626                // String .properties
+      14: invokevirtual #629                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      17: ifeq          24
+      20: iconst_1
+      21: goto          25
+      24: iconst_0
+      25: ireturn
+
+  public static final scala.collection.mutable.ArraySeq$ofRef $anonfun$defaultCredentials$8(java.io.File[]);
+    descriptor: ([Ljava/io/File;)Lscala/collection/mutable/ArraySeq$ofRef;
+    Code:
+       0: getstatic     #253                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       3: aload_0
+       4: checkcast     #259                // class "[Ljava/lang/Object;"
+       7: invokevirtual #636                // Method scala/Predef$.wrapRefArray:([Ljava/lang/Object;)Lscala/collection/mutable/ArraySeq$ofRef;
+      10: areturn
+
+  public static final scala.collection.immutable.Seq $anonfun$defaultCredentials$6(java.io.File);
+    descriptor: (Ljava/io/File;)Lscala/collection/immutable/Seq;
+    Code:
+       0: aload_0
+       1: invokedynamic #646,  0            // InvokeDynamic #21:accept:()Ljava/io/FilenameFilter;
+       6: invokevirtual #650                // Method java/io/File.listFiles:(Ljava/io/FilenameFilter;)[Ljava/io/File;
+       9: astore_1
+      10: getstatic     #299                // Field scala/Option$.MODULE$:Lscala/Option$;
+      13: getstatic     #299                // Field scala/Option$.MODULE$:Lscala/Option$;
+      16: aload_1
+      17: invokevirtual #302                // Method scala/Option$.apply:(Ljava/lang/Object;)Lscala/Option;
+      20: invokevirtual #306                // Method scala/Option$.option2Iterable:(Lscala/Option;)Lscala/collection/Iterable;
+      23: invokeinterface #312,  1          // InterfaceMethod scala/collection/Iterable.toSeq:()Lscala/collection/immutable/Seq;
+      28: invokedynamic #655,  0            // InvokeDynamic #22:apply:()Lscala/Function1;
+      33: invokeinterface #318,  2          // InterfaceMethod scala/collection/immutable/Seq.flatten:(Lscala/Function1;)Ljava/lang/Object;
+      38: checkcast     #276                // class scala/collection/immutable/Seq
+      41: areturn
+
+  public static final coursier.credentials.FileCredentials $anonfun$defaultCredentials$9(java.io.File);
+    descriptor: (Ljava/io/File;)Lcoursier/credentials/FileCredentials;
+    Code:
+       0: getstatic     #662                // Field coursier/credentials/FileCredentials$.MODULE$:Lcoursier/credentials/FileCredentials$;
+       3: aload_0
+       4: invokevirtual #665                // Method java/io/File.getAbsolutePath:()Ljava/lang/String;
+       7: iconst_1
+       8: invokevirtual #668                // Method coursier/credentials/FileCredentials$.apply:(Ljava/lang/String;Z)Lcoursier/credentials/FileCredentials;
+      11: areturn
+
+  public static final coursier.credentials.FileCredentials $anonfun$defaultCredentials$10(java.io.File);
+    descriptor: (Ljava/io/File;)Lcoursier/credentials/FileCredentials;
+    Code:
+       0: getstatic     #662                // Field coursier/credentials/FileCredentials$.MODULE$:Lcoursier/credentials/FileCredentials$;
+       3: aload_0
+       4: invokevirtual #665                // Method java/io/File.getAbsolutePath:()Ljava/lang/String;
+       7: iconst_1
+       8: invokevirtual #668                // Method coursier/credentials/FileCredentials$.apply:(Ljava/lang/String;Z)Lcoursier/credentials/FileCredentials;
+      11: areturn
+
+  public static final scala.collection.immutable.Seq $anonfun$defaultCredentials$11(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/collection/immutable/Seq;
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: ifnonnull     10
+       6: iconst_0
+       7: goto          14
+      10: aload_2
+      11: invokevirtual #673                // Method java/lang/String.hashCode:()I
+      14: lookupswitch  { // 0
+               default: 24
+          }
+      24: goto          27
+      27: getstatic     #69                 // Field MODULE$:Lcoursier/cache/CacheEnv$;
+      30: aload_2
+      31: invokespecial #675                // Method isPropFile:(Ljava/lang/String;)Z
+      34: ifeq          88
+      37: aload_2
+      38: ldc           #193                // String file:
+      40: invokevirtual #191                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      43: ifeq          67
+      46: new           #611                // class java/io/File
+      49: dup
+      50: new           #677                // class java/net/URI
+      53: dup
+      54: aload_2
+      55: invokespecial #680                // Method java/net/URI."<init>":(Ljava/lang/String;)V
+      58: invokespecial #683                // Method java/io/File."<init>":(Ljava/net/URI;)V
+      61: invokevirtual #665                // Method java/io/File.getAbsolutePath:()Ljava/lang/String;
+      64: goto          68
+      67: aload_2
+      68: astore_3
+      69: new           #118                // class scala/collection/immutable/$colon$colon
+      72: dup
+      73: getstatic     #662                // Field coursier/credentials/FileCredentials$.MODULE$:Lcoursier/credentials/FileCredentials$;
+      76: aload_3
+      77: iconst_1
+      78: invokevirtual #668                // Method coursier/credentials/FileCredentials$.apply:(Ljava/lang/String;Z)Lcoursier/credentials/FileCredentials;
+      81: getstatic     #129                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      84: invokespecial #132                // Method scala/collection/immutable/$colon$colon."<init>":(Ljava/lang/Object;Lscala/collection/immutable/List;)V
+      87: areturn
+      88: getstatic     #688                // Field coursier/parse/CredentialsParser$.MODULE$:Lcoursier/parse/CredentialsParser$;
+      91: aload_2
+      92: invokevirtual #692                // Method coursier/parse/CredentialsParser$.parseSeq:(Ljava/lang/String;)Lcoursier/util/ValidationNel;
+      95: invokevirtual #698                // Method coursier/util/ValidationNel.either:()Lscala/util/Either;
+      98: invokevirtual #699                // Method scala/util/Either.toSeq:()Lscala/collection/immutable/Seq;
+     101: getstatic     #253                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+     104: invokevirtual #315                // Method scala/Predef$.$conforms:()Lscala/Function1;
+     107: invokeinterface #318,  2          // InterfaceMethod scala/collection/immutable/Seq.flatten:(Lscala/Function1;)Ljava/lang/Object;
+     112: checkcast     #276                // class scala/collection/immutable/Seq
+     115: areturn
+
+  public static final scala.collection.immutable.Seq $anonfun$defaultCredentials$12(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #69                 // Field MODULE$:Lcoursier/cache/CacheEnv$;
+       3: aload_0
+       4: invokevirtual #702                // Method credentialsFromConfig:(Ljava/nio/file/Path;)Lscala/collection/immutable/Seq;
+       7: areturn
+
+  public static final scala.runtime.Nothing$ $anonfun$credentialsFromConfig$1(java.lang.Exception);
+    descriptor: (Ljava/lang/Exception;)Lscala/runtime/Nothing$;
+    Code:
+       0: new           #705                // class java/lang/Exception
+       3: dup
+       4: aload_0
+       5: invokespecial #708                // Method java/lang/Exception."<init>":(Ljava/lang/Throwable;)V
+       8: athrow
+
+  public static final scala.cli.config.ConfigDb $anonfun$credentialsFromConfig$2(scala.cli.config.ConfigDb);
+    descriptor: (Lscala/cli/config/ConfigDb;)Lscala/cli/config/ConfigDb;
+    Code:
+       0: getstatic     #253                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       3: aload_0
+       4: invokevirtual #713                // Method scala/Predef$.identity:(Ljava/lang/Object;)Ljava/lang/Object;
+       7: checkcast     #25                 // class scala/cli/config/ConfigDb
+      10: areturn
+
+  public static final scala.runtime.Nothing$ $anonfun$credentialsFromConfig$3(scala.cli.config.ConfigDb$ConfigDbFormatError);
+    descriptor: (Lscala/cli/config/ConfigDb$ConfigDbFormatError;)Lscala/runtime/Nothing$;
+    Code:
+       0: new           #705                // class java/lang/Exception
+       3: dup
+       4: aload_0
+       5: invokespecial #708                // Method java/lang/Exception."<init>":(Ljava/lang/Throwable;)V
+       8: athrow
+
+  public static final scala.collection.immutable.Nil$ $anonfun$credentialsFromConfig$5();
+    descriptor: ()Lscala/collection/immutable/Nil$;
+    Code:
+       0: getstatic     #129                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+       3: areturn
+
+  public static final java.lang.String $anonfun$credentialsFromConfig$7(scala.cli.config.PasswordOption);
+    descriptor: (Lscala/cli/config/PasswordOption;)Ljava/lang/String;
+    Code:
+       0: aload_0
+       1: invokevirtual #724                // Method scala/cli/config/PasswordOption.get:()Lscala/cli/config/Secret;
+       4: invokevirtual #727                // Method scala/cli/config/Secret.value:()Ljava/lang/Object;
+       7: checkcast     #162                // class java/lang/String
+      10: areturn
+
+  public static final coursier.credentials.Password $anonfun$credentialsFromConfig$8(scala.cli.config.PasswordOption);
+    descriptor: (Lscala/cli/config/PasswordOption;)Lcoursier/credentials/Password;
+    Code:
+       0: getstatic     #736                // Field coursier/credentials/Password$.MODULE$:Lcoursier/credentials/Password$;
+       3: aload_0
+       4: invokevirtual #724                // Method scala/cli/config/PasswordOption.get:()Lscala/cli/config/Secret;
+       7: invokevirtual #727                // Method scala/cli/config/Secret.value:()Ljava/lang/Object;
+      10: invokevirtual #739                // Method coursier/credentials/Password$.apply:(Ljava/lang/Object;)Lcoursier/credentials/Password;
+      13: areturn
+
+  public static final boolean $anonfun$credentialsFromConfig$9();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #745                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+       3: invokevirtual #748                // Method coursier/credentials/DirectCredentials$.defaultOptional:()Z
+       6: ireturn
+
+  public static final boolean $anonfun$credentialsFromConfig$10();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #745                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+       3: invokevirtual #752                // Method coursier/credentials/DirectCredentials$.defaultMatchHost:()Z
+       6: ireturn
+
+  public static final boolean $anonfun$credentialsFromConfig$11();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #745                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+       3: invokevirtual #756                // Method coursier/credentials/DirectCredentials$.defaultHttpsOnly:()Z
+       6: ireturn
+
+  public static final boolean $anonfun$credentialsFromConfig$12();
+    descriptor: ()Z
+    Code:
+       0: getstatic     #745                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+       3: invokevirtual #760                // Method coursier/credentials/DirectCredentials$.defaultPassOnRedirect:()Z
+       6: ireturn
+
+  public static final coursier.credentials.DirectCredentials $anonfun$credentialsFromConfig$6(scala.cli.config.RepositoryCredentials);
+    descriptor: (Lscala/cli/config/RepositoryCredentials;)Lcoursier/credentials/DirectCredentials;
+    Code:
+       0: getstatic     #745                // Field coursier/credentials/DirectCredentials$.MODULE$:Lcoursier/credentials/DirectCredentials$;
+       3: aload_0
+       4: invokevirtual #768                // Method scala/cli/config/RepositoryCredentials.host:()Ljava/lang/String;
+       7: aload_0
+       8: invokevirtual #771                // Method scala/cli/config/RepositoryCredentials.user:()Lscala/Option;
+      11: invokedynamic #776,  0            // InvokeDynamic #23:apply:()Lscala/Function1;
+      16: invokevirtual #239                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+      19: aload_0
+      20: invokevirtual #779                // Method scala/cli/config/RepositoryCredentials.password:()Lscala/Option;
+      23: invokedynamic #784,  0            // InvokeDynamic #24:apply:()Lscala/Function1;
+      28: invokevirtual #239                // Method scala/Option.map:(Lscala/Function1;)Lscala/Option;
+      31: aload_0
+      32: invokevirtual #787                // Method scala/cli/config/RepositoryCredentials.realm:()Lscala/Option;
+      35: aload_0
+      36: invokevirtual #790                // Method scala/cli/config/RepositoryCredentials.optional:()Lscala/Option;
+      39: invokedynamic #798,  0            // InvokeDynamic #25:apply$mcZ$sp:()Lscala/runtime/java8/JFunction0$mcZ$sp;
+      44: invokevirtual #583                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+      47: invokestatic  #804                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+      50: aload_0
+      51: invokevirtual #807                // Method scala/cli/config/RepositoryCredentials.matchHost:()Lscala/Option;
+      54: invokedynamic #811,  0            // InvokeDynamic #26:apply$mcZ$sp:()Lscala/runtime/java8/JFunction0$mcZ$sp;
+      59: invokevirtual #583                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+      62: invokestatic  #804                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+      65: aload_0
+      66: invokevirtual #814                // Method scala/cli/config/RepositoryCredentials.httpsOnly:()Lscala/Option;
+      69: invokedynamic #818,  0            // InvokeDynamic #27:apply$mcZ$sp:()Lscala/runtime/java8/JFunction0$mcZ$sp;
+      74: invokevirtual #583                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+      77: invokestatic  #804                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+      80: aload_0
+      81: invokevirtual #821                // Method scala/cli/config/RepositoryCredentials.passOnRedirect:()Lscala/Option;
+      84: invokedynamic #825,  0            // InvokeDynamic #28:apply$mcZ$sp:()Lscala/runtime/java8/JFunction0$mcZ$sp;
+      89: invokevirtual #583                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+      92: invokestatic  #804                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+      95: invokevirtual #828                // Method coursier/credentials/DirectCredentials$.apply:(Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/Option;ZZZZ)Lcoursier/credentials/DirectCredentials;
+      98: areturn
+
+  public static final scala.collection.immutable.List $anonfun$credentialsFromConfig$4(scala.Option);
+    descriptor: (Lscala/Option;)Lscala/collection/immutable/List;
+    Code:
+       0: aload_0
+       1: invokedynamic #835,  0            // InvokeDynamic #29:apply:()Lscala/Function0;
+       6: invokevirtual #583                // Method scala/Option.getOrElse:(Lscala/Function0;)Ljava/lang/Object;
+       9: checkcast     #837                // class scala/collection/immutable/List
+      12: invokedynamic #842,  0            // InvokeDynamic #30:apply:()Lscala/Function1;
+      17: invokevirtual #845                // Method scala/collection/immutable/List.map:(Lscala/Function1;)Lscala/collection/immutable/List;
+      20: areturn
+
+  public static final scala.Option $anonfun$defaultTtl$1(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: getstatic     #69                 // Field MODULE$:Lcoursier/cache/CacheEnv$;
+       3: aload_0
+       4: invokevirtual #848                // Method parseDuration:(Ljava/lang/String;)Lscala/util/Either;
+       7: invokevirtual #851                // Method scala/util/Either.toOption:()Lscala/Option;
+      10: areturn
+
+  public static final scala.Option $anonfun$defaultTtl$2(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: getstatic     #69                 // Field MODULE$:Lcoursier/cache/CacheEnv$;
+       3: aload_0
+       4: invokevirtual #848                // Method parseDuration:(Ljava/lang/String;)Lscala/util/Either;
+       7: invokevirtual #851                // Method scala/util/Either.toOption:()Lscala/Option;
+      10: areturn
+
+  private static final scala.Option fromProps$1(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokevirtual #165                // Method coursier/util/EnvValues.prop:()Lscala/Option;
+       4: invokedynamic #859,  0            // InvokeDynamic #31:apply:()Lscala/Function1;
+       9: invokevirtual #443                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+      12: areturn
+
+  private static final scala.concurrent.duration.FiniteDuration default$1();
+    descriptor: ()Lscala/concurrent/duration/FiniteDuration;
+    Code:
+       0: new           #46                 // class scala/concurrent/duration/package$DurationInt
+       3: dup
+       4: getstatic     #865                // Field scala/concurrent/duration/package$.MODULE$:Lscala/concurrent/duration/package$;
+       7: bipush        24
+       9: invokevirtual #868                // Method scala/concurrent/duration/package$.DurationInt:(I)I
+      12: invokespecial #869                // Method scala/concurrent/duration/package$DurationInt."<init>":(I)V
+      15: invokevirtual #872                // Method scala/concurrent/duration/package$DurationInt.hours:()Lscala/concurrent/duration/FiniteDuration;
+      18: areturn
+
+  public static final scala.Option $anonfun$defaultTtl$3(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokestatic  #874                // Method fromProps$1:(Lcoursier/util/EnvValues;)Lscala/Option;
+       4: areturn
+
+  public static final scala.Some $anonfun$defaultTtl$4();
+    descriptor: ()Lscala/Some;
+    Code:
+       0: new           #876                // class scala/Some
+       3: dup
+       4: invokestatic  #878                // Method default$1:()Lscala/concurrent/duration/FiniteDuration;
+       7: invokespecial #879                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+      10: areturn
+
+  public static final boolean $anonfun$parseDuration$1(char);
+    descriptor: (C)Z
+    Code:
+       0: iload_0
+       1: bipush        48
+       3: if_icmpne     10
+       6: iconst_1
+       7: goto          11
+      10: iconst_0
+      11: ireturn
+
+  public static final scala.concurrent.duration.Duration $anonfun$parseDuration$2(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lscala/concurrent/duration/Duration;
+    Code:
+       0: getstatic     #488                // Field scala/concurrent/duration/Duration$.MODULE$:Lscala/concurrent/duration/Duration$;
+       3: aload_0
+       4: invokevirtual #884                // Method scala/concurrent/duration/Duration$.apply:(Ljava/lang/String;)Lscala/concurrent/duration/Duration;
+       7: areturn
+
+  public static final boolean $anonfun$defaultCachePolicies$1(java.lang.String);
+    descriptor: (Ljava/lang/String;)Z
+    Code:
+       0: getstatic     #466                // Field scala/collection/StringOps$.MODULE$:Lscala/collection/StringOps$;
+       3: getstatic     #253                // Field scala/Predef$.MODULE$:Lscala/Predef$;
+       6: aload_0
+       7: invokevirtual #469                // Method scala/Predef$.augmentString:(Ljava/lang/String;)Ljava/lang/String;
+      10: invokevirtual #472                // Method scala/collection/StringOps$.nonEmpty$extension:(Ljava/lang/String;)Z
+      13: ireturn
+
+  public static final scala.Option $anonfun$defaultCachePolicies$2(java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: iconst_0
+       1: istore_3
+       2: aconst_null
+       3: astore        4
+       5: getstatic     #895                // Field coursier/parse/CachePolicyParser$.MODULE$:Lcoursier/parse/CachePolicyParser$;
+       8: aload_1
+       9: getstatic     #69                 // Field MODULE$:Lcoursier/cache/CacheEnv$;
+      12: invokevirtual #897                // Method noEnvCachePolicies:()Lscala/collection/immutable/Seq;
+      15: invokevirtual #901                // Method coursier/parse/CachePolicyParser$.cachePolicies:(Ljava/lang/String;Lscala/collection/immutable/Seq;)Lcoursier/util/ValidationNel;
+      18: invokevirtual #698                // Method coursier/util/ValidationNel.either:()Lscala/util/Either;
+      21: astore        5
+      23: aload         5
+      25: instanceof    #483                // class scala/util/Right
+      28: ifeq          164
+      31: iconst_1
+      32: istore_3
+      33: aload         5
+      35: checkcast     #483                // class scala/util/Right
+      38: astore        4
+      40: aload         4
+      42: invokevirtual #902                // Method scala/util/Right.value:()Ljava/lang/Object;
+      45: checkcast     #276                // class scala/collection/immutable/Seq
+      48: astore        6
+      50: aload         6
+      52: ifnull        161
+      55: getstatic     #907                // Field scala/package$.MODULE$:Lscala/package$;
+      58: invokevirtual #911                // Method scala/package$.Seq:()Lscala/collection/immutable/Seq$;
+      61: aload         6
+      63: invokevirtual #917                // Method scala/collection/immutable/Seq$.unapplySeq:(Lscala/collection/SeqOps;)Lscala/collection/SeqOps;
+      66: astore        7
+      68: getstatic     #920                // Field scala/collection/SeqFactory$UnapplySeqWrapper$.MODULE$:Lscala/collection/SeqFactory$UnapplySeqWrapper$;
+      71: aload         7
+      73: invokevirtual #924                // Method scala/collection/SeqFactory$UnapplySeqWrapper$.isEmpty$extension:(Lscala/collection/SeqOps;)Z
+      76: ifne          158
+      79: new           #33                 // class scala/collection/SeqFactory$UnapplySeqWrapper
+      82: dup
+      83: getstatic     #920                // Field scala/collection/SeqFactory$UnapplySeqWrapper$.MODULE$:Lscala/collection/SeqFactory$UnapplySeqWrapper$;
+      86: aload         7
+      88: invokevirtual #927                // Method scala/collection/SeqFactory$UnapplySeqWrapper$.get$extension:(Lscala/collection/SeqOps;)Lscala/collection/SeqOps;
+      91: invokespecial #930                // Method scala/collection/SeqFactory$UnapplySeqWrapper."<init>":(Lscala/collection/SeqOps;)V
+      94: ifnull        158
+      97: getstatic     #920                // Field scala/collection/SeqFactory$UnapplySeqWrapper$.MODULE$:Lscala/collection/SeqFactory$UnapplySeqWrapper$;
+     100: getstatic     #920                // Field scala/collection/SeqFactory$UnapplySeqWrapper$.MODULE$:Lscala/collection/SeqFactory$UnapplySeqWrapper$;
+     103: aload         7
+     105: invokevirtual #927                // Method scala/collection/SeqFactory$UnapplySeqWrapper$.get$extension:(Lscala/collection/SeqOps;)Lscala/collection/SeqOps;
+     108: iconst_0
+     109: invokevirtual #934                // Method scala/collection/SeqFactory$UnapplySeqWrapper$.lengthCompare$extension:(Lscala/collection/SeqOps;I)I
+     112: iconst_0
+     113: if_icmpne     158
+     116: getstatic     #939                // Field scala/Console$.MODULE$:Lscala/Console$;
+     119: invokevirtual #943                // Method scala/Console$.err:()Ljava/io/PrintStream;
+     122: new           #542                // class java/lang/StringBuilder
+     125: dup
+     126: ldc_w         #944                // int 40
+     129: invokespecial #546                // Method java/lang/StringBuilder."<init>":(I)V
+     132: ldc_w         #946                // String Warning: no mode found in
+     135: invokevirtual #556                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     138: aload_0
+     139: invokevirtual #556                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     142: ldc_w         #948                // String , ignoring it.
+     145: invokevirtual #556                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     148: invokevirtual #561                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     151: invokevirtual #953                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     154: getstatic     #958                // Field scala/None$.MODULE$:Lscala/None$;
+     157: areturn
+     158: goto          167
+     161: goto          167
+     164: goto          167
+     167: iload_3
+     168: ifeq          191
+     171: aload         4
+     173: invokevirtual #902                // Method scala/util/Right.value:()Ljava/lang/Object;
+     176: checkcast     #276                // class scala/collection/immutable/Seq
+     179: astore        8
+     181: new           #876                // class scala/Some
+     184: dup
+     185: aload         8
+     187: invokespecial #879                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     190: areturn
+     191: goto          194
+     194: aload         5
+     196: instanceof    #528                // class scala/util/Left
+     199: ifeq          244
+     202: getstatic     #939                // Field scala/Console$.MODULE$:Lscala/Console$;
+     205: invokevirtual #943                // Method scala/Console$.err:()Ljava/io/PrintStream;
+     208: new           #542                // class java/lang/StringBuilder
+     211: dup
+     212: ldc_w         #959                // int 44
+     215: invokespecial #546                // Method java/lang/StringBuilder."<init>":(I)V
+     218: ldc_w         #961                // String Warning: unrecognized mode in
+     221: invokevirtual #556                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     224: aload_0
+     225: invokevirtual #556                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     228: ldc_w         #948                // String , ignoring it.
+     231: invokevirtual #556                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     234: invokevirtual #561                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     237: invokevirtual #953                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     240: getstatic     #958                // Field scala/None$.MODULE$:Lscala/None$;
+     243: areturn
+     244: goto          247
+     247: new           #531                // class scala/MatchError
+     250: dup
+     251: aload         5
+     253: invokespecial #532                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+     256: athrow
+
+  private static final scala.Option fromOption$1(scala.Option, java.lang.String);
+    descriptor: (Lscala/Option;Ljava/lang/String;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: invokedynamic #972,  0            // InvokeDynamic #32:apply:()Lscala/Function1;
+       6: invokevirtual #975                // Method scala/Option.filter:(Lscala/Function1;)Lscala/Option;
+       9: aload_1
+      10: invokedynamic #981,  0            // InvokeDynamic #33:apply:(Ljava/lang/String;)Lscala/Function1;
+      15: invokevirtual #443                // Method scala/Option.flatMap:(Lscala/Function1;)Lscala/Option;
+      18: areturn
+
+  private final scala.Option fromProps$2(coursier.util.EnvValues);
+    descriptor: (Lcoursier/util/EnvValues;)Lscala/Option;
+    Code:
+       0: aload_1
+       1: invokevirtual #165                // Method coursier/util/EnvValues.prop:()Lscala/Option;
+       4: new           #542                // class java/lang/StringBuilder
+       7: dup
+       8: ldc_w         #984                // int 14
+      11: invokespecial #546                // Method java/lang/StringBuilder."<init>":(I)V
+      14: ldc_w         #986                // String Java property
+      17: invokevirtual #556                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      20: aload_0
+      21: invokevirtual #548                // Method cachePolicy:()Lcoursier/util/EnvEntry;
+      24: invokevirtual #989                // Method coursier/util/EnvEntry.propName:()Ljava/lang/String;
+      27: invokevirtual #556                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      30: invokevirtual #561                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      33: invokestatic  #565                // Method fromOption$1:(Lscala/Option;Ljava/lang/String;)Lscala/Option;
+      36: areturn
+
+  public static final scala.Option $anonfun$defaultCachePolicies$3(coursier.cache.CacheEnv$, coursier.util.EnvValues);
+    descriptor: (Lcoursier/cache/CacheEnv$;Lcoursier/util/EnvValues;)Lscala/Option;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #992                // Method fromProps$2:(Lcoursier/util/EnvValues;)Lscala/Option;
+       5: areturn
+
+  public static final scala.collection.immutable.Seq $anonfun$defaultCachePolicies$4();
+    descriptor: ()Lscala/collection/immutable/Seq;
+    Code:
+       0: getstatic     #69                 // Field MODULE$:Lcoursier/cache/CacheEnv$;
+       3: invokevirtual #897                // Method noEnvCachePolicies:()Lscala/collection/immutable/Seq;
+       6: areturn
+
+  private coursier.cache.CacheEnv$();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #993                // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static final java.lang.Object $anonfun$parseDuration$1$adapted(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #997                // Method scala/runtime/BoxesRunTime.unboxToChar:(Ljava/lang/Object;)C
+       4: invokestatic  #999                // Method $anonfun$parseDuration$1:(C)Z
+       7: invokestatic  #1003               // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      10: areturn
+
+  public static final java.lang.Object $anonfun$defaultCredentials$3$adapted(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #997                // Method scala/runtime/BoxesRunTime.unboxToChar:(Ljava/lang/Object;)C
+       4: invokestatic  #1006               // Method $anonfun$defaultCredentials$3:(C)Z
+       7: invokestatic  #1003               // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+      10: areturn
+
+  public static final java.lang.Object $anonfun$defaultCachePolicies$1$adapted(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #1008               // Method $anonfun$defaultCachePolicies$1:(Ljava/lang/String;)Z
+       4: invokestatic  #1003               // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       7: areturn
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #1020,  0           // InvokeDynamic #34:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}

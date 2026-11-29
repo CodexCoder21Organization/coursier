@@ -1,0 +1,1001 @@
+Compiled from "TmpConfig.scala"
+public final class coursier.cache.internal.TmpConfig$$anon$1$$anon$2 implements com.github.plokhotnyuk.jsoniter_scala.core.JsonValueCodec<scala.collection.immutable.List<coursier.cache.internal.TmpConfig$AsJson>> {
+  public boolean decodeValue$mcZ$sp(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, boolean);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;Z)Z
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokestatic  #26                 // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.decodeValue$mcZ$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;Z)Z
+       6: ireturn
+
+  public byte decodeValue$mcB$sp(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, byte);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;B)B
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokestatic  #36                 // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.decodeValue$mcB$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;B)B
+       6: ireturn
+
+  public char decodeValue$mcC$sp(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, char);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;C)C
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokestatic  #43                 // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.decodeValue$mcC$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;C)C
+       6: ireturn
+
+  public double decodeValue$mcD$sp(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, double);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;D)D
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dload_2
+       3: invokestatic  #50                 // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.decodeValue$mcD$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;D)D
+       6: dreturn
+
+  public float decodeValue$mcF$sp(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, float);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;F)F
+    Code:
+       0: aload_0
+       1: aload_1
+       2: fload_2
+       3: invokestatic  #57                 // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.decodeValue$mcF$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;F)F
+       6: freturn
+
+  public int decodeValue$mcI$sp(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, int);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;I)I
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokestatic  #64                 // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.decodeValue$mcI$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;I)I
+       6: ireturn
+
+  public long decodeValue$mcJ$sp(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, long);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;J)J
+    Code:
+       0: aload_0
+       1: aload_1
+       2: lload_2
+       3: invokestatic  #71                 // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.decodeValue$mcJ$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;J)J
+       6: lreturn
+
+  public short decodeValue$mcS$sp(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, short);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;S)S
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokestatic  #78                 // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.decodeValue$mcS$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;S)S
+       6: ireturn
+
+  public void decodeValue$mcV$sp(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, scala.runtime.BoxedUnit);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;Lscala/runtime/BoxedUnit;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #85                 // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.decodeValue$mcV$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;Lscala/runtime/BoxedUnit;)V
+       6: return
+
+  public void encodeValue$mcZ$sp(boolean, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (ZLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_0
+       1: iload_1
+       2: aload_2
+       3: invokestatic  #94                 // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.encodeValue$mcZ$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;ZLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+       6: return
+
+  public void encodeValue$mcB$sp(byte, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (BLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_0
+       1: iload_1
+       2: aload_2
+       3: invokestatic  #101                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.encodeValue$mcB$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;BLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+       6: return
+
+  public void encodeValue$mcC$sp(char, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (CLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_0
+       1: iload_1
+       2: aload_2
+       3: invokestatic  #107                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.encodeValue$mcC$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;CLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+       6: return
+
+  public void encodeValue$mcD$sp(double, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (DLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_0
+       1: dload_1
+       2: aload_3
+       3: invokestatic  #113                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.encodeValue$mcD$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;DLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+       6: return
+
+  public void encodeValue$mcF$sp(float, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (FLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_0
+       1: fload_1
+       2: aload_2
+       3: invokestatic  #119                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.encodeValue$mcF$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;FLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+       6: return
+
+  public void encodeValue$mcI$sp(int, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (ILcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_0
+       1: iload_1
+       2: aload_2
+       3: invokestatic  #125                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.encodeValue$mcI$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;ILcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+       6: return
+
+  public void encodeValue$mcJ$sp(long, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (JLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_0
+       1: lload_1
+       2: aload_3
+       3: invokestatic  #131                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.encodeValue$mcJ$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;JLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+       6: return
+
+  public void encodeValue$mcS$sp(short, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (SLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_0
+       1: iload_1
+       2: aload_2
+       3: invokestatic  #137                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.encodeValue$mcS$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;SLcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+       6: return
+
+  public void encodeValue$mcV$sp(scala.runtime.BoxedUnit, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (Lscala/runtime/BoxedUnit;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #143                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.encodeValue$mcV$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;Lscala/runtime/BoxedUnit;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+       6: return
+
+  public boolean nullValue$mcZ$sp();
+    descriptor: ()Z
+    Code:
+       0: aload_0
+       1: invokestatic  #149                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.nullValue$mcZ$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;)Z
+       4: ireturn
+
+  public byte nullValue$mcB$sp();
+    descriptor: ()B
+    Code:
+       0: aload_0
+       1: invokestatic  #155                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.nullValue$mcB$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;)B
+       4: ireturn
+
+  public char nullValue$mcC$sp();
+    descriptor: ()C
+    Code:
+       0: aload_0
+       1: invokestatic  #161                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.nullValue$mcC$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;)C
+       4: ireturn
+
+  public double nullValue$mcD$sp();
+    descriptor: ()D
+    Code:
+       0: aload_0
+       1: invokestatic  #167                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.nullValue$mcD$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;)D
+       4: dreturn
+
+  public float nullValue$mcF$sp();
+    descriptor: ()F
+    Code:
+       0: aload_0
+       1: invokestatic  #173                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.nullValue$mcF$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;)F
+       4: freturn
+
+  public int nullValue$mcI$sp();
+    descriptor: ()I
+    Code:
+       0: aload_0
+       1: invokestatic  #179                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.nullValue$mcI$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;)I
+       4: ireturn
+
+  public long nullValue$mcJ$sp();
+    descriptor: ()J
+    Code:
+       0: aload_0
+       1: invokestatic  #185                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.nullValue$mcJ$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;)J
+       4: lreturn
+
+  public short nullValue$mcS$sp();
+    descriptor: ()S
+    Code:
+       0: aload_0
+       1: invokestatic  #191                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.nullValue$mcS$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;)S
+       4: ireturn
+
+  public void nullValue$mcV$sp();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokestatic  #197                // InterfaceMethod com/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec.nullValue$mcV$sp$:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonValueCodec;)V
+       4: return
+
+  public scala.collection.immutable.List<coursier.cache.internal.TmpConfig$AsJson> nullValue();
+    descriptor: ()Lscala/collection/immutable/List;
+    Code:
+       0: getstatic     #206                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+       3: areturn
+
+  public scala.collection.immutable.List<coursier.cache.internal.TmpConfig$AsJson> decodeValue(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, scala.collection.immutable.List<coursier.cache.internal.TmpConfig$AsJson>);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;Lscala/collection/immutable/List;)Lscala/collection/immutable/List;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #212                // Method d0:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;Lscala/collection/immutable/List;)Lscala/collection/immutable/List;
+       6: areturn
+
+  public void encodeValue(scala.collection.immutable.List<coursier.cache.internal.TmpConfig$AsJson>, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (Lscala/collection/immutable/List;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #219                // Method e0:(Lscala/collection/immutable/List;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+       6: return
+
+  private coursier.cache.internal.TmpConfig$AsJson d1(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, coursier.cache.internal.TmpConfig$AsJson);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;Lcoursier/cache/internal/TmpConfig$AsJson;)Lcoursier/cache/internal/TmpConfig$AsJson;
+    Code:
+       0: aload_1
+       1: bipush        123
+       3: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+       6: ifeq          812
+       9: aconst_null
+      10: astore_3
+      11: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+      14: invokevirtual #234                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$2:()Lscala/Option;
+      17: astore        4
+      19: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+      22: invokevirtual #237                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$3:()Lscala/Option;
+      25: astore        5
+      27: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+      30: invokevirtual #240                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$4:()Lscala/Option;
+      33: astore        6
+      35: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+      38: invokevirtual #243                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$5:()Lscala/Option;
+      41: astore        7
+      43: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+      46: invokevirtual #246                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$6:()Lscala/Option;
+      49: astore        8
+      51: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+      54: invokevirtual #249                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$7:()Lscala/Option;
+      57: astore        9
+      59: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+      62: invokevirtual #252                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$8:()Lscala/Option;
+      65: astore        10
+      67: sipush        255
+      70: istore        11
+      72: aload_1
+      73: bipush        125
+      75: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+      78: ifne          765
+      81: aload_1
+      82: invokevirtual #255                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.rollbackToken:()V
+      85: iconst_m1
+      86: istore        12
+      88: iload         12
+      90: iconst_0
+      91: if_icmplt     103
+      94: aload_1
+      95: bipush        44
+      97: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+     100: ifeq          748
+     103: aload_1
+     104: invokevirtual #258                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readKeyAsCharBuf:()I
+     107: istore        12
+     109: aload_1
+     110: iload         12
+     112: ldc_w         #260                // String host
+     115: invokevirtual #264                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isCharBufEqualsTo:(ILjava/lang/String;)Z
+     118: ifeq          154
+     121: iload         11
+     123: iconst_1
+     124: iand
+     125: iconst_0
+     126: if_icmpeq     138
+     129: iload         11
+     131: iconst_1
+     132: ixor
+     133: istore        11
+     135: goto          145
+     138: aload_1
+     139: iload         12
+     141: invokevirtual #268                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.duplicatedKeyError:(I)Lscala/runtime/Nothing$;
+     144: athrow
+     145: aload_1
+     146: aload_3
+     147: invokevirtual #272                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readString:(Ljava/lang/String;)Ljava/lang/String;
+     150: astore_3
+     151: goto          745
+     154: aload_1
+     155: iload         12
+     157: ldc_w         #274                // String user
+     160: invokevirtual #264                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isCharBufEqualsTo:(ILjava/lang/String;)Z
+     163: ifeq          235
+     166: iload         11
+     168: iconst_2
+     169: iand
+     170: iconst_0
+     171: if_icmpeq     183
+     174: iload         11
+     176: iconst_2
+     177: ixor
+     178: istore        11
+     180: goto          190
+     183: aload_1
+     184: iload         12
+     186: invokevirtual #268                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.duplicatedKeyError:(I)Lscala/runtime/Nothing$;
+     189: athrow
+     190: aload_1
+     191: bipush        110
+     193: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+     196: ifeq          214
+     199: aload_1
+     200: aload         4
+     202: ldc_w         #276                // String expected value or null
+     205: invokevirtual #280                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readNullOrError:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+     208: checkcast     #282                // class scala/Option
+     211: goto          230
+     214: aload_1
+     215: invokevirtual #255                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.rollbackToken:()V
+     218: new           #284                // class scala/Some
+     221: dup
+     222: aload_1
+     223: aconst_null
+     224: invokevirtual #272                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readString:(Ljava/lang/String;)Ljava/lang/String;
+     227: invokespecial #288                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     230: astore        4
+     232: goto          745
+     235: aload_1
+     236: iload         12
+     238: ldc_w         #290                // String password
+     241: invokevirtual #264                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isCharBufEqualsTo:(ILjava/lang/String;)Z
+     244: ifeq          316
+     247: iload         11
+     249: iconst_4
+     250: iand
+     251: iconst_0
+     252: if_icmpeq     264
+     255: iload         11
+     257: iconst_4
+     258: ixor
+     259: istore        11
+     261: goto          271
+     264: aload_1
+     265: iload         12
+     267: invokevirtual #268                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.duplicatedKeyError:(I)Lscala/runtime/Nothing$;
+     270: athrow
+     271: aload_1
+     272: bipush        110
+     274: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+     277: ifeq          295
+     280: aload_1
+     281: aload         5
+     283: ldc_w         #276                // String expected value or null
+     286: invokevirtual #280                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readNullOrError:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+     289: checkcast     #282                // class scala/Option
+     292: goto          311
+     295: aload_1
+     296: invokevirtual #255                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.rollbackToken:()V
+     299: new           #284                // class scala/Some
+     302: dup
+     303: aload_1
+     304: aconst_null
+     305: invokevirtual #272                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readString:(Ljava/lang/String;)Ljava/lang/String;
+     308: invokespecial #288                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     311: astore        5
+     313: goto          745
+     316: aload_1
+     317: iload         12
+     319: ldc_w         #292                // String realm
+     322: invokevirtual #264                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isCharBufEqualsTo:(ILjava/lang/String;)Z
+     325: ifeq          399
+     328: iload         11
+     330: bipush        8
+     332: iand
+     333: iconst_0
+     334: if_icmpeq     347
+     337: iload         11
+     339: bipush        8
+     341: ixor
+     342: istore        11
+     344: goto          354
+     347: aload_1
+     348: iload         12
+     350: invokevirtual #268                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.duplicatedKeyError:(I)Lscala/runtime/Nothing$;
+     353: athrow
+     354: aload_1
+     355: bipush        110
+     357: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+     360: ifeq          378
+     363: aload_1
+     364: aload         6
+     366: ldc_w         #276                // String expected value or null
+     369: invokevirtual #280                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readNullOrError:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+     372: checkcast     #282                // class scala/Option
+     375: goto          394
+     378: aload_1
+     379: invokevirtual #255                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.rollbackToken:()V
+     382: new           #284                // class scala/Some
+     385: dup
+     386: aload_1
+     387: aconst_null
+     388: invokevirtual #272                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readString:(Ljava/lang/String;)Ljava/lang/String;
+     391: invokespecial #288                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     394: astore        6
+     396: goto          745
+     399: aload_1
+     400: iload         12
+     402: ldc_w         #294                // String optional
+     405: invokevirtual #264                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isCharBufEqualsTo:(ILjava/lang/String;)Z
+     408: ifeq          484
+     411: iload         11
+     413: bipush        16
+     415: iand
+     416: iconst_0
+     417: if_icmpeq     430
+     420: iload         11
+     422: bipush        16
+     424: ixor
+     425: istore        11
+     427: goto          437
+     430: aload_1
+     431: iload         12
+     433: invokevirtual #268                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.duplicatedKeyError:(I)Lscala/runtime/Nothing$;
+     436: athrow
+     437: aload_1
+     438: bipush        110
+     440: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+     443: ifeq          461
+     446: aload_1
+     447: aload         7
+     449: ldc_w         #276                // String expected value or null
+     452: invokevirtual #280                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readNullOrError:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+     455: checkcast     #282                // class scala/Option
+     458: goto          479
+     461: aload_1
+     462: invokevirtual #255                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.rollbackToken:()V
+     465: new           #284                // class scala/Some
+     468: dup
+     469: aload_1
+     470: invokevirtual #297                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readBoolean:()Z
+     473: invokestatic  #303                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+     476: invokespecial #288                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     479: astore        7
+     481: goto          745
+     484: aload_1
+     485: iload         12
+     487: ldc_w         #305                // String matchHost
+     490: invokevirtual #264                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isCharBufEqualsTo:(ILjava/lang/String;)Z
+     493: ifeq          569
+     496: iload         11
+     498: bipush        32
+     500: iand
+     501: iconst_0
+     502: if_icmpeq     515
+     505: iload         11
+     507: bipush        32
+     509: ixor
+     510: istore        11
+     512: goto          522
+     515: aload_1
+     516: iload         12
+     518: invokevirtual #268                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.duplicatedKeyError:(I)Lscala/runtime/Nothing$;
+     521: athrow
+     522: aload_1
+     523: bipush        110
+     525: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+     528: ifeq          546
+     531: aload_1
+     532: aload         8
+     534: ldc_w         #276                // String expected value or null
+     537: invokevirtual #280                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readNullOrError:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+     540: checkcast     #282                // class scala/Option
+     543: goto          564
+     546: aload_1
+     547: invokevirtual #255                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.rollbackToken:()V
+     550: new           #284                // class scala/Some
+     553: dup
+     554: aload_1
+     555: invokevirtual #297                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readBoolean:()Z
+     558: invokestatic  #303                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+     561: invokespecial #288                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     564: astore        8
+     566: goto          745
+     569: aload_1
+     570: iload         12
+     572: ldc_w         #307                // String httpsOnly
+     575: invokevirtual #264                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isCharBufEqualsTo:(ILjava/lang/String;)Z
+     578: ifeq          654
+     581: iload         11
+     583: bipush        64
+     585: iand
+     586: iconst_0
+     587: if_icmpeq     600
+     590: iload         11
+     592: bipush        64
+     594: ixor
+     595: istore        11
+     597: goto          607
+     600: aload_1
+     601: iload         12
+     603: invokevirtual #268                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.duplicatedKeyError:(I)Lscala/runtime/Nothing$;
+     606: athrow
+     607: aload_1
+     608: bipush        110
+     610: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+     613: ifeq          631
+     616: aload_1
+     617: aload         9
+     619: ldc_w         #276                // String expected value or null
+     622: invokevirtual #280                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readNullOrError:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+     625: checkcast     #282                // class scala/Option
+     628: goto          649
+     631: aload_1
+     632: invokevirtual #255                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.rollbackToken:()V
+     635: new           #284                // class scala/Some
+     638: dup
+     639: aload_1
+     640: invokevirtual #297                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readBoolean:()Z
+     643: invokestatic  #303                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+     646: invokespecial #288                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     649: astore        9
+     651: goto          745
+     654: aload_1
+     655: iload         12
+     657: ldc_w         #309                // String passOnRedirect
+     660: invokevirtual #264                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isCharBufEqualsTo:(ILjava/lang/String;)Z
+     663: ifeq          741
+     666: iload         11
+     668: sipush        128
+     671: iand
+     672: iconst_0
+     673: if_icmpeq     687
+     676: iload         11
+     678: sipush        128
+     681: ixor
+     682: istore        11
+     684: goto          694
+     687: aload_1
+     688: iload         12
+     690: invokevirtual #268                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.duplicatedKeyError:(I)Lscala/runtime/Nothing$;
+     693: athrow
+     694: aload_1
+     695: bipush        110
+     697: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+     700: ifeq          718
+     703: aload_1
+     704: aload         10
+     706: ldc_w         #276                // String expected value or null
+     709: invokevirtual #280                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readNullOrError:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+     712: checkcast     #282                // class scala/Option
+     715: goto          736
+     718: aload_1
+     719: invokevirtual #255                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.rollbackToken:()V
+     722: new           #284                // class scala/Some
+     725: dup
+     726: aload_1
+     727: invokevirtual #297                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readBoolean:()Z
+     730: invokestatic  #303                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+     733: invokespecial #288                // Method scala/Some."<init>":(Ljava/lang/Object;)V
+     736: astore        10
+     738: goto          745
+     741: aload_1
+     742: invokevirtual #312                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.skip:()V
+     745: goto          88
+     748: aload_1
+     749: bipush        125
+     751: invokevirtual #315                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isCurrentToken:(B)Z
+     754: ifne          762
+     757: aload_1
+     758: invokevirtual #319                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.objectEndOrCommaError:()Lscala/runtime/Nothing$;
+     761: athrow
+     762: goto          765
+     765: iload         11
+     767: iconst_1
+     768: iand
+     769: iconst_0
+     770: if_icmpeq     789
+     773: aload_1
+     774: aload_0
+     775: iload         11
+     777: iconst_1
+     778: iand
+     779: invokestatic  #325                // Method java/lang/Integer.numberOfTrailingZeros:(I)I
+     782: invokespecial #329                // Method f0:(I)Ljava/lang/String;
+     785: invokevirtual #333                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.requiredFieldError:(Ljava/lang/String;)Lscala/runtime/Nothing$;
+     788: athrow
+     789: new           #12                 // class coursier/cache/internal/TmpConfig$AsJson
+     792: dup
+     793: aload_3
+     794: aload         4
+     796: aload         5
+     798: aload         6
+     800: aload         7
+     802: aload         8
+     804: aload         9
+     806: aload         10
+     808: invokespecial #336                // Method coursier/cache/internal/TmpConfig$AsJson."<init>":(Ljava/lang/String;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;Lscala/Option;)V
+     811: areturn
+     812: aload_1
+     813: aload_2
+     814: bipush        123
+     816: invokevirtual #340                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readNullOrTokenError:(Ljava/lang/Object;B)Ljava/lang/Object;
+     819: checkcast     #12                 // class coursier/cache/internal/TmpConfig$AsJson
+     822: areturn
+
+  private scala.collection.immutable.List<coursier.cache.internal.TmpConfig$AsJson> d0(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, scala.collection.immutable.List<coursier.cache.internal.TmpConfig$AsJson>);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;Lscala/collection/immutable/List;)Lscala/collection/immutable/List;
+    Code:
+       0: aload_1
+       1: bipush        91
+       3: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+       6: ifeq          74
+       9: aload_1
+      10: bipush        93
+      12: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+      15: ifeq          20
+      18: aload_2
+      19: areturn
+      20: aload_1
+      21: invokevirtual #255                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.rollbackToken:()V
+      24: new           #357                // class scala/collection/mutable/ListBuffer
+      27: dup
+      28: invokespecial #359                // Method scala/collection/mutable/ListBuffer."<init>":()V
+      31: astore_3
+      32: aload_3
+      33: aload_0
+      34: aload_1
+      35: aconst_null
+      36: invokespecial #361                // Method d1:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;Lcoursier/cache/internal/TmpConfig$AsJson;)Lcoursier/cache/internal/TmpConfig$AsJson;
+      39: invokevirtual #365                // Method scala/collection/mutable/ListBuffer.addOne:(Ljava/lang/Object;)Lscala/collection/mutable/ListBuffer;
+      42: pop
+      43: aload_1
+      44: bipush        44
+      46: invokevirtual #227                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isNextToken:(B)Z
+      49: ifeq          55
+      52: goto          32
+      55: aload_1
+      56: bipush        93
+      58: invokevirtual #315                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.isCurrentToken:(B)Z
+      61: ifeq          69
+      64: aload_3
+      65: invokevirtual #368                // Method scala/collection/mutable/ListBuffer.toList:()Lscala/collection/immutable/List;
+      68: areturn
+      69: aload_1
+      70: invokevirtual #371                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.arrayEndOrCommaError:()Lscala/runtime/Nothing$;
+      73: athrow
+      74: aload_1
+      75: aload_2
+      76: bipush        91
+      78: invokevirtual #340                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonReader.readNullOrTokenError:(Ljava/lang/Object;B)Ljava/lang/Object;
+      81: checkcast     #373                // class scala/collection/immutable/List
+      84: areturn
+
+  private void e1(coursier.cache.internal.TmpConfig$AsJson, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (Lcoursier/cache/internal/TmpConfig$AsJson;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_2
+       1: invokevirtual #381                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeObjectStart:()V
+       4: aload_2
+       5: ldc_w         #260                // String host
+       8: invokevirtual #385                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeNonEscapedAsciiKey:(Ljava/lang/String;)V
+      11: aload_2
+      12: aload_1
+      13: invokevirtual #388                // Method coursier/cache/internal/TmpConfig$AsJson.host:()Ljava/lang/String;
+      16: invokevirtual #391                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeVal:(Ljava/lang/String;)V
+      19: aload_1
+      20: invokevirtual #393                // Method coursier/cache/internal/TmpConfig$AsJson.user:()Lscala/Option;
+      23: astore_3
+      24: aload_3
+      25: getstatic     #398                // Field scala/None$.MODULE$:Lscala/None$;
+      28: if_acmpeq     82
+      31: aload_3
+      32: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+      35: invokevirtual #234                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$2:()Lscala/Option;
+      38: astore        4
+      40: dup
+      41: ifnonnull     53
+      44: pop
+      45: aload         4
+      47: ifnull        82
+      50: goto          61
+      53: aload         4
+      55: invokevirtual #402                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      58: ifne          82
+      61: aload_2
+      62: ldc_w         #274                // String user
+      65: invokevirtual #385                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeNonEscapedAsciiKey:(Ljava/lang/String;)V
+      68: aload_2
+      69: aload_3
+      70: invokevirtual #406                // Method scala/Option.get:()Ljava/lang/Object;
+      73: checkcast     #355                // class java/lang/String
+      76: invokevirtual #391                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeVal:(Ljava/lang/String;)V
+      79: goto          82
+      82: aload_1
+      83: invokevirtual #408                // Method coursier/cache/internal/TmpConfig$AsJson.password:()Lscala/Option;
+      86: astore        5
+      88: aload         5
+      90: getstatic     #398                // Field scala/None$.MODULE$:Lscala/None$;
+      93: if_acmpeq     149
+      96: aload         5
+      98: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+     101: invokevirtual #237                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$3:()Lscala/Option;
+     104: astore        6
+     106: dup
+     107: ifnonnull     119
+     110: pop
+     111: aload         6
+     113: ifnull        149
+     116: goto          127
+     119: aload         6
+     121: invokevirtual #402                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     124: ifne          149
+     127: aload_2
+     128: ldc_w         #290                // String password
+     131: invokevirtual #385                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeNonEscapedAsciiKey:(Ljava/lang/String;)V
+     134: aload_2
+     135: aload         5
+     137: invokevirtual #406                // Method scala/Option.get:()Ljava/lang/Object;
+     140: checkcast     #355                // class java/lang/String
+     143: invokevirtual #391                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeVal:(Ljava/lang/String;)V
+     146: goto          149
+     149: aload_1
+     150: invokevirtual #410                // Method coursier/cache/internal/TmpConfig$AsJson.realm:()Lscala/Option;
+     153: astore        7
+     155: aload         7
+     157: getstatic     #398                // Field scala/None$.MODULE$:Lscala/None$;
+     160: if_acmpeq     216
+     163: aload         7
+     165: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+     168: invokevirtual #240                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$4:()Lscala/Option;
+     171: astore        8
+     173: dup
+     174: ifnonnull     186
+     177: pop
+     178: aload         8
+     180: ifnull        216
+     183: goto          194
+     186: aload         8
+     188: invokevirtual #402                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     191: ifne          216
+     194: aload_2
+     195: ldc_w         #292                // String realm
+     198: invokevirtual #385                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeNonEscapedAsciiKey:(Ljava/lang/String;)V
+     201: aload_2
+     202: aload         7
+     204: invokevirtual #406                // Method scala/Option.get:()Ljava/lang/Object;
+     207: checkcast     #355                // class java/lang/String
+     210: invokevirtual #391                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeVal:(Ljava/lang/String;)V
+     213: goto          216
+     216: aload_1
+     217: invokevirtual #412                // Method coursier/cache/internal/TmpConfig$AsJson.optional:()Lscala/Option;
+     220: astore        9
+     222: aload         9
+     224: getstatic     #398                // Field scala/None$.MODULE$:Lscala/None$;
+     227: if_acmpeq     283
+     230: aload         9
+     232: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+     235: invokevirtual #243                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$5:()Lscala/Option;
+     238: astore        10
+     240: dup
+     241: ifnonnull     253
+     244: pop
+     245: aload         10
+     247: ifnull        283
+     250: goto          261
+     253: aload         10
+     255: invokevirtual #402                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     258: ifne          283
+     261: aload_2
+     262: ldc_w         #294                // String optional
+     265: invokevirtual #385                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeNonEscapedAsciiKey:(Ljava/lang/String;)V
+     268: aload_2
+     269: aload         9
+     271: invokevirtual #406                // Method scala/Option.get:()Ljava/lang/Object;
+     274: invokestatic  #415                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+     277: invokevirtual #418                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeVal:(Z)V
+     280: goto          283
+     283: aload_1
+     284: invokevirtual #420                // Method coursier/cache/internal/TmpConfig$AsJson.matchHost:()Lscala/Option;
+     287: astore        11
+     289: aload         11
+     291: getstatic     #398                // Field scala/None$.MODULE$:Lscala/None$;
+     294: if_acmpeq     350
+     297: aload         11
+     299: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+     302: invokevirtual #246                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$6:()Lscala/Option;
+     305: astore        12
+     307: dup
+     308: ifnonnull     320
+     311: pop
+     312: aload         12
+     314: ifnull        350
+     317: goto          328
+     320: aload         12
+     322: invokevirtual #402                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     325: ifne          350
+     328: aload_2
+     329: ldc_w         #305                // String matchHost
+     332: invokevirtual #385                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeNonEscapedAsciiKey:(Ljava/lang/String;)V
+     335: aload_2
+     336: aload         11
+     338: invokevirtual #406                // Method scala/Option.get:()Ljava/lang/Object;
+     341: invokestatic  #415                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+     344: invokevirtual #418                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeVal:(Z)V
+     347: goto          350
+     350: aload_1
+     351: invokevirtual #422                // Method coursier/cache/internal/TmpConfig$AsJson.httpsOnly:()Lscala/Option;
+     354: astore        13
+     356: aload         13
+     358: getstatic     #398                // Field scala/None$.MODULE$:Lscala/None$;
+     361: if_acmpeq     417
+     364: aload         13
+     366: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+     369: invokevirtual #249                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$7:()Lscala/Option;
+     372: astore        14
+     374: dup
+     375: ifnonnull     387
+     378: pop
+     379: aload         14
+     381: ifnull        417
+     384: goto          395
+     387: aload         14
+     389: invokevirtual #402                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     392: ifne          417
+     395: aload_2
+     396: ldc_w         #307                // String httpsOnly
+     399: invokevirtual #385                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeNonEscapedAsciiKey:(Ljava/lang/String;)V
+     402: aload_2
+     403: aload         13
+     405: invokevirtual #406                // Method scala/Option.get:()Ljava/lang/Object;
+     408: invokestatic  #415                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+     411: invokevirtual #418                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeVal:(Z)V
+     414: goto          417
+     417: aload_1
+     418: invokevirtual #424                // Method coursier/cache/internal/TmpConfig$AsJson.passOnRedirect:()Lscala/Option;
+     421: astore        15
+     423: aload         15
+     425: getstatic     #398                // Field scala/None$.MODULE$:Lscala/None$;
+     428: if_acmpeq     484
+     431: aload         15
+     433: getstatic     #230                // Field coursier/cache/internal/TmpConfig$AsJson$.MODULE$:Lcoursier/cache/internal/TmpConfig$AsJson$;
+     436: invokevirtual #252                // Method coursier/cache/internal/TmpConfig$AsJson$.$lessinit$greater$default$8:()Lscala/Option;
+     439: astore        16
+     441: dup
+     442: ifnonnull     454
+     445: pop
+     446: aload         16
+     448: ifnull        484
+     451: goto          462
+     454: aload         16
+     456: invokevirtual #402                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     459: ifne          484
+     462: aload_2
+     463: ldc_w         #309                // String passOnRedirect
+     466: invokevirtual #385                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeNonEscapedAsciiKey:(Ljava/lang/String;)V
+     469: aload_2
+     470: aload         15
+     472: invokevirtual #406                // Method scala/Option.get:()Ljava/lang/Object;
+     475: invokestatic  #415                // Method scala/runtime/BoxesRunTime.unboxToBoolean:(Ljava/lang/Object;)Z
+     478: invokevirtual #418                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeVal:(Z)V
+     481: goto          484
+     484: aload_2
+     485: invokevirtual #427                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeObjectEnd:()V
+     488: return
+
+  private void e0(scala.collection.immutable.List<coursier.cache.internal.TmpConfig$AsJson>, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (Lscala/collection/immutable/List;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_2
+       1: invokevirtual #431                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeArrayStart:()V
+       4: aload_1
+       5: astore_3
+       6: aload_3
+       7: getstatic     #206                // Field scala/collection/immutable/Nil$.MODULE$:Lscala/collection/immutable/Nil$;
+      10: if_acmpeq     36
+      13: aload_0
+      14: aload_3
+      15: invokevirtual #434                // Method scala/collection/immutable/List.head:()Ljava/lang/Object;
+      18: checkcast     #12                 // class coursier/cache/internal/TmpConfig$AsJson
+      21: aload_2
+      22: invokespecial #436                // Method e1:(Lcoursier/cache/internal/TmpConfig$AsJson;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+      25: aload_3
+      26: invokevirtual #439                // Method scala/collection/immutable/List.tail:()Ljava/lang/Object;
+      29: checkcast     #373                // class scala/collection/immutable/List
+      32: astore_3
+      33: goto          6
+      36: aload_2
+      37: invokevirtual #442                // Method com/github/plokhotnyuk/jsoniter_scala/core/JsonWriter.writeArrayEnd:()V
+      40: return
+
+  private java.lang.String f0(int);
+    descriptor: (I)Ljava/lang/String;
+    Code:
+       0: iload_1
+       1: istore_2
+       2: iload_2
+       3: tableswitch   { // 0 to 7
+                     0: 48
+                     1: 52
+                     2: 56
+                     3: 60
+                     4: 64
+                     5: 68
+                     6: 72
+                     7: 76
+               default: 80
+          }
+      48: ldc_w         #260                // String host
+      51: areturn
+      52: ldc_w         #274                // String user
+      55: areturn
+      56: ldc_w         #290                // String password
+      59: areturn
+      60: ldc_w         #292                // String realm
+      63: areturn
+      64: ldc_w         #294                // String optional
+      67: areturn
+      68: ldc_w         #305                // String matchHost
+      71: areturn
+      72: ldc_w         #307                // String httpsOnly
+      75: areturn
+      76: ldc_w         #309                // String passOnRedirect
+      79: areturn
+      80: new           #445                // class scala/MatchError
+      83: dup
+      84: iload_2
+      85: invokestatic  #449                // Method scala/runtime/BoxesRunTime.boxToInteger:(I)Ljava/lang/Integer;
+      88: invokespecial #450                // Method scala/MatchError."<init>":(Ljava/lang/Object;)V
+      91: athrow
+
+  public void encodeValue(java.lang.Object, com.github.plokhotnyuk.jsoniter_scala.core.JsonWriter);
+    descriptor: (Ljava/lang/Object;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #373                // class scala/collection/immutable/List
+       5: aload_2
+       6: invokevirtual #453                // Method encodeValue:(Lscala/collection/immutable/List;Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonWriter;)V
+       9: return
+
+  public java.lang.Object decodeValue(com.github.plokhotnyuk.jsoniter_scala.core.JsonReader, java.lang.Object);
+    descriptor: (Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;Ljava/lang/Object;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: checkcast     #373                // class scala/collection/immutable/List
+       6: invokevirtual #457                // Method decodeValue:(Lcom/github/plokhotnyuk/jsoniter_scala/core/JsonReader;Lscala/collection/immutable/List;)Lscala/collection/immutable/List;
+       9: areturn
+
+  public java.lang.Object nullValue();
+    descriptor: ()Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokevirtual #459                // Method nullValue:()Lscala/collection/immutable/List;
+       4: areturn
+
+  public coursier.cache.internal.TmpConfig$$anon$1$$anon$2(coursier.cache.internal.TmpConfig$$anon$1);
+    descriptor: (Lcoursier/cache/internal/TmpConfig$$anon$1;)V
+    Code:
+       0: aload_0
+       1: invokespecial #462                // Method java/lang/Object."<init>":()V
+       4: return
+}

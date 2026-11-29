@@ -1,0 +1,14 @@
+Compiled from "SigWinchNativeWindows.java"
+public final class coursier.cache.internal.SigWinchNativeWindows {
+  public coursier.cache.internal.SigWinchNativeWindows();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void addHandler(java.lang.Runnable);
+    descriptor: (Ljava/lang/Runnable;)V
+    Code:
+       0: return
+}

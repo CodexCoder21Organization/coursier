@@ -1,0 +1,105 @@
+Compiled from "RefreshLogger.scala"
+public final class coursier.cache.loggers.RefreshLogger$State implements java.lang.AutoCloseable {
+  private int refCount;
+    descriptor: I
+
+  private final coursier.cache.loggers.RefreshLogger$UpdateDisplayRunnable runnable;
+    descriptor: Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+
+  private final scala.Option<java.util.concurrent.ScheduledExecutorService> managedSchedulerOpt;
+    descriptor: Lscala/Option;
+
+  public int refCount();
+    descriptor: ()I
+    Code:
+       0: aload_0
+       1: getfield      #28                 // Field refCount:I
+       4: ireturn
+
+  public void refCount_$eq(int);
+    descriptor: (I)V
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #28                 // Field refCount:I
+       5: return
+
+  public coursier.cache.loggers.RefreshLogger$UpdateDisplayRunnable runnable();
+    descriptor: ()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+    Code:
+       0: aload_0
+       1: getfield      #36                 // Field runnable:Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+       4: areturn
+
+  public scala.Option<java.util.concurrent.ScheduledExecutorService> managedSchedulerOpt();
+    descriptor: ()Lscala/Option;
+    Code:
+       0: aload_0
+       1: getfield      #40                 // Field managedSchedulerOpt:Lscala/Option;
+       4: areturn
+
+  public void close();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokevirtual #44                 // Method managedSchedulerOpt:()Lscala/Option;
+       4: aload_0
+       5: invokedynamic #66,  0             // InvokeDynamic #0:apply:(Lcoursier/cache/loggers/RefreshLogger$State;)Lscala/Function1;
+      10: invokevirtual #72                 // Method scala/Option.foreach:(Lscala/Function1;)V
+      13: aload_0
+      14: invokevirtual #74                 // Method runnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+      17: invokevirtual #77                 // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.stop:()V
+      20: return
+
+  public static final boolean $anonfun$close$1(coursier.cache.loggers.RefreshLogger$State, java.util.concurrent.ScheduledExecutorService);
+    descriptor: (Lcoursier/cache/loggers/RefreshLogger$State;Ljava/util/concurrent/ScheduledExecutorService;)Z
+    Code:
+       0: aload_1
+       1: invokeinterface #86,  1           // InterfaceMethod java/util/concurrent/ScheduledExecutorService.shutdown:()V
+       6: aload_0
+       7: invokevirtual #74                 // Method runnable:()Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+      10: invokevirtual #90                 // Method coursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable.display:()Lcoursier/cache/loggers/RefreshDisplay;
+      13: invokeinterface #96,  1           // InterfaceMethod coursier/cache/loggers/RefreshDisplay.refreshInterval:()Lscala/concurrent/duration/Duration;
+      18: astore_2
+      19: aload_1
+      20: ldc2_w        #97                 // long 2l
+      23: aload_2
+      24: invokevirtual #104                // Method scala/concurrent/duration/Duration.length:()J
+      27: lmul
+      28: aload_2
+      29: invokevirtual #108                // Method scala/concurrent/duration/Duration.unit:()Ljava/util/concurrent/TimeUnit;
+      32: invokeinterface #112,  4          // InterfaceMethod java/util/concurrent/ScheduledExecutorService.awaitTermination:(JLjava/util/concurrent/TimeUnit;)Z
+      37: ireturn
+
+  public coursier.cache.loggers.RefreshLogger$State(int, coursier.cache.loggers.RefreshLogger$UpdateDisplayRunnable, scala.Option<java.util.concurrent.ScheduledExecutorService>);
+    descriptor: (ILcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;Lscala/Option;)V
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #28                 // Field refCount:I
+       5: aload_0
+       6: aload_2
+       7: putfield      #36                 // Field runnable:Lcoursier/cache/loggers/RefreshLogger$UpdateDisplayRunnable;
+      10: aload_0
+      11: aload_3
+      12: putfield      #40                 // Field managedSchedulerOpt:Lscala/Option;
+      15: aload_0
+      16: invokespecial #119                // Method java/lang/Object."<init>":()V
+      19: return
+
+  public static final java.lang.Object $anonfun$close$1$adapted(coursier.cache.loggers.RefreshLogger$State, java.util.concurrent.ScheduledExecutorService);
+    descriptor: (Lcoursier/cache/loggers/RefreshLogger$State;Ljava/util/concurrent/ScheduledExecutorService;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #121                // Method $anonfun$close$1:(Lcoursier/cache/loggers/RefreshLogger$State;Ljava/util/concurrent/ScheduledExecutorService;)Z
+       5: invokestatic  #127                // Method scala/runtime/BoxesRunTime.boxToBoolean:(Z)Ljava/lang/Boolean;
+       8: areturn
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    descriptor: (Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokedynamic #139,  0            // InvokeDynamic #1:lambdaDeserialize:(Ljava/lang/invoke/SerializedLambda;)Ljava/lang/Object;
+       6: areturn
+}
