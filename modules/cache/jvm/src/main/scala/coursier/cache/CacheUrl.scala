@@ -75,7 +75,7 @@ object CacheUrl {
 
         val handlerOpt = handlerFactoryOpt.flatMap {
           factory =>
-            try Some(factory.createURLStreamHandler(protocol))
+            try Option(factory.createURLStreamHandler(protocol))
             catch {
               case NonFatal(e) =>
                 scala.Console.err.println(
@@ -122,7 +122,7 @@ object CacheUrl {
 
     // Try custom handler factory first
     val customHandler = customHandlerFactory.flatMap { factory =>
-      try Some(factory.createURLStreamHandler(protocol))
+      try Option(factory.createURLStreamHandler(protocol))
       catch {
         case _: Exception => None
       }
