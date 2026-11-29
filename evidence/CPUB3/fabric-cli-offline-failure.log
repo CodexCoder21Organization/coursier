@@ -1,0 +1,40 @@
+Exception in thread "main" java.util.concurrent.CompletionException: coursier.cli.resolve.ResolveException: Resolution error: Error downloading community.kotlin.hardwarecontrolfabric:cli:0.2.6
+  not found: /home/leslie/.ivy2/local/community.kotlin.hardwarecontrolfabric/cli/0.2.6/ivys/ivy.xml
+  not found: /home/leslie/.cache/coursier/v1/https/maven-central.storage-download.googleapis.com/maven2/community/kotlin/hardwarecontrolfabric/cli/0.2.6/cli-0.2.6.pom
+  not found: /home/leslie/.cache/coursier/v1/https/kotlin.directory/community/kotlin/hardwarecontrolfabric/cli/0.2.6/cli-0.2.6.pom
+	at coursier.util.PlatformTaskCompanion$PlatformTaskOps.unsafeRun(PlatformTaskCompanion.scala:49)
+	at coursier.cli.launch.Launch$.run(Launch.scala:669)
+	at coursier.cli.launch.Launch$.run(Launch.scala:628)
+	at caseapp.core.app.CaseApp.main(CaseApp.scala:166)
+	at caseapp.core.app.CommandsEntryPoint.main(CommandsEntryPoint.scala:365)
+	at coursier.cli.Coursier$.main(Coursier.scala:133)
+	at coursier.cli.Coursier.main(Coursier.scala)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at coursier.bootstrap.launcher.a.a(Unknown Source)
+	at coursier.bootstrap.launcher.Launcher.main(Unknown Source)
+Caused by: coursier.cli.resolve.ResolveException: Resolution error: Error downloading community.kotlin.hardwarecontrolfabric:cli:0.2.6
+  not found: /home/leslie/.ivy2/local/community.kotlin.hardwarecontrolfabric/cli/0.2.6/ivys/ivy.xml
+  not found: /home/leslie/.cache/coursier/v1/https/maven-central.storage-download.googleapis.com/maven2/community/kotlin/hardwarecontrolfabric/cli/0.2.6/cli-0.2.6.pom
+  not found: /home/leslie/.cache/coursier/v1/https/kotlin.directory/community/kotlin/hardwarecontrolfabric/cli/0.2.6/cli-0.2.6.pom
+	at coursier.cli.resolve.Resolve$.task$$anonfun$2$$anonfun$3(Resolve.scala:312)
+	at coursier.cli.resolve.Resolve$.$anonfun$adapted$8(Resolve.scala:307)
+	at coursier.util.Task$.$anonfun$flatMap$extension$1(Task.scala:14)
+	at coursier.util.Task$.$anonfun$flatMap$extension$1$adapted(Task.scala:14)
+	at coursier.util.Task$.wrap(Task.scala:82)
+	at coursier.util.Task$.$anonfun$flatMap$2(Task.scala:14)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: coursier.error.ResolutionError$CantDownloadModule: Error downloading community.kotlin.hardwarecontrolfabric:cli:0.2.6
+  not found: /home/leslie/.ivy2/local/community.kotlin.hardwarecontrolfabric/cli/0.2.6/ivys/ivy.xml
+  not found: /home/leslie/.cache/coursier/v1/https/maven-central.storage-download.googleapis.com/maven2/community/kotlin/hardwarecontrolfabric/cli/0.2.6/cli-0.2.6.pom
+  not found: /home/leslie/.cache/coursier/v1/https/kotlin.directory/community/kotlin/hardwarecontrolfabric/cli/0.2.6/cli-0.2.6.pom
+	at coursier.Resolve$.$anonfun$validate$2(Resolve.scala:537)
+	at scala.collection.immutable.List.map(List.scala:236)
+	at scala.collection.immutable.List.map(List.scala:79)
+	at coursier.Resolve$.validate(Resolve.scala:531)
+	at coursier.Resolve.validate0$1(Resolve.scala:233)
+	at coursier.Resolve.$anonfun$ioWithConflicts0$8(Resolve.scala:284)
+	... 8 more
