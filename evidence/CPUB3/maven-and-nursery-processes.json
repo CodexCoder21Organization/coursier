@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-11-29T21:24:16.488808370Z",
+  "processes": [
+    {
+      "pid": 2327245,
+      "javaMainClass": "/root/ContainerNursery/bin/container-nursery-ec258dcc.jar",
+      "residentMemoryKb": 1782579,
+      "cpuPercent": 68.4,
+      "startTime": "2026-11-29T16:10:39.310Z"
+    },
+    {
+      "pid": 1945982,
+      "javaMainClass": "/root/ContainerNursery-uploads/jars/.jar-history-launch-461171a8-0cde-4e0e-8cd7-1ce1680f302d.pin",
+      "residentMemoryKb": 147364,
+      "cpuPercent": 0,
+      "startTime": "2026-11-29T04:50:28.150Z"
+    }
+  ]
+}
