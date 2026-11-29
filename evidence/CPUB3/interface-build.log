@@ -1,0 +1,38 @@
+[info] welcome to sbt 1.11.4 (Eclipse Adoptium Java 21.0.13.1)
+[info] loading settings for project coursierinterface-build from plugins.sbt...
+[info] loading project definition from /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/project
+[info] loading settings for project coursierinterface from build.sbt...
+[info] set current project to coursierinterface (in build file:/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/)
+[info] Defining ThisBuild / version
+[info] The new value will be used by ThisBuild / dynverAssertVersion, ThisBuild / dynverCheckVersion and 9 others.
+[info] 	Run `last` for details.
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/)
+[info] Defining interface / resolvers
+[info] The new value will be used by interface / externalResolvers
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/)
+[info] Defining interface / libraryDependencies
+[info] The new value will be used by interface / allDependencies, interface / dependencyPositions, interface / updatePgpSignatures / signaturesModule
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/)
+[info] Defining interface / pomPostProcess
+[info] The new value will be used by interface / makePomConfiguration
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/)
+[info] compiling 1 Scala source and 33 Java sources to /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/interface/target/scala-2.13/classes ...
+[warn] 1 deprecation (since 2.0.0-RC6-15)
+[warn] 1 deprecation (since 2.1.0-M6)
+[warn] 1 deprecation (since 2.1.23)
+[warn] 15 deprecations (since 2.1.25)
+[warn] 37 deprecations (since 2.13.0)
+[warn] 1 deprecation (since 2.13.3)
+[warn] 56 deprecations in total; re-run with -deprecation for details
+[warn] 7 warnings found
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[success] Total time: 6 s, completed Nov 29, 2026, 9:25:23 PM
+[info] Wrote /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/interface/target/scala-2.13/interface-2.1.32.pom
+[success] Total time: 0 s, completed Nov 29, 2026, 9:25:23 PM

@@ -1,0 +1,24 @@
+{
+  "tests": 218,
+  "failures": 0,
+  "skipped": 0,
+  "firstInvocationExitCode": 0,
+  "retries": 0,
+  "protocolTests": [
+    {
+      "classname": "coursier.cache.ProtocolHandlerFactoryTests",
+      "name": "declining custom factory uses discovered handler",
+      "time": "0.01"
+    },
+    {
+      "classname": "coursier.cache.ProtocolHandlerFactoryTests",
+      "name": "accepting custom factory wins over discovered handler",
+      "time": "0.002"
+    },
+    {
+      "classname": "coursier.cache.ProtocolHandlerFactoryTests",
+      "name": "discovered handler works without custom factory",
+      "time": "0.002"
+    }
+  ]
+}
