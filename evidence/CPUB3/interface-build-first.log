@@ -1,0 +1,139 @@
+Downloading https://repo1.maven.org/maven2/io/get-coursier/apps/maven-metadata.xml
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/apps/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/io/get-coursier/apps/1.0.70/apps-1.0.70.pom
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/apps/1.0.70/apps-1.0.70.pom
+Downloading https://repo1.maven.org/maven2/io/get-coursier/apps/1.0.70/apps-1.0.70.jar
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/apps/1.0.70/apps-1.0.70.jar
+Downloading https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/org/scala-sbt/sbt-launch/1.11.4/sbt-launch-1.11.4.pom
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/0.2.0/sbt-runner-0.2.0.pom
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/0.2.0/sbt-runner-0.2.0.pom
+Downloaded https://repo1.maven.org/maven2/org/scala-sbt/sbt-launch/1.11.4/sbt-launch-1.11.4.pom
+Downloading https://repo1.maven.org/maven2/org/scala-sbt/sbt-launch/1.11.4/sbt-launch-1.11.4.jar
+Downloading https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/0.2.0/sbt-runner-0.2.0.jar
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/0.2.0/sbt-runner-0.2.0.jar
+Downloaded https://repo1.maven.org/maven2/org/scala-sbt/sbt-launch/1.11.4/sbt-launch-1.11.4.jar
+[info] [launcher] getting org.scala-sbt sbt 1.11.4  (this may take some time)...
+[info] [launcher] getting Scala 2.12.20 (for sbt)...
+[info] welcome to sbt 1.11.4 (Eclipse Adoptium Java 21.0.13.1)
+[info] loading settings for project coursierinterface-build from plugins.sbt...
+[info] loading project definition from /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/project
+[info] compiling 4 Scala sources to /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/project/target/scala-2.12/sbt-1.0/classes ...
+[info] Non-compiled module 'compiler-bridge_2.12' for Scala 2.12.20. Compiling...
+[info]   Compilation completed in 3.942s.
+[info] done compiling
+[info] loading settings for project coursierinterface from build.sbt...
+[info] set current project to coursierinterface (in build file:/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/)
+[info] Defining ThisBuild / version
+[info] The new value will be used by ThisBuild / dynverAssertVersion, ThisBuild / dynverCheckVersion and 9 others.
+[info] 	Run `last` for details.
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/)
+[info] Defining interface / resolvers
+[info] The new value will be used by interface / externalResolvers
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/)
+[info] Defining interface / libraryDependencies
+[info] The new value will be used by interface / allDependencies, interface / dependencyPositions, interface / updatePgpSignatures / signaturesModule
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/)
+[info] Defining interface / pomPostProcess
+[info] The new value will be used by interface / makePomConfiguration
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/workspace/CoursierInterface/)
+[warn] 
+[warn] 	Note: Unresolved dependencies path:
+[error] sbt.librarymanagement.ResolveException: Error downloading io.get-coursier:coursier-jvm_2.13:2.1.32
+[error]   Not found
+[error]   Not found
+[error]   not found: /home/leslie/.ivy2/localio.get-coursier/coursier-jvm_2.13/2.1.32/ivys/ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.pom
+[error]   not found: https://dl.bintray.com/guardsquare/proguard/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.pom
+[error]   not found: /home/leslie/.m2/repository/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.pom
+[error]   not found: /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/repository/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.pom
+[error] Error downloading io.get-coursier:coursier-proxy-setup:2.1.32
+[error]   Not found
+[error]   Not found
+[error]   not found: /home/leslie/.ivy2/localio.get-coursier/coursier-proxy-setup/2.1.32/ivys/ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.pom
+[error]   not found: https://dl.bintray.com/guardsquare/proguard/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.pom
+[error]   not found: /home/leslie/.m2/repository/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.pom
+[error]   not found: /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/repository/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.pom
+[error] Error downloading io.get-coursier:coursier-util_2.13:2.1.32
+[error]   Not found
+[error]   Not found
+[error]   not found: /home/leslie/.ivy2/localio.get-coursier/coursier-util_2.13/2.1.32/ivys/ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.pom
+[error]   not found: https://dl.bintray.com/guardsquare/proguard/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.pom
+[error]   not found: /home/leslie/.m2/repository/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.pom
+[error]   not found: /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/repository/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.pom
+[error] Error downloading io.get-coursier:coursier-paths:2.1.32
+[error]   Not found
+[error]   Not found
+[error]   not found: /home/leslie/.ivy2/localio.get-coursier/coursier-paths/2.1.32/ivys/ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.pom
+[error]   not found: https://dl.bintray.com/guardsquare/proguard/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.pom
+[error]   not found: /home/leslie/.m2/repository/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.pom
+[error]   not found: /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/repository/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.pom
+[error] 	at lmcoursier.CoursierDependencyResolution.unresolvedWarningOrThrow(CoursierDependencyResolution.scala:347)
+[error] 	at lmcoursier.CoursierDependencyResolution.$anonfun$update$39(CoursierDependencyResolution.scala:316)
+[error] 	at scala.util.Either$LeftProjection.map(Either.scala:573)
+[error] 	at lmcoursier.CoursierDependencyResolution.update(CoursierDependencyResolution.scala:316)
+[error] 	at sbt.librarymanagement.DependencyResolution.update(DependencyResolution.scala:60)
+[error] 	at sbt.internal.LibraryManagement$.resolve$1(LibraryManagement.scala:60)
+[error] 	at sbt.internal.LibraryManagement$.$anonfun$cachedUpdate$12(LibraryManagement.scala:142)
+[error] 	at sbt.util.Tracked$.$anonfun$lastOutput$1(Tracked.scala:74)
+[error] 	at sbt.internal.LibraryManagement$.$anonfun$cachedUpdate$11(LibraryManagement.scala:144)
+[error] 	at sbt.internal.LibraryManagement$.$anonfun$cachedUpdate$11$adapted(LibraryManagement.scala:131)
+[error] 	at sbt.util.Tracked$.$anonfun$inputChangedW$1(Tracked.scala:220)
+[error] 	at sbt.internal.LibraryManagement$.cachedUpdate(LibraryManagement.scala:169)
+[error] 	at sbt.Classpaths$.$anonfun$updateTask0$1(Defaults.scala:3975)
+[error] 	at scala.Function1.$anonfun$compose$1(Function1.scala:49)
+[error] 	at sbt.internal.util.$tilde$greater.$anonfun$$u2219$1(TypeFunctions.scala:63)
+[error] 	at sbt.std.Transform$$anon$4.work(Transform.scala:69)
+[error] 	at sbt.Execute.$anonfun$submit$2(Execute.scala:283)
+[error] 	at sbt.internal.util.ErrorHandling$.wideConvert(ErrorHandling.scala:24)
+[error] 	at sbt.Execute.work(Execute.scala:292)
+[error] 	at sbt.Execute.$anonfun$submit$1(Execute.scala:283)
+[error] 	at sbt.ConcurrentRestrictions$$anon$4.$anonfun$submitValid$1(ConcurrentRestrictions.scala:265)
+[error] 	at sbt.CompletionService$$anon$2.call(CompletionService.scala:65)
+[error] 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+[error] 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+[error] 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+[error] 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+[error] 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+[error] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[error] (interface / update) sbt.librarymanagement.ResolveException: Error downloading io.get-coursier:coursier-jvm_2.13:2.1.32
+[error]   Not found
+[error]   Not found
+[error]   not found: /home/leslie/.ivy2/localio.get-coursier/coursier-jvm_2.13/2.1.32/ivys/ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.pom
+[error]   not found: https://dl.bintray.com/guardsquare/proguard/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.pom
+[error]   not found: /home/leslie/.m2/repository/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.pom
+[error]   not found: /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/repository/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.pom
+[error] Error downloading io.get-coursier:coursier-proxy-setup:2.1.32
+[error]   Not found
+[error]   Not found
+[error]   not found: /home/leslie/.ivy2/localio.get-coursier/coursier-proxy-setup/2.1.32/ivys/ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.pom
+[error]   not found: https://dl.bintray.com/guardsquare/proguard/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.pom
+[error]   not found: /home/leslie/.m2/repository/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.pom
+[error]   not found: /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/repository/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.pom
+[error] Error downloading io.get-coursier:coursier-util_2.13:2.1.32
+[error]   Not found
+[error]   Not found
+[error]   not found: /home/leslie/.ivy2/localio.get-coursier/coursier-util_2.13/2.1.32/ivys/ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.pom
+[error]   not found: https://dl.bintray.com/guardsquare/proguard/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.pom
+[error]   not found: /home/leslie/.m2/repository/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.pom
+[error]   not found: /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/repository/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.pom
+[error] Error downloading io.get-coursier:coursier-paths:2.1.32
+[error]   Not found
+[error]   Not found
+[error]   not found: /home/leslie/.ivy2/localio.get-coursier/coursier-paths/2.1.32/ivys/ivy.xml
+[error]   not found: https://repo1.maven.org/maven2/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.pom
+[error]   not found: https://dl.bintray.com/guardsquare/proguard/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.pom
+[error]   not found: /home/leslie/.m2/repository/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.pom
+[error]   not found: /home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/repository/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.pom
+[error] Total time: 3 s, completed Nov 29, 2026, 9:23:06 PM
