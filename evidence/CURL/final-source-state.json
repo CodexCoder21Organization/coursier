@@ -1,0 +1,18 @@
+{
+  "head": "521043bfbb31b24aa544a0f5da1a5c355ceeadb4",
+  "status": "",
+  "files": [
+    {
+      "path": "modules/cache/jvm/src/main/scala/coursier/cache/CacheUrl.scala",
+      "sha256": "8c1dfad9a32530b2de171824a466d600b8150c9b008ffa3beedc6e05bfcaa929"
+    },
+    {
+      "path": "modules/cache/jvm/src/test/java/coursier/cache/protocol/CurlfixtureHandler.java",
+      "sha256": "8296a4aa96e5b6697fc4eaa9c93b626ae4c0cce490c5afd0c3423b24eca0dc66"
+    },
+    {
+      "path": "modules/cache/jvm/src/test/scala/coursier/cache/ProtocolHandlerFactoryTests.scala",
+      "sha256": "e5095201d89210ee4b7ef80235e640467512f46f10d4efc930446522ca916ec0"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+-------------------------------- Running Tests --------------------------------
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttp.301 [2m1055ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttp.302 [2m24ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttp.304 [2m20ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttp.307 [2m24ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttp.308 [2m22ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpsToHttps [2m236ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttps.enabled [2m58ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttps.disabled [2m41ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttps.enabled [2m102ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttps.disabled [2m34ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttp.enabled [2m25ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttp.enabledAllRealms [2m20ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttp.disabled.0 [2m16ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttp.disabled.1 [2m12ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.oldRfc2617.enabled [2m23ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.oldRfc2617.enabledAllRealms [2m23ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.oldRfc2617.enabledSeveralCreds [2m29ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.oldRfc2617.disabled [2m32ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.rfc7617WithCharset.enabled [2m41ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.rfc7617WithCharset.enabledAllRealms [2m22ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.rfc7617WithCharset.enabledSeveralCreds [2m25ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.rfc7617WithCharset.disabled [2m15ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.beyondRfc7617.enabled [2m30ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.beyondRfc7617.enabledAllRealms [2m23ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.beyondRfc7617.enabledSeveralCreds [2m23ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.beyondRfc7617.disabled [2m8ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpsToAuthHttps.enabled [2m67ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpsToAuthHttps.enabledAllRealms [2m22ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpsToAuthHttps.disabled [2m23ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpsToAuthHttps.enabled [2m72ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpsToAuthHttps.enabledAllRealms [2m32ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpsToAuthHttps.disabled [2m27ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToNoAuthHttps.enabled.0 [2m41ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToNoAuthHttps.enabled.1 [2m80ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToNoAuthHttps.enabledAllRealms [2m27ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToNoAuthHttps.disabled [2m17ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.credentialFile.0 [2m73ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.credentialFile.1 [2m37ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.randomCase.cred file https [2m72ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.randomCase.cred file http [2m27ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.randomCase.conf file https [2m74ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.randomCase.conf file http [2m25ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.maxRedirects.should be followed.0 [2m14ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.maxRedirects.should be followed.1 [2m14ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.maxRedirects.should be followed.2 [2m27ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.maxRedirects.should not stackoverflow.0 [2m3406ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.passCredentialsOnRedirect.enabled.0 [2m39ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.passCredentialsOnRedirect.enabled.1 [2m39ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.passCredentialsOnRedirect.disabled.0 [2m61ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.passCredentialsOnRedirect.disabled.1 [2m13ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.decodeGzip [2m64ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authThenNotFound [2m55ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.custom protocols.unknown [2m9ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.custom protocols.with classloader [2m12ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.simple.0 [2m10ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.simple.1 [2m5ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.simple.2 [2m3ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.fromHeader.SHA-256 [2m21ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.fromHeader.SHA-1 [2m9ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.fromHeader.MD5 [2m7ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.lastModifiedEx [2m22ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.stored digests work - SHA1 [2m6ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.stored digests work - MD5 [2m5ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.stored digests should not be stored outside of cache [2m5ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.wrong stored digest should delete file in cache [2m8ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.un-escape characters in file URL [2m5ms[0m  
+[32m+[39m coursier.cache.FileCacheRedirectionTests.does not accept redundant path elements like .. or . [2m0ms[0m  
+-------------------------------- Running Tests --------------------------------
+[32m+[39m coursier.cache.FileCacheTests.check for updates once [2m41ms[0m  
+[32m+[39m coursier.cache.FileCacheTests.check extra artifact.0 [2m13ms[0m  
+[32m+[39m coursier.cache.FileCacheTests.check extra artifact.1 [2m8ms[0m  
+[32m+[39m coursier.cache.FileCacheTests.check extra artifact.2 [2m14ms[0m  
+[32m+[39m coursier.cache.FileCacheTests.check extra artifact.3 [2m11ms[0m  
+[32m+[39m coursier.cache.FileCacheTests.check extra artifact.4 [2m7ms[0m  
+-------------------------------- Running Tests --------------------------------
+[32m+[39m coursier.cache.ProtocolHandlerFactoryTests.declining custom factory uses discovered handler [2m18ms[0m  
+[32m+[39m coursier.cache.ProtocolHandlerFactoryTests.accepting custom factory wins over discovered handler [2m6ms[0m  
+[32m+[39m coursier.cache.ProtocolHandlerFactoryTests.discovered handler works without custom factory [2m2ms[0m  
+----------------------------------- Results -----------------------------------
+- coursier.cache.ProtocolHandlerFactoryTests [2m26ms[0m
+  [32m+[39m declining custom factory uses discovered handler [2m18ms[0m  
+  [32m+[39m accepting custom factory wins over discovered handler [2m6ms[0m  
+  [32m+[39m discovered handler works without custom factory [2m2ms[0m  
+- coursier.cache.FileCacheTests [2m94ms[0m
+  [32m+[39m check for updates once [2m41ms[0m  
+  - check extra artifact [2m53ms[0m
+    [32m+[39m 0 [2m13ms[0m  
+    [32m+[39m 1 [2m8ms[0m  
+    [32m+[39m 2 [2m14ms[0m  
+    [32m+[39m 3 [2m11ms[0m  
+    [32m+[39m 4 [2m7ms[0m  
+- coursier.cache.FileCacheRedirectionTests [2m6558ms[0m
+  - redirections [2m6431ms[0m
+    - httpToHttp [2m1145ms[0m
+      [32m+[39m 301 [2m1055ms[0m  
+      [32m+[39m 302 [2m24ms[0m  
+      [32m+[39m 304 [2m20ms[0m  
+      [32m+[39m 307 [2m24ms[0m  
+      [32m+[39m 308 [2m22ms[0m  
+    [32m+[39m httpsToHttps [2m236ms[0m  
+    - httpToHttps [2m99ms[0m
+      [32m+[39m enabled [2m58ms[0m  
+      [32m+[39m disabled [2m41ms[0m  
+    - httpToAuthHttps [2m136ms[0m
+      [32m+[39m enabled [2m102ms[0m  
+      [32m+[39m disabled [2m34ms[0m  
+    - httpToAuthHttp [2m73ms[0m
+      [32m+[39m enabled [2m25ms[0m  
+      [32m+[39m enabledAllRealms [2m20ms[0m  
+      - disabled [2m28ms[0m
+        [32m+[39m 0 [2m16ms[0m  
+        [32m+[39m 1 [2m12ms[0m  
+    - authHttpToAuthHttp [2m294ms[0m
+      - oldRfc2617 [2m107ms[0m
+        [32m+[39m enabled [2m23ms[0m  
+        [32m+[39m enabledAllRealms [2m23ms[0m  
+        [32m+[39m enabledSeveralCreds [2m29ms[0m  
+        [32m+[39m disabled [2m32ms[0m  
+      - rfc7617WithCharset [2m103ms[0m
+        [32m+[39m enabled [2m41ms[0m  
+        [32m+[39m enabledAllRealms [2m22ms[0m  
+        [32m+[39m enabledSeveralCreds [2m25ms[0m  
+        [32m+[39m disabled [2m15ms[0m  
+      - beyondRfc7617 [2m84ms[0m
+        [32m+[39m enabled [2m30ms[0m  
+        [32m+[39m enabledAllRealms [2m23ms[0m  
+        [32m+[39m enabledSeveralCreds [2m23ms[0m  
+        [32m+[39m disabled [2m8ms[0m  
+    - httpsToAuthHttps [2m112ms[0m
+      [32m+[39m enabled [2m67ms[0m  
+      [32m+[39m enabledAllRealms [2m22ms[0m  
+      [32m+[39m disabled [2m23ms[0m  
+    - authHttpsToAuthHttps [2m131ms[0m
+      [32m+[39m enabled [2m72ms[0m  
+      [32m+[39m enabledAllRealms [2m32ms[0m  
+      [32m+[39m disabled [2m27ms[0m  
+    - authHttpToNoAuthHttps [2m165ms[0m
+      - enabled [2m121ms[0m
+        [32m+[39m 0 [2m41ms[0m  
+        [32m+[39m 1 [2m80ms[0m  
+      [32m+[39m enabledAllRealms [2m27ms[0m  
+      [32m+[39m disabled [2m17ms[0m  
+    - credentialFile [2m110ms[0m
+      [32m+[39m 0 [2m73ms[0m  
+      [32m+[39m 1 [2m37ms[0m  
+    - randomCase [2m198ms[0m
+      [32m+[39m cred file https [2m72ms[0m  
+      [32m+[39m cred file http [2m27ms[0m  
+      [32m+[39m conf file https [2m74ms[0m  
+      [32m+[39m conf file http [2m25ms[0m  
+    - maxRedirects [2m3461ms[0m
+      - should be followed [2m55ms[0m
+        [32m+[39m 0 [2m14ms[0m  
+        [32m+[39m 1 [2m14ms[0m  
+        [32m+[39m 2 [2m27ms[0m  
+      - should not stackoverflow [2m3406ms[0m
+        [32m+[39m 0 [2m3406ms[0m  
+    - passCredentialsOnRedirect [2m152ms[0m
+      - enabled [2m78ms[0m
+        [32m+[39m 0 [2m39ms[0m  
+        [32m+[39m 1 [2m39ms[0m  
+      - disabled [2m74ms[0m
+        [32m+[39m 0 [2m61ms[0m  
+        [32m+[39m 1 [2m13ms[0m  
+    [32m+[39m decodeGzip [2m64ms[0m  
+    [32m+[39m authThenNotFound [2m55ms[0m  
+  - custom protocols [2m21ms[0m
+    [32m+[39m unknown [2m9ms[0m  
+    [32m+[39m with classloader [2m12ms[0m  
+  - checksums [2m55ms[0m
+    - simple [2m18ms[0m
+      [32m+[39m 0 [2m10ms[0m  
+      [32m+[39m 1 [2m5ms[0m  
+      [32m+[39m 2 [2m3ms[0m  
+    - fromHeader [2m37ms[0m
+      [32m+[39m SHA-256 [2m21ms[0m  
+      [32m+[39m SHA-1 [2m9ms[0m  
+      [32m+[39m MD5 [2m7ms[0m  
+  [32m+[39m lastModifiedEx [2m22ms[0m  
+  [32m+[39m stored digests work - SHA1 [2m6ms[0m  
+  [32m+[39m stored digests work - MD5 [2m5ms[0m  
+  [32m+[39m stored digests should not be stored outside of cache [2m5ms[0m  
+  [32m+[39m wrong stored digest should delete file in cache [2m8ms[0m  
+  [32m+[39m un-escape characters in file URL [2m5ms[0m  
+  [32m+[39m does not accept redundant path elements like .. or . [2m0ms[0m  
+
+Tests: 76, Passed: 76, Failed: 0

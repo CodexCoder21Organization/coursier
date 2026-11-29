@@ -1,0 +1,20 @@
+[wip/CURL-evidence-20261128 434bf607b] Record passing fix, reverted proof and independent review
+ 19 files changed, 1863 insertions(+)
+ create mode 100644 evidence/CURL/CacheUrl-fix.patch
+ create mode 100644 evidence/CURL/CacheUrl-fixed.scala
+ create mode 100644 evidence/CURL/documentation-head.txt
+ create mode 100644 evidence/CURL/jars/ranked-differences.json
+ create mode 100644 evidence/CURL/logs/final-targeted.exit
+ create mode 100644 evidence/CURL/logs/final-targeted.log
+ create mode 100644 evidence/CURL/logs/final-targeted.xml
+ create mode 100644 evidence/CURL/logs/fix-reverted-red.exit
+ create mode 100644 evidence/CURL/logs/fix-reverted-red.log
+ create mode 100644 evidence/CURL/logs/fix-reverted-red.xml
+ create mode 100644 evidence/CURL/logs/format-final.log
+ create mode 100644 evidence/CURL/logs/green.exit
+ create mode 100644 evidence/CURL/logs/green.log
+ create mode 100644 evidence/CURL/logs/green.xml
+ create mode 100644 evidence/CURL/pr-body.md
+ create mode 100644 evidence/CURL/pre-pr-live.json
+ create mode 100644 evidence/CURL/review.md
+ create mode 100644 evidence/CURL/test-results.json

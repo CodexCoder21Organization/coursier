@@ -53,5 +53,16 @@
     "time": "4.703",
     "attempts_per_test": 1,
     "retries": 0
+  },
+  {
+    "run": "pre-pr-targeted",
+    "exit": "0",
+    "tests": "76",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "6.678",
+    "attempts_per_test": 1,
+    "retries": 0
   }
 ]
