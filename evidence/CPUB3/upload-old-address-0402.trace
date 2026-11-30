@@ -1,0 +1,59 @@
+* Added api.kotlin.directory:443:198.199.106.165 to DNS cache
+* Hostname api.kotlin.directory was found in DNS cache
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying 198.199.106.165:443...
+* Connected to api.kotlin.directory (198.199.106.165) port 443 (#0)
+* ALPN: offers h2,http/1.1
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+*  CAfile: /etc/ssl/certs/ca-certificates.crt
+*  CApath: /etc/ssl/certs
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [122 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [32 bytes data]
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+{ [5480 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [264 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [52 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [52 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384
+* ALPN: server did not agree on a protocol. Uses default.
+* Server certificate:
+*  subject: CN=api.kotlin.directory
+*  start date: Oct 26 13:26:27 2026 GMT
+*  expire date: Jan 24 13:26:26 2027 GMT
+*  subjectAltName: host "api.kotlin.directory" matched cert's "api.kotlin.directory"
+*  issuer: C=US; O=Let's Encrypt; CN=YR1
+*  SSL certificate verify ok.
+* using HTTP/1.x
+} [5 bytes data]
+> GET /upload HTTP/1.1
+> Host: api.kotlin.directory
+> User-Agent: curl/7.88.1
+> Accept: */*
+> 
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [5769 bytes data]
+< HTTP/1.1 103 Early Hints
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0{ [5 bytes data]
+< HTTP/1.1 405 Method Not Allowed
+< Date: Mon, 30 Nov 2026 04:05:01 GMT
+< Cache-Control: must-revalidate,no-cache,no-store
+< Content-Type: text/html;charset=iso-8859-1
+< Content-Length: 601
+< Server: Jetty(11.0.18)
+< Connection: keep-alive
+< 
+{ [5 bytes data]
+100   601  100   601    0     0    107      0  0:00:05  0:00:05 --:--:--   141100   601  100   601    0     0    107      0  0:00:05  0:00:05 --:--:--   185
+* Connection #0 to host api.kotlin.directory left intact

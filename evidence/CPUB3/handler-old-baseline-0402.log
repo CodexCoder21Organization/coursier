@@ -1,0 +1,25 @@
+Exception in thread "main" coursierapi.error.SimpleResolutionError$1: Error downloading review.protocol:publication:1.0
+  download error: Caught java.net.MalformedURLException (unknown protocol: r98fallback) while downloading r98fallback:/tmp/r98-handler-3966986587828987924/repository/review/protocol/publication/1.0/publication-1.0.pom. Visit https://get-coursier.io/docs/extra.html#extra-protocols to learn how to handle custom protocols.
+	at coursierapi.error.SimpleResolutionError.of(SimpleResolutionError.java:11)
+	at coursier.internal.api.ApiHelper$.simpleResError(ApiHelper.scala:461)
+	at coursier.internal.api.ApiHelper$.doFetch(ApiHelper.scala:511)
+	at coursier.internal.api.ApiHelper.doFetch(ApiHelper.scala)
+	at coursierapi.Fetch.fetchResult(Fetch.java:239)
+	at coursierapi.Fetch.fetch(Fetch.java:234)
+	at HandlerProbe.main(HandlerProbe.java:20)
+Caused by: coursier.error.ResolutionError$CantDownloadModule: Error downloading review.protocol:publication:1.0
+  download error: Caught java.net.MalformedURLException (unknown protocol: r98fallback) while downloading r98fallback:/tmp/r98-handler-3966986587828987924/repository/review/protocol/publication/1.0/publication-1.0.pom. Visit https://get-coursier.io/docs/extra.html#extra-protocols to learn how to handle custom protocols.
+	at coursier.Resolve$.$anonfun$validate$1(Resolve.scala:490)
+	at scala.collection.immutable.List.map(List.scala:247)
+	at scala.collection.immutable.List.map(List.scala:79)
+	at coursier.Resolve$.validate(Resolve.scala:488)
+	at coursier.Resolve.validate0$1(Resolve.scala:231)
+	at coursier.Resolve.$anonfun$ioWithConflicts0$6(Resolve.scala:281)
+	at coursier.util.Task$.$anonfun$flatMap$extension$1(Task.scala:14)
+	at coursier.util.Task$.$anonfun$flatMap$extension$1$adapted(Task.scala:14)
+	at coursier.util.Task$.wrap(Task.scala:82)
+	at coursier.util.Task$.$anonfun$flatMap$2(Task.scala:14)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:470)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
