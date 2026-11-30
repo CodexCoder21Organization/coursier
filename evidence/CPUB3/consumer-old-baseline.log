@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/consumer-old-baseline.py", line 10, in <module>
+    assert result.returncode==0,result.returncode
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: 124

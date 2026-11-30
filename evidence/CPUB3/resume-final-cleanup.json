@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-30T01:27:49.553641+00:00",
+  "ownedProcessChecks": [
+    {
+      "pid": 228231,
+      "state": "exited"
+    },
+    {
+      "pid": 228232,
+      "state": "exited"
+    },
+    {
+      "pid": 228233,
+      "state": "exited"
+    },
+    {
+      "pid": 228234,
+      "state": "exited"
+    },
+    {
+      "pid": 225438,
+      "state": "exited"
+    }
+  ],
+  "remainingJavaWithLaneCwd": [],
+  "publisherUploadInvocations": 0,
+  "baselineResolveExitCode": 124,
+  "baselineWrapperExitCode": 1,
+  "baselineProbeRan": false,
+  "newVersionProbeRan": false,
+  "sharedPublishedProbeRan": false
+}

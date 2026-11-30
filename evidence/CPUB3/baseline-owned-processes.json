@@ -1,0 +1,46 @@
+{
+  "utc": "2026-11-30T01:25:18.598984+00:00",
+  "identifiedBy": "task-owned stdio files and cwd",
+  "processes": [
+    {
+      "pid": 228231,
+      "comm": "timeout",
+      "startTicks": "2212229",
+      "cwd": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3",
+      "stdio": {
+        "1": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/logs/consumer-old-baseline.log",
+        "2": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/logs/consumer-old-baseline.log"
+      }
+    },
+    {
+      "pid": 228232,
+      "comm": "python3",
+      "startTicks": "2212229",
+      "cwd": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3",
+      "stdio": {
+        "1": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/logs/consumer-old-baseline.log",
+        "2": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/logs/consumer-old-baseline.log"
+      }
+    },
+    {
+      "pid": 228233,
+      "comm": "timeout",
+      "startTicks": "2212231",
+      "cwd": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3",
+      "stdio": {
+        "1": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/consumer-baseline-2.1.31-classpath.txt",
+        "2": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/logs/consumer-old-baseline-resolve.log"
+      }
+    },
+    {
+      "pid": 228234,
+      "comm": "java",
+      "startTicks": "2212231",
+      "cwd": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3",
+      "stdio": {
+        "1": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/consumer-baseline-2.1.31-classpath.txt",
+        "2": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/logs/consumer-old-baseline-resolve.log"
+      }
+    }
+  ]
+}
