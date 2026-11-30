@@ -1,0 +1,44 @@
+{
+  "version": "2.1.32",
+  "mainCommit": "bc395dd77e2f25e52be9ba46536e2b5d2201553f",
+  "interfaceSource": "d9800bd9fe099d63313acfad2a0102aeb49037cd",
+  "interfaceCoordinate": "io.get-coursier:interface:2.1.32",
+  "coordinates": 47,
+  "publishedFiles": 186,
+  "allPublishedFilesSha256AndSizeMatch": true,
+  "cacheSuiteFirstAttempt": {
+    "passed": 218,
+    "failed": 0,
+    "skipped": 0,
+    "retries": 0
+  },
+  "handlerOldExit": 1,
+  "handlerNewExit": 0,
+  "sharedDownload": {
+    "gets": 2,
+    "inFlight": 0,
+    "maxInFlight": 1
+  },
+  "consumerClasspathJarCount": 44,
+  "allConsumerJarsFromKotlinDirectory": true,
+  "newProviderDigests": {
+    "coursierapi/Cache.class": [
+      {
+        "path": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/consumer-2.1.32-cache/https/kotlin.directory/io/get-coursier/interface/2.1.32/interface-2.1.32.jar",
+        "sha256": "9808c2c983bb723209e645bc791958d463c709052b3c29f38a4251bec78d8e5b"
+      }
+    ],
+    "coursier/cache/CacheUrl$.class": [
+      {
+        "path": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/consumer-2.1.32-cache/https/kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32.jar",
+        "sha256": "076a18440d5bdc69e6449483a223e920e229338c81fe599be8ca75391ca80559"
+      }
+    ],
+    "coursier/cache/CacheLocks$.class": [
+      {
+        "path": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/artifacts/consumer-2.1.32-cache/https/kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32.jar",
+        "sha256": "076a18440d5bdc69e6449483a223e920e229338c81fe599be8ca75391ca80559"
+      }
+    ]
+  }
+}

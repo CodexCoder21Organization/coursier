@@ -1,0 +1,32 @@
+{
+  "result": "PASS",
+  "firstAttempt": true,
+  "state": {
+    "gets": 2,
+    "inFlight": 0,
+    "maxInFlight": 1
+  },
+  "outputs": {
+    "A": {
+      "exitCode": 1,
+      "output": "Exception in thread \"main\" coursier.cache.ArtifactError$DownloadError: download error: Caught java.io.IOException (Server returned HTTP response code: 500 for URL: http://127.0.0.1:40057/artifact) while downloading http://127.0.0.1:40057/artifact\n\tat coursier.cache.internal.Downloader$.$anonfun$downloading$1(Downloader.scala:1074)\n\tat coursier.cache.internal.Retry.loop$1(Retry.scala:23)\n\tat coursier.cache.internal.Retry.retryOpt(Retry.scala:39)\n\tat coursier.cache.internal.Downloader$.coursier$cache$internal$Downloader$$downloading(Downloader.scala:1078)\n\tat coursier.cache.internal.Downloader$Blocking$.remote(Downloader.scala:511)\n\tat coursier.cache.internal.Downloader.$anonfun$remote$6(Downloader.scala:644)\n\tat scala.concurrent.Future$.$anonfun$apply$1(Future.scala:687)\n\tat scala.concurrent.impl.Promise$Transformation.run(Promise.scala:467)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\nCaused by: java.io.IOException: Server returned HTTP response code: 500 for URL: http://127.0.0.1:40057/artifact\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\n\tat java.base/sun.net.www.protocol.http.HttpURLConnection$10.run(HttpURLConnection.java:2109)\n\tat java.base/sun.net.www.protocol.http.HttpURLConnection$10.run(HttpURLConnection.java:2104)\n\tat java.base/java.security.AccessController.doPrivileged(AccessController.java:571)\n\tat java.base/sun.net.www.protocol.http.HttpURLConnection.getChainedException(HttpURLConnection.java:2103)\n\tat java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1652)\n\tat java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632)\n\tat coursier.cache.internal.Downloader$Blocking$.doDownload(Downloader.scala:312)\n\tat coursier.cache.internal.Downloader$Blocking$.$anonfun$remote$2(Downloader.scala:506)\n\tat coursier.cache.CacheLocks$.loop$1(CacheLocks.scala:96)\n\tat coursier.cache.CacheLocks$.withLockOr(CacheLocks.scala:119)\n\tat coursier.cache.internal.Downloader$Blocking$.$anonfun$remote$1(Downloader.scala:509)\n\tat coursier.cache.internal.Downloader$.$anonfun$downloading$2(Downloader.scala:1042)\n\tat coursier.cache.CacheLocks$.withUrlLock(CacheLocks.scala:143)\n\tat coursier.cache.CacheLocks$.withDownloadLock(CacheLocks.scala:136)\n\tat coursier.cache.internal.Downloader$.$anonfun$downloading$1(Downloader.scala:1042)\n\t... 10 more\nCaused by: java.io.IOException: Server returned HTTP response code: 500 for URL: http://127.0.0.1:40057/artifact\n\tat java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:2034)\n\tat java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632)\n\tat java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531)\n\tat coursier.cache.CacheUrl$.rangeResOpt(CacheUrl.scala:294)\n\tat coursier.cache.CacheUrl$.urlConnectionMaybePartial(CacheUrl.scala:419)\n\tat coursier.cache.ConnectionBuilder.connectionMaybePartial(ConnectionBuilder.scala:52)\n\tat coursier.cache.internal.Downloader$Blocking$.doDownload(Downloader.scala:241)\n\t... 18 more\n"
+    },
+    "B": {
+      "exitCode": 0,
+      "output": "OK 4096 d41d438c379110c7f7b2c561b1f04f26c1b4549110791f8e022f48974280c13e\n"
+    },
+    "C": {
+      "exitCode": 0,
+      "output": "OK 4096 d41d438c379110c7f7b2c561b1f04f26c1b4549110791f8e022f48974280c13e\n"
+    }
+  },
+  "trace": [
+    "GET 1",
+    "HEAD",
+    "HEAD",
+    "GET 2",
+    "HEAD",
+    "HEAD"
+  ],
+  "expected": "OK 4096 d41d438c379110c7f7b2c561b1f04f26c1b4549110791f8e022f48974280c13e"
+}

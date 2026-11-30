@@ -1,0 +1,55 @@
+CHILD A 314709
+SERVER GET 1
+CHILD B 314741
+SERVER HEAD
+SERVER HEAD
+SERVER GET 2
+CHILD C 314773
+SERVER HEAD
+A 1 Exception in thread "main" coursier.cache.ArtifactError$DownloadError: download error: Caught java.io.IOException (Server returned HTTP response code: 500 for URL: http://127.0.0.1:40057/artifact) while downloading http://127.0.0.1:40057/artifact
+	at coursier.cache.internal.Downloader$.$anonfun$downloading$1(Downloader.scala:1074)
+	at coursier.cache.internal.Retry.loop$1(Retry.scala:23)
+	at coursier.cache.internal.Retry.retryOpt(Retry.scala:39)
+	at coursier.cache.internal.Downloader$.coursier$cache$internal$Downloader$$downloading(Downloader.scala:1078)
+	at coursier.cache.internal.Downloader$Blocking$.remote(Downloader.scala:511)
+	at coursier.cache.internal.Downloader.$anonfun$remote$6(Downloader.scala:644)
+	at scala.concurrent.Future$.$anonfun$apply$1(Future.scala:687)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:467)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.io.IOException: Server returned HTTP response code: 500 for URL: http://127.0.0.1:40057/artifact
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection$10.run(HttpURLConnection.java:2109)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection$10.run(HttpURLConnection.java:2104)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getChainedException(HttpURLConnection.java:2103)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1652)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632)
+	at coursier.cache.internal.Downloader$Blocking$.doDownload(Downloader.scala:312)
+	at coursier.cache.internal.Downloader$Blocking$.$anonfun$remote$2(Downloader.scala:506)
+	at coursier.cache.CacheLocks$.loop$1(CacheLocks.scala:96)
+	at coursier.cache.CacheLocks$.withLockOr(CacheLocks.scala:119)
+	at coursier.cache.internal.Downloader$Blocking$.$anonfun$remote$1(Downloader.scala:509)
+	at coursier.cache.internal.Downloader$.$anonfun$downloading$2(Downloader.scala:1042)
+	at coursier.cache.CacheLocks$.withUrlLock(CacheLocks.scala:143)
+	at coursier.cache.CacheLocks$.withDownloadLock(CacheLocks.scala:136)
+	at coursier.cache.internal.Downloader$.$anonfun$downloading$1(Downloader.scala:1042)
+	... 10 more
+Caused by: java.io.IOException: Server returned HTTP response code: 500 for URL: http://127.0.0.1:40057/artifact
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:2034)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632)
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531)
+	at coursier.cache.CacheUrl$.rangeResOpt(CacheUrl.scala:294)
+	at coursier.cache.CacheUrl$.urlConnectionMaybePartial(CacheUrl.scala:419)
+	at coursier.cache.ConnectionBuilder.connectionMaybePartial(ConnectionBuilder.scala:52)
+	at coursier.cache.internal.Downloader$Blocking$.doDownload(Downloader.scala:241)
+	... 18 more
+
+B 0 OK 4096 d41d438c379110c7f7b2c561b1f04f26c1b4549110791f8e022f48974280c13e
+
+C 0 OK 4096 d41d438c379110c7f7b2c561b1f04f26c1b4549110791f8e022f48974280c13e
+
+PASS shared-download after a failed first owner
