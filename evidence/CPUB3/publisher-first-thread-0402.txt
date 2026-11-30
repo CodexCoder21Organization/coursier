@@ -1,0 +1,128 @@
+294966:
+2026-11-30 04:04:12
+Full thread dump OpenJDK 64-Bit Server VM (21.0.13.1+2-LTS mixed mode, sharing)
+                 JDK version: OpenJDK Runtime Environment Temurin-21.0.13.1+2 (21.0.13.1+2) (build 21.0.13.1+2-LTS)
+
+Threads class SMR info:
+_java_thread_list=0x0000ffff34001fe0, length=11, elements={
+0x0000ffff7c02fb80, 0x0000ffff7c12b4b0, 0x0000ffff7c12cab0, 0x0000ffff7c12e260,
+0x0000ffff7c12f8c0, 0x0000ffff7c130e80, 0x0000ffff7c1329f0, 0x0000ffff7c1340d0,
+0x0000ffff7c141940, 0x0000ffff7c1449a0, 0x0000ffff34000f70
+}
+
+"main" #1 [295071] prio=5 os_prio=0 cpu=330.20ms elapsed=75.15s tid=0x0000ffff7c02fb80 nid=295071 runnable  [0x0000ffff8356c000]
+   java.lang.Thread.State: RUNNABLE
+	at sun.nio.ch.Net.poll(java.base@21.0.13.1/Native Method)
+	at sun.nio.ch.NioSocketImpl.park(java.base@21.0.13.1/NioSocketImpl.java:191)
+	at sun.nio.ch.NioSocketImpl.timedRead(java.base@21.0.13.1/NioSocketImpl.java:280)
+	at sun.nio.ch.NioSocketImpl.implRead(java.base@21.0.13.1/NioSocketImpl.java:304)
+	at sun.nio.ch.NioSocketImpl.read(java.base@21.0.13.1/NioSocketImpl.java:346)
+	at sun.nio.ch.NioSocketImpl$1.read(java.base@21.0.13.1/NioSocketImpl.java:796)
+	at java.net.Socket$SocketInputStream.read(java.base@21.0.13.1/Socket.java:1099)
+	at sun.security.ssl.SSLSocketInputRecord.read(java.base@21.0.13.1/SSLSocketInputRecord.java:489)
+	at sun.security.ssl.SSLSocketInputRecord.readHeader(java.base@21.0.13.1/SSLSocketInputRecord.java:483)
+	at sun.security.ssl.SSLSocketInputRecord.decode(java.base@21.0.13.1/SSLSocketInputRecord.java:160)
+	at sun.security.ssl.SSLTransport.decode(java.base@21.0.13.1/SSLTransport.java:111)
+	at sun.security.ssl.SSLSocketImpl.decode(java.base@21.0.13.1/SSLSocketImpl.java:1505)
+	at sun.security.ssl.SSLSocketImpl.readHandshakeRecord(java.base@21.0.13.1/SSLSocketImpl.java:1420)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(java.base@21.0.13.1/SSLSocketImpl.java:455)
+	at sun.security.ssl.SSLSocketImpl.startHandshake(java.base@21.0.13.1/SSLSocketImpl.java:426)
+	at okhttp3.internal.connection.RealConnection.connectTls(RealConnection.kt:379)
+	at okhttp3.internal.connection.RealConnection.establishProtocol(RealConnection.kt:337)
+	at okhttp3.internal.connection.RealConnection.connect(RealConnection.kt:209)
+	at okhttp3.internal.connection.ExchangeFinder.findConnection(ExchangeFinder.kt:226)
+	at okhttp3.internal.connection.ExchangeFinder.findHealthyConnection(ExchangeFinder.kt:106)
+	at okhttp3.internal.connection.ExchangeFinder.find(ExchangeFinder.kt:74)
+	at okhttp3.internal.connection.RealCall.initExchange$okhttp(RealCall.kt:255)
+	at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.kt:32)
+	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+	at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.kt:95)
+	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+	at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.kt:83)
+	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+	at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.kt:76)
+	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+	at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:201)
+	at okhttp3.internal.connection.RealCall.execute(RealCall.kt:154)
+	at community.kotlin.maven.artifact.publishing.ArtifactPublisherCliKt.uploadArtifactViaHttp(ArtifactPublisherCli.kt:166)
+	at community.kotlin.maven.artifact.publishing.ArtifactPublisherCliKt.uploadArtifactViaHttp$default(ArtifactPublisherCli.kt:133)
+	at community.kotlin.maven.artifact.publishing.ArtifactPublisherCliKt.runArtifactPublisherCommand(ArtifactPublisherCli.kt:1118)
+	at community.kotlin.maven.artifact.publishing.ArtifactPublisherCliKt.runArtifactPublisherCli(ArtifactPublisherCli.kt:897)
+	at community.kotlin.maven.artifact.publishing.ArtifactPublisherCliKt.runArtifactPublisherCli$default(ArtifactPublisherCli.kt:892)
+	at community.kotlin.maven.artifact.publishing.ArtifactPublisherCliKt.main(ArtifactPublisherCli.kt:876)
+
+"Reference Handler" #9 [295079] daemon prio=10 os_prio=0 cpu=0.20ms elapsed=75.14s tid=0x0000ffff7c12b4b0 nid=295079 waiting on condition  [0x0000ffff619e2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@21.0.13.1/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@21.0.13.1/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@21.0.13.1/Reference.java:208)
+
+"Finalizer" #10 [295080] daemon prio=8 os_prio=0 cpu=0.09ms elapsed=75.14s tid=0x0000ffff7c12cab0 nid=295080 in Object.wait()  [0x0000ffff617d4000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@21.0.13.1/Native Method)
+	- waiting on <0x00000007688455c8> (a java.lang.ref.NativeReferenceQueue$Lock)
+	at java.lang.Object.wait(java.base@21.0.13.1/Object.java:366)
+	at java.lang.Object.wait(java.base@21.0.13.1/Object.java:339)
+	at java.lang.ref.NativeReferenceQueue.await(java.base@21.0.13.1/NativeReferenceQueue.java:48)
+	at java.lang.ref.ReferenceQueue.remove0(java.base@21.0.13.1/ReferenceQueue.java:158)
+	at java.lang.ref.NativeReferenceQueue.remove(java.base@21.0.13.1/NativeReferenceQueue.java:89)
+	- locked <0x00000007688455c8> (a java.lang.ref.NativeReferenceQueue$Lock)
+	at java.lang.ref.Finalizer$FinalizerThread.run(java.base@21.0.13.1/Finalizer.java:173)
+
+"Signal Dispatcher" #11 [295081] daemon prio=9 os_prio=0 cpu=0.19ms elapsed=75.14s tid=0x0000ffff7c12e260 nid=295081 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Service Thread" #12 [295082] daemon prio=9 os_prio=0 cpu=0.16ms elapsed=75.14s tid=0x0000ffff7c12f8c0 nid=295082 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Monitor Deflation Thread" #13 [295083] daemon prio=9 os_prio=0 cpu=4.32ms elapsed=75.14s tid=0x0000ffff7c130e80 nid=295083 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"C2 CompilerThread0" #14 [295084] daemon prio=9 os_prio=0 cpu=117.09ms elapsed=75.14s tid=0x0000ffff7c1329f0 nid=295084 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   No compile task
+
+"C1 CompilerThread0" #22 [295085] daemon prio=9 os_prio=0 cpu=56.25ms elapsed=75.14s tid=0x0000ffff7c1340d0 nid=295085 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   No compile task
+
+"Notification Thread" #26 [295088] daemon prio=9 os_prio=0 cpu=0.08ms elapsed=75.13s tid=0x0000ffff7c141940 nid=295088 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Common-Cleaner" #27 [295089] daemon prio=8 os_prio=0 cpu=0.26ms elapsed=75.13s tid=0x0000ffff7c1449a0 nid=295089 waiting on condition  [0x0000ffff60555000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@21.0.13.1/Native Method)
+	- parking to wait for  <0x0000000768822c10> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@21.0.13.1/LockSupport.java:269)
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(java.base@21.0.13.1/AbstractQueuedSynchronizer.java:1886)
+	at java.lang.ref.ReferenceQueue.await(java.base@21.0.13.1/ReferenceQueue.java:71)
+	at java.lang.ref.ReferenceQueue.remove0(java.base@21.0.13.1/ReferenceQueue.java:143)
+	at java.lang.ref.ReferenceQueue.remove(java.base@21.0.13.1/ReferenceQueue.java:218)
+	at jdk.internal.ref.CleanerImpl.run(java.base@21.0.13.1/CleanerImpl.java:140)
+	at java.lang.Thread.runWith(java.base@21.0.13.1/Thread.java:1596)
+	at java.lang.Thread.run(java.base@21.0.13.1/Thread.java:1583)
+	at jdk.internal.misc.InnocuousThread.run(java.base@21.0.13.1/InnocuousThread.java:186)
+
+"Attach Listener" #31 [296868] daemon prio=9 os_prio=0 cpu=0.19ms elapsed=0.10s tid=0x0000ffff34000f70 nid=296868 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"GC Thread#2" os_prio=0 cpu=1.05ms elapsed=74.94s tid=0x0000ffff38009680 nid=295096 runnable  
+
+"GC Thread#1" os_prio=0 cpu=1.02ms elapsed=74.94s tid=0x0000ffff38008bc0 nid=295095 runnable  
+
+"VM Thread" os_prio=0 cpu=3.67ms elapsed=75.14s tid=0x0000ffff7c120cf0 nid=295078 runnable  
+
+"VM Periodic Task Thread" os_prio=0 cpu=27.01ms elapsed=75.14s tid=0x0000ffff7c10ead0 nid=295077 waiting on condition  
+
+"G1 Service" os_prio=0 cpu=1.31ms elapsed=75.15s tid=0x0000ffff7c0f63a0 nid=295076 runnable  
+
+"G1 Refine#0" os_prio=0 cpu=0.09ms elapsed=75.15s tid=0x0000ffff7c0f53d0 nid=295075 runnable  
+
+"G1 Conc#0" os_prio=0 cpu=0.07ms elapsed=75.15s tid=0x0000ffff7c088ac0 nid=295074 runnable  
+
+"G1 Main Marker" os_prio=0 cpu=0.06ms elapsed=75.15s tid=0x0000ffff7c087b10 nid=295073 runnable  
+
+"GC Thread#0" os_prio=0 cpu=0.99ms elapsed=75.15s tid=0x0000ffff7c07c630 nid=295072 runnable  
+
+JNI global refs: 24, weak refs: 0
+

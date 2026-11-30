@@ -1,0 +1,9 @@
+{
+  "priorFullReadsRetained": true,
+  "freshCloneDocumentDigestMatches": {
+    "CODE_REVIEW.md": true,
+    "PHILOSOPHY.md": true,
+    "architecture/TESTING.md": true,
+    "architecture/STATE_MANAGEMENT.md": true
+  }
+}
