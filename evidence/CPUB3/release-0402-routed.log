@@ -1,0 +1,244 @@
+CHECK 404 https://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32-javadoc.jar
+CHECK CHECK 404 404 https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32.jar
+https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32-javadoc.jar
+CHECKCHECK  404404  https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32-sources.jarhttps://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32.pom
+
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32-sources.jar
+CHECKCHECK  404404  https://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32.pomhttps://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32.jar
+
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.13/2.1.32/coursier-cats-interop_2.13-2.1.32.pom
+CHECKCHECK CHECK CHECK404 CHECK  404404  404404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.32/coursier-cats-interop_sjs1_2.12-2.1.32-sources.jar
+ https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.13/2.1.32/coursier-cats-interop_2.13-2.1.32-sources.jar
+ https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.13/2.1.32/coursier-cats-interop_2.13-2.1.32.jarhttps://kotlin.directory/io/get-coursier/coursier-cats-interop_2.13/2.1.32/coursier-cats-interop_2.13-2.1.32-javadoc.jar
+
+https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.32/coursier-cats-interop_sjs1_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.32/coursier-cats-interop_sjs1_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cli_3/2.1.32/coursier-cli_3-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.32/coursier-cats-interop_sjs1_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.32/coursier-cats-interop_sjs1_2.13-2.1.32-javadoc.jar
+CHECKCHECK 404 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.32/coursier-cats-interop_sjs1_2.12-2.1.32.pom 
+https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.32/coursier-cats-interop_sjs1_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.32/coursier-cats-interop_sjs1_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cli_3/2.1.32/coursier-cli_3-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cli_3/2.1.32/coursier-cli_3-2.1.32.jar
+CHECKCHECK  404404  https://kotlin.directory/io/get-coursier/coursier-core_2.12/2.1.32/coursier-core_2.12-2.1.32.jarhttps://kotlin.directory/io/get-coursier/coursier-cli_3/2.1.32/coursier-cli_3-2.1.32.pom
+
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-core_2.12/2.1.32/coursier-core_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-core_2.12/2.1.32/coursier-core_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-core_2.12/2.1.32/coursier-core_2.12-2.1.32.pom
+CHECKCHECK  404404 https://kotlin.directory/io/get-coursier/coursier-core_2.13/2.1.32/coursier-core_2.13-2.1.32-sources.jar 
+https://kotlin.directory/io/get-coursier/coursier-core_2.13/2.1.32/coursier-core_2.13-2.1.32.jar
+CHECKCHECK CHECK 404404  404 https://kotlin.directory/io/get-coursier/coursier-core_2.13/2.1.32/coursier-core_2.13-2.1.32.pomhttps://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.12/2.1.32/coursier-core_sjs1_2.12-2.1.32-javadoc.jar
+ 
+https://kotlin.directory/io/get-coursier/coursier-core_2.13/2.1.32/coursier-core_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.12/2.1.32/coursier-core_sjs1_2.12-2.1.32-sources.jar
+CHECKCHECK 404 404 https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.12/2.1.32/coursier-core_sjs1_2.12-2.1.32.pom https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.12/2.1.32/coursier-core_sjs1_2.12-2.1.32.jar
+
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.13/2.1.32/coursier-core_sjs1_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.13/2.1.32/coursier-core_sjs1_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.13/2.1.32/coursier-core_sjs1_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.13/2.1.32/coursier-core_sjs1_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-docker_3/2.1.32/coursier-docker_3-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-docker_3/2.1.32/coursier-docker_3-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-docker_3/2.1.32/coursier-docker_3-2.1.32.jar
+CHECK CHECK 404 404 https://kotlin.directory/io/get-coursier/coursier-docker_3/2.1.32/coursier-docker_3-2.1.32.pom
+https://kotlin.directory/io/get-coursier/coursier-env_2.12/2.1.32/coursier-env_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-env_2.12/2.1.32/coursier-env_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-env_2.12/2.1.32/coursier-env_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-env_2.12/2.1.32/coursier-env_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-env_2.13/2.1.32/coursier-env_2.13-2.1.32-javadoc.jar
+CHECKCHECK  404404  https://kotlin.directory/io/get-coursier/coursier-env_2.13/2.1.32/coursier-env_2.13-2.1.32-sources.jarhttps://kotlin.directory/io/get-coursier/coursier-env_2.13/2.1.32/coursier-env_2.13-2.1.32.jar
+
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-exec/2.1.32/coursier-exec-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-env_2.13/2.1.32/coursier-env_2.13-2.1.32.pom
+CHECK CHECK 404 404 https://kotlin.directory/io/get-coursier/coursier-exec/2.1.32/coursier-exec-2.1.32.jar
+https://kotlin.directory/io/get-coursier/coursier-exec/2.1.32/coursier-exec-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-install_2.12/2.1.32/coursier-install_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-exec/2.1.32/coursier-exec-2.1.32.pom
+CHECKCHECK CHECK  404404 404  https://kotlin.directory/io/get-coursier/coursier-install_2.13/2.1.32/coursier-install_2.13-2.1.32-sources.jarhttps://kotlin.directory/io/get-coursier/coursier-install_2.13/2.1.32/coursier-install_2.13-2.1.32.jar
+https://kotlin.directory/io/get-coursier/coursier-install_2.12/2.1.32/coursier-install_2.12-2.1.32.pom
+
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-install_2.13/2.1.32/coursier-install_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-install_2.12/2.1.32/coursier-install_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-install_2.12/2.1.32/coursier-install_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-jvm_2.12/2.1.32/coursier-jvm_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-install_2.13/2.1.32/coursier-install_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-jvm_2.12/2.1.32/coursier-jvm_2.12-2.1.32.pom
+CHECK CHECK 404 404 https://kotlin.directory/io/get-coursier/coursier-jvm_2.12/2.1.32/coursier-jvm_2.12-2.1.32-sources.jar
+https://kotlin.directory/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-jvm_2.12/2.1.32/coursier-jvm_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-launcher-native_0.4_3/2.1.32/coursier-launcher-native_0.4_3-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-launcher-native_0.4_3/2.1.32/coursier-launcher-native_0.4_3-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-launcher-native_0.4_3/2.1.32/coursier-launcher-native_0.4_3-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-launcher-native_0.4_3/2.1.32/coursier-launcher-native_0.4_3-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-launcher_2.13/2.1.32/coursier-launcher_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-launcher_2.13/2.1.32/coursier-launcher_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-launcher_2.13/2.1.32/coursier-launcher_2.13-2.1.32.jar
+CHECKCHECK  404404  https://kotlin.directory/io/get-coursier/coursier-launcher_2.13/2.1.32/coursier-launcher_2.13-2.1.32.pomhttps://kotlin.directory/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32-javadoc.jar
+
+CHECKCHECK  404404  https://kotlin.directory/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32-javadoc.jarhttps://kotlin.directory/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.jar
+
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.32/coursier-sbt-maven-repository_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.32/coursier-sbt-maven-repository_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.32/coursier-sbt-maven-repository_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.32/coursier-sbt-maven-repository_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.32/coursier-sbt-maven-repository_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.32/coursier-sbt-maven-repository_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.32/coursier-sbt-maven-repository_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.32/coursier-sbt-maven-repository_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.32/coursier-sbt-maven-repository_sjs1_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.32/coursier-sbt-maven-repository_sjs1_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.32/coursier-sbt-maven-repository_sjs1_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.32/coursier-sbt-maven-repository_sjs1_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.32/coursier-sbt-maven-repository_sjs1_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.32/coursier-sbt-maven-repository_sjs1_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.32/coursier-sbt-maven-repository_sjs1_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.32/coursier-sbt-maven-repository_sjs1_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.12/2.1.32/coursier-scalaz-interop_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.12/2.1.32/coursier-scalaz-interop_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.13/2.1.32/coursier-scalaz-interop_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.12/2.1.32/coursier-scalaz-interop_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.13/2.1.32/coursier-scalaz-interop_2.13-2.1.32.pom
+CHECK CHECK 404 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.13/2.1.32/coursier-scalaz-interop_2.13-2.1.32-sources.jarhttps://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.12/2.1.32/coursier-scalaz-interop_2.12-2.1.32.pom
+
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.13/2.1.32/coursier-scalaz-interop_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.32/coursier-scalaz-interop_sjs1_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.32/coursier-scalaz-interop_sjs1_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.32/coursier-scalaz-interop_sjs1_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.32/coursier-scalaz-interop_sjs1_2.13-2.1.32-javadoc.jar
+CHECK CHECK 404 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.32/coursier-scalaz-interop_sjs1_2.13-2.1.32-sources.jar
+https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.32/coursier-scalaz-interop_sjs1_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.32/coursier-scalaz-interop_sjs1_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.32/coursier-scalaz-interop_sjs1_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_2.12/2.1.32/coursier-util_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_2.12/2.1.32/coursier-util_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_2.12/2.1.32/coursier-util_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_2.12/2.1.32/coursier-util_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.12/2.1.32/coursier-util_sjs1_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.12/2.1.32/coursier-util_sjs1_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.12/2.1.32/coursier-util_sjs1_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.12/2.1.32/coursier-util_sjs1_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.13/2.1.32/coursier-util_sjs1_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.13/2.1.32/coursier-util_sjs1_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.13/2.1.32/coursier-util_sjs1_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.13/2.1.32/coursier-util_sjs1_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier_2.12/2.1.32/coursier_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier_2.12/2.1.32/coursier_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier_2.12/2.1.32/coursier_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier_2.12/2.1.32/coursier_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier_2.13/2.1.32/coursier_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier_2.13/2.1.32/coursier_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier_2.13/2.1.32/coursier_2.13-2.1.32.jar
+CHECKCHECK  404404  https://kotlin.directory/io/get-coursier/coursier_2.13/2.1.32/coursier_2.13-2.1.32.pomhttps://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32-sources.jar
+
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32-javadoc.jar
+CHECK CHECKCHECK404CHECK  404 404 https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.12/2.1.32/fetch-js_sjs1_2.12-2.1.32-javadoc.jar404  https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32.jar https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32-sources.jar
+https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32.pom
+
+
+CHECK 404 https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.12/2.1.32/fetch-js_sjs1_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.12/2.1.32/fetch-js_sjs1_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.13/2.1.32/fetch-js_sjs1_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.12/2.1.32/fetch-js_sjs1_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.13/2.1.32/fetch-js_sjs1_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.13/2.1.32/fetch-js_sjs1_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.13/2.1.32/fetch-js_sjs1_2.13-2.1.32-javadoc.jar
+CHECKCHECK  404404  https://kotlin.directory/io/get-coursier/interface/2.1.32/interface-2.1.32.jarhttps://kotlin.directory/io/get-coursier/interface/2.1.32/interface-2.1.32.pom
+
+All 186 new files absent immediately before upload
+From https://github.com/CodexCoder21Organization/coursier
+ * branch                main       -> FETCH_HEAD
+[wip/CPUB3-evidence-20261129 bdf6d0841] Record complete version absence gate before publication
+ 4 files changed, 1021 insertions(+)
+ create mode 100644 evidence/CPUB3/prepublish-absence-0402-routed.json
+ create mode 100644 evidence/CPUB3/prepublish-health-0402-routed.json
+ create mode 100644 evidence/CPUB3/release-0402-routed.py
+To https://github.com/CodexCoder21Organization/coursier.git
+   262a56201..bdf6d0841  HEAD -> wip/CPUB3-evidence-20261129
+Published 1/47 cache-util
+Published 2/47 cli-tests_3
+Published 3/47 coursier-archive-cache_2.12
+Published 4/47 coursier-archive-cache_2.13
+Published 5/47 coursier-cache_2.12
+Published 6/47 coursier-cache_2.13
+Published 7/47 coursier-cats-interop_2.12
+Published 8/47 coursier-cats-interop_2.13
+Published 9/47 coursier-cats-interop_sjs1_2.12
+Published 10/47 coursier-cats-interop_sjs1_2.13
+Published 11/47 coursier-cli_3
+Published 12/47 coursier-core_2.12
+Published 13/47 coursier-core_2.13
+Published 14/47 coursier-core_sjs1_2.12
+Published 15/47 coursier-core_sjs1_2.13
+Published 16/47 coursier-docker_3
+Published 17/47 coursier-env_2.12
+Published 18/47 coursier-env_2.13
+Published 19/47 coursier-exec
+Published 20/47 coursier-install_2.12
+Published 21/47 coursier-install_2.13
+Published 22/47 coursier-jvm_2.12
+Published 23/47 coursier-jvm_2.13
+Published 24/47 coursier-launcher-native_0.4_3
+Published 25/47 coursier-launcher_2.12
+Published 26/47 coursier-launcher_2.13
+Published 27/47 coursier-paths
+Published 28/47 coursier-proxy-setup
+Published 29/47 coursier-sbt-maven-repository_2.12
+Published 30/47 coursier-sbt-maven-repository_2.13
+Published 31/47 coursier-sbt-maven-repository_sjs1_2.12
+Published 32/47 coursier-sbt-maven-repository_sjs1_2.13
+Published 33/47 coursier-scalaz-interop_2.12
+Published 34/47 coursier-scalaz-interop_2.13
+Published 35/47 coursier-scalaz-interop_sjs1_2.12
+Published 36/47 coursier-scalaz-interop_sjs1_2.13
+Published 37/47 coursier-util_2.12
+Published 38/47 coursier-util_2.13
+Published 39/47 coursier-util_sjs1_2.12
+Published 40/47 coursier-util_sjs1_2.13
+Published 41/47 coursier_2.12
+Published 42/47 coursier_2.13
+Published 43/47 coursier_sjs1_2.12
+Published 44/47 coursier_sjs1_2.13
+Published 45/47 fetch-js_sjs1_2.12
+Published 46/47 fetch-js_sjs1_2.13
+Published 47/47 interface
+Verified SHA-256 equality for all 186 published files
