@@ -1,0 +1,13 @@
+{
+  "documentationCommit": "6acfb5b1d331c7dde0cebea8beda563b0d6420b6",
+  "unchangedFromPriorFullRead": true,
+  "documents": {
+    "CODE_REVIEW.md": "ddc97ec3408a00775e241543971e658b204cbd9634f46123b1bb80d8e71316bb",
+    "PHILOSOPHY.md": "13f2f5429bdd704234d2817d17a7694611f29cf4920bdc967bb5dca23b2d8a36",
+    "architecture/TESTING.md": "488bfa3c03c6e8a34be38e84e4238309e766f5f5f12f3ead446c7d394db6b564",
+    "architecture/STATE_MANAGEMENT.md": "a6e667515d81a343536fdce218bd77e046716fe6f147c165751cc4e0968eae76"
+  },
+  "reviewerProbeMatchesLiveSource": true,
+  "interfaceJarEntries": 52,
+  "all47PomsCorrect": true
+}
