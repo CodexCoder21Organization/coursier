@@ -1,0 +1,932 @@
+[
+  {
+    "url": "https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.207642+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.393584+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.393293+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.182412+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.125182+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.160791+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.419306+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.523337+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.510935+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.523697+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.692024+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.755145+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.722247+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.809149+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.773286+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.863085+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.865912+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.904217+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.943359+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:18.943958+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.038138+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.119754+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.070801+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.103558+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.200494+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.215917+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.167755+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.241385+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.13/2.1.32/coursier-cats-interop_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.616077+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.13/2.1.32/coursier-cats-interop_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.615655+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.13/2.1.32/coursier-cats-interop_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.616246+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.13/2.1.32/coursier-cats-interop_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.505514+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.32/coursier-cats-interop_sjs1_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.616430+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.32/coursier-cats-interop_sjs1_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.615291+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.32/coursier-cats-interop_sjs1_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.663270+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.32/coursier-cats-interop_sjs1_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.970261+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.32/coursier-cats-interop_sjs1_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.966395+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.32/coursier-cats-interop_sjs1_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.989566+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.32/coursier-cats-interop_sjs1_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.948369+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.32/coursier-cats-interop_sjs1_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.970602+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cli_3/2.1.32/coursier-cli_3-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:19.936534+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cli_3/2.1.32/coursier-cli_3-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.109286+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cli_3/2.1.32/coursier-cli_3-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.168664+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-cli_3/2.1.32/coursier-cli_3-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.172121+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_2.12/2.1.32/coursier-core_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.258670+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_2.12/2.1.32/coursier-core_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.193528+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_2.12/2.1.32/coursier-core_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.172412+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_2.12/2.1.32/coursier-core_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.264063+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_2.13/2.1.32/coursier-core_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.414221+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_2.13/2.1.32/coursier-core_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.366256+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_2.13/2.1.32/coursier-core_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.366592+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_2.13/2.1.32/coursier-core_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.413992+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.12/2.1.32/coursier-core_sjs1_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.413616+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.12/2.1.32/coursier-core_sjs1_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.441134+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.12/2.1.32/coursier-core_sjs1_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.567833+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.12/2.1.32/coursier-core_sjs1_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.567598+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.13/2.1.32/coursier-core_sjs1_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.664129+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.13/2.1.32/coursier-core_sjs1_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.652298+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.13/2.1.32/coursier-core_sjs1_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.613562+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-core_sjs1_2.13/2.1.32/coursier-core_sjs1_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.695021+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-docker_3/2.1.32/coursier-docker_3-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.724104+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-docker_3/2.1.32/coursier-docker_3-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.704273+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-docker_3/2.1.32/coursier-docker_3-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.787248+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-docker_3/2.1.32/coursier-docker_3-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.801273+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-env_2.12/2.1.32/coursier-env_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.801518+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-env_2.12/2.1.32/coursier-env_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.834133+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-env_2.12/2.1.32/coursier-env_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.839954+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-env_2.12/2.1.32/coursier-env_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.910501+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-env_2.13/2.1.32/coursier-env_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.934985+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-env_2.13/2.1.32/coursier-env_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.976555+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-env_2.13/2.1.32/coursier-env_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:20.976337+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-env_2.13/2.1.32/coursier-env_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.025264+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-exec/2.1.32/coursier-exec-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.018414+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-exec/2.1.32/coursier-exec-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.124440+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-exec/2.1.32/coursier-exec-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.124080+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-exec/2.1.32/coursier-exec-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.189620+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-install_2.12/2.1.32/coursier-install_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.179928+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-install_2.12/2.1.32/coursier-install_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.546052+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-install_2.12/2.1.32/coursier-install_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.610444+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-install_2.12/2.1.32/coursier-install_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.483355+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-install_2.13/2.1.32/coursier-install_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.500323+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-install_2.13/2.1.32/coursier-install_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.483065+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-install_2.13/2.1.32/coursier-install_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.482736+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-install_2.13/2.1.32/coursier-install_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.689765+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-jvm_2.12/2.1.32/coursier-jvm_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.682769+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-jvm_2.12/2.1.32/coursier-jvm_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.745464+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-jvm_2.12/2.1.32/coursier-jvm_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.767180+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-jvm_2.12/2.1.32/coursier-jvm_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.711394+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.745808+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.848705+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.927939+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-jvm_2.13/2.1.32/coursier-jvm_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.878241+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher-native_0.4_3/2.1.32/coursier-launcher-native_0.4_3-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.896826+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher-native_0.4_3/2.1.32/coursier-launcher-native_0.4_3-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.948548+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher-native_0.4_3/2.1.32/coursier-launcher-native_0.4_3-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:21.916712+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher-native_0.4_3/2.1.32/coursier-launcher-native_0.4_3-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.003642+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.022547+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.137480+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.069581+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.112550+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher_2.13/2.1.32/coursier-launcher_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.141933+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher_2.13/2.1.32/coursier-launcher_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.165005+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher_2.13/2.1.32/coursier-launcher_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.193416+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-launcher_2.13/2.1.32/coursier-launcher_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.430514+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.430263+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.505312+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.467561+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-paths/2.1.32/coursier-paths-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.489408+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.467853+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.589356+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.630926+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-proxy-setup/2.1.32/coursier-proxy-setup-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.651260+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.32/coursier-sbt-maven-repository_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.646574+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.32/coursier-sbt-maven-repository_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.687722+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.32/coursier-sbt-maven-repository_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.672443+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.32/coursier-sbt-maven-repository_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.759498+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.32/coursier-sbt-maven-repository_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.800282+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.32/coursier-sbt-maven-repository_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.818563+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.32/coursier-sbt-maven-repository_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.861912+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.32/coursier-sbt-maven-repository_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.833220+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.32/coursier-sbt-maven-repository_sjs1_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.917670+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.32/coursier-sbt-maven-repository_sjs1_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.934834+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.32/coursier-sbt-maven-repository_sjs1_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.964237+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.32/coursier-sbt-maven-repository_sjs1_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:22.984934+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.32/coursier-sbt-maven-repository_sjs1_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.075304+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.32/coursier-sbt-maven-repository_sjs1_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.078324+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.32/coursier-sbt-maven-repository_sjs1_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.079930+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.32/coursier-sbt-maven-repository_sjs1_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.113161+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.12/2.1.32/coursier-scalaz-interop_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.142341+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.12/2.1.32/coursier-scalaz-interop_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.165914+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.12/2.1.32/coursier-scalaz-interop_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.424892+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.12/2.1.32/coursier-scalaz-interop_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.461751+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.13/2.1.32/coursier-scalaz-interop_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.478796+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.13/2.1.32/coursier-scalaz-interop_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.462046+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.13/2.1.32/coursier-scalaz-interop_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.415404+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_2.13/2.1.32/coursier-scalaz-interop_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.441138+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.32/coursier-scalaz-interop_sjs1_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.593995+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.32/coursier-scalaz-interop_sjs1_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.619569+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.32/coursier-scalaz-interop_sjs1_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.642448+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.32/coursier-scalaz-interop_sjs1_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.692964+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.32/coursier-scalaz-interop_sjs1_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.652038+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.32/coursier-scalaz-interop_sjs1_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.692569+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.32/coursier-scalaz-interop_sjs1_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.771662+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.32/coursier-scalaz-interop_sjs1_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.794293+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_2.12/2.1.32/coursier-util_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.822611+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_2.12/2.1.32/coursier-util_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.846419+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_2.12/2.1.32/coursier-util_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.912320+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_2.12/2.1.32/coursier-util_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.892287+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:23.989403+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.033155+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.006989+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_2.13/2.1.32/coursier-util_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.058080+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.12/2.1.32/coursier-util_sjs1_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.075597+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.12/2.1.32/coursier-util_sjs1_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.101719+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.12/2.1.32/coursier-util_sjs1_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.178203+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.12/2.1.32/coursier-util_sjs1_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.215061+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.13/2.1.32/coursier-util_sjs1_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.230351+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.13/2.1.32/coursier-util_sjs1_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.248672+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.13/2.1.32/coursier-util_sjs1_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.268628+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier-util_sjs1_2.13/2.1.32/coursier-util_sjs1_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.299370+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_2.12/2.1.32/coursier_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.376751+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_2.12/2.1.32/coursier_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.398770+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_2.12/2.1.32/coursier_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.433754+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_2.12/2.1.32/coursier_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.445444+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_2.13/2.1.32/coursier_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.484731+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_2.13/2.1.32/coursier_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.539603+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_2.13/2.1.32/coursier_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.591519+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_2.13/2.1.32/coursier_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.618325+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.633414+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.618072+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.670417+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.779413+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.789732+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.902416+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.901890+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.902222+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.12/2.1.32/fetch-js_sjs1_2.12-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.901571+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.12/2.1.32/fetch-js_sjs1_2.12-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:24.991466+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.12/2.1.32/fetch-js_sjs1_2.12-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:25.042553+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.12/2.1.32/fetch-js_sjs1_2.12-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:25.168929+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.13/2.1.32/fetch-js_sjs1_2.13-2.1.32-javadoc.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:25.235288+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.13/2.1.32/fetch-js_sjs1_2.13-2.1.32-sources.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:25.167384+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.13/2.1.32/fetch-js_sjs1_2.13-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:25.214348+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.13/2.1.32/fetch-js_sjs1_2.13-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:25.184759+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/interface/2.1.32/interface-2.1.32.jar",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:25.418819+00:00"
+  },
+  {
+    "url": "https://kotlin.directory/io/get-coursier/interface/2.1.32/interface-2.1.32.pom",
+    "status": 404,
+    "checkedUtc": "2026-11-30T04:06:25.418666+00:00"
+  }
+]
