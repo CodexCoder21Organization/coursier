@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-30T01:23:12.385298+00:00",
+  "identifiedBy": "lane-owned stdout file and cwd; no command-line pattern matching",
+  "processes": [
+    {
+      "pid": 225438,
+      "startTicks": "2181535",
+      "cwd": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3",
+      "stdout": "/home/leslie/.claude/lane-scratch-kc1126/work/CPUB3/logs/release-recheck.log"
+    }
+  ],
+  "reason": "Stop the HTTP prerequisite attempt after ten minutes without any HTTP status; no publisher was invoked"
+}

@@ -1,0 +1,18 @@
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32-javadoc.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32-sources.jar
+CHECK URLError: <urlopen error _ssl.c:975: The handshake operation timed out> https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32.jar
+CHECK URLError: <urlopen error _ssl.c:975: The handshake operation timed out> https://kotlin.directory/io/get-coursier/coursier-launcher_2.12/2.1.32/coursier-launcher_2.12-2.1.32.pom
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-launcher_2.13/2.1.32/coursier-launcher_2.13-2.1.32-javadoc.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-launcher_2.13/2.1.32/coursier-launcher_2.13-2.1.32-sources.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier_2.13/2.1.32/coursier_2.13-2.1.32.pom
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32-javadoc.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32-sources.jar
+CHECK RemoteDisconnected: Remote end closed connection without response https://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32.jar
+CHECK URLError: <urlopen error _ssl.c:975: The handshake operation timed out> https://kotlin.directory/io/get-coursier/coursier_sjs1_2.12/2.1.32/coursier_sjs1_2.12-2.1.32.pom
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32-javadoc.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32-sources.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier_sjs1_2.13/2.1.32/coursier_sjs1_2.13-2.1.32.pom
+CHECK URLError: <urlopen error _ssl.c:975: The handshake operation timed out> https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.12/2.1.32/fetch-js_sjs1_2.12-2.1.32-javadoc.jar
+CHECK URLError: <urlopen error _ssl.c:975: The handshake operation timed out> https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.12/2.1.32/fetch-js_sjs1_2.12-2.1.32-sources.jar
+CHECK URLError: <urlopen error _ssl.c:975: The handshake operation timed out> https://kotlin.directory/io/get-coursier/fetch-js_sjs1_2.12/2.1.32/fetch-js_sjs1_2.12-2.1.32.jar

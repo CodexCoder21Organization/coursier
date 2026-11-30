@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-30T01:23:42.849432+00:00",
+  "completedSerialReads": 18,
+  "http404Responses": 0,
+  "publisherInvocations": 0,
+  "clientExitCode": 143,
+  "remainingUnknownFiles": 25,
+  "reason": "TLS/read errors prevent complete actual-404 gate"
+}
