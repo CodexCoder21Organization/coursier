@@ -1,0 +1,31 @@
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32-javadoc.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32.pom
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32-javadoc.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32-sources.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/cache-util/2.1.32/cache-util-2.1.32.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32-sources.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32-javadoc.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/cli-tests_3/2.1.32/cli-tests_3-2.1.32.pom
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32-sources.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32.pom
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.12/2.1.32/coursier-archive-cache_2.12-2.1.32.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32-sources.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32-javadoc.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-archive-cache_2.13/2.1.32/coursier-archive-cache_2.13-2.1.32.pom
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32-sources.jar
+CHECK TimeoutError: The read operation timed out https://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.13/2.1.32/coursier-cache_2.13-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cache_2.12/2.1.32/coursier-cache_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.13/2.1.32/coursier-cats-interop_2.13-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32-sources.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.13/2.1.32/coursier-cats-interop_2.13-2.1.32-javadoc.jar
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.12/2.1.32/coursier-cats-interop_2.12-2.1.32.pom
+CHECK 404 https://kotlin.directory/io/get-coursier/coursier-cats-interop_2.13/2.1.32/coursier-cats-interop_2.13-2.1.32.jar
