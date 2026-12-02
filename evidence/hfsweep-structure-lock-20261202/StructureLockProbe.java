@@ -1,0 +1,90 @@
+package coursier.paths;
+
+import java.io.*;
+import java.nio.file.*;
+import java.util.*;
+import java.util.concurrent.*;
+
+/** Public API probe; the parent observes only messages from callers' lock callbacks. */
+public final class StructureLockProbe {
+    public static void main(String[] args) throws Exception {
+        if (args.length == 3 && args[0].equals("child")) {
+            Path cache = Paths.get(args[2]);
+            System.out.println("READY");
+            System.out.flush();
+            Callable<Void> callback = () -> {
+                System.out.println("ENTERED");
+                System.out.flush();
+                if (!"RELEASE".equals(new BufferedReader(new InputStreamReader(System.in)).readLine()))
+                    throw new AssertionError("The owner did not receive its release message");
+                return null;
+            };
+            if (args[1].equals("file")) CachePath.withStructureLock(cache.toFile(), callback);
+            else CachePath.withStructureLock(cache, callback);
+            System.out.println("DONE");
+            return;
+        }
+        String api = args[0];
+        Path root = Files.createTempDirectory("structure-lock-public-probe-");
+        ExecutorService readers = Executors.newCachedThreadPool();
+        List<Process> children = new ArrayList<>();
+        List<BufferedWriter> controls = new ArrayList<>();
+        List<BufferedReader> outputs = new ArrayList<>();
+        try {
+            for (int index = 0; index < 3; index++) {
+                Process child = new ProcessBuilder(
+                    Paths.get(System.getProperty("java.home"), "bin", "java").toString(),
+                    "-cp", System.getProperty("java.class.path"),
+                    "coursier.paths.StructureLockProbe", "child", api, root.toString()
+                ).redirectError(ProcessBuilder.Redirect.INHERIT).start();
+                children.add(child);
+                controls.add(new BufferedWriter(new OutputStreamWriter(child.getOutputStream())));
+                BufferedReader output = new BufferedReader(new InputStreamReader(child.getInputStream()));
+                outputs.add(output);
+                String ready = readers.submit(output::readLine).get(20, TimeUnit.SECONDS);
+                if (!"READY".equals(ready)) throw new AssertionError("Child did not become ready: " + ready);
+                Future<String> entered = readers.submit(output::readLine);
+                if (index == 0) {
+                    if (!"ENTERED".equals(entered.get(20, TimeUnit.SECONDS)))
+                        throw new AssertionError("The first caller did not own the callback");
+                    System.out.println(api + " A owns callback");
+                    continue;
+                }
+                try {
+                    String message = entered.get(5, TimeUnit.SECONDS);
+                    throw new AssertionError(api + " caller " + index + " entered while the previous caller still owns its callback: " + message);
+                } catch (TimeoutException expected) {
+                    // The previous caller deliberately retains the public structure lock.
+                }
+                controls.get(index - 1).write("RELEASE\n");
+                controls.get(index - 1).flush();
+                if (!children.get(index - 1).waitFor(20, TimeUnit.SECONDS) || children.get(index - 1).exitValue() != 0)
+                    throw new AssertionError("The previous lock call did not return successfully");
+                if (!"ENTERED".equals(entered.get(20, TimeUnit.SECONDS)))
+                    throw new AssertionError("The waiting caller did not acquire the released lock");
+                System.out.println(api + " owner returned; next callback owns lock");
+            }
+            controls.get(2).write("RELEASE\n");
+            controls.get(2).flush();
+            if (!children.get(2).waitFor(20, TimeUnit.SECONDS) || children.get(2).exitValue() != 0)
+                throw new AssertionError("The last lock call did not return successfully");
+            System.out.println("PASS " + api);
+        } finally {
+            for (BufferedWriter control : controls) {
+                try { control.write("RELEASE\n"); control.flush(); }
+                catch (IOException closed) { /* A completed child has already released its callback. */ }
+            }
+            for (Process child : children) {
+                if (!child.waitFor(5, TimeUnit.SECONDS)) child.destroyForcibly();
+                if (!child.waitFor(5, TimeUnit.SECONDS)) throw new AssertionError("Child did not stop");
+            }
+            for (BufferedReader output : outputs) output.close();
+            for (BufferedWriter control : controls) control.close();
+            readers.shutdownNow();
+            if (!readers.awaitTermination(5, TimeUnit.SECONDS)) throw new AssertionError("Readers did not stop");
+            try (java.util.stream.Stream<Path> files = Files.walk(root)) {
+                for (Path path : files.sorted(Comparator.reverseOrder()).toList()) Files.delete(path);
+            }
+        }
+    }
+}
