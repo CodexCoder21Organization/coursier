@@ -1,0 +1,3 @@
+path A owns callback
+Exception in thread "main" java.lang.AssertionError: path caller 1 entered while the previous caller still owns its callback: ENTERED
+	at coursier.paths.StructureLockProbe.main(StructureLockProbe.java:56)

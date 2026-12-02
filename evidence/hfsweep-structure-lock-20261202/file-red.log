@@ -1,0 +1,4 @@
+file A owns callback
+file owner returned; next callback owns lock
+Exception in thread "main" java.lang.AssertionError: file caller 2 entered while the previous caller still owns its callback: ENTERED
+	at coursier.paths.StructureLockProbe.main(StructureLockProbe.java:56)
