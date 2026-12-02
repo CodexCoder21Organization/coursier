@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites tests="2" failures="0" errors="0" skipped="0" time="21.419">
+        <testsuite name="coursier.paths.StructureLockTests" tests="2" failures="0" errors="0" skipped="0" time="21.419" timestamp="2026-12-02T21:39:12">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.paths.StructureLockTests" name="File callers keep one owner across queued and late arrivals" time="10.744">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockTests" name="Path callers keep one owner across queued and late arrivals" time="10.675">
+          
+        </testcase>
+      </testsuite>
+      </testsuites>

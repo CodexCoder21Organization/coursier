@@ -1,0 +1,443 @@
+Downloading mill 0.12.15 from https://repo1.maven.org/maven2/com/lihaoyi/mill-dist/0.12.15/mill-dist-0.12.15.exe ...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  1 72.6M    1 1231k    0     0  2056k      0  0:00:36 --:--:--  0:00:36 2056k  4 72.6M    4 3167k    0     0  1921k      0  0:00:38  0:00:01  0:00:37 1921k  6 72.6M    6 4608k    0     0  1772k      0  0:00:41  0:00:02  0:00:39 1772k  8 72.6M    8 6623k    0     0  1838k      0  0:00:40  0:00:03  0:00:37 1838k 14 72.6M   14 10.3M    0     0  2288k      0  0:00:32  0:00:04  0:00:28 2287k 20 72.6M   20 15.1M    0     0  2759k      0  0:00:26  0:00:05  0:00:21 2843k 26 72.6M   26 19.5M    0     0  3025k      0  0:00:24  0:00:06  0:00:18 3391k 33 72.6M   33 24.4M    0     0  3293k      0  0:00:22  0:00:07  0:00:15 4083k 42 72.6M   42 30.6M    0     0  3612k      0  0:00:20  0:00:08  0:00:12 4871k 49 72.6M   49 36.3M    0     0  3866k      0  0:00:19  0:00:09  0:00:10 5326k 58 72.6M   58 42.6M    0     0  4116k      0  0:00:18  0:00:10  0:00:08 5657k 67 72.6M   67 49.2M    0     0  4338k      0  0:00:17  0:00:11  0:00:06 6072k 76 72.6M   76 55.3M    0     0  4495k      0  0:00:16  0:00:12  0:00:04 6321k 82 72.6M   82 60.2M    0     0  4532k      0  0:00:16  0:00:13  0:00:03 6152k 90 72.6M   90 65.8M    0     0  4606k      0  0:00:16  0:00:14  0:00:02 6027k100 72.6M  100 72.6M    0     0  4778k      0  0:00:15  0:00:15 --:--:-- 6192k
+=============== cache.jvm[2.13.16].test.testOnly coursier.paths.StructureLockTests ===============
+[mill-build/build.mill-61/65] compile
+[mill-build/build.mill-61] [info] compiling 1 Scala source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/out/mill-build/mill-build/compile.dest/classes ...
+[mill-build/build.mill-61] [info] done compiling
+[build.mill-61/65] compile
+[build.mill-61] [info] compiling 41 Scala sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/out/mill-build/compile.dest/classes ...
+[48/65] =============== cache.jvm[2.13.16].test.te....paths.StructureLockTests =============== 60s
+[build.mill-61] compile 19s
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/mill-build/src/coursierbuild/Shading.scala:83:39: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill-61] [warn]   def manifest: T[JarManifest] = Task {
+[build.mill-61] [warn]                                       ^
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/mill-build/src/coursierbuild/Workers.scala:18:29: constructor URL in class URL is deprecated (since 20)
+[build.mill-61] [warn]       val url0            = new java.net.URL(s"$url/health-check")
+[build.mill-61] [warn]                             ^
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/mill-build/src/coursierbuild/Workers.scala:90:29: constructor URL in class URL is deprecated (since 20)
+[build.mill-61] [warn]       val url0            = new java.net.URL(s"$url/com/abc/test/0.1/test-0.1.pom.sha1")
+[build.mill-61] [warn]                             ^
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/build.mill:846:23: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill-61] [warn]   def manifest = Task {
+[build.mill-61] [warn]                       ^
+[build.mill-61] [warn] four warnings found
+[build.mill-61] [info] done compiling
+[172/306] cache.jvm[2.13.16].javacSystemJvm
+[172] Downloading https://github.com/coursier/jvm-index/raw/master/index.json
+[168/306] util.jvm[2.13.16].javacSystemJvm
+[168] Downloading https://github.com/coursier/jvm-index/raw/master/index.json
+[174/306] custom-protocol-for-test.javacSystemJvm
+[174] Downloading https://github.com/coursier/jvm-index/raw/master/index.json
+[171/306] cache-util.javacSystemJvm
+[171] Downloading https://github.com/coursier/jvm-index/raw/master/index.json
+[170/306] paths.javacSystemJvm
+[170] Downloading https://github.com/coursier/jvm-index/raw/master/index.json
+[172] Still downloading:
+[172] https://github.com/coursier/jvm-index/raw/master/index.json (94.62 %, 4317376 / 4562990)
+[172] 
+[168] Still downloading:
+[168] https://github.com/coursier/jvm-index/raw/master/index.json (0.00 %, 0 / 4562990)
+[168] 
+[170] (watching) Downloaded https://github.com/coursier/jvm-index/raw/master/index.json
+[174] (watching) Downloaded https://github.com/coursier/jvm-index/raw/master/index.json
+[171] (watching) Downloaded https://github.com/coursier/jvm-index/raw/master/index.json
+[168] (watching) Downloaded https://github.com/coursier/jvm-index/raw/master/index.json
+[172] Downloaded https://github.com/coursier/jvm-index/raw/master/index.json
+[171] Downloading https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[172] Downloading https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[168] Downloading https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[170] Downloading https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[174] Downloading https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (3.64 %, 3733739 / 102672241)
+[171] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (5.81 %, 5961963 / 102672241)
+[171] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[259/306] =============== cache.jvm[2.13.16].test....paths.StructureLockTests =============== 120s
+[003] mill.scalalib.ZincWorkerModule.scalalibClasspath 24s Downloading [100/1...3524/303524 bytes)
+[168] util.jvm[2.13.16].javacSystemJvm 23s
+[170] paths.javacSystemJvm 23s
+[171] cache-util.javacSystemJvm 23s
+[172] cache.jvm[2.13.16].javacSystemJvm 23s
+[174] custom-protocol-for-test.javacSystemJvm 23s
+... and 3 more threads
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (8.20 %, 8419563 / 102672241)
+[171] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (12.06 %, 12384319 / 102672241)
+[171] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (14.44 %, 14825535 / 102672241)
+[171] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (18.05 %, 18528319 / 102672241)
+[171] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (21.76 %, 22345791 / 102672241)
+[171] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (27.60 %, 28342335 / 102672241)
+[171] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (36.68 %, 37664831 / 102672241)
+[171] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (40.53 %, 41613375 / 102672241)
+[171] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (43.59 %, 44757807 / 102672241)
+[171] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (47.20 %, 48460591 / 102672241)
+[171] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (51.09 %, 52458287 / 102672241)
+[171] 
+[003/306] =============== cache.jvm[2.13.16].test....paths.StructureLockTests =============== 180s
+[168] util.jvm[2.13.16].javacSystemJvm 83s
+[170] paths.javacSystemJvm 83s
+[171] cache-util.javacSystemJvm 83s
+[172] cache.jvm[2.13.16].javacSystemJvm 83s
+[174] custom-protocol-for-test.javacSystemJvm 83s
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (56.41 %, 57914159 / 102672241)
+[171] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (59.77 %, 61371183 / 102672241)
+[171] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (63.68 %, 65385192 / 102672241)
+[171] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (68.26 %, 70087400 / 102672241)
+[171] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (75.49 %, 77509352 / 102672241)
+[171] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (81.94 %, 84128488 / 102672241)
+[171] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (88.32 %, 90682088 / 102672241)
+[171] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (94.51 %, 97039080 / 102672241)
+[171] 
+[170] Still downloading:
+[170] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[170] 
+[172] Still downloading:
+[172] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[172] 
+[174] Still downloading:
+[174] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[174] 
+[168] Still downloading:
+[168] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (0.00 %, 0 / 102672241)
+[168] 
+[171] Still downloading:
+[171] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (98.73 %, 101364456 / 102672241)
+[171] 
+[171] Downloaded https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[172] (watching) Downloaded https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[174] (watching) Downloaded https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[170] (watching) Downloaded https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[168] (watching) Downloaded https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[274/306] paths.compile
+[265/306] cache-util.compile
+[274] [info] compiling 5 Java sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/out/paths/compile.dest/classes ...
+[265] [info] compiling 1 Java source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/out/cache-util/compile.dest/classes ...
+[259/306] mill.scalalib.ZincWorkerModule.worker
+[259] Compiling compiler interface...
+[274] [warn] source value 8 is obsolete and will be removed in a future release
+[265] [warn] source value 8 is obsolete and will be removed in a future release
+[265] [warn] target value 8 is obsolete and will be removed in a future release
+[274] [warn] target value 8 is obsolete and will be removed in a future release
+[274] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[265] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[265] [info] done compiling
+[274] [info] done compiling
+[278/306] =============== cache.jvm[2.13.16].test....paths.StructureLockTests =============== 240s
+[268] custom-protocol-for-test.compile 5s
+[271] util.jvm[2.13.16].compile 5s
+[268/306] custom-protocol-for-test.compile
+[268] [info] compiling 1 Scala source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/out/custom-protocol-for-test/compile.dest/classes ...
+[271/306] util.jvm[2.13.16].compile
+[271] [info] compiling 16 Scala sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/out/util/jvm/2.13.16/compile.dest/classes ...
+[268] [info] done compiling
+[271] [info] done compiling
+[292/306] cache.jvm[2.13.16].compile
+[292] [info] compiling 43 Scala sources and 1 Java source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/out/cache/jvm/2.13.16/compile.dest/classes ...
+[292/306] =============== cache.jvm[2.13.16].test....paths.StructureLockTests =============== 300s
+[292] cache.jvm[2.13.16].compile 17s
+[292] [warn] source value 8 is obsolete and will be removed in a future release
+[292] [warn] target value 8 is obsolete and will be removed in a future release
+[292] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[292] [info] done compiling
+[299/306] cache.jvm[2.13.16].test.compile
+[299] [info] compiling 19 Scala sources and 2 Java sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-1/workspace/coursier/out/cache/jvm/2.13.16/test/compile.dest/classes ...
+[299] [warn] source value 8 is obsolete and will be removed in a future release
+[299] [warn] target value 8 is obsolete and will be removed in a future release
+[299] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[299] [info] done compiling
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] file A owns callback
+[306] file owner returned; next callback owns lock
+[306] file owner returned; next callback owns lock
+[306] PASS file
+[306] [32m+[39m coursier.paths.StructureLockTests.File callers keep one owner across queued and late arrivals [2m10744ms[0m  
+[306] path A owns callback
+[306] path owner returned; next callback owns lock
+[306] path owner returned; next callback owns lock
+[306] PASS path
+[306] [32m+[39m coursier.paths.StructureLockTests.Path callers keep one owner across queued and late arrivals [2m10675ms[0m  
+[306] Tests: 2, Passed: 2, Failed: 0
+[306/306] =============== cache.jvm[2.13.16].test....paths.StructureLockTests =============== 351s
