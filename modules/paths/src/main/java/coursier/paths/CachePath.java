@@ -212,7 +212,7 @@ public class CachePath {
                         lock = null;
                         out.close();
                         out = null;
-                        lockFile.delete();
+                        // Keep the pathname attached to the file already opened by waiting callers.
                     }
                 }
                 finally {
@@ -260,8 +260,7 @@ public class CachePath {
                     channel = FileChannel.open(
                             lockFile,
                             StandardOpenOption.CREATE,
-                            StandardOpenOption.WRITE,
-                            StandardOpenOption.DELETE_ON_CLOSE
+                            StandardOpenOption.WRITE
                     );
                 } catch (FileNotFoundException ex) {
                     throw throwExceptions ? ex : new StructureLockException(ex);
