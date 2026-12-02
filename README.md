@@ -15,8 +15,7 @@ See the [website](https://get-coursier.io) for more details.
 
 Downloads into the same cache file share one owner, including when callers use different
 paths to the same cache location. Structure-lock callbacks also have one owner across
-processes and handovers; the coordination file remains in the cache so queued and later
-callers lock the same file. Callback failures release the lock and reach the caller.
+processes and handovers. Callback failures release the lock and reach the caller.
 Independent `FileCache` locations can download the same
 URL concurrently; one location's pending response or failure does not hold up the other.
 
