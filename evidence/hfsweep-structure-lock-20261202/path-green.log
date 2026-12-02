@@ -1,0 +1,4 @@
+path A owns callback
+path owner returned; next callback owns lock
+path owner returned; next callback owns lock
+PASS path

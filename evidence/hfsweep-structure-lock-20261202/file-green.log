@@ -1,0 +1,4 @@
+file A owns callback
+file owner returned; next callback owns lock
+file owner returned; next callback owns lock
+PASS file
