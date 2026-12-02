@@ -30,6 +30,7 @@ public final class StructureLockProbe {
         List<Process> children = new ArrayList<>();
         List<BufferedWriter> controls = new ArrayList<>();
         List<BufferedReader> outputs = new ArrayList<>();
+        Throwable primaryFailure = null;
         try {
             for (int index = 0; index < 3; index++) {
                 Process child = new ProcessBuilder(
@@ -69,17 +70,30 @@ public final class StructureLockProbe {
             if (!children.get(2).waitFor(20, TimeUnit.SECONDS) || children.get(2).exitValue() != 0)
                 throw new AssertionError("The last lock call did not return successfully");
             System.out.println("PASS " + api);
+        } catch (Throwable failure) {
+            primaryFailure = failure;
+            throw failure;
         } finally {
-            for (BufferedWriter control : controls) {
-                try { control.write("RELEASE\n"); control.flush(); }
-                catch (IOException closed) { /* A completed child has already released its callback. */ }
+            for (int index = 0; index < controls.size(); index++) {
+                if (!children.get(index).isAlive()) continue;
+                try { controls.get(index).write("RELEASE\n"); controls.get(index).flush(); }
+                catch (IOException failure) {
+                    if (primaryFailure != null) primaryFailure.addSuppressed(failure);
+                    else throw failure;
+                }
             }
             for (Process child : children) {
                 if (!child.waitFor(5, TimeUnit.SECONDS)) child.destroyForcibly();
                 if (!child.waitFor(5, TimeUnit.SECONDS)) throw new AssertionError("Child did not stop");
             }
             for (BufferedReader output : outputs) output.close();
-            for (BufferedWriter control : controls) control.close();
+            for (BufferedWriter control : controls) {
+                try { control.close(); }
+                catch (IOException failure) {
+                    if (primaryFailure != null) primaryFailure.addSuppressed(failure);
+                    else throw failure;
+                }
+            }
             readers.shutdownNow();
             if (!readers.awaitTermination(5, TimeUnit.SECONDS)) throw new AssertionError("Readers did not stop");
             try (java.util.stream.Stream<Path> files = Files.walk(root)) {
