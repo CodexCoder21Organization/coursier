@@ -78,6 +78,24 @@ public final class StructureLockProbe {
             }
             if (!"released".equals(locked(api, root, () -> "released")))
                 throw new AssertionError("A callback failure must release the lock");
+            Process abandonedOwner = new ProcessBuilder(
+                Paths.get(System.getProperty("java.home"), "bin", "java").toString(),
+                "-cp", System.getProperty("java.class.path"),
+                "coursier.paths.StructureLockProbe", "child", api, root.toString()
+            ).redirectError(ProcessBuilder.Redirect.INHERIT).start();
+            children.add(abandonedOwner);
+            controls.add(new BufferedWriter(new OutputStreamWriter(abandonedOwner.getOutputStream())));
+            BufferedReader abandonedOutput = new BufferedReader(new InputStreamReader(abandonedOwner.getInputStream()));
+            outputs.add(abandonedOutput);
+            if (!"READY".equals(readers.submit(abandonedOutput::readLine).get(20, TimeUnit.SECONDS)) ||
+                !"ENTERED".equals(readers.submit(abandonedOutput::readLine).get(20, TimeUnit.SECONDS)))
+                throw new AssertionError("The process-exit owner did not acquire the lock");
+            abandonedOwner.destroyForcibly();
+            if (!abandonedOwner.waitFor(20, TimeUnit.SECONDS))
+                throw new AssertionError("The process-exit owner did not stop");
+            Future<String> recovered = readers.submit(() -> locked(api, root, () -> "recovered"));
+            if (!"recovered".equals(recovered.get(20, TimeUnit.SECONDS)))
+                throw new AssertionError("A caller must acquire the lock after the owner process exits");
             System.out.println("PASS " + api);
         } catch (Throwable failure) {
             primaryFailure = failure;
