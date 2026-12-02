@@ -1,0 +1,20 @@
+======================== cache.jvm[2.13.16].test.testOnly coursier.paths.* =======================
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] file A owns callback
+[306] file owner returned; next callback owns lock
+[306] file owner returned; next callback owns lock
+[306] PASS file
+[306] [32m+[39m coursier.paths.StructureLockTests.File callers keep one owner across queued and late arrivals [2m10958ms[0m  
+[306] path A owns callback
+[306] path owner returned; next callback owns lock
+[306] path owner returned; next callback owns lock
+[306] PASS path
+[306] [32m+[39m coursier.paths.StructureLockTests.Path callers keep one owner across queued and late arrivals [2m10850ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.UtilTests.createDirectories fine with sym links [2m29ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.simple [2m12ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.substitution [2m0ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.optional value [2m0ms[0m  
+[306] Tests: 6, Passed: 6, Failed: 0
+[306/306] ================= cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 36s
