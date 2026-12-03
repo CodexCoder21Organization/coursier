@@ -1,0 +1,737 @@
+Current branch main is up to date.
+Publish coursier-archive-cache_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-archive-cache_2.12/2.1.33
+Publish coursier-archive-cache_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-archive-cache_2.13/2.1.33
+Publish fetch-js_sjs1_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/fetch-js_sjs1_2.12/2.1.33
+Publish fetch-js_sjs1_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/fetch-js_sjs1_2.13/2.1.33
+Publish coursier-cache_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-cache_2.12/2.1.33
+Publish coursier-cache_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-cache_2.13/2.1.33
+Publish cache-util-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/cache-util/2.1.33
+Publish coursier-cli_3-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-cli_3/2.1.33
+Publish cli-tests_3-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/cli-tests_3/2.1.33
+Publish coursier-core_sjs1_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-core_sjs1_2.12/2.1.33
+Publish coursier-core_sjs1_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-core_sjs1_2.13/2.1.33
+Publish coursier-core_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-core_2.12/2.1.33
+Publish coursier-core_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-core_2.13/2.1.33
+Publish coursier_sjs1_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier_sjs1_2.12/2.1.33
+Publish coursier_sjs1_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier_sjs1_2.13/2.1.33
+[info] compiling 48 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/coursier/jvm/2.12.20/compile.dest/classes ...
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/CoursierEnv.scala:4:22: imported `Repository` is permanently hidden by definition of value Repository in package coursier
+[warn] import coursier.core.Repository
+[warn]                      ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:8:3: imported `BomDependency` is permanently hidden by definition of value BomDependency in package coursier
+[warn]   BomDependency,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:9:3: imported `Classifier` is permanently hidden by definition of value Classifier in package coursier
+[warn]   Classifier,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:10:3: imported `Dependency` is permanently hidden by definition of object Dependency in package coursier
+[warn]   Dependency,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:12:3: imported `Repository` is permanently hidden by definition of value Repository in package coursier
+[warn]   Repository,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:13:3: imported `Resolution` is permanently hidden by definition of object Resolution in package coursier
+[warn]   Resolution,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:14:3: imported `ResolutionProcess` is permanently hidden by definition of value ResolutionProcess in package coursier
+[warn]   ResolutionProcess,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:15:3: imported `Type` is permanently hidden by definition of value Type in package coursier
+[warn]   Type,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:17:3: imported `VariantSelector` is permanently hidden by definition of value VariantSelector in package coursier
+[warn]   VariantSelector
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/LocalRepositories.scala:6:23: imported `MavenRepository` is permanently hidden by definition of value MavenRepository in package coursier
+[warn] import coursier.maven.MavenRepository
+[warn]                       ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/PlatformResolve.scala:6:22: imported `Repository` is permanently hidden by definition of value Repository in package coursier
+[warn] import coursier.core.Repository
+[warn]                      ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Repositories.scala:4:23: imported `MavenRepository` is permanently hidden by definition of value MavenRepository in package coursier
+[warn] import coursier.maven.MavenRepository
+[warn]                       ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:29:52: imported `VersionConstraint` is permanently hidden by definition of value VersionConstraint in package coursier
+[warn] import coursier.version.{ConstraintReconciliation, VersionConstraint, VersionParse}
+[warn]                                                    ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:8:3: imported `BomDependency` is permanently hidden by definition of value BomDependency in package coursier
+[warn]   BomDependency,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:10:3: imported `Dependency` is permanently hidden by definition of object Dependency in package coursier
+[warn]   Dependency,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:13:3: imported `Module` is permanently hidden by definition of object Module in package coursier
+[warn]   Module,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:14:3: imported `ModuleName` is permanently hidden by definition of value ModuleName in package coursier
+[warn]   ModuleName,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:15:3: imported `Organization` is permanently hidden by definition of value Organization in package coursier
+[warn]   Organization,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:16:3: imported `Repository` is permanently hidden by definition of value Repository in package coursier
+[warn]   Repository,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:17:3: imported `Resolution` is permanently hidden by definition of object Resolution in package coursier
+[warn]   Resolution,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:18:3: imported `ResolutionProcess` is permanently hidden by definition of value ResolutionProcess in package coursier
+[warn]   ResolutionProcess,
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:19:3: imported `VariantSelector` is permanently hidden by definition of value VariantSelector in package coursier
+[warn]   VariantSelector
+[warn]   ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Versions.scala:4:23: imported `Module` is permanently hidden by definition of object Module in package coursier
+[warn] import coursier.core.{Module, Repository}
+[warn]                       ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Versions.scala:4:31: imported `Repository` is permanently hidden by definition of value Repository in package coursier
+[warn] import coursier.core.{Module, Repository}
+[warn]                               ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:200:7: value mirrorConfFiles in class Resolve is deprecated (since 2.1.25): Use MirrorConfFile(...), call mirrors() on it, and set mirrors instead
+[warn]       mirrorConfFiles.flatMap(_.mirrors()) ++
+[warn]       ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:201:7: value confFiles in class Resolve is deprecated (since 2.1.25): For mirrors, use Resolve.confFileMirrors and set mirrors instead; for repositories, use Resolve.confFileRepositories and set repositories
+[warn]       confFiles.flatMap(Resolve.confFileMirrors)
+[warn]       ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:37:2: value mirrorConfFiles in class Resolve is deprecated (since 2.1.25): Use MirrorConfFile(...), call mirrors() on it, and set mirrors instead
+[warn] @data class Resolve[F[_]](
+[warn]  ^
+[warn] 27 warnings found
+[info] done compiling
+3 JAR(s) to shade
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/fastparse_2.12/3.1.1/fastparse_2.12-3.1.1.jar
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/sourcecode_2.12/0.4.0/sourcecode_2.12-0.4.0.jar
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/geny_2.12/1.1.0/geny_2.12-1.1.0.jar
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:8: warning: imported `BomDependency` is permanently hidden by definition of value BomDependency in package coursier
+  BomDependency,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:8: warning: imported `BomDependency` is permanently hidden by definition of type BomDependency in package coursier
+  BomDependency,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:9: warning: imported `Classifier` is permanently hidden by definition of value Classifier in package coursier
+  Classifier,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:9: warning: imported `Classifier` is permanently hidden by definition of type Classifier in package coursier
+  Classifier,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:10: warning: imported `Dependency` is permanently hidden by definition of object Dependency in package coursier
+  Dependency,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:10: warning: imported `Dependency` is permanently hidden by definition of type Dependency in package coursier
+  Dependency,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:12: warning: imported `Repository` is permanently hidden by definition of value Repository in package coursier
+  Repository,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:12: warning: imported `Repository` is permanently hidden by definition of type Repository in package coursier
+  Repository,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:13: warning: imported `Resolution` is permanently hidden by definition of object Resolution in package coursier
+  Resolution,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:13: warning: imported `Resolution` is permanently hidden by definition of type Resolution in package coursier
+  Resolution,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:14: warning: imported `ResolutionProcess` is permanently hidden by definition of value ResolutionProcess in package coursier
+  ResolutionProcess,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:14: warning: imported `ResolutionProcess` is permanently hidden by definition of type ResolutionProcess in package coursier
+  ResolutionProcess,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:15: warning: imported `Type` is permanently hidden by definition of value Type in package coursier
+  Type,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:15: warning: imported `Type` is permanently hidden by definition of type Type in package coursier
+  Type,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:17: warning: imported `VariantSelector` is permanently hidden by definition of value VariantSelector in package coursier
+  VariantSelector
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/Fetch.scala:17: warning: imported `VariantSelector` is permanently hidden by definition of type VariantSelector in package coursier
+  VariantSelector
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/LocalRepositories.scala:6: warning: imported `MavenRepository` is permanently hidden by definition of value MavenRepository in package coursier
+import coursier.maven.MavenRepository
+                      ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/LocalRepositories.scala:6: warning: imported `MavenRepository` is permanently hidden by definition of type MavenRepository in package coursier
+import coursier.maven.MavenRepository
+                      ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/CoursierEnv.scala:4: warning: imported `Repository` is permanently hidden by definition of value Repository in package coursier
+import coursier.core.Repository
+                     ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/CoursierEnv.scala:4: warning: imported `Repository` is permanently hidden by definition of type Repository in package coursier
+import coursier.core.Repository
+                     ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/PlatformResolve.scala:6: warning: imported `Repository` is permanently hidden by definition of value Repository in package coursier
+import coursier.core.Repository
+                     ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/jvm/src/main/scala/coursier/PlatformResolve.scala:6: warning: imported `Repository` is permanently hidden by definition of type Repository in package coursier
+import coursier.core.Repository
+                     ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Repositories.scala:4: warning: imported `MavenRepository` is permanently hidden by definition of value MavenRepository in package coursier
+import coursier.maven.MavenRepository
+                      ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Repositories.scala:4: warning: imported `MavenRepository` is permanently hidden by definition of type MavenRepository in package coursier
+import coursier.maven.MavenRepository
+                      ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:29: warning: imported `VersionConstraint` is permanently hidden by definition of value VersionConstraint in package coursier
+import coursier.version.{ConstraintReconciliation, VersionConstraint, VersionParse}
+                                                   ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:29: warning: imported `VersionConstraint` is permanently hidden by definition of type VersionConstraint in package coursier
+import coursier.version.{ConstraintReconciliation, VersionConstraint, VersionParse}
+                                                   ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:8: warning: imported `BomDependency` is permanently hidden by definition of value BomDependency in package coursier
+  BomDependency,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:8: warning: imported `BomDependency` is permanently hidden by definition of type BomDependency in package coursier
+  BomDependency,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:10: warning: imported `Dependency` is permanently hidden by definition of object Dependency in package coursier
+  Dependency,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:10: warning: imported `Dependency` is permanently hidden by definition of type Dependency in package coursier
+  Dependency,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:13: warning: imported `Module` is permanently hidden by definition of object Module in package coursier
+  Module,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:13: warning: imported `Module` is permanently hidden by definition of type Module in package coursier
+  Module,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:14: warning: imported `ModuleName` is permanently hidden by definition of value ModuleName in package coursier
+  ModuleName,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:14: warning: imported `ModuleName` is permanently hidden by definition of type ModuleName in package coursier
+  ModuleName,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:15: warning: imported `Organization` is permanently hidden by definition of value Organization in package coursier
+  Organization,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:15: warning: imported `Organization` is permanently hidden by definition of type Organization in package coursier
+  Organization,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:16: warning: imported `Repository` is permanently hidden by definition of value Repository in package coursier
+  Repository,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:16: warning: imported `Repository` is permanently hidden by definition of type Repository in package coursier
+  Repository,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:17: warning: imported `Resolution` is permanently hidden by definition of object Resolution in package coursier
+  Resolution,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:17: warning: imported `Resolution` is permanently hidden by definition of type Resolution in package coursier
+  Resolution,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:18: warning: imported `ResolutionProcess` is permanently hidden by definition of value ResolutionProcess in package coursier
+  ResolutionProcess,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:18: warning: imported `ResolutionProcess` is permanently hidden by definition of type ResolutionProcess in package coursier
+  ResolutionProcess,
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:19: warning: imported `VariantSelector` is permanently hidden by definition of value VariantSelector in package coursier
+  VariantSelector
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:19: warning: imported `VariantSelector` is permanently hidden by definition of type VariantSelector in package coursier
+  VariantSelector
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Versions.scala:4: warning: imported `Module` is permanently hidden by definition of object Module in package coursier
+import coursier.core.{Module, Repository}
+                      ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Versions.scala:4: warning: imported `Module` is permanently hidden by definition of type Module in package coursier
+import coursier.core.{Module, Repository}
+                      ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Versions.scala:4: warning: imported `Repository` is permanently hidden by definition of value Repository in package coursier
+import coursier.core.{Module, Repository}
+                              ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Versions.scala:4: warning: imported `Repository` is permanently hidden by definition of type Repository in package coursier
+import coursier.core.{Module, Repository}
+                              ^
+model contains 138 documentable templates
+48 warnings found
+Publish coursier_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier_2.12/2.1.33
+3 JAR(s) to shade
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/fastparse_2.13/3.1.1/fastparse_2.13-3.1.1.jar
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/sourcecode_2.13/0.4.0/sourcecode_2.13-0.4.0.jar
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/geny_2.13/1.1.0/geny_2.13-1.1.0.jar
+Publish coursier_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier_2.13/2.1.33
+Publish coursier-docker_3-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-docker_3/2.1.33
+[info] compiling 6 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/env/2.12.20/compile.dest/classes ...
+[info] done compiling
+model contains 19 documentable templates
+Publish coursier-env_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-env_2.12/2.1.33
+Publish coursier-env_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-env_2.13/2.1.33
+options: List(-d, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc, -classpath, /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/org/graalvm/nativeimage/svm/21.3.15/svm-21.3.15.jar:/home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar:/home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/org/graalvm/sdk/graal-sdk/21.3.15/graal-sdk-21.3.15.jar:/home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/org/graalvm/nativeimage/objectfile/21.3.15/objectfile-21.3.15.jar:/home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/org/graalvm/nativeimage/pointsto/21.3.15/pointsto-21.3.15.jar:/home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/org/graalvm/compiler/compiler/21.3.15/compiler-21.3.15.jar:/home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/org/graalvm/truffle/truffle-api/21.3.15/truffle-api-21.3.15.jar:/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/compile-resources, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/ErrnoException.java, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/GraalvmErrnoExtras.java, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/ExecveGraalvm.java, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/Execve.java, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/GraalvmUnistdExtras.java)
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/ErrnoException.java...
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/GraalvmErrnoExtras.java...
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/ExecveGraalvm.java...
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/Execve.java...
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/GraalvmUnistdExtras.java...
+Constructing Javadoc information...
+Building index for all the packages and classes...
+Standard Doclet version 21.0.13.1+2-LTS
+Building tree for all the packages and classes...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/coursier/exec/ErrnoException.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/ErrnoException.java:6: warning: no comment
+public class ErrnoException extends Exception {
+       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/ErrnoException.java:10: warning: no comment
+    public ErrnoException(int errno) {
+           ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/ErrnoException.java:14: warning: no comment
+    public ErrnoException(int errno, Throwable cause) {
+           ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/ErrnoException.java:19: warning: no comment
+    public int value() {
+               ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/coursier/exec/Execve.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/Execve.java:10: warning: no comment
+public final class Execve {
+             ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/Execve.java:12: warning: no comment
+  public interface LibC extends Library {
+         ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/Execve.java:10: warning: use of default constructor, which does not provide a comment
+public final class Execve {
+             ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/Execve.java:27: warning: no comment
+  public static boolean available() {
+                        ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/Execve.java:32: warning: no comment
+  public static void execve(String path, String[] command, String[] env) throws ErrnoException {
+                     ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/coursier/exec/Execve.LibC.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/Execve.java:13: warning: no comment
+    LibC INSTANCE = Native.load("c", LibC.class);
+         ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/coursier/exec/GraalvmErrnoExtras.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/GraalvmErrnoExtras.java:15: warning: no @return
+    public static native int ENOENT();
+                             ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/GraalvmErrnoExtras.java:19: warning: no @return
+    public static native int ENOTDIR();
+                             ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/GraalvmErrnoExtras.java:11: warning: no comment
+public class GraalvmErrnoExtras {
+       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/GraalvmErrnoExtras.java:11: warning: use of default constructor, which does not provide a comment
+public class GraalvmErrnoExtras {
+       ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/coursier/exec/GraalvmUnistdExtras.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/GraalvmUnistdExtras.java:13: warning: no comment
+public class GraalvmUnistdExtras {
+       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/GraalvmUnistdExtras.java:13: warning: use of default constructor, which does not provide a comment
+public class GraalvmUnistdExtras {
+       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/GraalvmUnistdExtras.java:16: warning: no comment
+    public static native int execve(CCharPointer path, CCharPointerPointer argv, CCharPointerPointer envp);
+                             ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/coursier/exec/package-summary.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/coursier/exec/package-tree.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/serialized-form.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/exec/src/main/java/coursier/exec/ErrnoException.java:8: warning: no comment
+    private final int errno0;
+                      ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/overview-tree.html...
+Building index for all classes...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/allclasses-index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/allpackages-index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/index-all.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/search.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/docJar.dest/javadoc/help-doc.html...
+18 warnings
+Publish coursier-exec-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-exec/2.1.33
+[info] compiling 7 Scala sources and 5 Java sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/jvm/2.12.20/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[info] compiling 20 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/launcher/2.12.20/compile.dest/classes ...
+[info] done compiling
+[info] compiling 31 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/install/2.12.20/compile.dest/classes ...
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/install/src/main/scala/coursier/install/InstallDir.scala:328:15: match may not be exhaustive.
+[warn] It would fail on the following inputs: (Ar, None), (Ar, Some(_)), (Xz, None), (Xz, Some(_))
+[warn]               (a.archiveType, a.pathInArchiveOpt) match {
+[warn]               ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/install/src/main/scala/coursier/install/AppDescriptor.scala:162:36: method artifacts in object Artifacts is deprecated (since 2.1.25): Use artifacts0 instead
+[warn]         val l = coursier.Artifacts.artifacts(
+[warn]                                    ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/install/src/main/scala/coursier/install/InstallDir.scala:25:2: value os in class InstallDir is deprecated (since 2.1.0-M4): ignored, use platform instead
+[warn] @data class InstallDir(
+[warn]  ^
+[warn] three warnings found
+[info] done compiling
+model contains 97 documentable templates
+Publish coursier-install_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-install_2.12/2.1.33
+Publish coursier-install_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-install_2.13/2.1.33
+[info] compiling 2 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/interop/cats/js/2.12.20/compile.dest/classes ...
+[info] done compiling
+model contains 6 documentable templates
+Publish coursier-cats-interop_sjs1_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.33
+[info] compiling 2 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/interop/cats/js/2.13.16/compile.dest/classes ...
+[info] done compiling
+Publish coursier-cats-interop_sjs1_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.33
+[info] compiling 2 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/interop/cats/jvm/2.12.20/compile.dest/classes ...
+[info] done compiling
+model contains 6 documentable templates
+Publish coursier-cats-interop_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-cats-interop_2.12/2.1.33
+[info] compiling 2 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/interop/cats/jvm/2.13.16/compile.dest/classes ...
+[info] done compiling
+Publish coursier-cats-interop_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-cats-interop_2.13/2.1.33
+[info] compiling 2 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/interop/scalaz/js/2.12.20/compile.dest/classes ...
+[info] done compiling
+model contains 6 documentable templates
+Publish coursier-scalaz-interop_sjs1_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.33
+[info] compiling 2 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/interop/scalaz/js/2.13.16/compile.dest/classes ...
+[info] done compiling
+Publish coursier-scalaz-interop_sjs1_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.33
+[info] compiling 2 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/interop/scalaz/jvm/2.12.20/compile.dest/classes ...
+[info] done compiling
+model contains 6 documentable templates
+Publish coursier-scalaz-interop_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-scalaz-interop_2.12/2.1.33
+[info] compiling 2 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/interop/scalaz/jvm/2.13.16/compile.dest/classes ...
+[info] done compiling
+Publish coursier-scalaz-interop_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-scalaz-interop_2.13/2.1.33
+model contains 42 documentable templates
+Publish coursier-jvm_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-jvm_2.12/2.1.33
+Publish coursier-jvm_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-jvm_2.13/2.1.33
+[info] compiling 36 Java sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/bootstrap-launcher/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+2 JAR(s) to shade
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/io/get-coursier/util/directories-jni/0.1.4/directories-jni-0.1.4.jar
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/io/get-coursier/util/directories/0.1.4/directories-0.1.4.jar
+model contains 63 documentable templates
+Publish coursier-launcher_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-launcher_2.12/2.1.33
+Publish coursier-launcher_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-launcher_2.13/2.1.33
+[info] compiling 1 Scala source to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/launcher-native_04/compile.dest/classes ...
+[info] done compiling
+Publish coursier-launcher-native_0.4_3-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-launcher-native_0.4_3/2.1.33
+options: List(-d, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc, -classpath, /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/io/get-coursier/util/directories-jni/0.1.4/directories-jni-0.1.4.jar:/home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/io/github/alexarchambault/is-terminal/0.1.2/is-terminal-0.1.2.jar:/home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/io/get-coursier/jniutils/windows-jni-utils/0.3.3/windows-jni-utils-0.3.3.jar:/home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/io/get-coursier/util/directories/0.1.4/directories-0.1.4.jar:/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/compile-resources, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Jep.java, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Util.java)
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Jep.java...
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java...
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java...
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java...
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Util.java...
+Constructing Javadoc information...
+Building index for all the packages and classes...
+Standard Doclet version 21.0.13.1+2-LTS
+Building tree for all the packages and classes...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/coursier/paths/CachePath.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java:23: warning: use of default constructor, which does not provide a comment
+public class CachePath {
+       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java:121: warning: no comment
+    public static File defaultArchiveCacheDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java:117: warning: no comment
+    public static File defaultCacheDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java:129: warning: no comment
+    public static File defaultDigestBasedCacheDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java:125: warning: no comment
+    public static File defaultPriviledgedArchiveCacheDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java:55: warning: no comment
+    public static File localFile(String url, File cache, String user, boolean localArtifactsShouldBeCached) throws MalformedURLException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java:113: warning: no comment
+    public static File lockFile(File file) {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java:109: warning: no comment
+    public static Path lockFile(Path path) {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java:103: warning: no comment
+    public static File temporaryFile(File file) {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java:157: warning: no comment
+    public static <V> V withStructureLock(File cache, Callable<V> callable) throws Exception {
+                        ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CachePath.java:161: warning: no comment
+    public static <V> V withStructureLock(Path cache, Callable<V> callable) throws Exception {
+                        ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/coursier/paths/CoursierPaths.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:99: warning: no comment
+    public static File archiveCacheDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:103: warning: no comment
+    public static Path archiveCacheDirectoryPath() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:83: warning: no comment
+    public static File cacheDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:87: warning: no comment
+    public static Path cacheDirectoryPath() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:69: warning: no comment
+    public static String computeCacheDirectoryFrom(String env, String prop, String dirName) throws IOException {
+                         ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:218: warning: no comment
+    public static File[] configDirectories() throws IOException {
+                         ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:222: warning: no comment
+    public static File[] configDirectories(String fromEnv, String fromProps) throws IOException {
+                         ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:226: warning: no comment
+    public static Path[] configDirectoriesPaths() throws IOException {
+                         ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:238: warning: no comment
+    public static Path[] configDirectoriesPaths(String fromEnv, String fromProps) throws IOException {
+                         ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:246: warning: no comment
+    public static File configDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:270: warning: no comment
+    public static File dataLocalDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:274: warning: no comment
+    public static Path dataLocalDirectoryPath() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:250: warning: no comment
+    public static File defaultConfigDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:254: warning: no comment
+    public static Path defaultConfigDirectoryPath() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:131: warning: no comment
+    public static File digestBasedCacheDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:135: warning: no comment
+    public static Path digestBasedCacheDirectoryPath() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:163: warning: no comment
+    public static ProjectDirectories directoriesInstance(String name) {
+                                     ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:147: warning: no comment
+    public static File jvmCacheDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:151: warning: no comment
+    public static Path jvmCacheDirectoryPath() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:115: warning: no comment
+    public static File priviledgedArchiveCacheDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:119: warning: no comment
+    public static Path priviledgedArchiveCacheDirectoryPath() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:286: warning: no comment
+    public static File projectCacheDirectory() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:290: warning: no comment
+    public static Path projectCacheDirectoryPath() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:309: warning: no comment
+    public static Path scalaConfigFile() throws Throwable {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/CoursierPaths.java:296: warning: no comment
+    public static Path scalaConfigFile(String fromEnv, String fromProps) throws Throwable {
+                       ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/coursier/paths/Jep.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Jep.java:15: warning: no comment
+public class Jep {
+       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Jep.java:39: warning: no comment
+  public static class JepException extends Exception {
+                ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Jep.java:15: warning: use of default constructor, which does not provide a comment
+public class Jep {
+       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Jep.java:91: warning: no comment
+  public static File jar(File jepDirectory) throws JepException {
+                     ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Jep.java:47: warning: no comment
+  public static File location() throws Exception {
+                     ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Jep.java:121: warning: no comment
+  public static String pythonHome() throws Exception {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Jep.java:153: warning: no comment
+  public static List<Map.Entry<String, String>> pythonProperties() throws Exception {
+                                                ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Jep.java:111: warning: no comment
+  public static String version(File jepJar) throws JepException {
+                       ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/coursier/paths/Jep.JepException.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Jep.java:40: warning: no comment
+    public JepException(String message) {
+           ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/coursier/paths/Mirror.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:14: warning: no comment
+public class Mirror {
+       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:99: warning: no comment
+  public static class MirrorPropertiesException extends Exception {
+                ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:16: warning: no comment
+  public final static class Types {
+                      ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:52: warning: no comment
+  public static File defaultConfigFile() throws IOException {
+                     ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:43: warning: no comment
+  public static File[] defaultConfigFiles() throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:25: warning: no comment
+  public static File[] defaultConfigFiles(
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:65: warning: no comment
+  public static File extraConfigFile() throws IOException {
+                     ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:56: warning: no comment
+  public static File extraConfigFile(String fromEnv, String fromProps) throws IOException {
+                     ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:161: warning: no comment
+  public List<String> from() {
+                      ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:69: warning: no comment
+  public static List<Mirror> load() throws MirrorPropertiesException, IOException {
+                             ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:218: warning: no comment
+  public String matches(String url) {
+                ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:222: warning: no comment
+  public String matches(String url, String defaults) {
+                ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:21: warning: no comment
+  public static Mirror of(List<String> from, String to, String type) {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:83: warning: no comment
+  public static List<Mirror> parse(File file) throws MirrorPropertiesException, IOException {
+                             ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:108: warning: no comment
+  public static List<Mirror> parse(Properties props) throws MirrorPropertiesException {
+                             ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:164: warning: no comment
+  public String to() {
+                ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:214: warning: no comment
+  public String transform(String url) {
+                ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:232: warning: no comment
+  public static String transform(List<Mirror> mirrors, String url) {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:167: warning: no comment
+  public String type() {
+                ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/coursier/paths/Mirror.MirrorPropertiesException.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:100: warning: no comment
+    public MirrorPropertiesException(String message) {
+           ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:103: warning: no comment
+    public MirrorPropertiesException(String message, Throwable cause) {
+           ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/coursier/paths/Mirror.Types.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:17: warning: no comment
+    public static final String MAVEN = "maven";
+                               ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:18: warning: no comment
+    public static final String TREE = "tree";
+                               ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Mirror.java:16: warning: use of default constructor, which does not provide a comment
+  public final static class Types {
+                      ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/coursier/paths/Util.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Util.java:16: warning: no comment
+public class Util {
+       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Util.java:16: warning: use of default constructor, which does not provide a comment
+public class Util {
+       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Util.java:82: warning: no comment
+    public static void createDirectories(Path path) throws IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Util.java:24: warning: no comment
+    public static Map<String, String> expandProperties(Map<String, String> properties) {
+                                      ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Util.java:27: warning: no comment
+    public static Map<String, String> expandProperties(
+                                      ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Util.java:151: warning: no comment
+    public static boolean useAnsiOutput() {
+                          ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Util.java:116: warning: no comment
+    public static boolean useColorOutput() {
+                          ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Util.java:159: warning: no comment
+    public static boolean useJni() {
+                          ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/paths/src/main/java/coursier/paths/Util.java:162: warning: no comment
+    public static boolean useJni(Runnable beforeJni) {
+                          ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/coursier/paths/package-summary.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/coursier/paths/package-tree.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/constant-values.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/serialized-form.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/overview-tree.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/deprecated-list.html...
+Building index for all classes...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/allclasses-index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/allpackages-index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/index-all.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/search.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/docJar.dest/javadoc/help-doc.html...
+78 warnings
+Publish coursier-paths-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-paths/2.1.33
+options: List(-d, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/docJar.dest/javadoc, -classpath, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/compile-resources, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java)
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java...
+Constructing Javadoc information...
+Building index for all the packages and classes...
+Standard Doclet version 21.0.13.1+2-LTS
+Building tree for all the packages and classes...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/docJar.dest/javadoc/coursier/proxy/SetupProxy.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java:18: warning: no comment
+public final class SetupProxy {
+             ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java:18: warning: use of default constructor, which does not provide a comment
+public final class SetupProxy {
+             ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java:136: warning: no comment
+    public static void setProxyProperties(
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java:163: warning: no comment
+    public static void setProxyProperties(
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java:349: warning: no comment
+    public static boolean setup() throws ParserConfigurationException, SAXException, IOException {
+                          ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java:329: warning: no comment
+    public static boolean setupAuthenticator() {
+                          ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java:279: warning: no comment
+    public static boolean setupAuthenticator(
+                          ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java:245: warning: no comment
+    public static void setupProperties() throws ParserConfigurationException, SAXException, IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java:202: warning: no comment
+    public static void setupPropertiesFrom(File m2Settings, String propertyPrefix) throws ParserConfigurationException, SAXException, IOException {
+                       ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/proxy-setup/src/coursier/proxy/SetupProxy.java:20: warning: no comment
+    public static void setupTunnelingProp() {
+                       ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/docJar.dest/javadoc/coursier/proxy/package-summary.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/docJar.dest/javadoc/coursier/proxy/package-tree.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/docJar.dest/javadoc/overview-tree.html...
+Building index for all classes...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/docJar.dest/javadoc/allclasses-index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/docJar.dest/javadoc/allpackages-index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/docJar.dest/javadoc/index-all.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/docJar.dest/javadoc/search.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/docJar.dest/javadoc/index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/docJar.dest/javadoc/help-doc.html...
+10 warnings
+Publish coursier-proxy-setup-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-proxy-setup/2.1.33
+[info] compiling 1 Scala source to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/sbt-maven-repository/js/2.12.20/compile.dest/classes ...
+[info] done compiling
+model contains 8 documentable templates
+Publish coursier-sbt-maven-repository_sjs1_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.33
+[info] compiling 1 Scala source to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/sbt-maven-repository/js/2.13.16/compile.dest/classes ...
+[info] done compiling
+Publish coursier-sbt-maven-repository_sjs1_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.33
+[info] compiling 1 Scala source to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/sbt-maven-repository/jvm/2.12.20/compile.dest/classes ...
+[info] done compiling

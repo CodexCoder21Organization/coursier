@@ -1,0 +1,7 @@
+{
+  "compiledClassSha256": "3450144cfc3d848843621d5f8767255ae38a080539e7d37f7948e36b371a6a3c",
+  "packagedClassSha256": "f0e244645a6e2b1fdaf3795dc29bfb83780087e67568a2284a3489b90ad20586",
+  "packagingTask": "paths.jar (out-shaded.jar)",
+  "rawBytesEqual": false,
+  "javapComparison": "Constant pool indexes differ; ldc becomes ldc_w and subsequent bytecode offsets change. No bytewise raw-compile equality claimed. Final binary comparison targets this actual built JAR, and source hash independently targets exact repair source."
+}

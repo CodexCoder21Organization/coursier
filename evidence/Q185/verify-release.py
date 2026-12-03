@@ -19,8 +19,10 @@ with zipfile.ZipFile(downloaded / 'coursier-paths-2.1.33-sources.jar') as jar:
 assert sha(published_source) == sha(source.read_bytes()) == expected
 with zipfile.ZipFile(downloaded / 'coursier-paths-2.1.33.jar') as jar:
     binary = jar.read('coursier/paths/CachePath.class')
-compiled = root / 'coursier/out/paths/compile.dest/classes/coursier/paths/CachePath.class'
-assert sha(binary) == sha(compiled.read_bytes())
+jar_metadata = json.loads((root / 'coursier/out/paths/jar.json').read_text())['value']
+built_jar = Path(jar_metadata[jar_metadata.index(':/') + 1:])
+with zipfile.ZipFile(built_jar) as jar:
+    assert sha(binary) == sha(jar.read('coursier/paths/CachePath.class'))
 
 artifacts = (root / 'audit/artifacts-2.1.32.txt').read_text().splitlines()
 metadata_dir = root / 'artifacts/published-metadata'
@@ -41,6 +43,6 @@ result = {'coursierHead': '059fd20275532d149374283a173bec0593021e10',
           'version': '2.1.33', 'artifactCount': len(rows),
           'cachePathSourceSha256': expected, 'cachePathClassSha256': sha(binary),
           'publishedSourceEqualsDefaultBranch': True,
-          'publishedClassEqualsCompiledClass': True, 'metadata': rows}
+          'publishedClassEqualsBuiltJar': True, 'metadata': rows}
 (root / 'artifacts/repair-verification.json').write_text(json.dumps(result, indent=2) + '\n')
 print(json.dumps({k: v for k, v in result.items() if k != 'metadata'}, indent=2))

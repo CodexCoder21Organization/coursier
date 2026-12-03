@@ -1,0 +1,784 @@
+Compiled from "CachePath.java"
+public class coursier.paths.CachePath {
+  private static int maxStructureLockAttemptCount;
+    descriptor: I
+
+  private static long structureLockInitialRetryDelay;
+    descriptor: J
+
+  private static double structureLockRetryDelayMultiplier;
+    descriptor: D
+
+  private static boolean throwExceptions;
+    descriptor: Z
+
+  private static final java.util.concurrent.ConcurrentHashMap<java.nio.file.Path, coursier.paths.CachePath$StructureLockState> structureLocks;
+    descriptor: Ljava/util/concurrent/ConcurrentHashMap;
+
+  public coursier.paths.CachePath();
+    descriptor: ()V
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static java.lang.String escape(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+    Code:
+       0: new           #7                  // class java/lang/StringBuilder
+       3: dup
+       4: invokespecial #9                  // Method java/lang/StringBuilder."<init>":()V
+       7: astore_1
+       8: aload_0
+       9: invokevirtual #10                 // Method java/lang/String.toCharArray:()[C
+      12: astore_2
+      13: aload_2
+      14: arraylength
+      15: istore_3
+      16: iconst_0
+      17: istore        4
+      19: iload         4
+      21: iload_3
+      22: if_icmpge     88
+      25: aload_2
+      26: iload         4
+      28: caload
+      29: istore        5
+      31: iload         5
+      33: invokestatic  #16                 // Method isUnsafe:(C)Z
+      36: ifeq          75
+      39: aload_1
+      40: bipush        37
+      42: invokevirtual #22                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+      45: pop
+      46: aload_1
+      47: iload         5
+      49: bipush        16
+      51: idiv
+      52: invokestatic  #26                 // Method toHex:(I)C
+      55: invokevirtual #22                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+      58: pop
+      59: aload_1
+      60: iload         5
+      62: bipush        16
+      64: irem
+      65: invokestatic  #26                 // Method toHex:(I)C
+      68: invokevirtual #22                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+      71: pop
+      72: goto          82
+      75: aload_1
+      76: iload         5
+      78: invokevirtual #22                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+      81: pop
+      82: iinc          4, 1
+      85: goto          19
+      88: aload_1
+      89: invokevirtual #30                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      92: areturn
+
+  private static char toHex(int);
+    descriptor: (I)C
+    Code:
+       0: iload_0
+       1: bipush        10
+       3: if_icmpge     13
+       6: bipush        48
+       8: iload_0
+       9: iadd
+      10: goto          20
+      13: bipush        65
+      15: iload_0
+      16: iadd
+      17: bipush        10
+      19: isub
+      20: i2c
+      21: ireturn
+
+  private static boolean isUnsafe(char);
+    descriptor: (C)Z
+    Code:
+       0: iload_0
+       1: sipush        128
+       4: if_icmpgt     16
+       7: ldc           #34                 // String  %$&+,:;=?@<>#%
+       9: iload_0
+      10: invokevirtual #36                 // Method java/lang/String.indexOf:(I)I
+      13: iflt          20
+      16: iconst_1
+      17: goto          21
+      20: iconst_0
+      21: ireturn
+
+  public static java.io.File localFile(java.lang.String, java.io.File, java.lang.String, boolean) throws java.net.MalformedURLException;
+    descriptor: (Ljava/lang/String;Ljava/io/File;Ljava/lang/String;Z)Ljava/io/File;
+    Code:
+       0: aload_0
+       1: ldc           #40                 // String file:/
+       3: invokevirtual #42                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+       6: ifeq          75
+       9: iload_3
+      10: ifne          75
+      13: new           #46                 // class java/net/URI
+      16: dup
+      17: aload_0
+      18: invokespecial #48                 // Method java/net/URI."<init>":(Ljava/lang/String;)V
+      21: invokestatic  #51                 // Method java/nio/file/Paths.get:(Ljava/net/URI;)Ljava/nio/file/Path;
+      24: invokeinterface #57,  1           // InterfaceMethod java/nio/file/Path.toFile:()Ljava/io/File;
+      29: areturn
+      30: astore        4
+      32: aload_0
+      33: ldc           #65                 // String file:///
+      35: invokevirtual #42                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      38: ifeq          58
+      41: new           #67                 // class java/io/File
+      44: dup
+      45: aload_0
+      46: ldc           #69                 // String file://
+      48: invokevirtual #71                 // Method java/lang/String.length:()I
+      51: invokevirtual #75                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+      54: invokespecial #79                 // Method java/io/File."<init>":(Ljava/lang/String;)V
+      57: areturn
+      58: new           #67                 // class java/io/File
+      61: dup
+      62: aload_0
+      63: ldc           #80                 // String file:
+      65: invokevirtual #71                 // Method java/lang/String.length:()I
+      68: invokevirtual #75                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+      71: invokespecial #79                 // Method java/io/File."<init>":(Ljava/lang/String;)V
+      74: areturn
+      75: aload_0
+      76: ldc           #82                 // String :
+      78: iconst_2
+      79: invokevirtual #84                 // Method java/lang/String.split:(Ljava/lang/String;I)[Ljava/lang/String;
+      82: astore        4
+      84: aload         4
+      86: arraylength
+      87: iconst_2
+      88: if_icmpeq     118
+      91: new           #88                 // class java/net/MalformedURLException
+      94: dup
+      95: new           #7                  // class java/lang/StringBuilder
+      98: dup
+      99: invokespecial #9                  // Method java/lang/StringBuilder."<init>":()V
+     102: ldc           #90                 // String No protocol found in URL
+     104: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     107: aload_0
+     108: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     111: invokevirtual #30                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     114: invokespecial #95                 // Method java/net/MalformedURLException."<init>":(Ljava/lang/String;)V
+     117: athrow
+     118: aload         4
+     120: iconst_0
+     121: aaload
+     122: astore        5
+     124: aload         4
+     126: iconst_1
+     127: aaload
+     128: astore        6
+     130: aload         6
+     132: ldc           #96                 // String ///
+     134: invokevirtual #42                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+     137: ifeq          155
+     140: aload         6
+     142: ldc           #96                 // String ///
+     144: invokevirtual #71                 // Method java/lang/String.length:()I
+     147: invokevirtual #75                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+     150: astore        6
+     152: goto          212
+     155: aload         6
+     157: ldc           #98                 // String /
+     159: invokevirtual #42                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+     162: ifeq          180
+     165: aload         6
+     167: ldc           #98                 // String /
+     169: invokevirtual #71                 // Method java/lang/String.length:()I
+     172: invokevirtual #75                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+     175: astore        6
+     177: goto          212
+     180: new           #88                 // class java/net/MalformedURLException
+     183: dup
+     184: new           #7                  // class java/lang/StringBuilder
+     187: dup
+     188: invokespecial #9                  // Method java/lang/StringBuilder."<init>":()V
+     191: ldc           #100                // String URL
+     193: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     196: aload_0
+     197: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     200: ldc           #102                // String  doesn\'t contain an absolute path
+     202: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     205: invokevirtual #30                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     208: invokespecial #95                 // Method java/net/MalformedURLException."<init>":(Ljava/lang/String;)V
+     211: athrow
+     212: aload         6
+     214: ldc           #98                 // String /
+     216: invokevirtual #104                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+     219: ifeq          244
+     222: new           #7                  // class java/lang/StringBuilder
+     225: dup
+     226: invokespecial #9                  // Method java/lang/StringBuilder."<init>":()V
+     229: aload         6
+     231: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     234: ldc           #107                // String .directory
+     236: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     239: invokevirtual #30                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     242: astore        6
+     244: aload         6
+     246: ldc           #98                 // String /
+     248: invokevirtual #42                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+     251: ifeq          265
+     254: aload         6
+     256: iconst_1
+     257: invokevirtual #75                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+     260: astore        6
+     262: goto          244
+     265: ldc           #109                // String
+     267: astore        7
+     269: aload_2
+     270: ifnull        294
+     273: new           #7                  // class java/lang/StringBuilder
+     276: dup
+     277: invokespecial #9                  // Method java/lang/StringBuilder."<init>":()V
+     280: aload_2
+     281: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     284: ldc           #111                // String @
+     286: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     289: invokevirtual #30                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     292: astore        7
+     294: aload_1
+     295: invokevirtual #113                // Method java/io/File.toPath:()Ljava/nio/file/Path;
+     298: invokeinterface #117,  1          // InterfaceMethod java/nio/file/Path.normalize:()Ljava/nio/file/Path;
+     303: new           #7                  // class java/lang/StringBuilder
+     306: dup
+     307: invokespecial #9                  // Method java/lang/StringBuilder."<init>":()V
+     310: aload         5
+     312: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     315: ldc           #98                 // String /
+     317: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     320: aload         7
+     322: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     325: aload         6
+     327: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     330: invokevirtual #30                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     333: invokestatic  #120                // Method escape:(Ljava/lang/String;)Ljava/lang/String;
+     336: invokeinterface #124,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+     341: astore        8
+     343: aload         8
+     345: invokeinterface #117,  1          // InterfaceMethod java/nio/file/Path.normalize:()Ljava/nio/file/Path;
+     350: aload         8
+     352: invokeinterface #128,  2          // InterfaceMethod java/nio/file/Path.equals:(Ljava/lang/Object;)Z
+     357: ifne          387
+     360: new           #132                // class java/lang/IllegalArgumentException
+     363: dup
+     364: new           #7                  // class java/lang/StringBuilder
+     367: dup
+     368: invokespecial #9                  // Method java/lang/StringBuilder."<init>":()V
+     371: aload_0
+     372: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     375: ldc           #134                // String  contains at least one redundant path element
+     377: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     380: invokevirtual #30                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     383: invokespecial #136                // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+     386: athrow
+     387: aload         8
+     389: invokeinterface #57,  1           // InterfaceMethod java/nio/file/Path.toFile:()Ljava/io/File;
+     394: areturn
+    Exception table:
+       from    to  target type
+          13    29    30   Class java/net/URISyntaxException
+
+  public static java.io.File temporaryFile(java.io.File);
+    descriptor: (Ljava/io/File;)Ljava/io/File;
+    Code:
+       0: aload_0
+       1: invokevirtual #137                // Method java/io/File.getParentFile:()Ljava/io/File;
+       4: astore_1
+       5: aload_0
+       6: invokevirtual #140                // Method java/io/File.getName:()Ljava/lang/String;
+       9: astore_2
+      10: new           #67                 // class java/io/File
+      13: dup
+      14: aload_1
+      15: new           #7                  // class java/lang/StringBuilder
+      18: dup
+      19: invokespecial #9                  // Method java/lang/StringBuilder."<init>":()V
+      22: ldc           #143                // String .
+      24: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      27: aload_2
+      28: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      31: ldc           #145                // String .part
+      33: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      36: invokevirtual #30                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      39: invokespecial #147                // Method java/io/File."<init>":(Ljava/io/File;Ljava/lang/String;)V
+      42: areturn
+
+  public static java.nio.file.Path lockFile(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Ljava/nio/file/Path;
+    Code:
+       0: aload_0
+       1: invokeinterface #150,  1          // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+       6: new           #7                  // class java/lang/StringBuilder
+       9: dup
+      10: invokespecial #9                  // Method java/lang/StringBuilder."<init>":()V
+      13: aload_0
+      14: invokeinterface #153,  1          // InterfaceMethod java/nio/file/Path.getFileName:()Ljava/nio/file/Path;
+      19: invokeinterface #156,  1          // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+      24: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      27: ldc           #157                // String .lock
+      29: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      32: invokevirtual #30                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      35: invokeinterface #124,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      40: areturn
+
+  public static java.io.File lockFile(java.io.File);
+    descriptor: (Ljava/io/File;)Ljava/io/File;
+    Code:
+       0: new           #67                 // class java/io/File
+       3: dup
+       4: aload_0
+       5: invokevirtual #137                // Method java/io/File.getParentFile:()Ljava/io/File;
+       8: new           #7                  // class java/lang/StringBuilder
+      11: dup
+      12: invokespecial #9                  // Method java/lang/StringBuilder."<init>":()V
+      15: aload_0
+      16: invokevirtual #140                // Method java/io/File.getName:()Ljava/lang/String;
+      19: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      22: ldc           #157                // String .lock
+      24: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      27: invokevirtual #30                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      30: invokespecial #147                // Method java/io/File."<init>":(Ljava/io/File;Ljava/lang/String;)V
+      33: areturn
+
+  public static java.io.File defaultCacheDirectory() throws java.io.IOException;
+    descriptor: ()Ljava/io/File;
+    Code:
+       0: invokestatic  #159                // Method coursier/paths/CoursierPaths.cacheDirectory:()Ljava/io/File;
+       3: areturn
+
+  public static java.io.File defaultArchiveCacheDirectory() throws java.io.IOException;
+    descriptor: ()Ljava/io/File;
+    Code:
+       0: invokestatic  #164                // Method coursier/paths/CoursierPaths.archiveCacheDirectory:()Ljava/io/File;
+       3: areturn
+
+  public static java.io.File defaultPriviledgedArchiveCacheDirectory() throws java.io.IOException;
+    descriptor: ()Ljava/io/File;
+    Code:
+       0: invokestatic  #167                // Method coursier/paths/CoursierPaths.priviledgedArchiveCacheDirectory:()Ljava/io/File;
+       3: areturn
+
+  public static java.io.File defaultDigestBasedCacheDirectory() throws java.io.IOException;
+    descriptor: ()Ljava/io/File;
+    Code:
+       0: invokestatic  #170                // Method coursier/paths/CoursierPaths.digestBasedCacheDirectory:()Ljava/io/File;
+       3: areturn
+
+  public static <V> V withStructureLock(java.io.File, java.util.concurrent.Callable<V>) throws java.lang.Exception;
+    descriptor: (Ljava/io/File;Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokevirtual #113                // Method java/io/File.toPath:()Ljava/nio/file/Path;
+       4: aload_1
+       5: invokestatic  #173                // Method withStructureLock:(Ljava/nio/file/Path;Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+       8: areturn
+
+  public static <V> V withStructureLock(java.nio.file.Path, java.util.concurrent.Callable<V>) throws java.lang.Exception;
+    descriptor: (Ljava/nio/file/Path;Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+    Code:
+       0: iconst_1
+       1: istore_2
+       2: getstatic     #177                // Field structureLockInitialRetryDelay:J
+       5: lstore_3
+       6: iload_2
+       7: getstatic     #181                // Field maxStructureLockAttemptCount:I
+      10: if_icmpge     40
+      13: iload_2
+      14: iconst_1
+      15: iadd
+      16: istore_2
+      17: aload_0
+      18: aload_1
+      19: invokestatic  #185                // Method withStructureLockOnce:(Ljava/nio/file/Path;Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+      22: areturn
+      23: astore        5
+      25: lload_3
+      26: invokestatic  #190                // Method java/lang/Thread.sleep:(J)V
+      29: getstatic     #196                // Field structureLockRetryDelayMultiplier:D
+      32: lload_3
+      33: l2d
+      34: dmul
+      35: d2l
+      36: lstore_3
+      37: goto          6
+      40: aload_0
+      41: aload_1
+      42: invokestatic  #185                // Method withStructureLockOnce:(Ljava/nio/file/Path;Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+      45: areturn
+    Exception table:
+       from    to  target type
+          17    22    23   Class coursier/paths/CachePath$StructureLockException
+
+  private static <V> V withStructureLockOnce(java.nio.file.Path, java.util.concurrent.Callable<V>) throws java.lang.Exception;
+    descriptor: (Ljava/nio/file/Path;Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: invokestatic  #200                // Method coursier/paths/Util.createDirectories:(Ljava/nio/file/Path;)V
+       4: aload_0
+       5: iconst_0
+       6: anewarray     #206                // class java/nio/file/LinkOption
+       9: invokeinterface #208,  2          // InterfaceMethod java/nio/file/Path.toRealPath:([Ljava/nio/file/LinkOption;)Ljava/nio/file/Path;
+      14: ldc           #212                // String .structure.lock
+      16: invokeinterface #124,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      21: astore_2
+      22: aload_2
+      23: iconst_0
+      24: anewarray     #206                // class java/nio/file/LinkOption
+      27: invokestatic  #214                // Method java/nio/file/Files.exists:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      30: ifeq          48
+      33: aload_2
+      34: iconst_0
+      35: anewarray     #206                // class java/nio/file/LinkOption
+      38: invokeinterface #208,  2          // InterfaceMethod java/nio/file/Path.toRealPath:([Ljava/nio/file/LinkOption;)Ljava/nio/file/Path;
+      43: astore_2
+      44: goto          48
+      47: astore_3
+      48: aload_2
+      49: astore_3
+      50: getstatic     #222                // Field structureLocks:Ljava/util/concurrent/ConcurrentHashMap;
+      53: aload_3
+      54: invokedynamic #226,  0            // InvokeDynamic #0:apply:()Ljava/util/function/BiFunction;
+      59: invokevirtual #230                // Method java/util/concurrent/ConcurrentHashMap.compute:(Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;
+      62: checkcast     #236                // class coursier/paths/CachePath$StructureLockState
+      65: astore        4
+      67: aload         4
+      69: getfield      #238                // Field coursier/paths/CachePath$StructureLockState.ownerMonitor:Ljava/lang/Object;
+      72: invokestatic  #242                // Method java/lang/Thread.holdsLock:(Ljava/lang/Object;)Z
+      75: ifeq          122
+      78: aload         4
+      80: getfield      #245                // Field coursier/paths/CachePath$StructureLockState.monitor:Ljava/lang/Object;
+      83: dup
+      84: astore        5
+      86: monitorenter
+      87: aload         4
+      89: aload_1
+      90: invokestatic  #248                // Method callWithStructureLock:(Lcoursier/paths/CachePath$StructureLockState;Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+      93: astore        6
+      95: aload         5
+      97: monitorexit
+      98: getstatic     #222                // Field structureLocks:Ljava/util/concurrent/ConcurrentHashMap;
+     101: aload_3
+     102: invokedynamic #252,  0            // InvokeDynamic #1:apply:()Ljava/util/function/BiFunction;
+     107: invokevirtual #230                // Method java/util/concurrent/ConcurrentHashMap.compute:(Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;
+     110: pop
+     111: aload         6
+     113: areturn
+     114: astore        7
+     116: aload         5
+     118: monitorexit
+     119: aload         7
+     121: athrow
+     122: new           #7                  // class java/lang/StringBuilder
+     125: dup
+     126: invokespecial #9                  // Method java/lang/StringBuilder."<init>":()V
+     129: ldc           #253                // String coursier-jvm-lock-
+     131: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     134: aload_0
+     135: invokeinterface #156,  1          // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+     140: invokevirtual #92                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     143: invokevirtual #30                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     146: invokevirtual #255                // Method java/lang/String.intern:()Ljava/lang/String;
+     149: dup
+     150: astore        5
+     152: monitorenter
+     153: aload         4
+     155: getfield      #245                // Field coursier/paths/CachePath$StructureLockState.monitor:Ljava/lang/Object;
+     158: dup
+     159: astore        6
+     161: monitorenter
+     162: aload         4
+     164: getfield      #258                // Field coursier/paths/CachePath$StructureLockState.depth:I
+     167: ifgt          181
+     170: aload         4
+     172: getfield      #238                // Field coursier/paths/CachePath$StructureLockState.ownerMonitor:Ljava/lang/Object;
+     175: invokestatic  #242                // Method java/lang/Thread.holdsLock:(Ljava/lang/Object;)Z
+     178: ifeq          211
+     181: aload         4
+     183: aload_1
+     184: invokestatic  #248                // Method callWithStructureLock:(Lcoursier/paths/CachePath$StructureLockState;Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+     187: astore        7
+     189: aload         6
+     191: monitorexit
+     192: aload         5
+     194: monitorexit
+     195: getstatic     #222                // Field structureLocks:Ljava/util/concurrent/ConcurrentHashMap;
+     198: aload_3
+     199: invokedynamic #252,  0            // InvokeDynamic #1:apply:()Ljava/util/function/BiFunction;
+     204: invokevirtual #230                // Method java/util/concurrent/ConcurrentHashMap.compute:(Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;
+     207: pop
+     208: aload         7
+     210: areturn
+     211: aload_3
+     212: invokestatic  #261                // Method openStructureLockChannel:(Ljava/nio/file/Path;)Ljava/nio/channels/FileChannel;
+     215: astore        7
+     217: aload         7
+     219: invokestatic  #265                // Method acquireStructureLock:(Ljava/nio/channels/FileChannel;)Ljava/nio/channels/FileLock;
+     222: astore        8
+     224: aload         4
+     226: getfield      #238                // Field coursier/paths/CachePath$StructureLockState.ownerMonitor:Ljava/lang/Object;
+     229: dup
+     230: astore        9
+     232: monitorenter
+     233: aload         4
+     235: aload_1
+     236: invokestatic  #248                // Method callWithStructureLock:(Lcoursier/paths/CachePath$StructureLockState;Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+     239: astore        10
+     241: aload         9
+     243: monitorexit
+     244: aload         8
+     246: ifnull        254
+     249: aload         8
+     251: invokevirtual #269                // Method java/nio/channels/FileLock.close:()V
+     254: aload         7
+     256: ifnull        264
+     259: aload         7
+     261: invokevirtual #274                // Method java/nio/channels/FileChannel.close:()V
+     264: aload         6
+     266: monitorexit
+     267: aload         5
+     269: monitorexit
+     270: getstatic     #222                // Field structureLocks:Ljava/util/concurrent/ConcurrentHashMap;
+     273: aload_3
+     274: invokedynamic #252,  0            // InvokeDynamic #1:apply:()Ljava/util/function/BiFunction;
+     279: invokevirtual #230                // Method java/util/concurrent/ConcurrentHashMap.compute:(Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;
+     282: pop
+     283: aload         10
+     285: areturn
+     286: astore        11
+     288: aload         9
+     290: monitorexit
+     291: aload         11
+     293: athrow
+     294: astore        9
+     296: aload         8
+     298: ifnull        318
+     301: aload         8
+     303: invokevirtual #269                // Method java/nio/channels/FileLock.close:()V
+     306: goto          318
+     309: astore        10
+     311: aload         9
+     313: aload         10
+     315: invokevirtual #279                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     318: aload         9
+     320: athrow
+     321: astore        8
+     323: aload         7
+     325: ifnull        345
+     328: aload         7
+     330: invokevirtual #274                // Method java/nio/channels/FileChannel.close:()V
+     333: goto          345
+     336: astore        9
+     338: aload         8
+     340: aload         9
+     342: invokevirtual #279                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     345: aload         8
+     347: athrow
+     348: astore        12
+     350: aload         6
+     352: monitorexit
+     353: aload         12
+     355: athrow
+     356: astore        13
+     358: aload         5
+     360: monitorexit
+     361: aload         13
+     363: athrow
+     364: astore        14
+     366: getstatic     #222                // Field structureLocks:Ljava/util/concurrent/ConcurrentHashMap;
+     369: aload_3
+     370: invokedynamic #252,  0            // InvokeDynamic #1:apply:()Ljava/util/function/BiFunction;
+     375: invokevirtual #230                // Method java/util/concurrent/ConcurrentHashMap.compute:(Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;
+     378: pop
+     379: aload         14
+     381: athrow
+    Exception table:
+       from    to  target type
+          33    44    47   Class java/nio/file/NoSuchFileException
+          87    98   114   any
+         114   119   114   any
+         233   244   286   any
+         286   291   286   any
+         224   244   294   Class java/lang/Throwable
+         286   294   294   Class java/lang/Throwable
+         301   306   309   Class java/lang/Throwable
+         217   254   321   Class java/lang/Throwable
+         286   321   321   Class java/lang/Throwable
+         328   333   336   Class java/lang/Throwable
+         162   192   348   any
+         211   267   348   any
+         286   353   348   any
+         153   195   356   any
+         211   270   356   any
+         286   361   356   any
+          67    98   364   any
+         114   195   364   any
+         211   270   364   any
+         286   366   364   any
+
+  private static java.nio.channels.FileChannel openStructureLockChannel(java.nio.file.Path) throws java.lang.Exception;
+    descriptor: (Ljava/nio/file/Path;)Ljava/nio/channels/FileChannel;
+    Code:
+       0: aload_0
+       1: iconst_2
+       2: anewarray     #283                // class java/nio/file/OpenOption
+       5: dup
+       6: iconst_0
+       7: getstatic     #285                // Field java/nio/file/StandardOpenOption.CREATE:Ljava/nio/file/StandardOpenOption;
+      10: aastore
+      11: dup
+      12: iconst_1
+      13: getstatic     #291                // Field java/nio/file/StandardOpenOption.WRITE:Ljava/nio/file/StandardOpenOption;
+      16: aastore
+      17: invokestatic  #294                // Method java/nio/channels/FileChannel.open:(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/nio/channels/FileChannel;
+      20: areturn
+      21: astore_1
+      22: getstatic     #300                // Field throwExceptions:Z
+      25: ifeq          32
+      28: aload_1
+      29: goto          40
+      32: new           #188                // class coursier/paths/CachePath$StructureLockException
+      35: dup
+      36: aload_1
+      37: invokespecial #304                // Method coursier/paths/CachePath$StructureLockException."<init>":(Ljava/lang/Exception;)V
+      40: athrow
+    Exception table:
+       from    to  target type
+           0    20    21   Class java/io/FileNotFoundException
+
+  private static java.nio.channels.FileLock acquireStructureLock(java.nio.channels.FileChannel) throws java.lang.Exception;
+    descriptor: (Ljava/nio/channels/FileChannel;)Ljava/nio/channels/FileLock;
+    Code:
+       0: aload_0
+       1: invokevirtual #307                // Method java/nio/channels/FileChannel.lock:()Ljava/nio/channels/FileLock;
+       4: areturn
+       5: astore_1
+       6: getstatic     #300                // Field throwExceptions:Z
+       9: ifeq          16
+      12: aload_1
+      13: goto          24
+      16: new           #188                // class coursier/paths/CachePath$StructureLockException
+      19: dup
+      20: aload_1
+      21: invokespecial #304                // Method coursier/paths/CachePath$StructureLockException."<init>":(Ljava/lang/Exception;)V
+      24: athrow
+      25: astore_1
+      26: getstatic     #300                // Field throwExceptions:Z
+      29: ifeq          36
+      32: aload_1
+      33: goto          44
+      36: new           #188                // class coursier/paths/CachePath$StructureLockException
+      39: dup
+      40: aload_1
+      41: invokespecial #304                // Method coursier/paths/CachePath$StructureLockException."<init>":(Ljava/lang/Exception;)V
+      44: athrow
+    Exception table:
+       from    to  target type
+           0     4     5   Class java/io/FileNotFoundException
+           0     4    25   Class java/nio/channels/OverlappingFileLockException
+
+  private static <V> V callWithStructureLock(coursier.paths.CachePath$StructureLockState, java.util.concurrent.Callable<V>) throws java.lang.Exception;
+    descriptor: (Lcoursier/paths/CachePath$StructureLockState;Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+    Code:
+       0: aload_0
+       1: dup
+       2: getfield      #258                // Field coursier/paths/CachePath$StructureLockState.depth:I
+       5: iconst_1
+       6: iadd
+       7: putfield      #258                // Field coursier/paths/CachePath$StructureLockState.depth:I
+      10: aload_1
+      11: invokeinterface #313,  1          // InterfaceMethod java/util/concurrent/Callable.call:()Ljava/lang/Object;
+      16: astore_2
+      17: aload_0
+      18: dup
+      19: getfield      #258                // Field coursier/paths/CachePath$StructureLockState.depth:I
+      22: iconst_1
+      23: isub
+      24: putfield      #258                // Field coursier/paths/CachePath$StructureLockState.depth:I
+      27: aload_2
+      28: areturn
+      29: astore_3
+      30: aload_0
+      31: dup
+      32: getfield      #258                // Field coursier/paths/CachePath$StructureLockState.depth:I
+      35: iconst_1
+      36: isub
+      37: putfield      #258                // Field coursier/paths/CachePath$StructureLockState.depth:I
+      40: aload_3
+      41: athrow
+    Exception table:
+       from    to  target type
+          10    17    29   any
+
+  private static coursier.paths.CachePath$StructureLockState lambda$withStructureLockOnce$1(java.nio.file.Path, coursier.paths.CachePath$StructureLockState);
+    descriptor: (Ljava/nio/file/Path;Lcoursier/paths/CachePath$StructureLockState;)Lcoursier/paths/CachePath$StructureLockState;
+    Code:
+       0: aload_1
+       1: dup
+       2: getfield      #319                // Field coursier/paths/CachePath$StructureLockState.users:I
+       5: iconst_1
+       6: isub
+       7: putfield      #319                // Field coursier/paths/CachePath$StructureLockState.users:I
+      10: aload_1
+      11: getfield      #319                // Field coursier/paths/CachePath$StructureLockState.users:I
+      14: ifne          21
+      17: aconst_null
+      18: goto          22
+      21: aload_1
+      22: areturn
+
+  private static coursier.paths.CachePath$StructureLockState lambda$withStructureLockOnce$0(java.nio.file.Path, coursier.paths.CachePath$StructureLockState);
+    descriptor: (Ljava/nio/file/Path;Lcoursier/paths/CachePath$StructureLockState;)Lcoursier/paths/CachePath$StructureLockState;
+    Code:
+       0: aload_1
+       1: ifnonnull     15
+       4: new           #236                // class coursier/paths/CachePath$StructureLockState
+       7: dup
+       8: aload_0
+       9: invokespecial #322                // Method coursier/paths/CachePath$StructureLockState."<init>":(Ljava/nio/file/Path;)V
+      12: goto          16
+      15: aload_1
+      16: astore_2
+      17: aload_2
+      18: dup
+      19: getfield      #319                // Field coursier/paths/CachePath$StructureLockState.users:I
+      22: iconst_1
+      23: iadd
+      24: putfield      #319                // Field coursier/paths/CachePath$StructureLockState.users:I
+      27: aload_2
+      28: areturn
+
+  static {};
+    descriptor: ()V
+    Code:
+       0: ldc_w         #324                // String coursier.structure-lock-retry-count
+       3: iconst_5
+       4: invokestatic  #326                // Method java/lang/Integer.getInteger:(Ljava/lang/String;I)Ljava/lang/Integer;
+       7: invokevirtual #332                // Method java/lang/Integer.intValue:()I
+      10: putstatic     #181                // Field maxStructureLockAttemptCount:I
+      13: ldc_w         #335                // String coursier.structure-lock-retry-initial-delay-ms
+      16: ldc2_w        #337                // long 10l
+      19: invokestatic  #339                // Method java/lang/Long.getLong:(Ljava/lang/String;J)Ljava/lang/Long;
+      22: invokevirtual #345                // Method java/lang/Long.longValue:()J
+      25: putstatic     #177                // Field structureLockInitialRetryDelay:J
+      28: ldc_w         #349                // String coursier.structure-lock-retry-multiplier
+      31: ldc_w         #351                // String 2.0
+      34: invokestatic  #353                // Method java/lang/System.getProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      37: invokestatic  #359                // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+      40: putstatic     #196                // Field structureLockRetryDelayMultiplier:D
+      43: ldc_w         #365                // String coursier.cache.throw-exceptions
+      46: invokestatic  #367                // Method java/lang/Boolean.getBoolean:(Ljava/lang/String;)Z
+      49: putstatic     #300                // Field throwExceptions:Z
+      52: new           #231                // class java/util/concurrent/ConcurrentHashMap
+      55: dup
+      56: invokespecial #372                // Method java/util/concurrent/ConcurrentHashMap."<init>":()V
+      59: putstatic     #222                // Field structureLocks:Ljava/util/concurrent/ConcurrentHashMap;
+      62: return
+}
