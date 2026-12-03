@@ -1,0 +1,16 @@
+Downloading mill 0.12.15 from https://repo1.maven.org/maven2/com/lihaoyi/mill-dist/0.12.15/mill-dist-0.12.15.exe ...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  6 72.6M    6 4467k    0     0  4895k      0  0:00:15 --:--:--  0:00:15 4893k 18 72.6M   18 13.6M    0     0  7714k      0  0:00:09  0:00:01  0:00:08 7714k 30 72.6M   30 22.4M    0     0  8178k      0  0:00:09  0:00:02  0:00:07 8177k 43 72.6M   43 31.7M    0     0  8437k      0  0:00:08  0:00:03  0:00:05 8435k 54 72.6M   54 39.6M    0     0  8175k      0  0:00:09  0:00:04  0:00:05 8173k 67 72.6M   67 48.7M    0     0  8622k      0  0:00:08  0:00:05  0:00:03 9319k 79 72.6M   79 57.6M    0     0  8669k      0  0:00:08  0:00:06  0:00:02 9015k 91 72.6M   91 66.1M    0     0  8708k      0  0:00:08  0:00:07  0:00:01 9007k 94 72.6M   94 68.8M    0     0  7932k      0  0:00:09  0:00:08  0:00:01 7544k100 72.6M  100 72.6M    0     0  7976k      0  0:00:09  0:00:09 --:--:-- 7750k
+[mill-build/build.mill] [info] compiling 1 Scala source to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/mill-build/mill-build/compile.dest/classes ...
+[mill-build/build.mill] [info] done compiling
+[build.mill] [info] compiling 41 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/mill-build/compile.dest/classes ...
+[build.mill] [warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/mill-build/src/coursierbuild/Shading.scala:83:39: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill] [warn]   def manifest: T[JarManifest] = Task {
+[build.mill] [warn]                                       ^
+[build.mill] [warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/mill-build/src/coursierbuild/Workers.scala:18:29: constructor URL in class URL is deprecated (since 20)
+[build.mill] [warn]       val url0            = new java.net.URL(s"$url/health-check")
+[build.mill] [warn]                             ^
+[build.mill] [warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/mill-build/src/coursierbuild/Workers.scala:90:29: constructor URL in class URL is deprecated (since 20)
+[build.mill] [warn]       val url0            = new java.net.URL(s"$url/com/abc/test/0.1/test-0.1.pom.sha1")
+[build.mill] [warn]                             ^
