@@ -2,7 +2,6 @@ package coursier.paths;
 
 import java.io.File;
 import java.io.FileNotFoundException;
-import java.io.FileOutputStream;
 import java.io.IOException;
 import java.net.MalformedURLException;
 import java.net.URI;
@@ -10,6 +9,8 @@ import java.net.URISyntaxException;
 import java.nio.channels.FileChannel;
 import java.nio.channels.FileLock;
 import java.nio.channels.OverlappingFileLockException;
+import java.nio.file.Files;
+import java.nio.file.NoSuchFileException;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.nio.file.StandardOpenOption;
@@ -129,21 +130,22 @@ public class CachePath {
         return CoursierPaths.digestBasedCacheDirectory();
     }
 
-    // Trying to limit the calls to String.intern via this map (https://shipilev.net/jvm/anatomy-quarks/10-string-intern/)
-    private static ConcurrentHashMap<String, Object> internedStrings = new ConcurrentHashMap<>();
+    private static final ConcurrentHashMap<Path, StructureLockState> structureLocks = new ConcurrentHashMap<>();
 
-    // Even if two versions of that code end up in the same JVM (say one via a shaded coursier, the other via a
-    // non-shaded coursier), they will rely on the exact same object for locking here (via String.intern), so that the
-    // locks are actually JVM-wide.
-    private static Object lockFor(Path cachePath) {
-        String key = "coursier-jvm-lock-" + cachePath.toString();
-        Object lock0 = internedStrings.get(key);
-        if (lock0 == null) {
-            String internedKey = key.intern();
-            internedStrings.putIfAbsent(internedKey, internedKey);
-            lock0 = internedKey;
+    private static class StructureLockState {
+        // Interned monitors also coordinate shaded copies of this class in the same JVM.
+        final Object monitor;
+        final Object ownerMonitor;
+        // Accessed only by structureLocks.compute, including requests waiting on monitor.
+        int users;
+        // Accessed only under monitor; a nested callback never opens another channel.
+        int depth;
+
+        StructureLockState(Path lockFile) {
+            String key = lockFile.toUri().toString();
+            monitor = ("coursier-jvm-lock-" + key).intern();
+            ownerMonitor = ("coursier-jvm-lock-owner-" + key).intern();
         }
-        return lock0;
     }
 
     private static class StructureLockException extends Exception {
@@ -153,75 +155,7 @@ public class CachePath {
     }
 
     public static <V> V withStructureLock(File cache, Callable<V> callable) throws Exception {
-
-        int attemptCount = 1;
-        long retryDelay = structureLockInitialRetryDelay;
-        while (attemptCount < maxStructureLockAttemptCount) {
-            attemptCount = attemptCount + 1;
-
-            try {
-                return withStructureLockOnce(cache, callable);
-            }
-            catch (StructureLockException ex) {
-
-            }
-
-            Thread.sleep(retryDelay);
-            retryDelay = (long) (structureLockRetryDelayMultiplier * retryDelay);
-        }
-
-        return withStructureLockOnce(cache, callable);
-    }
-
-    private static <V> V withStructureLockOnce(File cache, Callable<V> callable) throws Exception {
-
-        // Should really be
-        //   return withStructureLock(cache.toPath(), callable);
-        // Keeping the former java.io based implem for now, as this is some quite sensitive code.
-
-        Path cachePath = cache.toPath();
-        Object intraProcessLock = lockFor(cachePath);
-
-        synchronized (intraProcessLock) {
-            File lockFile = new File(cache, ".structure.lock");
-            Util.createDirectories(lockFile.toPath().getParent());
-            FileOutputStream out = null;
-
-            try {
-                try {
-                    out = new FileOutputStream(lockFile);
-                } catch (FileNotFoundException ex) {
-                    throw throwExceptions ? ex : new StructureLockException(ex);
-                }
-
-                FileLock lock = null;
-                try {
-                    try {
-                        lock = out.getChannel().lock();
-                    } catch (FileNotFoundException ex) {
-                        throw throwExceptions ? ex : new StructureLockException(ex);
-                    } catch (OverlappingFileLockException ex) {
-                        throw throwExceptions ? ex : new StructureLockException(ex);
-                    }
-
-                    try {
-                        return callable.call();
-                    }
-                    finally {
-                        lock.release();
-                        lock = null;
-                        out.close();
-                        out = null;
-                        lockFile.delete();
-                    }
-                }
-                finally {
-                    if (lock != null) lock.release();
-                }
-            } finally {
-                if (out != null) out.close();
-            }
-        }
+        return withStructureLock(cache.toPath(), callable);
     }
 
     public static <V> V withStructureLock(Path cache, Callable<V> callable) throws Exception {
@@ -246,54 +180,83 @@ public class CachePath {
     }
 
     private static <V> V withStructureLockOnce(Path cache, Callable<V> callable) throws Exception {
-
-        Object intraProcessLock = lockFor(cache);
-
-        synchronized (intraProcessLock) {
-            Path lockFile = cache.resolve(".structure.lock");
-            Util.createDirectories(lockFile.getParent());
-            FileChannel channel = null;
-
+        Util.createDirectories(cache);
+        Path file = cache.toRealPath().resolve(".structure.lock");
+        if (Files.exists(file)) {
             try {
-
-                try {
-                    channel = FileChannel.open(
-                            lockFile,
-                            StandardOpenOption.CREATE,
-                            StandardOpenOption.WRITE,
-                            StandardOpenOption.DELETE_ON_CLOSE
-                    );
-                } catch (FileNotFoundException ex) {
-                    throw throwExceptions ? ex : new StructureLockException(ex);
-                }
-
-                FileLock lock = null;
-                try {
-                    try {
-                        lock = channel.lock();
-                    } catch (FileNotFoundException ex) {
-                        throw throwExceptions ? ex : new StructureLockException(ex);
-                    } catch (OverlappingFileLockException ex) {
-                        throw throwExceptions ? ex : new StructureLockException(ex);
-                    }
-
-                    try {
-                        return callable.call();
-                    }
-                    finally {
-                        lock.release();
-                        lock = null;
-                        channel.close();
-                        channel = null;
-                    }
-                }
-                finally {
-                    if (lock != null) lock.release();
-                }
-            } finally {
-                if (channel != null) channel.close();
+                file = file.toRealPath();
+            } catch (NoSuchFileException ex) {
+                // Older copies delete the lock file when they release it. A file removed
+                // after the existence check is handled like one that was never there.
             }
+        }
+        final Path lockFile = file;
+        StructureLockState state = structureLocks.compute(lockFile, (key, current) -> {
+            StructureLockState result = current == null ? new StructureLockState(key) : current;
+            result.users++;
+            return result;
+        });
+
+        try {
+            // Nested calls already own the canonical monitor and OS handle. In particular,
+            // do not wait for an alias monitor held by a caller queued behind this callback.
+            if (Thread.holdsLock(state.ownerMonitor)) {
+                synchronized (state.monitor) {
+                    return callWithStructureLock(state, callable);
+                }
+            }
+
+            // Keep the original folder-path key: older relocated versions use this exact
+            // monitor too. Canonical state below still coordinates aliases in current copies.
+            synchronized (("coursier-jvm-lock-" + cache.toString()).intern()) {
+                synchronized (state.monitor) {
+                    // The owner monitor is held only after the OS lock is acquired. It also lets
+                    // a nested request through another shaded copy reuse this thread's ownership.
+                    if (state.depth > 0 || Thread.holdsLock(state.ownerMonitor))
+                        return callWithStructureLock(state, callable);
+
+                    try (FileChannel channel = openStructureLockChannel(lockFile)) {
+                        try (FileLock lock = acquireStructureLock(channel)) {
+                            synchronized (state.ownerMonitor) {
+                                return callWithStructureLock(state, callable);
+                            }
+                        }
+                    }
+                }
+            }
+        } finally {
+            // Queued and nested callers retain the same entry until their own final exit.
+            structureLocks.compute(lockFile, (key, current) -> {
+                current.users--;
+                return current.users == 0 ? null : current;
+            });
         }
     }
 
+    private static FileChannel openStructureLockChannel(Path lockFile) throws Exception {
+        try {
+            return FileChannel.open(lockFile, StandardOpenOption.CREATE, StandardOpenOption.WRITE);
+        } catch (FileNotFoundException ex) {
+            throw throwExceptions ? ex : new StructureLockException(ex);
+        }
+    }
+
+    private static FileLock acquireStructureLock(FileChannel channel) throws Exception {
+        try {
+            return channel.lock();
+        } catch (FileNotFoundException ex) {
+            throw throwExceptions ? ex : new StructureLockException(ex);
+        } catch (OverlappingFileLockException ex) {
+            throw throwExceptions ? ex : new StructureLockException(ex);
+        }
+    }
+
+    private static <V> V callWithStructureLock(StructureLockState state, Callable<V> callable) throws Exception {
+        state.depth++;
+        try {
+            return callable.call();
+        } finally {
+            state.depth--;
+        }
+    }
 }
