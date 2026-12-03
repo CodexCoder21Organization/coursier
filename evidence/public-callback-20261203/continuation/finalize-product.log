@@ -1,0 +1,24 @@
+250/250 first-attempt passes; each case 10/10
+Created autostash: 89386d831
+Current branch fix/retain-structure-lock-coordination-20261202 is up to date.
+Applied autostash.
+Updating 4a86d9c89..744dddac6
+Fast-forward
+ .../coursier/paths/StructureLockReentryProbe.java  | 119 ++++++++++++++-------
+ 1 file changed, 82 insertions(+), 37 deletions(-)
+[wip/hfsweep-public-callback-evidence-20261203 e500dbb9d] Record ten first-attempt package passes for public callbacks
+ 11 files changed, 468 insertions(+), 33 deletions(-)
+ create mode 100644 evidence/public-callback-20261203/continuation/even-driver.log
+ create mode 100644 evidence/public-callback-20261203/continuation/first-attempt-ledger.json
+ create mode 100644 evidence/public-callback-20261203/continuation/first-attempt-ledger.md
+ create mode 100644 evidence/public-callback-20261203/continuation/green-10.counts.json
+ create mode 100644 evidence/public-callback-20261203/continuation/green-10.log
+ create mode 100644 evidence/public-callback-20261203/continuation/green-10.xml
+ create mode 100644 evidence/public-callback-20261203/continuation/odd-driver.log
+ create mode 100644 evidence/public-callback-20261203/continuation/pr-prepush.json
+ create mode 100644 evidence/public-callback-20261203/continuation/product-head.txt
+To https://github.com/CodexCoder21Organization/coursier.git
+   31c17821f..e500dbb9d  wip/hfsweep-public-callback-evidence-20261203 -> wip/hfsweep-public-callback-evidence-20261203
+To https://github.com/CodexCoder21Organization/coursier.git
+   4a86d9c89..744dddac6  fix/retain-structure-lock-coordination-20261202 -> fix/retain-structure-lock-coordination-20261202
+PRODUCT PUSHED 744dddac608e7b3f6571ee023a246467b0100d30

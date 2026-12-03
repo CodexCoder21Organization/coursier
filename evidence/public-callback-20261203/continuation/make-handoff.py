@@ -6,9 +6,11 @@ raw=subprocess.check_output(['git','ls-remote','origin']+['refs/heads/'+r for r 
 for f in sorted(rec.glob('green-*.xml')):
  t=ET.parse(f); cases=t.findall('.//testcase'); assert len(cases)==25; assert not any(c.find(x) is not None for c in cases for x in ['failure','error','skipped']);completed.append(int(f.stem.split('-')[1]))
 ready=mode=='PR_READY'; n=len(completed)
-if ready:assert n==10
+if ready:
+ assert n==10
+ assert (rec/'watchman.exit').read_text().strip()=='0'
 old=(rec/'handoff-start.txt').read_text(); old=old[old.index('# Finish public callback'):]
-title='Independently review the public callback helper and Coursier ownership correction' if ready else 'Finish the public callback validation register, then independently review Coursier'
+title='Independently review the public callback helper and Coursier ownership correction' if ready else 'Finish remote check dispatch for Coursier, then independently review it'
 text=f'''# {title}
 
 **RE-VERIFY: {now}.** Focused continuation of {pr}. Fresh recursive checkouts, git fetch/rebase, remote branch tips, native XML records and exact source hashes were verified. Re-check the pull request state/head/checks and effective main rules before acting. The latest supplied continuation requires ten corrected full paths-package executions; older broader campaign tables below remain dated historical snapshots.
@@ -17,7 +19,7 @@ text=f'''# {title}
 
 The supplied helper patch is committed at {prefix}commit/744dddac608e7b3f6571ee023a246467b0100d30 and pushed on its checkpoint branch. It changes only StructureLockReentryProbe.java from product head 4a86d9c89328cd1de50687ed1f108a214f4279c8. Production CachePath.java remains byte-for-byte equal to that head in both testing checkouts. The helper SHA-256 matches the previous reverted native input exactly.
 
-{n} of ten corrected native package executions are complete: runs {', '.join(map(str,completed))}. Each completed XML has all 25 cases exactly once, zero failures/errors/skips and no retry/rerun/flaky records; {n*25} first-attempt passes so far. {'All 25 cases pass ten of ten; the product pull request carries the helper and build-watchman exited GREEN without a merge flag.' if ready else 'The product pull request has not adopted the helper before the ten-run gate. Remaining native executions are in progress or pending; no readiness claim is made.'}
+{n} of ten corrected native package executions are complete: runs {', '.join(map(str,completed))}. Each completed XML has all 25 cases exactly once, zero failures/errors/skips and no retry/rerun/flaky records; {n*25} first-attempt passes so far. {'All 25 cases pass ten of ten; the product pull request carries the helper and build-watchman exited GREEN without a merge flag.' if ready else 'The product pull request carries the verified helper. Build-watchman found a new check suite with zero dispatched runs. The webhook receiver was warmed and exactly one dispatch request submitted; remote confirmation remains pending, so this continuation reports PARTIAL.'}
 
 The exact same helper with the nested-request correction reverted records twelve of twelve failures on callback event order: child entered and left before parent left. The red XML and complete stacks are preserved. Git-object and SHA-256 comparisons verify the reverted production input, corrected production input and identical helper; no reverted production copy was carried into the corrected checkout. Only the one recorded reverted execution is claimed; this continuation does not claim an additional nine-run reverted series.
 
@@ -29,12 +31,12 @@ Current records: {prefix}tree/wip/hfsweep-public-callback-evidence-20261203/evid
 |---|---|---|---|
 '''
 for ref in refs:
- state=('OPEN; helper adopted and native ten-run gate complete; watcher GREEN' if ready else 'OPEN; original product head; ten-run helper gate incomplete') if ref==refs[0] else 'Committed helper checkpoint; same source used for corrected native runs' if ref==refs[1] else 'Current native proof, XML/attempt records and source provenance' if ref==refs[2] else 'Default branch; ownership correction not merged' if ref=='main' else 'Preserved earlier evidence'
+ state=('OPEN; helper adopted and native ten-run gate complete; watcher GREEN' if ready else 'OPEN; helper adopted; all ten native runs complete; remote dispatch confirmation pending') if ref==refs[0] else 'Committed helper checkpoint; same source used for corrected native runs' if ref==refs[1] else 'Current native proof, XML/attempt records and source provenance' if ref==refs[2] else 'Default branch; ownership correction not merged' if ref=='main' else 'Preserved earlier evidence'
  text+=f'| {prefix}tree/{ref} | {heads[ref]} | {pr if ref==refs[0] else "no product PR"} | {state} |\n'
 text+='''
 ## Remaining steps
 
-'''+('Independently review the focused pull request, then decide its landing. Re-verify and resume the preserved broader facade metadata/service correctness campaign separately. This continuation did not review its own change.' if ready else 'Finish the missing corrected native package executions with the exact same helper and production inputs; require every case ten of ten first-attempt passes, then fast-forward the product branch to the committed helper checkpoint, update the why-first description and run build-watchman without a merge flag. Independent review remains with the coordinating session.')+'''
+'''+('Independently review the focused pull request, then decide its landing. Re-verify and resume the preserved broader facade metadata/service correctness campaign separately. This continuation did not review its own change.' if ready else 'Verify fresh dispatch and green checks for check suite127190148889 with build-watchman, without a merge flag. The receiver was warmed and one rerequest submitted; do not repeat it blindly. No native reruns or source edits are needed: every case already passed ten of ten. Then obtain independent review through the coordinating session.')+'''
 
 Publication, deployment, restart and disk-space work remains skipped by the current scope. No merge, approval, enqueue, artifact publication, production change or PR close occurred. The claim is retained for the coordinating session to release.
 
