@@ -1,0 +1,86 @@
+[
+  {
+    "case": "File nested request keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  },
+  {
+    "case": "Path nested request keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  },
+  {
+    "case": "File dot alias keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  },
+  {
+    "case": "Path dot alias keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  },
+  {
+    "case": "File symbolic folder alias keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  },
+  {
+    "case": "Path symbolic folder alias keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  },
+  {
+    "case": "File relative folder alias keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  },
+  {
+    "case": "Path relative folder alias keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  },
+  {
+    "case": "File nested callback failure keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  },
+  {
+    "case": "Path nested callback failure keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  },
+  {
+    "case": "File to Path nested request keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  },
+  {
+    "case": "Path to File nested request keeps outer ownership",
+    "attempt": 1,
+    "result": "FAIL",
+    "assertion": "exact callback event order",
+    "actual": "PARENT_ENTERED CHILD_ABOUT_TO_CALL CHILD_ENTERED CHILD_LEFT PARENT_LEFT "
+  }
+]

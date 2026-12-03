@@ -1,0 +1,9 @@
+{
+  "production_head": "4a86d9c89328cd1de50687ed1f108a214f4279c8",
+  "production_sha256": "071f0b97d477c4f894bcd9e07b1117f19370b4fbba67a07403b8dbf845a405a2",
+  "helper_sha256": "874840c53ab6b190f03728065a0c9cae10eb912960806ad33bd596aca9ab4bb0",
+  "matches_reverted_input": true,
+  "main": "bc395dd77e2f25e52be9ba46536e2b5d2201553f",
+  "reverted_production_head": "191e8d91a4bf8cd1943878fb39c74ca9b06c5b1c",
+  "reverted_production_sha256": "92aa7e144a99ae970281f29b1f683a1bbe16fd1227199c559e0fe5fde17b5d88"
+}

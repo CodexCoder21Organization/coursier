@@ -7,3 +7,5 @@ Fresh recursive checkout at requested production head; rebase onto main unchange
 The older red-01.xml records twelve failures on exact callback event order, all with one native attempt. Full stacks are preserved beside it. Effective public main rules return []; authenticated REST reports its shared rate limit. PR GraphQL snapshot is OPEN at requested head with both visible checks SUCCESS.
 
 No independent review, merge, publication or deployment is claimed.
+
+2026-12-03T03:17:51.359965+00:00 First corrected full paths-package execution completed: 25/25 first-attempt passes, 25 unique XML identities exactly once, no failures/errors/skips or retry records. Remaining nine executions in progress.
