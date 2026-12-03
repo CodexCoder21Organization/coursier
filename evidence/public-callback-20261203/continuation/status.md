@@ -9,3 +9,5 @@ The older red-01.xml records twelve failures on exact callback event order, all 
 No independent review, merge, publication or deployment is claimed.
 
 2026-12-03T03:17:51.359965+00:00 First corrected full paths-package execution completed: 25/25 first-attempt passes, 25 unique XML identities exactly once, no failures/errors/skips or retry records. Remaining nine executions in progress.
+
+2026-12-03T03:24:09.587622+00:00 Second corrected native run passes 25/25 first attempts. Its native child exited 0; XML copied after native exit. The serial scheduling driver was paused while that run finished, then stopped after its child exited, so no test was interrupted or retried. Remaining eight executions are split between two independent fresh exact-head checkouts, each using localjvm and the unchanged native package command. Original checkout owns runs 3/5/7/9; second owns 4/6/8/10. No test iterations, assertions, timeout or resource limits changed.
