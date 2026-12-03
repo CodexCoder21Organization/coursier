@@ -99,6 +99,19 @@ object CacheDefaults {
 
   val bufferSize = 1024 * 1024
 
+  // Preserve existing finite JDK settings while replacing its infinite defaults.
+  def connectTimeoutMillis: Int =
+    sys.props.get("sun.net.client.defaultConnectTimeout")
+      .flatMap(value => Try(java.lang.Integer.decode(value).intValue()).toOption)
+      .filter(_ > 0)
+      .getOrElse(15000)
+
+  def readTimeoutMillis: Int =
+    sys.props.get("sun.net.client.defaultReadTimeout")
+      .flatMap(value => Try(java.lang.Integer.decode(value).intValue()).toOption)
+      .filter(_ > 0)
+      .getOrElse(60000)
+
   lazy val credentials: Seq[Credentials] =
     CacheEnv.defaultCredentials(
       CacheEnv.credentials.read(),
