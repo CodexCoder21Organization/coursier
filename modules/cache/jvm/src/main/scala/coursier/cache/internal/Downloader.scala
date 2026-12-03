@@ -54,9 +54,9 @@ import scala.util.control.NonFatal
   @since("2.1.11")
     retryBackoffMultiplier: Double = CacheDefaults.retryBackoffMultiplier,
   @since("2.1.32")
-    connectTimeoutMillis: Int = CacheDefaults.connectTimeoutMillis,
+    connectTimeoutMillisOpt: Option[Int] = None,
   @since("2.1.32")
-    readTimeoutMillis: Int = CacheDefaults.readTimeoutMillis
+    readTimeoutMillisOpt: Option[Int] = None
 )(implicit
   S: Sync[F]
 ) {
@@ -108,8 +108,8 @@ import scala.util.control.NonFatal
           .withMaxRedirectionsOpt(maxRedirections)
           .withClassLoaders(classLoaders)
           .withCustomHandlerFactory(customHandlerFactory)
-          .withConnectTimeoutMillis(connectTimeoutMillis)
-          .withReadTimeoutMillis(readTimeoutMillis)
+          .withConnectTimeoutMillisOpt(connectTimeoutMillisOpt)
+          .withReadTimeoutMillisOpt(readTimeoutMillisOpt)
           .connection()
 
         conn match {
@@ -245,8 +245,8 @@ import scala.util.control.NonFatal
           .withMaxRedirectionsOpt(maxRedirections)
           .withClassLoaders(classLoaders)
           .withCustomHandlerFactory(customHandlerFactory)
-          .withConnectTimeoutMillis(connectTimeoutMillis)
-          .withReadTimeoutMillis(readTimeoutMillis)
+          .withConnectTimeoutMillisOpt(connectTimeoutMillisOpt)
+          .withReadTimeoutMillisOpt(readTimeoutMillisOpt)
           .connectionMaybePartial()
         conn = conn0
 
@@ -430,8 +430,8 @@ import scala.util.control.NonFatal
               logger,
               maxRedirections,
               customHandlerFactory,
-              connectTimeoutMillis,
-              readTimeoutMillis
+              connectTimeoutMillisOpt,
+              readTimeoutMillisOpt
             ).toOption.flatten
           )
           for (o <- lenOpt; len <- o)
@@ -454,8 +454,8 @@ import scala.util.control.NonFatal
               logger,
               maxRedirections,
               customHandlerFactory,
-              connectTimeoutMillis,
-              readTimeoutMillis
+              connectTimeoutMillisOpt,
+              readTimeoutMillisOpt
             ).toOption.flatten
           )
           for (o <- lenOpt; len <- o)
@@ -1112,8 +1112,8 @@ object Downloader {
     logger: CacheLogger,
     maxRedirectionsOpt: Option[Int],
     customHandlerFactory: Option[URLStreamHandlerFactory] = None,
-    connectTimeoutMillis: Int = CacheDefaults.connectTimeoutMillis,
-    readTimeoutMillis: Int = CacheDefaults.readTimeoutMillis
+    connectTimeoutMillisOpt: Option[Int] = None,
+    readTimeoutMillisOpt: Option[Int] = None
   ): Either[ArtifactError, Option[Long]] = {
 
     var conn: URLConnection = null
@@ -1129,8 +1129,8 @@ object Downloader {
         .withMethod("HEAD")
         .withMaxRedirectionsOpt(maxRedirectionsOpt)
         .withCustomHandlerFactory(customHandlerFactory)
-        .withConnectTimeoutMillis(connectTimeoutMillis)
-        .withReadTimeoutMillis(readTimeoutMillis)
+        .withConnectTimeoutMillisOpt(connectTimeoutMillisOpt)
+        .withReadTimeoutMillisOpt(readTimeoutMillisOpt)
         .connection()
 
       conn match {

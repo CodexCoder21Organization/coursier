@@ -92,8 +92,8 @@ object HeadInactivityTests extends TestSuite {
           clock = java.time.Clock.systemUTC(),
           retryBackoffInitialDelay = 10.milliseconds,
           retryBackoffMultiplier = 2.0,
-          connectTimeoutMillis = 15000,
-          readTimeoutMillis = 60000
+          connectTimeoutMillisOpt = Some(15000),
+          readTimeoutMillisOpt = Some(60000)
         )
         val artifact = Artifact(url)
         val owner    = cache.file(artifact).run.future()(cache.ec)

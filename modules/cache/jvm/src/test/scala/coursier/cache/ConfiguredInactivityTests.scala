@@ -55,8 +55,8 @@ object ConfiguredInactivityTests extends TestSuite {
           clock = java.time.Clock.systemUTC(),
           retryBackoffInitialDelay = 10.milliseconds,
           retryBackoffMultiplier = 2.0,
-          connectTimeoutMillis = 1500,
-          readTimeoutMillis = 2000
+          connectTimeoutMillisOpt = Some(1500),
+          readTimeoutMillisOpt = Some(2000)
         )
         run(server, cache)
       }

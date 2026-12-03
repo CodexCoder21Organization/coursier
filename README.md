@@ -64,7 +64,12 @@ defaults for that cache, including update and concurrent-download checks.
 `ConnectionBuilder` accepts the same settings. Both require positive integer
 milliseconds; construction and copies reject invalid values before opening a
 connection. The settings are passed to each URL connection, including redirect
-destinations. Custom URL handlers must honor the connection's timeout settings.
+destinations. Without an explicit override, each positive limit already installed by
+a custom URL handler is preserved; only an unset limit receives the default.
+Constructors accept `connectTimeoutMillisOpt` and `readTimeoutMillisOpt` (`None`
+uses the connection's existing limit or the default; `Some` sets an explicit positive
+limit). Integer setters always set explicit overrides, including values equal to
+the defaults. Custom URL handlers must honor the connection's timeout settings.
 An interrupted response reports its URL and the download error without publishing
 its incomplete bytes, and later fetches can use the cache again.
 

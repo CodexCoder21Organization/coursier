@@ -24,20 +24,31 @@ import dataclass.data
     classLoaders: Seq[ClassLoader] = Nil,
   customHandlerFactory: Option[URLStreamHandlerFactory] = None,
   @since("2.1.32")
-    connectTimeoutMillis: Int = CacheDefaults.connectTimeoutMillis,
+    connectTimeoutMillisOpt: Option[Int] = None,
   @since("2.1.32")
-    readTimeoutMillis: Int = CacheDefaults.readTimeoutMillis
+    readTimeoutMillisOpt: Option[Int] = None
 ) {
   // format: on
 
-  if (connectTimeoutMillis <= 0)
+  if (connectTimeoutMillisOpt.exists(_ <= 0))
     throw new IllegalArgumentException(
-      s"connectTimeoutMillis must be positive, but was $connectTimeoutMillis"
+      s"connectTimeoutMillis must be positive, but was ${connectTimeoutMillisOpt.get}"
     )
-  if (readTimeoutMillis <= 0)
+  if (readTimeoutMillisOpt.exists(_ <= 0))
     throw new IllegalArgumentException(
-      s"readTimeoutMillis must be positive, but was $readTimeoutMillis"
+      s"readTimeoutMillis must be positive, but was ${readTimeoutMillisOpt.get}"
     )
+
+  def connectTimeoutMillis: Int =
+    connectTimeoutMillisOpt.getOrElse(CacheDefaults.connectTimeoutMillis)
+
+  def withConnectTimeoutMillis(value: Int): ConnectionBuilder =
+    withConnectTimeoutMillisOpt(Some(value))
+
+  def readTimeoutMillis: Int = readTimeoutMillisOpt.getOrElse(CacheDefaults.readTimeoutMillis)
+
+  def withReadTimeoutMillis(value: Int): ConnectionBuilder =
+    withReadTimeoutMillisOpt(Some(value))
 
   def connection(): URLConnection = {
     val (c, partial) = connectionMaybePartial()
@@ -63,7 +74,7 @@ import dataclass.data
       maxRedirectionsOpt,
       classLoaders,
       customHandlerFactory,
-      connectTimeoutMillis,
-      readTimeoutMillis
+      connectTimeoutMillisOpt,
+      readTimeoutMillisOpt
     ))
 }

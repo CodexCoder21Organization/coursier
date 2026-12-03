@@ -149,12 +149,22 @@ object CacheUrl {
     sslSocketFactoryOpt: Option[SSLSocketFactory],
     hostnameVerifierOpt: Option[HostnameVerifier],
     method: String,
-    connectTimeoutMillis: Int,
-    readTimeoutMillis: Int
+    connectTimeoutMillisOpt: Option[Int],
+    readTimeoutMillisOpt: Option[Int]
   ): Unit = {
 
-    conn.setConnectTimeout(connectTimeoutMillis)
-    conn.setReadTimeout(readTimeoutMillis)
+    connectTimeoutMillisOpt match {
+      case Some(value) => conn.setConnectTimeout(value)
+      case None =>
+        if (conn.getConnectTimeout <= 0)
+          conn.setConnectTimeout(CacheDefaults.connectTimeoutMillis)
+    }
+    readTimeoutMillisOpt match {
+      case Some(value) => conn.setReadTimeout(value)
+      case None =>
+        if (conn.getReadTimeout <= 0)
+          conn.setReadTimeout(CacheDefaults.readTimeoutMillis)
+    }
 
     conn match {
       case conn0: HttpURLConnection =>
@@ -365,8 +375,8 @@ object CacheUrl {
     maxRedirectionsOpt: Option[Int],
     classLoaders: Seq[ClassLoader],
     customHandlerFactory: Option[URLStreamHandlerFactory] = None,
-    connectTimeoutMillis: Int = CacheDefaults.connectTimeoutMillis,
-    readTimeoutMillis: Int = CacheDefaults.readTimeoutMillis
+    connectTimeoutMillisOpt: Option[Int] = None,
+    readTimeoutMillisOpt: Option[Int] = None
   )
 
   @deprecated(
@@ -427,8 +437,8 @@ object CacheUrl {
           sslSocketFactoryOpt,
           hostnameVerifierOpt,
           method,
-          connectTimeoutMillis,
-          readTimeoutMillis
+          connectTimeoutMillisOpt,
+          readTimeoutMillisOpt
         )
 
         val rangeResOpt0 = rangeResOpt(conn, alreadyDownloaded, initialUrl)

@@ -59,22 +59,33 @@ import scala.util.control.NonFatal
   @since("2.1.11")
     retryBackoffMultiplier: Double = CacheDefaults.retryBackoffMultiplier,
   @since("2.1.32")
-    connectTimeoutMillis: Int = CacheDefaults.connectTimeoutMillis,
+    connectTimeoutMillisOpt: Option[Int] = None,
   @since("2.1.32")
-    readTimeoutMillis: Int = CacheDefaults.readTimeoutMillis
+    readTimeoutMillisOpt: Option[Int] = None
 )(implicit
   sync: Sync[F]
 ) extends Cache[F] {
   // format: on
 
-  if (connectTimeoutMillis <= 0)
+  if (connectTimeoutMillisOpt.exists(_ <= 0))
     throw new IllegalArgumentException(
-      s"connectTimeoutMillis must be positive, but was $connectTimeoutMillis"
+      s"connectTimeoutMillis must be positive, but was ${connectTimeoutMillisOpt.get}"
     )
-  if (readTimeoutMillis <= 0)
+  if (readTimeoutMillisOpt.exists(_ <= 0))
     throw new IllegalArgumentException(
-      s"readTimeoutMillis must be positive, but was $readTimeoutMillis"
+      s"readTimeoutMillis must be positive, but was ${readTimeoutMillisOpt.get}"
     )
+
+  def connectTimeoutMillis: Int =
+    connectTimeoutMillisOpt.getOrElse(CacheDefaults.connectTimeoutMillis)
+
+  def withConnectTimeoutMillis(value: Int): FileCache[F] =
+    withConnectTimeoutMillisOpt(Some(value))
+
+  def readTimeoutMillis: Int = readTimeoutMillisOpt.getOrElse(CacheDefaults.readTimeoutMillis)
+
+  def withReadTimeoutMillis(value: Int): FileCache[F] =
+    withReadTimeoutMillisOpt(Some(value))
 
   private def S = sync
 
@@ -148,8 +159,8 @@ import scala.util.control.NonFatal
       retryCount = retry,
       retryBackoffInitialDelay = retryBackoffInitialDelay,
       retryBackoffMultiplier = retryBackoffMultiplier,
-      connectTimeoutMillis = connectTimeoutMillis,
-      readTimeoutMillis = readTimeoutMillis
+      connectTimeoutMillisOpt = connectTimeoutMillisOpt,
+      readTimeoutMillisOpt = readTimeoutMillisOpt
     ).download
 
   def validateChecksum(

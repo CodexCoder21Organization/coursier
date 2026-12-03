@@ -83,8 +83,8 @@ object ConnectionInactivitySettingsTests extends TestSuite {
         proxy = None,
         classLoaders = Nil,
         customHandlerFactory = None,
-        connectTimeoutMillis = connect,
-        readTimeoutMillis = read
+        connectTimeoutMillisOpt = Some(connect),
+        readTimeoutMillisOpt = Some(read)
       )
 
     def cacheWithLimits(
@@ -115,8 +115,8 @@ object ConnectionInactivitySettingsTests extends TestSuite {
         clock = java.time.Clock.systemUTC(),
         retryBackoffInitialDelay = 10.milliseconds,
         retryBackoffMultiplier = 2.0,
-        connectTimeoutMillis = connect,
-        readTimeoutMillis = read
+        connectTimeoutMillisOpt = Some(connect),
+        readTimeoutMillisOpt = Some(read)
       )
 
     test("connections have finite default socket limits") {
