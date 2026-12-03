@@ -1,0 +1,115 @@
+=============== cache.jvm[2.13.16].test.testOnly...paths.StructureLockReentryTests ===============
+[mill-build/build.mill-61/65] compile
+[mill-build/build.mill-61] [info] compiling 1 Scala source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/out/mill-build/mill-build/compile.dest/classes ...
+[mill-build/build.mill-61] [info] done compiling
+[build.mill-61/65] compile
+[build.mill-61] [info] compiling 41 Scala sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/out/mill-build/compile.dest/classes ...
+[61/65] =============== cache.jvm[2.13.16].test.te...StructureLockReentryTests =============== 60s
+[build.mill-61] compile 22s
+[61/65] =============== cache.jvm[2.13.16].test.t...StructureLockReentryTests =============== 120s
+[build.mill-61] compile 82s
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/mill-build/src/coursierbuild/Shading.scala:83:39: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill-61] [warn]   def manifest: T[JarManifest] = Task {
+[build.mill-61] [warn]                                       ^
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/mill-build/src/coursierbuild/Workers.scala:18:29: constructor URL in class URL is deprecated (since 20)
+[build.mill-61] [warn]       val url0            = new java.net.URL(s"$url/health-check")
+[build.mill-61] [warn]                             ^
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/mill-build/src/coursierbuild/Workers.scala:90:29: constructor URL in class URL is deprecated (since 20)
+[build.mill-61] [warn]       val url0            = new java.net.URL(s"$url/com/abc/test/0.1/test-0.1.pom.sha1")
+[build.mill-61] [warn]                             ^
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/build.mill:846:23: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill-61] [warn]   def manifest = Task {
+[build.mill-61] [warn]                       ^
+[build.mill-61] [warn] four warnings found
+[build.mill-61] [info] done compiling
+[003/306] =============== cache.jvm[2.13.16].test....tructureLockReentryTests =============== 180s
+[169] paths.javacSystemJvm 7s
+[170] util.jvm[2.13.16].javacSystemJvm 7s
+[171] cache.jvm[2.13.16].javacSystemJvm 7s
+[173] custom-protocol-for-test.javacSystemJvm 7s
+[174] cache-util.javacSystemJvm 7s
+[259/306] mill.scalalib.ZincWorkerModule.worker
+[259] Compiling compiler interface...
+[263/306] cache-util.compile
+[271/306] paths.compile
+[263] [info] compiling 1 Java source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/out/cache-util/compile.dest/classes ...
+[271] [info] compiling 5 Java sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/out/paths/compile.dest/classes ...
+[271] [warn] source value 8 is obsolete and will be removed in a future release
+[271] [warn] target value 8 is obsolete and will be removed in a future release
+[263] [warn] source value 8 is obsolete and will be removed in a future release
+[263] [warn] target value 8 is obsolete and will be removed in a future release
+[263] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[271] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[263] [info] done compiling
+[271] [info] done compiling
+[268/306] custom-protocol-for-test.compile
+[274/306] util.jvm[2.13.16].compile
+[274] [info] compiling 16 Scala sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/out/util/jvm/2.13.16/compile.dest/classes ...
+[268] [info] compiling 1 Scala source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/out/custom-protocol-for-test/compile.dest/classes ...
+[268] [info] done compiling
+[286/306] =============== cache.jvm[2.13.16].test....tructureLockReentryTests =============== 240s
+[274] util.jvm[2.13.16].compile 58s
+[274] [info] done compiling
+[292/306] cache.jvm[2.13.16].compile
+[292] [info] compiling 43 Scala sources and 1 Java source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/out/cache/jvm/2.13.16/compile.dest/classes ...
+[292] [warn] source value 8 is obsolete and will be removed in a future release
+[292] [warn] target value 8 is obsolete and will be removed in a future release
+[292] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[292] [info] done compiling
+[299/306] cache.jvm[2.13.16].test.compile
+[299] [info] compiling 20 Scala sources and 3 Java sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/out/cache/jvm/2.13.16/test/compile.dest/classes ...
+[299/306] =============== cache.jvm[2.13.16].test....tructureLockReentryTests =============== 300s
+[299] cache.jvm[2.13.16].test.compile 9s
+[299] [warn] source value 8 is obsolete and will be removed in a future release
+[299] [warn] target value 8 is obsolete and will be removed in a future release
+[299] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[299] [info] done compiling
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] [31mX[39m coursier.paths.StructureLockReentryTests.File nested request keeps outer ownership [2m1642ms[0m 
+[306]   [91m[4mjava.lang.AssertionError[39m[24m: Expected BLOCKED, got ENTERED_WHILE_OUTER_ACTIVE
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mexpect[39m([91mStructureLockReentryProbe.java[39m:[91m89[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlambda$main$3[39m([91mStructureLockReentryProbe.java[39m:[91m53[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m208[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m163[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlocked[39m([91mStructureLockReentryProbe.java[39m:[91m75[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mmain[39m([91mStructureLockReentryProbe.java[39m:[91m44[39m)
+[306]     [31mcoursier.paths.StructureLockReentryTests$.[91m$anonfun$tests$2[39m([91mStructureLockReentryTests.scala[39m:[91m8[39m)
+[306] [31mX[39m coursier.paths.StructureLockReentryTests.Path nested request keeps outer ownership [2m1148ms[0m 
+[306]   [91m[4mjava.lang.AssertionError[39m[24m: Expected BLOCKED, got ENTERED_WHILE_OUTER_ACTIVE
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mexpect[39m([91mStructureLockReentryProbe.java[39m:[91m89[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlambda$main$3[39m([91mStructureLockReentryProbe.java[39m:[91m53[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m280[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m235[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlocked[39m([91mStructureLockReentryProbe.java[39m:[91m75[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mmain[39m([91mStructureLockReentryProbe.java[39m:[91m44[39m)
+[306]     [31mcoursier.paths.StructureLockReentryTests$.[91m$anonfun$tests$3[39m([91mStructureLockReentryTests.scala[39m:[91m11[39m)
+[306] [31mX[39m coursier.paths.StructureLockReentryTests.File dot alias keeps outer ownership [2m508ms[0m 
+[306]   [91m[4mjava.lang.AssertionError[39m[24m: Expected BLOCKED, got ENTERED_WHILE_OUTER_ACTIVE
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mexpect[39m([91mStructureLockReentryProbe.java[39m:[91m89[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlambda$main$3[39m([91mStructureLockReentryProbe.java[39m:[91m53[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m208[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m163[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlocked[39m([91mStructureLockReentryProbe.java[39m:[91m75[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mmain[39m([91mStructureLockReentryProbe.java[39m:[91m44[39m)
+[306]     [31mcoursier.paths.StructureLockReentryTests$.[91m$anonfun$tests$4[39m([91mStructureLockReentryTests.scala[39m:[91m14[39m)
+[306] Exception in thread "main" java.lang.AssertionError: Expected AFTER, got null
+[306] 	at coursier.paths.StructureLockReentryProbe.expect(StructureLockReentryProbe.java:89)
+[306] 	at coursier.paths.StructureLockReentryProbe.main(StructureLockReentryProbe.java:28)
+[306] [31mX[39m coursier.paths.StructureLockReentryTests.Path dot alias keeps outer ownership [2m2269ms[0m 
+[306]   [91m[4mjava.lang.AssertionError[39m[24m: Expected BLOCKED, got ENTERED_WHILE_OUTER_ACTIVE
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mexpect[39m([91mStructureLockReentryProbe.java[39m:[91m89[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlambda$main$3[39m([91mStructureLockReentryProbe.java[39m:[91m53[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m280[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m235[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlocked[39m([91mStructureLockReentryProbe.java[39m:[91m75[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mmain[39m([91mStructureLockReentryProbe.java[39m:[91m44[39m)
+[306]     [31mcoursier.paths.StructureLockReentryTests$.[91m$anonfun$tests$5[39m([91mStructureLockReentryTests.scala[39m:[91m17[39m)
+[306] Tests: 4, Passed: 0, Failed: 4
+[306/306, 1 failed] =============== cache.jvm[2.13.16]....ureLockReentryTests =============== 351s
+1 tasks failed
+cache.jvm[2.13.16].test.testOnly 4 tests failed: 
+  coursier.paths.StructureLockReentryTests coursier.paths.StructureLockReentryTests.File nested request keeps outer ownership
+  coursier.paths.StructureLockReentryTests coursier.paths.StructureLockReentryTests.Path nested request keeps outer ownership
+  coursier.paths.StructureLockReentryTests coursier.paths.StructureLockReentryTests.File dot alias keeps outer ownership
+  coursier.paths.StructureLockReentryTests coursier.paths.StructureLockReentryTests.Path dot alias keeps outer ownership

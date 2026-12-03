@@ -1,0 +1,5 @@
+red: {'tests': '4', 'failures': '4', 'errors': '0', 'skipped': '0', 'time': '5.567'}
+{'classname': 'coursier.paths.StructureLockReentryTests', 'name': 'File nested request keeps outer ownership', 'time': '1.642'} failures=1 retry-elements=0
+{'classname': 'coursier.paths.StructureLockReentryTests', 'name': 'Path nested request keeps outer ownership', 'time': '1.148'} failures=1 retry-elements=0
+{'classname': 'coursier.paths.StructureLockReentryTests', 'name': 'File dot alias keeps outer ownership', 'time': '0.508'} failures=1 retry-elements=0
+{'classname': 'coursier.paths.StructureLockReentryTests', 'name': 'Path dot alias keeps outer ownership', 'time': '2.269'} failures=1 retry-elements=0
