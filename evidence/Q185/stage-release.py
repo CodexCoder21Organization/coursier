@@ -3,6 +3,7 @@ import hashlib
 import json
 import shutil
 import xml.etree.ElementTree as E
+import zipfile
 
 root = Path(__file__).resolve().parent
 version = '2.1.33'
@@ -26,6 +27,12 @@ for pom in sorted(repo.glob(f'io/get-coursier/*/{version}/*.pom')):
     for dep in deps:
         if dep['groupId'] == 'io.get-coursier' and dep['artifactId'] in expected:
             assert dep['version'] == version, (artifact, dep)
+    if artifact == 'interface':
+        assert {d['artifactId'] for d in deps if d['groupId'] == 'io.get-coursier'} == {
+            'coursier_2.13', 'coursier-jvm_2.13'}
+        with zipfile.ZipFile(pom.parent / f'interface-{version}.jar') as jar:
+            assert not any(n.startswith(('coursier/cache/', 'coursier/paths/', 'coursierapi/shaded/'))
+                           for n in jar.namelist())
     files = [{'path': str(f.relative_to(repo)),
               'sha256': hashlib.sha256(f.read_bytes()).hexdigest(),
               'size': f.stat().st_size}

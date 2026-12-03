@@ -1,0 +1,319 @@
+Current branch main is up to date.
+[build.mill] [info] compiling 41 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/mill-build/compile.dest/classes ...
+[build.mill] [warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/mill-build/src/coursierbuild/Shading.scala:83:39: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill] [warn]   def manifest: T[JarManifest] = Task {
+[build.mill] [warn]                                       ^
+[build.mill] [warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/mill-build/src/coursierbuild/Workers.scala:18:29: constructor URL in class URL is deprecated (since 20)
+[build.mill] [warn]       val url0            = new java.net.URL(s"$url/health-check")
+[build.mill] [warn]                             ^
+[build.mill] [warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/mill-build/src/coursierbuild/Workers.scala:90:29: constructor URL in class URL is deprecated (since 20)
+[build.mill] [warn]       val url0            = new java.net.URL(s"$url/com/abc/test/0.1/test-0.1.pom.sha1")
+[build.mill] [warn]                             ^
+[build.mill] [warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/build.mill:846:23: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill] [warn]   def manifest = Task {
+[build.mill] [warn]                       ^
+[build.mill] [warn] four warnings found
+[build.mill] [info] done compiling
+Compiling compiler interface...
+[info] compiling 16 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/util/jvm/2.12.20/compile.dest/classes ...
+[info] done compiling
+[info] compiling 5 Java sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/paths/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[info] compiling 1 Java source to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[info] compiling 43 Scala sources and 1 Java source to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache/jvm/2.12.20/compile.dest/classes ...
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/jvm/src/main/scala/coursier/cache/FileCache.scala:34:2: value sslRetry in class FileCache is deprecated (since 2.1.11): Unused, use retry instead
+[warn] @data class FileCache[F[_]](
+[warn]  ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/jvm/src/main/scala/coursier/cache/internal/Downloader.scala:27:2: value sslRetry in class Downloader is deprecated (since 2.1.11): Unused, use retryCount instead
+[warn] @data class Downloader[F[_]](
+[warn]  ^
+[warn] two warnings found
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[info] compiling 4 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/archive-cache/2.12.20/compile.dest/classes ...
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/archive-cache/src/main/scala/coursier/cache/UnArchiver.scala:145:37: constructor BoundedInputStream in class BoundedInputStream is deprecated
+[warn]                           val bis = new BoundedInputStream(ais, remainingSpace + 1)
+[warn]                                     ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/archive-cache/src/main/scala/coursier/cache/UnArchiver.scala:146:41: class CountingInputStream in package input is deprecated
+[warn]                           val cis = new CountingInputStream(bis)
+[warn]                                         ^
+[warn] two warnings found
+[info] done compiling
+model contains 23 documentable templates
+Publish coursier-archive-cache_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-archive-cache_2.12/2.1.33
+Compiling compiler interface...
+[info] compiling 16 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/util/jvm/2.13.16/compile.dest/classes ...
+[info] done compiling
+[info] compiling 43 Scala sources and 1 Java source to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache/jvm/2.13.16/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[info] compiling 4 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/archive-cache/2.13.16/compile.dest/classes ...
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/archive-cache/src/main/scala/coursier/cache/UnArchiver.scala:145:37: constructor BoundedInputStream in class BoundedInputStream is deprecated
+[warn]                           val bis = new BoundedInputStream(ais, remainingSpace + 1)
+[warn]                                     ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/archive-cache/src/main/scala/coursier/cache/UnArchiver.scala:146:41: class CountingInputStream in package input is deprecated
+[warn]                           val cis = new CountingInputStream(bis)
+[warn]                                         ^
+[warn] two warnings found
+[info] done compiling
+Publish coursier-archive-cache_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-archive-cache_2.13/2.1.33
+[info] compiling 9 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/util/js/2.12.20/compile.dest/classes ...
+[info] done compiling
+[info] compiling 14 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache/js/2.12.20/compile.dest/classes ...
+[info] done compiling
+model contains 27 documentable templates
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:11: warning: Could not find any member to link for "Artifact".
+  /** Method to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:11: warning: Could not find any member to link for "coursier.cache.CachePolicy".
+  /** Method to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:21: warning: Could not find any member to link for "Fetch".
+  /** Sequence of [[Fetch]] able to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:21: warning: Could not find any member to link for "Artifact".
+  /** Sequence of [[Fetch]] able to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:21: warning: Could not find any member to link for "coursier.cache.CachePolicy".
+  /** Sequence of [[Fetch]] able to fetch an [[Artifact]].
+  ^
+5 warnings found
+Publish fetch-js_sjs1_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/fetch-js_sjs1_2.12/2.1.33
+[info] compiling 9 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/util/js/2.13.16/compile.dest/classes ...
+[info] done compiling
+[info] compiling 14 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache/js/2.13.16/compile.dest/classes ...
+[info] done compiling
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:11: warning: Could not find any member to link for "Artifact".
+  /** Method to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:11: warning: Could not find any member to link for "coursier.cache.CachePolicy".
+  /** Method to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:21: warning: Could not find any member to link for "Fetch".
+  /** Sequence of [[Fetch]] able to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:21: warning: Could not find any member to link for "Artifact".
+  /** Sequence of [[Fetch]] able to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:21: warning: Could not find any member to link for "coursier.cache.CachePolicy".
+  /** Sequence of [[Fetch]] able to fetch an [[Artifact]].
+  ^
+5 warnings
+Publish fetch-js_sjs1_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/fetch-js_sjs1_2.13/2.1.33
+model contains 122 documentable templates
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:11: warning: Could not find any member to link for "Artifact".
+  /** Method to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:21: warning: Could not find any member to link for "Fetch".
+  /** Sequence of [[Fetch]] able to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:21: warning: Could not find any member to link for "Artifact".
+  /** Sequence of [[Fetch]] able to fetch an [[Artifact]].
+  ^
+three warnings found
+Publish coursier-cache_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-cache_2.12/2.1.33
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:11: warning: Could not find any member to link for "Artifact".
+  /** Method to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:21: warning: Could not find any member to link for "Fetch".
+  /** Sequence of [[Fetch]] able to fetch an [[Artifact]].
+  ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache/shared/src/main/scala/coursier/cache/Cache.scala:21: warning: Could not find any member to link for "Artifact".
+  /** Sequence of [[Fetch]] able to fetch an [[Artifact]].
+  ^
+3 warnings
+Publish coursier-cache_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-cache_2.13/2.1.33
+options: List(-d, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/docJar.dest/javadoc, -classpath, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache-util/compile-resources, /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache-util/src/main/java/coursier/cache/internal/SigWinch.java)
+Loading source file /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache-util/src/main/java/coursier/cache/internal/SigWinch.java...
+Constructing Javadoc information...
+Building index for all the packages and classes...
+Standard Doclet version 21.0.13.1+2-LTS
+Building tree for all the packages and classes...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/docJar.dest/javadoc/coursier/cache/internal/SigWinch.html...
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache-util/src/main/java/coursier/cache/internal/SigWinch.java:6: warning: no comment
+public final class SigWinch {
+             ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache-util/src/main/java/coursier/cache/internal/SigWinch.java:6: warning: use of default constructor, which does not provide a comment
+public final class SigWinch {
+             ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cache-util/src/main/java/coursier/cache/internal/SigWinch.java:8: warning: no comment
+  public static void addHandler(Runnable runnable) {
+                     ^
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/docJar.dest/javadoc/coursier/cache/internal/package-summary.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/docJar.dest/javadoc/coursier/cache/internal/package-tree.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/docJar.dest/javadoc/overview-tree.html...
+Building index for all classes...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/docJar.dest/javadoc/allclasses-index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/docJar.dest/javadoc/allpackages-index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/docJar.dest/javadoc/index-all.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/docJar.dest/javadoc/search.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/docJar.dest/javadoc/index.html...
+Generating /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cache-util/docJar.dest/javadoc/help-doc.html...
+3 warnings
+Publish cache-util-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/cache-util/2.1.33
+[info] compiling 1 Java source to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/proxy-setup/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[info] compiling 53 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/core/jvm/2.13.16/compile.dest/classes ...
+[info] done compiling
+[info] compiling 48 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/coursier/jvm/2.13.16/compile.dest/classes ...
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:200:7: value mirrorConfFiles in class Resolve is deprecated (since 2.1.25): Use MirrorConfFile(...), call mirrors() on it, and set mirrors instead
+[warn]       mirrorConfFiles.flatMap(_.mirrors()) ++
+[warn]       ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/coursier/shared/src/main/scala/coursier/Resolve.scala:201:7: value confFiles in class Resolve is deprecated (since 2.1.25): For mirrors, use Resolve.confFileMirrors and set mirrors instead; for repositories, use Resolve.confFileRepositories and set repositories
+[warn]       confFiles.flatMap(Resolve.confFileMirrors)
+[warn]       ^
+[warn] two warnings found
+[info] done compiling
+[info] compiling 1 Scala source to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/sbt-maven-repository/jvm/2.13.16/compile.dest/classes ...
+[info] done compiling
+[info] compiling 20 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/launcher/2.13.16/compile.dest/classes ...
+[info] done compiling
+[info] compiling 5 Java sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/exec/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[info] compiling 6 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/env/2.13.16/compile.dest/classes ...
+[info] done compiling
+[info] compiling 7 Scala sources and 5 Java sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/jvm/2.13.16/compile.dest/classes ...
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[info] compiling 31 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/install/2.13.16/compile.dest/classes ...
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/install/src/main/scala/coursier/install/AppDescriptor.scala:162:36: method artifacts in object Artifacts is deprecated (since 2.1.25): Use artifacts0 instead
+[warn]         val l = coursier.Artifacts.artifacts(
+[warn]                                    ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/install/src/main/scala/coursier/install/InstallDir.scala:328:15: match may not be exhaustive.
+[warn] It would fail on the following inputs: (Ar, None), (Ar, Some(_)), (Xz, None), (Xz, Some(_))
+[warn]               (a.archiveType, a.pathInArchiveOpt) match {
+[warn]               ^
+[warn] two warnings found
+[info] done compiling
+Downloading https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz
+Still downloading:
+https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz (13.13 %, 25277188 / 192469317)
+
+Still downloading:
+https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz (17.99 %, 34632452 / 192469317)
+
+Still downloading:
+https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz (38.10 %, 73331997 / 192469317)
+
+Still downloading:
+https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz (46.59 %, 89666720 / 192469317)
+
+Still downloading:
+https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz (52.82 %, 101662720 / 192469317)
+
+Still downloading:
+https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz (60.53 %, 116505531 / 192469317)
+
+Still downloading:
+https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz (73.76 %, 141965863 / 192469317)
+
+Still downloading:
+https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz (98.83 %, 190217083 / 192469317)
+
+Downloaded https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.33.1_1.tar.gz
+[info] compiling 35 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/docker/3.3.6/compile.dest/classes ...
+[info] done compiling
+[info] compiling 126 Scala sources and 2 Java sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cli/compile.dest/classes ...
+[warn] -- Deprecation Warning: /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cli/src/main/scala/coursier/cli/bootstrap/Bootstrap.scala:120:27 
+[warn] 120 |        coursier.Artifacts.artifacts(
+[warn]     |        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |method artifacts in object Artifacts is deprecated since 2.1.25: Use artifacts0 instead
+[warn] -- Deprecation Warning: /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cli/src/main/scala/coursier/cli/launch/Launch.scala:258:45 
+[warn] 258 |          val artifacts = coursier.Artifacts.artifacts(
+[warn]     |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[warn]     |method artifacts in object Artifacts is deprecated since 2.1.25: Use artifacts0 instead
+[warn] two warnings found
+[info] done compiling
+Publish coursier-cli_3-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-cli_3/2.1.33
+[info] compiling 17 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/cli-tests/compile.dest/classes ...
+[warn] -- [E129] Potential Issue Warning: /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cli-tests/src/main/scala/coursier/clitests/AboutTests.scala:82:3 
+[warn] 82 |  }
+[warn]    |   ^
+[warn]    |   A pure expression does nothing in statement position
+[warn]    |
+[warn]    | longer explanation available when compiling with `-explain`
+[warn] -- [E129] Potential Issue Warning: /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/cli-tests/src/main/scala/coursier/clitests/BootstrapTests.scala:1142:3 
+[warn] 1142 |  }
+[warn]      |   ^
+[warn]      |   A pure expression does nothing in statement position
+[warn]      |
+[warn]      | longer explanation available when compiling with `-explain`
+[warn] two warnings found
+[info] done compiling
+Publish cli-tests_3-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/cli-tests_3/2.1.33
+[info] compiling 51 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/core/js/2.12.20/compile.dest/classes ...
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/core/Dependency.scala:14:2: value overrides in class Dependency is deprecated (since 2.1.23): Use overridesMap instead
+[warn] @data(apply = false, settersCallApply = true) class Dependency(
+[warn]  ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/core/Resolution.scala:1148:2: value bomDependencies in class Resolution is deprecated (since 2.1.18): Use boms instead
+[warn] @data class Resolution(
+[warn]  ^
+[warn] two warnings found
+[info] done compiling
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/util/Tree.scala:23: warning: discarding unmoored doc comment
+    /** Recursively go down the resolution for the elems to construct the tree for print out.
+    ^
+model contains 257 documentable templates
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/graph/ModuleTree.scala:6: warning: Could not find any member to link for "Module".
+/** Simple [[Module]] tree. */
+^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/maven/MavenRepositoryLike.scala:6: warning: Could not find any member to link for "Repository".
+/** A [[Repository]] instance backed by a Maven repository
+^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/graph/package.scala:3: warning: Could not find any member to link for "Resolution".
+/** This package offers various ways of walking the dependency graph of [[Resolution]] s.
+^
+four warnings found
+Publish coursier-core_sjs1_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-core_sjs1_2.12/2.1.33
+[info] compiling 51 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/core/js/2.13.16/compile.dest/classes ...
+[info] done compiling
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/util/Tree.scala:23: warning: discarding unmoored doc comment
+    /** Recursively go down the resolution for the elems to construct the tree for print out.
+    ^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/graph/ModuleTree.scala:6: warning: Could not find any member to link for "Module".
+/** Simple [[Module]] tree. */
+^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/maven/MavenRepositoryLike.scala:6: warning: Could not find any member to link for "Repository".
+/** A [[Repository]] instance backed by a Maven repository
+^
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/graph/package.scala:3: warning: Could not find any member to link for "Resolution".
+/** This package offers various ways of walking the dependency graph of [[Resolution]] s.
+^
+4 warnings
+Publish coursier-core_sjs1_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-core_sjs1_2.13/2.1.33
+[info] compiling 53 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/core/jvm/2.12.20/compile.dest/classes ...
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/core/Dependency.scala:14:2: value overrides in class Dependency is deprecated (since 2.1.23): Use overridesMap instead
+[warn] @data(apply = false, settersCallApply = true) class Dependency(
+[warn]  ^
+[warn] /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/core/Resolution.scala:1148:2: value bomDependencies in class Resolution is deprecated (since 2.1.18): Use boms instead
+[warn] @data class Resolution(
+[warn]  ^
+[warn] two warnings found
+[info] done compiling
+4 JAR(s) to shade
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/fastparse_2.12/3.1.1/fastparse_2.12-3.1.1.jar
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/com/github/plokhotnyuk/jsoniter-scala/jsoniter-scala-core_2.12/2.13.5/jsoniter-scala-core_2.12-2.13.5.jar
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/sourcecode_2.12/0.4.0/sourcecode_2.12-0.4.0.jar
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/com/lihaoyi/geny_2.12/1.1.0/geny_2.12-1.1.0.jar
+/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/modules/core/shared/src/main/scala/coursier/util/Tree.scala:23: warning: discarding unmoored doc comment
+    /** Recursively go down the resolution for the elems to construct the tree for print out.
+    ^
