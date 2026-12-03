@@ -14,7 +14,7 @@ def sha(data):
 expected = 'ef90815310fa258de967c6955d0cd919899c3d719970f604963709d248cc808e'
 with zipfile.ZipFile(downloaded / 'coursier-paths-2.1.33-sources.jar') as jar:
     paths = [n for n in jar.namelist() if n.endswith('/CachePath.java')]
-    assert paths == ['coursier/paths/CachePath.java'], paths
+    assert paths == ['main/java/coursier/paths/CachePath.java'], paths
     published_source = jar.read(paths[0])
 assert sha(published_source) == sha(source.read_bytes()) == expected
 with zipfile.ZipFile(downloaded / 'coursier-paths-2.1.33.jar') as jar:
