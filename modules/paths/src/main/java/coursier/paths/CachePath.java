@@ -10,6 +10,7 @@ import java.nio.channels.FileChannel;
 import java.nio.channels.FileLock;
 import java.nio.channels.OverlappingFileLockException;
 import java.nio.file.Files;
+import java.nio.file.NoSuchFileException;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.nio.file.StandardOpenOption;
@@ -181,7 +182,14 @@ public class CachePath {
     private static <V> V withStructureLockOnce(Path cache, Callable<V> callable) throws Exception {
         Util.createDirectories(cache);
         Path file = cache.toRealPath().resolve(".structure.lock");
-        if (Files.exists(file)) file = file.toRealPath();
+        if (Files.exists(file)) {
+            try {
+                file = file.toRealPath();
+            } catch (NoSuchFileException ex) {
+                // Older copies delete the lock file when they release it. A file removed
+                // after the existence check is handled like one that was never there.
+            }
+        }
         final Path lockFile = file;
         StructureLockState state = structureLocks.compute(lockFile, (key, current) -> {
             StructureLockState result = current == null ? new StructureLockState(key) : current;
