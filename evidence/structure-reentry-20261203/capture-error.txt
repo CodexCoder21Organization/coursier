@@ -1,0 +1,4 @@
+The first expanded reverted native run failed 12/12 at the callback overlap assertion. Its capture shell was edited during execution and printed:
+../../run-test.bash: line 9: ier.paths.StructureLockTests: command not found
+../../run-test.bash: line 10: syntax error near unexpected token fi
+Its XML was not copied. Original four-case red.xml and gaps-green.xml are intact. Repeat the production-only reverted control with an unchanged runner.

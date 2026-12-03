@@ -1,0 +1,12 @@
+=============== cache.jvm[2.13.16].test.testOnly...hs.StructureLockContentionTests ===============
+[268/306] paths.compile
+[268] [info] compiling 1 Java source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/out/paths/compile.dest/classes ...
+[268] [warn] source value 8 is obsolete and will be removed in a future release
+[268] [warn] target value 8 is obsolete and will be removed in a future release
+[268] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[268] [info] done compiling
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockContentionTests.Concurrent mixed callers preserve ownership across independent roots [2m3809ms[0m  
+[306] Tests: 1, Passed: 1, Failed: 0
+[306/306] =============== cache.jvm[2.13.16].test.t...ctureLockContentionTests =============== 32s

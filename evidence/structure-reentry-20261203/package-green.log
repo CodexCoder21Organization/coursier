@@ -1,0 +1,33 @@
+=============== cache.jvm[2.13.16].test.testOnly...kTests coursier.paths.UtilTests ===============
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File nested request keeps outer ownership [2m292ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path nested request keeps outer ownership [2m601ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File dot alias keeps outer ownership [2m550ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path dot alias keeps outer ownership [2m845ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File symbolic folder alias keeps outer ownership [2m1558ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path symbolic folder alias keeps outer ownership [2m586ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File relative folder alias keeps outer ownership [2m186ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path relative folder alias keeps outer ownership [2m135ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File nested callback failure keeps outer ownership [2m247ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path nested callback failure keeps outer ownership [2m236ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File to Path nested request keeps outer ownership [2m194ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path to File nested request keeps outer ownership [2m252ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] file A owns callback
+[306] file owner returned; next callback owns lock
+[306] file owner returned; next callback owns lock
+[306] PASS file
+[306] [32m+[39m coursier.paths.StructureLockTests.File callers keep one owner across queued and late arrivals [2m14460ms[0m  
+[306] path A owns callback
+[306] path owner returned; next callback owns lock
+[306] path owner returned; next callback owns lock
+[306] PASS path
+[306] [32m+[39m coursier.paths.StructureLockTests.Path callers keep one owner across queued and late arrivals [2m13883ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.UtilTests.createDirectories fine with sym links [2m5ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.simple [2m659ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.substitution [2m0ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.optional value [2m0ms[0m  
+[306] Tests: 18, Passed: 18, Failed: 0
+[306/306] =============== cache.jvm[2.13.16].test.t...coursier.paths.UtilTests =============== 46s

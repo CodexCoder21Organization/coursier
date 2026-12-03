@@ -1,0 +1,6 @@
+374a9aa60237281ae1bed0ed4f1ba05c10f0301e6d6060c985eea4023748b610  README.md
+9f5f90253ea1b2d0dbc5658b7a361c380a804901f5d1f5faac3b4e36e3e319b7  modules/paths/src/main/java/coursier/paths/CachePath.java
+90394a388c15548abd8f21c733c793d95bc1782f64effab614eb089068aa4ad5  modules/cache/jvm/src/test/java/coursier/paths/StructureLockReentryProbe.java
+113ec5bce8ad1ffda0cafad5316c018dee7079280f61ca268bd63245ff6bb528  modules/cache/jvm/src/test/scala/coursier/paths/StructureLockReentryTests.scala
+977d7e5eceb12f782710acf8e610dd945396682570d88eaeed00ea4d6453625c  modules/cache/jvm/src/test/java/coursier/paths/StructureLockContentionProbe.java
+8a92afa0016deccf572c368defb773f92e0cf8e118f5d389596a65ec32de7876  modules/cache/jvm/src/test/scala/coursier/paths/StructureLockContentionTests.scala

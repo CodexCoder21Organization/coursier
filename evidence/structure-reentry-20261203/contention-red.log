@@ -1,0 +1,50 @@
+=============== cache.jvm[2.13.16].test.testOnly...hs.StructureLockContentionTests ===============
+[269/306] paths.compile
+[269] [info] compiling 1 Java source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/out/paths/compile.dest/classes ...
+[269] [warn] source value 8 is obsolete and will be removed in a future release
+[269] [warn] target value 8 is obsolete and will be removed in a future release
+[269] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[269] [info] done compiling
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] [31mX[39m coursier.paths.StructureLockContentionTests.Concurrent mixed callers preserve ownership across independent roots [2m1650ms[0m 
+[306]   [91m[4mjava.util.concurrent.ExecutionException[39m[24m: coursier.paths.CachePath$StructureLockException: java.nio.channels.OverlappingFileLockException
+[306]     [31mjava.util.concurrent.FutureTask.[91mreport[39m([91mFutureTask.java[39m:[91m122[39m)
+[306]     [31mjava.util.concurrent.FutureTask.[91mget[39m([91mFutureTask.java[39m:[91m205[39m)
+[306]     [31mcoursier.paths.StructureLockContentionProbe.[91mmain[39m([91mStructureLockContentionProbe.java[39m:[91m57[39m)
+[306]     [31mcoursier.paths.StructureLockContentionTests$.[91m$anonfun$tests$2[39m([91mStructureLockContentionTests.scala[39m:[91m8[39m)
+[306]   [91m[4mcoursier.paths.CachePath$StructureLockException[39m[24m: java.nio.channels.OverlappingFileLockException
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m276[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m245[39m)
+[306]     [31mcoursier.paths.StructureLockContentionProbe.[91mlocked[39m([91mStructureLockContentionProbe.java[39m:[91m71[39m)
+[306]     [31mcoursier.paths.StructureLockContentionProbe.[91mlambda$main$2[39m([91mStructureLockContentionProbe.java[39m:[91m36[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m208[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m173[39m)
+[306]     [31mcoursier.paths.StructureLockContentionProbe.[91mlocked[39m([91mStructureLockContentionProbe.java[39m:[91m71[39m)
+[306]     [31mcoursier.paths.StructureLockContentionProbe.[91mlambda$main$3[39m([91mStructureLockContentionProbe.java[39m:[91m32[39m)
+[306]     [31mjava.util.concurrent.FutureTask.[91mrun[39m([91mFutureTask.java[39m:[91m317[39m)
+[306]     [31mjava.util.concurrent.ThreadPoolExecutor.[91mrunWorker[39m([91mThreadPoolExecutor.java[39m:[91m1144[39m)
+[306]     [31mjava.util.concurrent.ThreadPoolExecutor$Worker.[91mrun[39m([91mThreadPoolExecutor.java[39m:[91m642[39m)
+[306]     [31mjava.lang.Thread.[91mrun[39m([91mThread.java[39m:[91m1583[39m)
+[306]   [91m[4mjava.nio.channels.OverlappingFileLockException[39m[24m
+[306]     [31msun.nio.ch.FileLockTable.[91mcheckList[39m([91mFileLockTable.java[39m:[91m229[39m)
+[306]     [31msun.nio.ch.FileLockTable.[91madd[39m([91mFileLockTable.java[39m:[91m123[39m)
+[306]     [31msun.nio.ch.FileChannelImpl.[91mlock[39m([91mFileChannelImpl.java[39m:[91m1470[39m)
+[306]     [31mjava.nio.channels.FileChannel.[91mlock[39m([91mFileChannel.java[39m:[91m1240[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m272[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m245[39m)
+[306]     [31mcoursier.paths.StructureLockContentionProbe.[91mlocked[39m([91mStructureLockContentionProbe.java[39m:[91m71[39m)
+[306]     [31mcoursier.paths.StructureLockContentionProbe.[91mlambda$main$2[39m([91mStructureLockContentionProbe.java[39m:[91m36[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m208[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m173[39m)
+[306]     [31mcoursier.paths.StructureLockContentionProbe.[91mlocked[39m([91mStructureLockContentionProbe.java[39m:[91m71[39m)
+[306]     [31mcoursier.paths.StructureLockContentionProbe.[91mlambda$main$3[39m([91mStructureLockContentionProbe.java[39m:[91m32[39m)
+[306]     [31mjava.util.concurrent.FutureTask.[91mrun[39m([91mFutureTask.java[39m:[91m317[39m)
+[306]     [31mjava.util.concurrent.ThreadPoolExecutor.[91mrunWorker[39m([91mThreadPoolExecutor.java[39m:[91m1144[39m)
+[306]     [31mjava.util.concurrent.ThreadPoolExecutor$Worker.[91mrun[39m([91mThreadPoolExecutor.java[39m:[91m642[39m)
+[306]     [31mjava.lang.Thread.[91mrun[39m([91mThread.java[39m:[91m1583[39m)
+[306] Tests: 1, Passed: 0, Failed: 1
+[306/306, 1 failed] =============== cache.jvm[2.13.16].t...LockContentionTests =============== 27s
+1 tasks failed
+cache.jvm[2.13.16].test.testOnly 1 tests failed: 
+  coursier.paths.StructureLockContentionTests coursier.paths.StructureLockContentionTests.Concurrent mixed callers preserve ownership across independent roots

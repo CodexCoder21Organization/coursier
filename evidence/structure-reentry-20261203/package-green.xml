@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites tests="18" failures="0" errors="0" skipped="0" time="34.689">
+        <testsuite name="coursier.paths.UtilTests" tests="4" failures="0" errors="0" skipped="0" time="0.664" timestamp="2026-12-03T00:37:03">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.paths.UtilTests" name="createDirectories fine with sym links" time="0.005">
+          
+        </testcase><testcase classname="coursier.paths.UtilTests" name="property expansion.simple" time="0.659">
+          
+        </testcase><testcase classname="coursier.paths.UtilTests" name="property expansion.substitution" time="0.0">
+          
+        </testcase><testcase classname="coursier.paths.UtilTests" name="property expansion.optional value" time="0.0">
+          
+        </testcase>
+      </testsuite><testsuite name="coursier.paths.StructureLockTests" tests="2" failures="0" errors="0" skipped="0" time="28.343" timestamp="2026-12-03T00:37:03">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.paths.StructureLockTests" name="File callers keep one owner across queued and late arrivals" time="14.46">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockTests" name="Path callers keep one owner across queued and late arrivals" time="13.883">
+          
+        </testcase>
+      </testsuite><testsuite name="coursier.paths.StructureLockReentryTests" tests="12" failures="0" errors="0" skipped="0" time="5.682" timestamp="2026-12-03T00:37:03">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.paths.StructureLockReentryTests" name="File nested request keeps outer ownership" time="0.292">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path nested request keeps outer ownership" time="0.601">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="File dot alias keeps outer ownership" time="0.55">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path dot alias keeps outer ownership" time="0.845">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="File symbolic folder alias keeps outer ownership" time="1.558">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path symbolic folder alias keeps outer ownership" time="0.586">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="File relative folder alias keeps outer ownership" time="0.186">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path relative folder alias keeps outer ownership" time="0.135">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="File nested callback failure keeps outer ownership" time="0.247">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path nested callback failure keeps outer ownership" time="0.236">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="File to Path nested request keeps outer ownership" time="0.194">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path to File nested request keeps outer ownership" time="0.252">
+          
+        </testcase>
+      </testsuite>
+      </testsuites>

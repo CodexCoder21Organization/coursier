@@ -1,0 +1,7 @@
+Native Mill runtime Java 21.0.13.1, Java 8 compilation target.
+First pushed four cases: 4/4 fail on 191e8d91a4bf8cd1943878fb39c74ca9b06c5b1c, 4/4 pass on 5d0b9234732c932b9dd173ed6ac8bd84f4f1ee74.
+Final committed head 1b42a9ed798cf97c5e7f6a8f078eceff632b8151: 19/19 native paths package pass; production-only actual revert: 12/12 early-entry assertion failures.
+Concurrency: 1/1 red, 1/1 first fixed pass; 16 callers x 128 outer calls across 8 roots; nested success/failure within each outer call.
+Every native XML has one record per testcase and no retry/rerun tags; see attempt-counts.txt.
+Direct Java 8u514: 4/4 reverted early-entry assertion failures; 12/12 fixed scenarios plus 1/1 contention probe pass; exit records, no XML.
+The first expanded red log survives, but its XML was not copied because the capture script was edited in flight. reverted-red-complete.xml is the unchanged-script replacement.

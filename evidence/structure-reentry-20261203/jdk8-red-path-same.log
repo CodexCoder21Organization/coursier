@@ -1,0 +1,7 @@
+Exception in thread "main" java.lang.AssertionError: Expected BLOCKED, got ENTERED_WHILE_OUTER_ACTIVE
+	at coursier.paths.StructureLockReentryProbe.expect(StructureLockReentryProbe.java:111)
+	at coursier.paths.StructureLockReentryProbe.lambda$main$5(StructureLockReentryProbe.java:70)
+	at coursier.paths.CachePath.withStructureLockOnce(CachePath.java:280)
+	at coursier.paths.CachePath.withStructureLock(CachePath.java:235)
+	at coursier.paths.StructureLockReentryProbe.locked(StructureLockReentryProbe.java:97)
+	at coursier.paths.StructureLockReentryProbe.main(StructureLockReentryProbe.java:54)

@@ -1,0 +1,89 @@
+diff --git a/modules/cache/jvm/src/test/java/coursier/paths/StructureLockReentryProbe.java b/modules/cache/jvm/src/test/java/coursier/paths/StructureLockReentryProbe.java
+index 737a599fc..2ef131a9e 100644
+--- a/modules/cache/jvm/src/test/java/coursier/paths/StructureLockReentryProbe.java
++++ b/modules/cache/jvm/src/test/java/coursier/paths/StructureLockReentryProbe.java
+@@ -31,10 +31,20 @@ public final class StructureLockReentryProbe {
+         }
+         String api = args[0];
+         String alias = args[1];
+-        Path root = Files.createTempDirectory("structure-lock-reentry-");
++        Path root = Files.createTempDirectory(Paths.get("").toAbsolutePath(), ".structure-lock-reentry-");
+         ExecutorService reader = Executors.newSingleThreadExecutor();
+         Process child = null;
+         try {
++            final Path requestedRoot;
++            if (alias.equals("symlink")) {
++                requestedRoot = Files.createSymbolicLink(root.resolve("alias"), root);
++            } else if (alias.equals("relative")) {
++                requestedRoot = Paths.get("").toAbsolutePath().relativize(root);
++            } else {
++                requestedRoot = alias.equals("dot") ? root.resolve(".") : root;
++            }
++            final String nestedApi = alias.equals("mixed") ? (api.equals("file") ? "path" : "file") : api;
++            final IOException callbackFailure = new IOException("nested callback failed partway");
+             child = new ProcessBuilder(Paths.get(System.getProperty("java.home"), "bin", "java").toString(),
+                 "-cp", System.getProperty("java.class.path"), StructureLockReentryProbe.class.getName(),
+                 "observer", api, root.toString()).redirectError(ProcessBuilder.Redirect.INHERIT).start();
+@@ -44,14 +54,26 @@ public final class StructureLockReentryProbe {
+                 locked(api, root, () -> {
+                     Exception nestedFailure = null;
+                     try {
+-                        String result = locked(api, alias.equals("dot") ? root.resolve(".") : root, () -> "nested");
++                        String result = locked(nestedApi, requestedRoot, () -> {
++                            if (alias.equals("throw")) {
++                                return locked(nestedApi, root.resolve("."), () -> { throw callbackFailure; });
++                            }
++                            return "nested";
++                        });
+                         expect("nested", result);
+                     } catch (Exception failure) {
+                         nestedFailure = failure;
+                     }
++                    if (nestedFailure == callbackFailure)
++                        expect("recovered", locked(nestedApi, requestedRoot, () -> "recovered"));
+                     send(commands, "CHECK");
+                     expect("BLOCKED", read(reader, output));
+-                    if (nestedFailure != null) throw new AssertionError("Nested request must succeed without releasing outer ownership", nestedFailure);
++                    if (alias.equals("throw")) {
++                        if (nestedFailure != callbackFailure)
++                            throw new AssertionError("The exact nested callback failure must reach its caller", nestedFailure);
++                    } else if (nestedFailure != null) {
++                        throw new AssertionError("Nested request must succeed without releasing outer ownership", nestedFailure);
++                    }
+                     return null;
+                 });
+                 send(commands, "AFTER");
+diff --git a/modules/cache/jvm/src/test/scala/coursier/paths/StructureLockReentryTests.scala b/modules/cache/jvm/src/test/scala/coursier/paths/StructureLockReentryTests.scala
+index 88271874c..4ad5c7f14 100644
+--- a/modules/cache/jvm/src/test/scala/coursier/paths/StructureLockReentryTests.scala
++++ b/modules/cache/jvm/src/test/scala/coursier/paths/StructureLockReentryTests.scala
+@@ -16,5 +16,29 @@ object StructureLockReentryTests extends TestSuite {
+     test("Path dot alias keeps outer ownership") {
+       StructureLockReentryProbe.main(Array("path", "dot"))
+     }
++    test("File symbolic folder alias keeps outer ownership") {
++      StructureLockReentryProbe.main(Array("file", "symlink"))
++    }
++    test("Path symbolic folder alias keeps outer ownership") {
++      StructureLockReentryProbe.main(Array("path", "symlink"))
++    }
++    test("File relative folder alias keeps outer ownership") {
++      StructureLockReentryProbe.main(Array("file", "relative"))
++    }
++    test("Path relative folder alias keeps outer ownership") {
++      StructureLockReentryProbe.main(Array("path", "relative"))
++    }
++    test("File nested callback failure keeps outer ownership") {
++      StructureLockReentryProbe.main(Array("file", "throw"))
++    }
++    test("Path nested callback failure keeps outer ownership") {
++      StructureLockReentryProbe.main(Array("path", "throw"))
++    }
++    test("File to Path nested request keeps outer ownership") {
++      StructureLockReentryProbe.main(Array("file", "mixed"))
++    }
++    test("Path to File nested request keeps outer ownership") {
++      StructureLockReentryProbe.main(Array("path", "mixed"))
++    }
+   }
+ }
