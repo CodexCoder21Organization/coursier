@@ -3,6 +3,7 @@ import xml.etree.ElementTree as ET, collections, json, hashlib
 r=Path('records'); files=sorted(r.glob('green-*.xml')); assert len(files)==10, len(files)
 allcases={}; runrows=[]
 for file in files:
+ row=json.loads(file.with_suffix('.counts.json').read_text()); assert row['exit']==0 and row['tests']==25 and not row['failures'] and not row['retry_records']
  t=ET.parse(file); cases=t.findall('.//testcase'); counts=collections.Counter((c.get('classname'),c.get('name')) for c in cases)
  assert len(cases)==25 and len(counts)==25 and set(counts.values())=={1}
  assert not any(c.find(x) is not None for c in cases for x in ['failure','error','skipped'])

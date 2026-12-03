@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites tests="25" failures="0" errors="0" skipped="0" time="183.275">
+        <testsuite name="coursier.paths.UtilTests" tests="4" failures="0" errors="0" skipped="0" time="0.074" timestamp="2026-12-03T03:38:45">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.paths.UtilTests" name="createDirectories fine with sym links" time="0.013">
+          
+        </testcase><testcase classname="coursier.paths.UtilTests" name="property expansion.simple" time="0.058">
+          
+        </testcase><testcase classname="coursier.paths.UtilTests" name="property expansion.substitution" time="0.001">
+          
+        </testcase><testcase classname="coursier.paths.UtilTests" name="property expansion.optional value" time="0.002">
+          
+        </testcase>
+      </testsuite><testsuite name="coursier.paths.StructureLockContentionTests" tests="1" failures="0" errors="0" skipped="0" time="0.969" timestamp="2026-12-03T03:38:45">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.paths.StructureLockContentionTests" name="Concurrent mixed callers preserve ownership across independent roots" time="0.969">
+          
+        </testcase>
+      </testsuite><testsuite name="coursier.paths.StructureLockCompatibilityTests" tests="6" failures="0" errors="0" skipped="0" time="30.133" timestamp="2026-12-03T03:38:45">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Older relocated caller waits for the current callback" time="5.052">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Current caller waits for the older relocated callback" time="5.013">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Older relocated dot-alias caller waits for the current callback" time="5.003">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Current dot-alias caller waits for the older relocated callback" time="5.004">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Older relocated relative caller waits for the current callback" time="5.003">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Current relative caller waits for the older relocated callback" time="5.058">
+          
+        </testcase>
+      </testsuite><testsuite name="coursier.paths.StructureLockTests" tests="2" failures="0" errors="0" skipped="0" time="21.862" timestamp="2026-12-03T03:38:45">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.paths.StructureLockTests" name="File callers keep one owner across queued and late arrivals" time="11.349">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockTests" name="Path callers keep one owner across queued and late arrivals" time="10.513">
+          
+        </testcase>
+      </testsuite><testsuite name="coursier.paths.StructureLockReentryTests" tests="12" failures="0" errors="0" skipped="0" time="130.237" timestamp="2026-12-03T03:38:45">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.paths.StructureLockReentryTests" name="File nested request keeps outer ownership" time="7.599">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path nested request keeps outer ownership" time="6.091">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="File dot alias keeps outer ownership" time="5.22">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path dot alias keeps outer ownership" time="7.672">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="File symbolic folder alias keeps outer ownership" time="12.769">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path symbolic folder alias keeps outer ownership" time="17.299">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="File relative folder alias keeps outer ownership" time="21.995">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path relative folder alias keeps outer ownership" time="15.317">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="File nested callback failure keeps outer ownership" time="11.355">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path nested callback failure keeps outer ownership" time="7.668">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="File to Path nested request keeps outer ownership" time="8.967">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockReentryTests" name="Path to File nested request keeps outer ownership" time="8.285">
+          
+        </testcase>
+      </testsuite>
+      </testsuites>

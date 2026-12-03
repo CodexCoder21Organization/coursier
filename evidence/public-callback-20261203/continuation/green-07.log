@@ -1,0 +1,48 @@
+======================== cache.jvm[2.13.16].test.testOnly coursier.paths.* =======================
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated caller waits for the current callback [2m5052ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current caller waits for the older relocated callback [2m5013ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated dot-alias caller waits for the current callback [2m5003ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current dot-alias caller waits for the older relocated callback [2m5004ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated relative caller waits for the current callback [2m5003ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current relative caller waits for the older relocated callback [2m5058ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockContentionTests.Concurrent mixed callers preserve ownership across independent roots [2m969ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File nested request keeps outer ownership [2m7599ms[0m  
+[306/306] ================= cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 60s
+[306] cache.jvm[2.13.16].test.testOnly 45s 2/5 completed.
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path nested request keeps outer ownership [2m6091ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File dot alias keeps outer ownership [2m5220ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path dot alias keeps outer ownership [2m7672ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File symbolic folder alias keeps outer ownership [2m12769ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path symbolic folder alias keeps outer ownership [2m17299ms[0m  
+[306/306] ================ cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 120s
+[306] cache.jvm[2.13.16].test.testOnly 106s 2/5 completed.
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File relative folder alias keeps outer ownership [2m21995ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path relative folder alias keeps outer ownership [2m15317ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File nested callback failure keeps outer ownership [2m11355ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path nested callback failure keeps outer ownership [2m7668ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File to Path nested request keeps outer ownership [2m8967ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path to File nested request keeps outer ownership [2m8285ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] file A owns callback
+[306/306] ================ cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 180s
+[306] cache.jvm[2.13.16].test.testOnly 166s 3/5 completed.
+[306] file owner returned; next callback owns lock
+[306] file owner returned; next callback owns lock
+[306] PASS file
+[306] [32m+[39m coursier.paths.StructureLockTests.File callers keep one owner across queued and late arrivals [2m11349ms[0m  
+[306] path A owns callback
+[306] path owner returned; next callback owns lock
+[306] path owner returned; next callback owns lock
+[306] PASS path
+[306] [32m+[39m coursier.paths.StructureLockTests.Path callers keep one owner across queued and late arrivals [2m10513ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.UtilTests.createDirectories fine with sym links [2m13ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.simple [2m58ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.substitution [2m1ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.optional value [2m2ms[0m  
+[306] Tests: 25, Passed: 25, Failed: 0
+[306/306] ================ cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 201s
