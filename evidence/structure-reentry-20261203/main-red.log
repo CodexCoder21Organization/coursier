@@ -1,0 +1,69 @@
+=============== cache.jvm[2.13.16].test.testOnly...paths.StructureLockReentryTests ===============
+[271/306] paths.compile
+[271] [info] compiling 1 Java source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-3/workspace/coursier/out/paths/compile.dest/classes ...
+[271] [warn] source value 8 is obsolete and will be removed in a future release
+[271] [warn] target value 8 is obsolete and will be removed in a future release
+[271] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[271] [info] done compiling
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] [31mX[39m coursier.paths.StructureLockReentryTests.File nested request keeps outer ownership [2m386ms[0m 
+[306]   [91m[4mjava.lang.AssertionError[39m[24m: Expected BLOCKED, got ENTERED_WHILE_OUTER_ACTIVE
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mexpect[39m([91mStructureLockReentryProbe.java[39m:[91m89[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlambda$main$3[39m([91mStructureLockReentryProbe.java[39m:[91m53[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m208[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m163[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlocked[39m([91mStructureLockReentryProbe.java[39m:[91m75[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mmain[39m([91mStructureLockReentryProbe.java[39m:[91m44[39m)
+[306]     [31mcoursier.paths.StructureLockReentryTests$.[91m$anonfun$tests$2[39m([91mStructureLockReentryTests.scala[39m:[91m8[39m)
+[306] Exception in thread "main" java.nio.file.NoSuchFileException: /tmp/structure-lock-reentry-16853199850754392024/.structure.lock
+[306] 	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)
+[306] 	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
+[306] 	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)
+[306] 	at java.base/sun.nio.fs.UnixFileSystemProvider.newFileChannel(UnixFileSystemProvider.java:224)
+[306] 	at java.base/java.nio.channels.FileChannel.open(FileChannel.java:309)
+[306] 	at java.base/java.nio.channels.FileChannel.open(FileChannel.java:369)
+[306] 	at coursier.paths.StructureLockReentryProbe.main(StructureLockReentryProbe.java:21)
+[306] [31mX[39m coursier.paths.StructureLockReentryTests.Path nested request keeps outer ownership [2m532ms[0m 
+[306]   [91m[4mjava.lang.AssertionError[39m[24m: Expected BLOCKED, got null
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mexpect[39m([91mStructureLockReentryProbe.java[39m:[91m89[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlambda$main$3[39m([91mStructureLockReentryProbe.java[39m:[91m53[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m281[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m235[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlocked[39m([91mStructureLockReentryProbe.java[39m:[91m75[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mmain[39m([91mStructureLockReentryProbe.java[39m:[91m44[39m)
+[306]     [31mcoursier.paths.StructureLockReentryTests$.[91m$anonfun$tests$3[39m([91mStructureLockReentryTests.scala[39m:[91m11[39m)
+[306] [31mX[39m coursier.paths.StructureLockReentryTests.File dot alias keeps outer ownership [2m788ms[0m 
+[306]   [91m[4mjava.lang.AssertionError[39m[24m: Expected BLOCKED, got ENTERED_WHILE_OUTER_ACTIVE
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mexpect[39m([91mStructureLockReentryProbe.java[39m:[91m89[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlambda$main$3[39m([91mStructureLockReentryProbe.java[39m:[91m53[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m208[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m163[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlocked[39m([91mStructureLockReentryProbe.java[39m:[91m75[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mmain[39m([91mStructureLockReentryProbe.java[39m:[91m44[39m)
+[306]     [31mcoursier.paths.StructureLockReentryTests$.[91m$anonfun$tests$4[39m([91mStructureLockReentryTests.scala[39m:[91m14[39m)
+[306] Exception in thread "main" java.nio.file.NoSuchFileException: /tmp/structure-lock-reentry-2716692519294794701/.structure.lock
+[306] 	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)
+[306] 	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
+[306] 	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)
+[306] 	at java.base/sun.nio.fs.UnixFileSystemProvider.newFileChannel(UnixFileSystemProvider.java:224)
+[306] 	at java.base/java.nio.channels.FileChannel.open(FileChannel.java:309)
+[306] 	at java.base/java.nio.channels.FileChannel.open(FileChannel.java:369)
+[306] 	at coursier.paths.StructureLockReentryProbe.main(StructureLockReentryProbe.java:21)
+[306] [31mX[39m coursier.paths.StructureLockReentryTests.Path dot alias keeps outer ownership [2m379ms[0m 
+[306]   [91m[4mjava.lang.AssertionError[39m[24m: Expected BLOCKED, got null
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mexpect[39m([91mStructureLockReentryProbe.java[39m:[91m89[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlambda$main$3[39m([91mStructureLockReentryProbe.java[39m:[91m53[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLockOnce[39m([91mCachePath.java[39m:[91m281[39m)
+[306]     [31mcoursier.paths.CachePath.[91mwithStructureLock[39m([91mCachePath.java[39m:[91m235[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mlocked[39m([91mStructureLockReentryProbe.java[39m:[91m75[39m)
+[306]     [31mcoursier.paths.StructureLockReentryProbe.[91mmain[39m([91mStructureLockReentryProbe.java[39m:[91m44[39m)
+[306]     [31mcoursier.paths.StructureLockReentryTests$.[91m$anonfun$tests$5[39m([91mStructureLockReentryTests.scala[39m:[91m17[39m)
+[306] Tests: 4, Passed: 0, Failed: 4
+[306/306, 1 failed] =============== cache.jvm[2.13.16].t...ureLockReentryTests =============== 24s
+1 tasks failed
+cache.jvm[2.13.16].test.testOnly 4 tests failed: 
+  coursier.paths.StructureLockReentryTests coursier.paths.StructureLockReentryTests.File nested request keeps outer ownership
+  coursier.paths.StructureLockReentryTests coursier.paths.StructureLockReentryTests.Path nested request keeps outer ownership
+  coursier.paths.StructureLockReentryTests coursier.paths.StructureLockReentryTests.File dot alias keeps outer ownership
+  coursier.paths.StructureLockReentryTests coursier.paths.StructureLockReentryTests.Path dot alias keeps outer ownership
