@@ -9,15 +9,17 @@ import java.util.concurrent.*;
 public final class StructureLockCompatibilityProbe {
     public static void main(String[] args) throws Exception {
         Path root = Files.createTempDirectory("structure-lock-versions-").toRealPath();
+        Path requested = args.length < 2 ? root : args[1].equals("dot") ? root.resolve(".")
+            : Paths.get("").toAbsolutePath().relativize(root);
         ExecutorService caller = Executors.newSingleThreadExecutor();
         boolean legacyOwner = args[0].equals("legacy-owner");
         try {
             CountDownLatch requesting = new CountDownLatch(1);
             Future<?>[] waiter = new Future<?>[1];
-            String ownerResult = locked(legacyOwner, root, () -> {
+            String ownerResult = locked(legacyOwner, requested, () -> {
                 waiter[0] = caller.submit(() -> {
                     requesting.countDown();
-                    return locked(!legacyOwner, root, () -> "waiting callback finished");
+                    return locked(!legacyOwner, requested, () -> "waiting callback finished");
                 });
                 if (!requesting.await(20, TimeUnit.SECONDS))
                     throw new AssertionError("The other version did not start its request");

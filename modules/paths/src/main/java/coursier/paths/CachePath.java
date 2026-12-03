@@ -190,16 +190,28 @@ public class CachePath {
         });
 
         try {
-            synchronized (state.monitor) {
-                // The owner monitor is held only after the OS lock is acquired. It also lets
-                // a nested request through another shaded copy reuse this thread's ownership.
-                if (state.depth > 0 || Thread.holdsLock(state.ownerMonitor))
+            // Nested calls already own the canonical monitor and OS handle. In particular,
+            // do not wait for an alias monitor held by a caller queued behind this callback.
+            if (Thread.holdsLock(state.ownerMonitor)) {
+                synchronized (state.monitor) {
                     return callWithStructureLock(state, callable);
+                }
+            }
 
-                try (FileChannel channel = openStructureLockChannel(lockFile)) {
-                    try (FileLock lock = acquireStructureLock(channel)) {
-                        synchronized (state.ownerMonitor) {
-                            return callWithStructureLock(state, callable);
+            // Keep the original folder-path key: older relocated versions use this exact
+            // monitor too. Canonical state below still coordinates aliases in current copies.
+            synchronized (("coursier-jvm-lock-" + cache.toString()).intern()) {
+                synchronized (state.monitor) {
+                    // The owner monitor is held only after the OS lock is acquired. It also lets
+                    // a nested request through another shaded copy reuse this thread's ownership.
+                    if (state.depth > 0 || Thread.holdsLock(state.ownerMonitor))
+                        return callWithStructureLock(state, callable);
+
+                    try (FileChannel channel = openStructureLockChannel(lockFile)) {
+                        try (FileLock lock = acquireStructureLock(channel)) {
+                            synchronized (state.ownerMonitor) {
+                                return callWithStructureLock(state, callable);
+                            }
                         }
                     }
                 }
