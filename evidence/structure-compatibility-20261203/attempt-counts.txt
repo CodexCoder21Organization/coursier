@@ -1,0 +1,85 @@
+compatibility-expanded-main-control.xml {'tests': '6', 'failures': '0', 'errors': '0', 'skipped': '0', 'time': '30.06'}
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated dot-alias caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current dot-alias caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated relative caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current relative caller waits for the older relocated callback
+
+compatibility-expanded-red.xml {'tests': '6', 'failures': '6', 'errors': '0', 'skipped': '0', 'time': '1.123'}
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated dot-alias caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current dot-alias caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated relative caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current relative caller waits for the older relocated callback
+
+compatibility-main-control.xml {'tests': '2', 'failures': '0', 'errors': '0', 'skipped': '0', 'time': '10.053'}
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current caller waits for the older relocated callback
+
+compatibility-red.xml {'tests': '2', 'failures': '2', 'errors': '0', 'skipped': '0', 'time': '0.567'}
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current caller waits for the older relocated callback
+
+compatibility-reverted-red.xml {'tests': '6', 'failures': '6', 'errors': '0', 'skipped': '0', 'time': '1.147'}
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated dot-alias caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current dot-alias caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated relative caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current relative caller waits for the older relocated callback
+
+package-final-green.xml {'tests': '25', 'failures': '0', 'errors': '0', 'skipped': '0', 'time': '57.941'}
+1 execution: coursier.paths.UtilTests.createDirectories fine with sym links
+1 execution: coursier.paths.UtilTests.property expansion.simple
+1 execution: coursier.paths.UtilTests.property expansion.substitution
+1 execution: coursier.paths.UtilTests.property expansion.optional value
+1 execution: coursier.paths.StructureLockContentionTests.Concurrent mixed callers preserve ownership across independent roots
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated dot-alias caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current dot-alias caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated relative caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current relative caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockTests.File callers keep one owner across queued and late arrivals
+1 execution: coursier.paths.StructureLockTests.Path callers keep one owner across queued and late arrivals
+1 execution: coursier.paths.StructureLockReentryTests.File nested request keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path nested request keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.File dot alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path dot alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.File symbolic folder alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path symbolic folder alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.File relative folder alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path relative folder alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.File nested callback failure keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path nested callback failure keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.File to Path nested request keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path to File nested request keeps outer ownership
+
+package-first-green.xml {'tests': '25', 'failures': '0', 'errors': '0', 'skipped': '0', 'time': '55.126'}
+1 execution: coursier.paths.UtilTests.createDirectories fine with sym links
+1 execution: coursier.paths.UtilTests.property expansion.simple
+1 execution: coursier.paths.UtilTests.property expansion.substitution
+1 execution: coursier.paths.UtilTests.property expansion.optional value
+1 execution: coursier.paths.StructureLockContentionTests.Concurrent mixed callers preserve ownership across independent roots
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated dot-alias caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current dot-alias caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Older relocated relative caller waits for the current callback
+1 execution: coursier.paths.StructureLockCompatibilityTests.Current relative caller waits for the older relocated callback
+1 execution: coursier.paths.StructureLockTests.File callers keep one owner across queued and late arrivals
+1 execution: coursier.paths.StructureLockTests.Path callers keep one owner across queued and late arrivals
+1 execution: coursier.paths.StructureLockReentryTests.File nested request keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path nested request keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.File dot alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path dot alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.File symbolic folder alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path symbolic folder alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.File relative folder alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path relative folder alias keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.File nested callback failure keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path nested callback failure keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.File to Path nested request keeps outer ownership
+1 execution: coursier.paths.StructureLockReentryTests.Path to File nested request keeps outer ownership

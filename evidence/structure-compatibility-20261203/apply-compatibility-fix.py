@@ -35,4 +35,4 @@ s=s.replace(old,new,1)
 a=s.index('            synchronized (state.monitor) {',s.index('// Keep the original folder-path key'))
 b=s.index('\n            }\n        } finally {',a)
 s=s[:a]+'\n'.join('    '+line for line in s[a:b].split('\n'))+s[b:]
-p.write_text(s)
+p.write_text('\n'.join(line.rstrip() for line in s.splitlines())+'\n')

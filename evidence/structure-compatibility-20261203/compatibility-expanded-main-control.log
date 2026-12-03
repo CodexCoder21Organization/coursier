@@ -1,0 +1,17 @@
+=============== cache.jvm[2.13.16].test.testOnly...StructureLockCompatibilityTests ===============
+[248/306] paths.compile
+[248] [info] compiling 1 Java source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-4/workspace/coursier/out/paths/compile.dest/classes ...
+[248] [warn] source value 8 is obsolete and will be removed in a future release
+[248] [warn] target value 8 is obsolete and will be removed in a future release
+[248] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[248] [info] done compiling
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated caller waits for the current callback [2m5040ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current caller waits for the older relocated callback [2m5004ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated dot-alias caller waits for the current callback [2m5007ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current dot-alias caller waits for the older relocated callback [2m5002ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated relative caller waits for the current callback [2m5005ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current relative caller waits for the older relocated callback [2m5002ms[0m  
+[306] Tests: 6, Passed: 6, Failed: 0
+[306/306] =============== cache.jvm[2.13.16].test.t...reLockCompatibilityTests =============== 48s

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites tests="6" failures="0" errors="0" skipped="0" time="30.06">
+        <testsuite name="coursier.paths.StructureLockCompatibilityTests" tests="6" failures="0" errors="0" skipped="0" time="30.06" timestamp="2026-12-03T01:58:21">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Older relocated caller waits for the current callback" time="5.04">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Current caller waits for the older relocated callback" time="5.004">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Older relocated dot-alias caller waits for the current callback" time="5.007">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Current dot-alias caller waits for the older relocated callback" time="5.002">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Older relocated relative caller waits for the current callback" time="5.005">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Current relative caller waits for the older relocated callback" time="5.002">
+          
+        </testcase>
+      </testsuite>
+      </testsuites>

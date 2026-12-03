@@ -1,0 +1,9 @@
+compatibility-expanded-main-control exit 0 reports [PosixPath('/tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-4/workspace/coursier/out/cache/jvm/2.13.16/test/testOnly.dest/test-report.xml')]
+modules/paths/src/main/java/coursier/paths/CachePath.java:209: trailing whitespace.
++    
+Traceback (most recent call last):
+  File "/tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-4/records/native-controls.py", line 25, in <module>
+    subprocess.run(['git','diff','--check'],cwd=repo,check=True)
+  File "/usr/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'diff', '--check']' returned non-zero exit status 2.
