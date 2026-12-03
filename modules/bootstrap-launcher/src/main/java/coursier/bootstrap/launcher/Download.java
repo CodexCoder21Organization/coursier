@@ -4,6 +4,7 @@ import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.io.OutputStream;
 import java.net.HttpURLConnection;
 import java.net.MalformedURLException;
 import java.net.URL;
@@ -93,44 +94,79 @@ class Download {
         }
     }
 
+    private static int timeoutMillis(String property, String jdkProperty, int defaultValue) {
+        String value = System.getProperty(property);
+        if (value != null) {
+            try {
+                int parsed = Integer.decode(value);
+                if (parsed > 0)
+                    return parsed;
+            } catch (NumberFormatException ex) {
+                throw new IllegalArgumentException(property + " must be positive integer milliseconds, but was '" + value + "'", ex);
+            }
+            throw new IllegalArgumentException(property + " must be positive integer milliseconds, but was '" + value + "'");
+        }
+        Integer existing = Integer.getInteger(jdkProperty);
+        return existing != null && existing > 0 ? existing : defaultValue;
+    }
+
     private void doDownload(URL url, File tmpDest, File dest) throws IOException {
         URLConnection conn = url.openConnection();
-        if (conn instanceof HttpURLConnection) {
-            final Optional<String> userInfoOpt = Optional.ofNullable(url.getUserInfo());
-            final Optional<String> userInfoUserOpt = userInfoOpt.map(userInfo -> userInfo.split(":", 2)[0]);
-            final Optional<DirectCredentials> directCredentialsOpt = directCredentials.stream()
-                .filter(DirectCredentials::isMatchHost)
-                .filter(credentials -> credentials.getUsernameOpt().isPresent() && (!userInfoUserOpt.isPresent() || credentials.getUsernameOpt().get().equals(userInfoUserOpt.get())))
-                .filter(credentials -> credentials.getPasswordOpt().isPresent())
-                .filter(credentials -> ("http".equals(url.getProtocol()) && !credentials.isHttpsOnly()) || "https".equals(url.getProtocol()))
-                .filter(credentials -> credentials.getHost().equals(url.getHost()))
-                .findFirst();
-            final Optional<String> userOpt = userInfoUserOpt.map(Optional::of).orElse(directCredentialsOpt.flatMap(credentials -> credentials.getUsernameOpt())); // Java 9: .or(() -> directCredentialsOpt.flatMap(credentials -> credentials.getUsername()));
-            final Optional<String> basicAuthOpt = userOpt.flatMap(user ->
-                userInfoOpt
-                    .map(userInfo -> userInfo.split(":", 2))
-                    .flatMap(userInfo -> (userInfo.length == 2) ? Optional.of(userInfo[1]) : Optional.empty())
-                    .map(Optional::of).orElse(directCredentialsOpt.flatMap(credentials -> credentials.getPasswordOpt().map(password -> password.getValue()))) // Java 9: .or(() -> directCredentialsOpt.flatMap(credentials -> credentials.getPasswordOpt().map(password -> password.getValue())))
-                    .map(password -> Base64.getEncoder().encodeToString((user + ":" + password).getBytes(StandardCharsets.UTF_8)))
-            );
-            basicAuthOpt.ifPresent(basicAuth -> ((HttpURLConnection)conn).setRequestProperty("Authorization", "Basic " + basicAuth));
+        long size = -1L;
+        long received = 0L;
+        try {
+            conn.setConnectTimeout(timeoutMillis("coursier.bootstrap.connectTimeout", "sun.net.client.defaultConnectTimeout", 15000));
+            conn.setReadTimeout(timeoutMillis("coursier.bootstrap.readTimeout", "sun.net.client.defaultReadTimeout", 60000));
+            if (conn instanceof HttpURLConnection) {
+                final Optional<String> userInfoOpt = Optional.ofNullable(url.getUserInfo());
+                final Optional<String> userInfoUserOpt = userInfoOpt.map(userInfo -> userInfo.split(":", 2)[0]);
+                final Optional<DirectCredentials> directCredentialsOpt = directCredentials.stream()
+                    .filter(DirectCredentials::isMatchHost)
+                    .filter(credentials -> credentials.getUsernameOpt().isPresent() && (!userInfoUserOpt.isPresent() || credentials.getUsernameOpt().get().equals(userInfoUserOpt.get())))
+                    .filter(credentials -> credentials.getPasswordOpt().isPresent())
+                    .filter(credentials -> ("http".equals(url.getProtocol()) && !credentials.isHttpsOnly()) || "https".equals(url.getProtocol()))
+                    .filter(credentials -> credentials.getHost().equals(url.getHost()))
+                    .findFirst();
+                final Optional<String> userOpt = userInfoUserOpt.map(Optional::of).orElse(directCredentialsOpt.flatMap(credentials -> credentials.getUsernameOpt())); // Java 9: .or(() -> directCredentialsOpt.flatMap(credentials -> credentials.getUsername()));
+                final Optional<String> basicAuthOpt = userOpt.flatMap(user ->
+                    userInfoOpt
+                        .map(userInfo -> userInfo.split(":", 2))
+                        .flatMap(userInfo -> (userInfo.length == 2) ? Optional.of(userInfo[1]) : Optional.empty())
+                        .map(Optional::of).orElse(directCredentialsOpt.flatMap(credentials -> credentials.getPasswordOpt().map(password -> password.getValue()))) // Java 9: .or(() -> directCredentialsOpt.flatMap(credentials -> credentials.getPasswordOpt().map(password -> password.getValue())))
+                        .map(password -> Base64.getEncoder().encodeToString((user + ":" + password).getBytes(StandardCharsets.UTF_8)))
+                );
+                basicAuthOpt.ifPresent(basicAuth -> ((HttpURLConnection)conn).setRequestProperty("Authorization", "Basic " + basicAuth));
+            }
+            long lastModified = conn.getLastModified();
+            size = conn.getContentLengthLong();
+            try (InputStream input = conn.getInputStream();
+                 OutputStream output = Files.newOutputStream(tmpDest.toPath())) {
+                byte[] buffer = new byte[16384];
+                int count;
+                while ((count = input.read(buffer)) != -1) {
+                    output.write(buffer, 0, count);
+                    received += count;
+                }
+            }
+            // Seems java.net.HttpURLConnection doesn't always throw if the connection gets
+            // abruptly closed during transfer, hence this extra check.
+            if (size >= 0 && received != size)
+                throw new IOException("Incomplete response body");
+            tmpDest.setLastModified(lastModified);
+            Files.move(tmpDest.toPath(), dest.toPath(), StandardCopyOption.ATOMIC_MOVE);
+        } catch (IOException ex) {
+            IOException failure = new IOException("Error downloading " + url + " (expected " +
+                    (size < 0 ? "unknown" : Long.toString(size)) + " B, got " + received + " B): " + ex.getMessage(), ex);
+            try {
+                Files.deleteIfExists(tmpDest.toPath());
+            } catch (IOException cleanup) {
+                failure.addSuppressed(cleanup);
+            }
+            throw failure;
+        } finally {
+            if (conn instanceof HttpURLConnection)
+                ((HttpURLConnection) conn).disconnect();
         }
-        long lastModified = conn.getLastModified();
-        int size = conn.getContentLength();
-        InputStream s = conn.getInputStream();
-        byte[] b = Util.readFullySync(s);
-        // Seems java.net.HttpURLConnection doesn't always throw if the connection gets
-        // abruptly closed during transfer, hence this extra check.
-        if (size >= 0 && b.length != size) {
-            throw new RuntimeException(
-                    "Error downloading " + url + " " +
-                            "(expected " + size + " B, got " + b.length + " B), " +
-                            "try again");
-        }
-        tmpDest.deleteOnExit();
-        Util.writeBytesToFile(tmpDest, b);
-        tmpDest.setLastModified(lastModified);
-        Files.move(tmpDest.toPath(), dest.toPath(), StandardCopyOption.ATOMIC_MOVE);
     }
 
     private List<URL> getLocalURLs(List<URL> urls, ExecutorService pool) throws MalformedURLException {
@@ -212,7 +248,7 @@ class Download {
                                 throw e;
                         }
                     } catch (Exception e) {
-                        System.err.println("Error while downloading " + url + ": " + e.getMessage() + ", ignoring it");
+                        System.err.println("Error while downloading " + url + ": " + e.getMessage());
                         throw e;
                     }
                 }
