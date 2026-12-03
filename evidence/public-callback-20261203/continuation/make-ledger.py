@@ -16,4 +16,4 @@ for row in runrows:text+=f"| {row['file']} | 25 | 25 | 0/0/0 |\n"
 text+='\n| Suite | Case | Passing native attempts |\n|---|---|---:|\n'
 for (suite,case),n in sorted(allcases.items()):text+=f'| {suite} | {case} | {n}/10 |\n'
 text+='\nPrior `red-01.xml` uses the identical helper and reverted nested correction, and records 12/12 failures on callback order. `provenance.json` compares both production inputs against git commits and the helper against that recorded input. Only one reverted execution is claimed, followed by the ten corrected full-package executions requested by the continuation. No additional nine-run red series or independent code review is claimed.\n'
-(r/'first-attempt-ledger.md').write_text(text); (r/'first-attempt-ledger.json').write_text(json.dumps(runrows,indent=2)); print('250/250 first-attempt passes; each case 10/10')
+(r/'first-attempt-ledger.md').write_text(text); (r/'first-attempt-ledger.json').write_text(json.dumps(runrows,indent=2)); (r/'ten-runs.json').write_text(json.dumps(runrows,indent=2)); print('250/250 first-attempt passes; each case 10/10')
