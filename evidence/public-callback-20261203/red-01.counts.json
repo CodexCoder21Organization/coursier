@@ -1,0 +1,81 @@
+{
+  "name": "red-01",
+  "exit": 1,
+  "tests": 12,
+  "failed": 12,
+  "skipped": 0,
+  "cases": [
+    {
+      "name": "File nested request keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "3.689"
+    },
+    {
+      "name": "Path nested request keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "4.007"
+    },
+    {
+      "name": "File dot alias keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "3.345"
+    },
+    {
+      "name": "Path dot alias keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "3.587"
+    },
+    {
+      "name": "File symbolic folder alias keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "3.006"
+    },
+    {
+      "name": "Path symbolic folder alias keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "2.194"
+    },
+    {
+      "name": "File relative folder alias keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "1.772"
+    },
+    {
+      "name": "Path relative folder alias keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "5.083"
+    },
+    {
+      "name": "File nested callback failure keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "2.747"
+    },
+    {
+      "name": "Path nested callback failure keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "2.409"
+    },
+    {
+      "name": "File to Path nested request keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "3.346"
+    },
+    {
+      "name": "Path to File nested request keeps outer ownership",
+      "attempts": 1,
+      "failed": true,
+      "seconds": "2.683"
+    }
+  ]
+}
