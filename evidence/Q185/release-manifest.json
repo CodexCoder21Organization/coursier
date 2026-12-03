@@ -1,0 +1,2963 @@
+[
+  {
+    "artifact": "cache-util",
+    "dependencies": [],
+    "files": [
+      {
+        "path": "io/get-coursier/cache-util/2.1.33/cache-util-2.1.33-javadoc.jar",
+        "sha256": "bac7a7cba2927d301ddab749e929ae787f3b2459d5802f00adfc31e85c89cfd4",
+        "size": 92154
+      },
+      {
+        "path": "io/get-coursier/cache-util/2.1.33/cache-util-2.1.33-sources.jar",
+        "sha256": "bb5623b9e327504b9369453b7f0a95de48661e3372c6bdb4cc6ed8778e0ea683",
+        "size": 1494
+      },
+      {
+        "path": "io/get-coursier/cache-util/2.1.33/cache-util-2.1.33.jar",
+        "sha256": "c84d9d420e4eecf91f3651f1b68619ff72e3573a193a6c12d7d64fc7d593da1c",
+        "size": 1894
+      },
+      {
+        "path": "io/get-coursier/cache-util/2.1.33/cache-util-2.1.33.pom",
+        "sha256": "89a3e88bdc37f4c6da9c2c07424f2aa871be14537d6c233f94ffa8ab0ccb2e2f",
+        "size": 1279
+      }
+    ]
+  },
+  {
+    "artifact": "cli-tests_3",
+    "dependencies": [
+      {
+        "groupId": "com.github.alexarchambault",
+        "artifactId": "case-app_3",
+        "version": "2.1.0",
+        "scope": null
+      },
+      {
+        "groupId": "com.spotify",
+        "artifactId": "docker-client",
+        "version": "8.16.0",
+        "scope": null
+      },
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "os-lib_3",
+        "version": "0.11.5",
+        "scope": null
+      },
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "pprint_3",
+        "version": "0.9.0",
+        "scope": null
+      },
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "ujson_3",
+        "version": "4.2.1",
+        "scope": null
+      },
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "utest_3",
+        "version": "0.9.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala3-library_3",
+        "version": "3.3.6",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_3",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/cli-tests_3/2.1.33/cli-tests_3-2.1.33-javadoc.jar",
+        "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+        "size": 22
+      },
+      {
+        "path": "io/get-coursier/cli-tests_3/2.1.33/cli-tests_3-2.1.33-sources.jar",
+        "sha256": "330c5d3cae2185180e2513000485b25aeb1a4f8006d0473cce3e291af6da956f",
+        "size": 29457
+      },
+      {
+        "path": "io/get-coursier/cli-tests_3/2.1.33/cli-tests_3-2.1.33.jar",
+        "sha256": "f86c5f494deedbca87b2016404c579ddcf38786592ec3a9fdcdabefc352482bc",
+        "size": 271693
+      },
+      {
+        "path": "io/get-coursier/cli-tests_3/2.1.33/cli-tests_3-2.1.33.pom",
+        "sha256": "57f023ad7b37abaa779ab2b5ddf2daad7548d4ea7b43d00aeabbcb5d5b6dde9d",
+        "size": 2926
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-archive-cache_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.codehaus.plexus",
+        "artifactId": "plexus-archiver",
+        "version": "4.10.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.codehaus.plexus",
+        "artifactId": "plexus-container-default",
+        "version": "2.1.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.apache.tika",
+        "artifactId": "tika-core",
+        "version": "3.2.2",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.luben",
+        "artifactId": "zstd-jni",
+        "version": "1.5.7-4",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-cache_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-archive-cache_2.12/2.1.33/coursier-archive-cache_2.12-2.1.33-javadoc.jar",
+        "sha256": "325bb1c936ff9f78a3323ad8049d93d906070ce728034acf3227f3973147f862",
+        "size": 1202710
+      },
+      {
+        "path": "io/get-coursier/coursier-archive-cache_2.12/2.1.33/coursier-archive-cache_2.12-2.1.33-sources.jar",
+        "sha256": "dd28f42649e488061111359d436b25168b53841fd0b6aef5a4ad148026383018",
+        "size": 8042
+      },
+      {
+        "path": "io/get-coursier/coursier-archive-cache_2.12/2.1.33/coursier-archive-cache_2.12-2.1.33.jar",
+        "sha256": "1cf0465545374f7fee284c5b702c53ffc3e446596d47be333ed56a10c973d2ef",
+        "size": 55693
+      },
+      {
+        "path": "io/get-coursier/coursier-archive-cache_2.12/2.1.33/coursier-archive-cache_2.12-2.1.33.pom",
+        "sha256": "6fbf3c4949f19d01a154aa3f0a7565dd43db745e3af46d18df4937b30f042382",
+        "size": 2851
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-archive-cache_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.codehaus.plexus",
+        "artifactId": "plexus-archiver",
+        "version": "4.10.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.codehaus.plexus",
+        "artifactId": "plexus-container-default",
+        "version": "2.1.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.apache.tika",
+        "artifactId": "tika-core",
+        "version": "3.2.2",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.luben",
+        "artifactId": "zstd-jni",
+        "version": "1.5.7-4",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-cache_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-archive-cache_2.13/2.1.33/coursier-archive-cache_2.13-2.1.33-javadoc.jar",
+        "sha256": "3bb7583e6bfef94cb4dd8e471c612ebebdbf742f66d86206c1ff9270d55ec444",
+        "size": 1194950
+      },
+      {
+        "path": "io/get-coursier/coursier-archive-cache_2.13/2.1.33/coursier-archive-cache_2.13-2.1.33-sources.jar",
+        "sha256": "85329f80c6e14712b16d733095efa2c84ef4ad4286d722566d24d9b9572f53a2",
+        "size": 8041
+      },
+      {
+        "path": "io/get-coursier/coursier-archive-cache_2.13/2.1.33/coursier-archive-cache_2.13-2.1.33.jar",
+        "sha256": "4d24a40f810af2b502e094504cb2eae01d37cab64eebc958264c9214ce18463c",
+        "size": 56589
+      },
+      {
+        "path": "io/get-coursier/coursier-archive-cache_2.13/2.1.33/coursier-archive-cache_2.13-2.1.33.pom",
+        "sha256": "92fab9f8cf6e99a893f2ca2c4a90c05dd4da903e82b74864ea4f2f6bc7a9df20",
+        "size": 2851
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-cache_2.12",
+    "dependencies": [
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-core_2.12",
+        "version": "2.13.5",
+        "scope": null
+      },
+      {
+        "groupId": "org.virtuslab.scala-cli",
+        "artifactId": "config_2.12",
+        "version": "1.1.3",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault.windows-ansi",
+        "artifactId": "windows-ansi",
+        "version": "0.0.6",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.12",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "org.graalvm.nativeimage",
+        "artifactId": "svm",
+        "version": "21.3.15",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "cache-util",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-paths",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-util_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-cache_2.12/2.1.33/coursier-cache_2.12-2.1.33-javadoc.jar",
+        "sha256": "74c5fd1e533f639d96cdd7babab16ee79d765c5bfab7962a6b030ce53e7ed506",
+        "size": 1649988
+      },
+      {
+        "path": "io/get-coursier/coursier-cache_2.12/2.1.33/coursier-cache_2.12-2.1.33-sources.jar",
+        "sha256": "4772001e8643723162ee73ad2a8478c4545b8d752abb542b010bd028104b7f8b",
+        "size": 63063
+      },
+      {
+        "path": "io/get-coursier/coursier-cache_2.12/2.1.33/coursier-cache_2.12-2.1.33.jar",
+        "sha256": "a691d857b385d61692bc040924701e4ae2d41e152cd414cf25cdab4b2d65560b",
+        "size": 468546
+      },
+      {
+        "path": "io/get-coursier/coursier-cache_2.12/2.1.33/coursier-cache_2.12-2.1.33.pom",
+        "sha256": "be53b477dc81cfaf07970af0b8f816b08e0ad61f9f3be4dfa7b92e852eb2d2d7",
+        "size": 3310
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-cache_2.13",
+    "dependencies": [
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-core_2.13",
+        "version": "2.13.5",
+        "scope": null
+      },
+      {
+        "groupId": "org.virtuslab.scala-cli",
+        "artifactId": "config_3",
+        "version": "1.8.5",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault.windows-ansi",
+        "artifactId": "windows-ansi",
+        "version": "0.0.6",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.13",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "org.graalvm.nativeimage",
+        "artifactId": "svm",
+        "version": "21.3.15",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "cache-util",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-paths",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-util_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-cache_2.13/2.1.33/coursier-cache_2.13-2.1.33-javadoc.jar",
+        "sha256": "465caea443c8a22348de2d9a91724f03d07acde4c23d581c902cf02a91974cee",
+        "size": 1613382
+      },
+      {
+        "path": "io/get-coursier/coursier-cache_2.13/2.1.33/coursier-cache_2.13-2.1.33-sources.jar",
+        "sha256": "ae9eb7acd550a0532bf7d3ee0f753746a7753d8ecdf0ca304536c6545d2b57c5",
+        "size": 63063
+      },
+      {
+        "path": "io/get-coursier/coursier-cache_2.13/2.1.33/coursier-cache_2.13-2.1.33.jar",
+        "sha256": "6143b54c3aa1725f72b6412bbe805db55e55509780921eaf08b815346c3cc1ad",
+        "size": 473603
+      },
+      {
+        "path": "io/get-coursier/coursier-cache_2.13/2.1.33/coursier-cache_2.13-2.1.33.pom",
+        "sha256": "3b415c1012ac3b3ebdc117f63d240b3ae3e0e502d71a9a6b6c9fd731a90e7a6e",
+        "size": 3559
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-cats-interop_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.typelevel",
+        "artifactId": "cats-effect_2.12",
+        "version": "3.6.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-cache_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-cats-interop_2.12/2.1.33/coursier-cats-interop_2.12-2.1.33-javadoc.jar",
+        "sha256": "0fcd6d663603dae1b043c38e616dadef3d49619e0dcb4204cb08c41cde7fbe98",
+        "size": 1136887
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_2.12/2.1.33/coursier-cats-interop_2.12-2.1.33-sources.jar",
+        "sha256": "8e2a2a0079f119228601cf1e3c62dc8d2fef2eb4c07ac6fe72cd81811be8c2e1",
+        "size": 1984
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_2.12/2.1.33/coursier-cats-interop_2.12-2.1.33.jar",
+        "sha256": "7f8275b9573afeacfb64db28a5f6d61ccda32f107b7ac4612dcf498f2cd06b2b",
+        "size": 10026
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_2.12/2.1.33/coursier-cats-interop_2.12-2.1.33.pom",
+        "sha256": "811e8ae254af82bf7df32af30e7a8e3160d582e70b6d543b6f1d952be576edcd",
+        "size": 1869
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-cats-interop_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.typelevel",
+        "artifactId": "cats-effect_2.13",
+        "version": "3.6.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-cache_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-cats-interop_2.13/2.1.33/coursier-cats-interop_2.13-2.1.33-javadoc.jar",
+        "sha256": "9cb96117e4af58b866637f9fd495b7d0f1385f0f9cb6b08493ef26d19a9d97d8",
+        "size": 1130262
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_2.13/2.1.33/coursier-cats-interop_2.13-2.1.33-sources.jar",
+        "sha256": "abde8311dc5c037ff7c52371611e8328193c84ecc430bb48a1c0cf4c5f4b8a3b",
+        "size": 1983
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_2.13/2.1.33/coursier-cats-interop_2.13-2.1.33.jar",
+        "sha256": "bf110e2c175bf4ac787a7db5bc633dd52fe6027c5f9bb5e4647cc3359452f559",
+        "size": 10067
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_2.13/2.1.33/coursier-cats-interop_2.13-2.1.33.pom",
+        "sha256": "15768cdc099b93a5143302617acc4b6a09ec7b89820fe5701fa88c047f73f87c",
+        "size": 1869
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-cats-interop_sjs1_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.typelevel",
+        "artifactId": "cats-effect_sjs1_2.12",
+        "version": "3.6.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.12",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.12",
+        "version": "2.12.20+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "fetch-js_sjs1_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.33/coursier-cats-interop_sjs1_2.12-2.1.33-javadoc.jar",
+        "sha256": "aac8ecb229e625db579c18fbc07390de3df1422ff114c4b0fa7be592edea518f",
+        "size": 1136327
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.33/coursier-cats-interop_sjs1_2.12-2.1.33-sources.jar",
+        "sha256": "bb4cadb9a0473c2aea365c747c2ec37141fb665ca182168ee18279418afeb4c6",
+        "size": 1463
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.33/coursier-cats-interop_sjs1_2.12-2.1.33.jar",
+        "sha256": "1dfc2d14556d48561edd2eb3d5f28bbeb5cbb2b084197e4067875b8c9dc6b060",
+        "size": 11115
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_sjs1_2.12/2.1.33/coursier-cats-interop_sjs1_2.12-2.1.33.pom",
+        "sha256": "8dea14a740070ac02a3a13ea80ce99aef915d26792230d88e128ecc5976c5b42",
+        "size": 2258
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-cats-interop_sjs1_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.typelevel",
+        "artifactId": "cats-effect_sjs1_2.13",
+        "version": "3.6.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.13",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.13",
+        "version": "2.13.16+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "fetch-js_sjs1_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.33/coursier-cats-interop_sjs1_2.13-2.1.33-javadoc.jar",
+        "sha256": "f48a2132e39461acc3d04a5a763f11681273b2ef837067bca7fb5ffaa98e5b4c",
+        "size": 1129706
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.33/coursier-cats-interop_sjs1_2.13-2.1.33-sources.jar",
+        "sha256": "eb3903e3c2ec6dc07779a58e6601f94fac7961a60ee13914cde1f0faf5608c37",
+        "size": 1462
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.33/coursier-cats-interop_sjs1_2.13-2.1.33.jar",
+        "sha256": "ac9ab08cc7fdb92b4e56a947de70c74030ab3f7202cb8718a4940024afe6261b",
+        "size": 11149
+      },
+      {
+        "path": "io/get-coursier/coursier-cats-interop_sjs1_2.13/2.1.33/coursier-cats-interop_sjs1_2.13-2.1.33.pom",
+        "sha256": "f67c5bd9ed33049d054a700819334e31c787d038f4e512030bfff27d21ade460",
+        "size": 2258
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-cli_3",
+    "dependencies": [
+      {
+        "groupId": "com.github.alexarchambault",
+        "artifactId": "case-app_3",
+        "version": "2.1.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.typelevel",
+        "artifactId": "cats-free_2.13",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "class-path-util_3",
+        "version": "0.1.4",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang.modules",
+        "artifactId": "scala-collection-compat_3",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault.scala-cli.tmp",
+        "artifactId": "zip-input-stream",
+        "version": "0.1.1",
+        "scope": null
+      },
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "os-lib_3",
+        "version": "0.11.5",
+        "scope": null
+      },
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "pprint_3",
+        "version": "0.9.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.slf4j",
+        "artifactId": "slf4j-nop",
+        "version": "2.0.17",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala3-library_3",
+        "version": "3.3.6",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_3",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "org.graalvm.nativeimage",
+        "artifactId": "svm",
+        "version": "21.3.15",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-sbt-maven-repository_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-install_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-jvm_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-docker_3",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-launcher_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-cli_3/2.1.33/coursier-cli_3-2.1.33-javadoc.jar",
+        "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+        "size": 22
+      },
+      {
+        "path": "io/get-coursier/coursier-cli_3/2.1.33/coursier-cli_3-2.1.33-sources.jar",
+        "sha256": "9fa0575d46f39b137b889e7619f30d93dd7a5bbd19046ebaffc1549340446d0d",
+        "size": 130927
+      },
+      {
+        "path": "io/get-coursier/coursier-cli_3/2.1.33/coursier-cli_3-2.1.33.jar",
+        "sha256": "4a31f81450dc18d3dadfa015d63378d4837088f1ed8cd5270416009331a9bf1b",
+        "size": 1610915
+      },
+      {
+        "path": "io/get-coursier/coursier-cli_3/2.1.33/coursier-cli_3-2.1.33.pom",
+        "sha256": "1bc9fbd6c27ecf3d3c400f2886d28578fb1cafd4f2c6c75964071931f1f5ac93",
+        "size": 4511
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-core_2.12",
+    "dependencies": [
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "versions_2.12",
+        "version": "0.5.1",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "concurrent-reference-hash-map",
+        "version": "1.1.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang.modules",
+        "artifactId": "scala-xml_2.12",
+        "version": "2.4.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.12",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-util_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-core_2.12/2.1.33/coursier-core_2.12-2.1.33-javadoc.jar",
+        "sha256": "f2157fbc9b519aa970e065b806c38086b52a9ff3b254ed9ee3a99862fd2bbc42",
+        "size": 2299744
+      },
+      {
+        "path": "io/get-coursier/coursier-core_2.12/2.1.33/coursier-core_2.12-2.1.33-sources.jar",
+        "sha256": "86f561873e3369fea3e101882a28347105cfd44d50f2c0c90bfe074b46ce4808",
+        "size": 109206
+      },
+      {
+        "path": "io/get-coursier/coursier-core_2.12/2.1.33/coursier-core_2.12-2.1.33.jar",
+        "sha256": "485288ffc788ada12148f7eb6dd5b2b9a329ebd0c64979a1ccb23ab1e2112b34",
+        "size": 1788513
+      },
+      {
+        "path": "io/get-coursier/coursier-core_2.12/2.1.33/coursier-core_2.12-2.1.33.pom",
+        "sha256": "bdf1ebb0c4ee08bd6a4753c4a5aa07ff978ee562cfa1363d9afb1cb1a2058159",
+        "size": 2709
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-core_2.13",
+    "dependencies": [
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "versions_2.13",
+        "version": "0.5.1",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "concurrent-reference-hash-map",
+        "version": "1.1.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang.modules",
+        "artifactId": "scala-xml_2.13",
+        "version": "2.4.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.13",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-util_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-core_2.13/2.1.33/coursier-core_2.13-2.1.33-javadoc.jar",
+        "sha256": "d7e946ae32f8f1864a9e75ebe6318202a4519bd0921537f27596b1e55046ebe5",
+        "size": 2237364
+      },
+      {
+        "path": "io/get-coursier/coursier-core_2.13/2.1.33/coursier-core_2.13-2.1.33-sources.jar",
+        "sha256": "284149ced7f7b1512b8c27cc608b1d26bbcef950b694c560ff9fa67e3b3d7d01",
+        "size": 109206
+      },
+      {
+        "path": "io/get-coursier/coursier-core_2.13/2.1.33/coursier-core_2.13-2.1.33.jar",
+        "sha256": "c9f1bbf4a11a7d8e9dc581a36744fccb04ddbbf196f5de18e5df154ba1f91829",
+        "size": 1812793
+      },
+      {
+        "path": "io/get-coursier/coursier-core_2.13/2.1.33/coursier-core_2.13-2.1.33.pom",
+        "sha256": "d02de38c0b7e535f0bc23b6141b3dabd070757f796b77bf425f125c7719ae4a8",
+        "size": 2709
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-core_sjs1_2.12",
+    "dependencies": [
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "fastparse_sjs1_2.12",
+        "version": "3.1.1",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-core_sjs1_2.12",
+        "version": "2.13.5",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "versions_sjs1_2.12",
+        "version": "0.5.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-dom_sjs1_2.12",
+        "version": "2.4.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.12",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.12",
+        "version": "2.12.20+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.12",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-util_sjs1_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-core_sjs1_2.12/2.1.33/coursier-core_sjs1_2.12-2.1.33-javadoc.jar",
+        "sha256": "1ad9c023585e1e8baec5be4f58e1f577e9cdee3802c14b59921462df7f010f69",
+        "size": 2292308
+      },
+      {
+        "path": "io/get-coursier/coursier-core_sjs1_2.12/2.1.33/coursier-core_sjs1_2.12-2.1.33-sources.jar",
+        "sha256": "e1cc53ada94327006f632f899b942db1baf7edf3ba7f305fcb8e714d50ab31e7",
+        "size": 105884
+      },
+      {
+        "path": "io/get-coursier/coursier-core_sjs1_2.12/2.1.33/coursier-core_sjs1_2.12-2.1.33.jar",
+        "sha256": "03c6994ef032b9ecddb28f7ece2560ab598848b14bc141216eac7853ac2c198b",
+        "size": 1810035
+      },
+      {
+        "path": "io/get-coursier/coursier-core_sjs1_2.12/2.1.33/coursier-core_sjs1_2.12-2.1.33.pom",
+        "sha256": "d03639d59bcd55739ed68ce8631ed9b34e679bf5111c9f15faf7f1d8337aaed1",
+        "size": 3294
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-core_sjs1_2.13",
+    "dependencies": [
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "fastparse_sjs1_2.13",
+        "version": "3.1.1",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-core_sjs1_2.13",
+        "version": "2.13.5",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "versions_sjs1_2.13",
+        "version": "0.5.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-dom_sjs1_2.13",
+        "version": "2.4.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.13",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.13",
+        "version": "2.13.16+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.13",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-util_sjs1_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-core_sjs1_2.13/2.1.33/coursier-core_sjs1_2.13-2.1.33-javadoc.jar",
+        "sha256": "495ab0847de965dfc5182129e17120430d818451b68f2756dbf22d2f1ba3ded4",
+        "size": 2230336
+      },
+      {
+        "path": "io/get-coursier/coursier-core_sjs1_2.13/2.1.33/coursier-core_sjs1_2.13-2.1.33-sources.jar",
+        "sha256": "79a31428f0de228e0f48c59764eb633d90983da1b420f243a4276fd4c563ed8b",
+        "size": 105884
+      },
+      {
+        "path": "io/get-coursier/coursier-core_sjs1_2.13/2.1.33/coursier-core_sjs1_2.13-2.1.33.jar",
+        "sha256": "0c395fdcfec7408fb6bf43c2af90f861c2af0b9bfe5fea9f535eb4a1c8138462",
+        "size": 1839561
+      },
+      {
+        "path": "io/get-coursier/coursier-core_sjs1_2.13/2.1.33/coursier-core_sjs1_2.13-2.1.33.pom",
+        "sha256": "43a3bc8c0c1ac4085a13fdbccd8ebf2f9d30804f42d4635ab966cdd9325d47e7",
+        "size": 3294
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-docker_3",
+    "dependencies": [
+      {
+        "groupId": "com.github.mwiede",
+        "artifactId": "jsch",
+        "version": "0.2.25",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-core_3",
+        "version": "2.13.5",
+        "scope": null
+      },
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "os-lib_3",
+        "version": "0.11.5",
+        "scope": null
+      },
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "pprint_3",
+        "version": "0.9.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scodec",
+        "artifactId": "scodec-core_3",
+        "version": "2.3.3",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala3-library_3",
+        "version": "3.3.6",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_3",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-cache_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-archive-cache_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-exec",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-docker_3/2.1.33/coursier-docker_3-2.1.33-javadoc.jar",
+        "sha256": "2dcbd7e10b087f14cfbd6373ff555b256904d939ac759105e1cb246b5a677016",
+        "size": 3180764
+      },
+      {
+        "path": "io/get-coursier/coursier-docker_3/2.1.33/coursier-docker_3-2.1.33-sources.jar",
+        "sha256": "4120350e8841112a70a234f80fc74c875faf6294d4ee292d716211fe88875290",
+        "size": 42938
+      },
+      {
+        "path": "io/get-coursier/coursier-docker_3/2.1.33/coursier-docker_3-2.1.33.jar",
+        "sha256": "57cb2525bda10f070454d7aed802802e4d523f36d3c4eb13904afae6988a85d6",
+        "size": 631878
+      },
+      {
+        "path": "io/get-coursier/coursier-docker_3/2.1.33/coursier-docker_3-2.1.33.pom",
+        "sha256": "11076aa79aff8b07f37394e19540e4c0cdffe2908fb81f085a3881a45bd861e0",
+        "size": 3179
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-env_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang.modules",
+        "artifactId": "scala-collection-compat_2.12",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier.jniutils",
+        "artifactId": "windows-jni-utils",
+        "version": "0.3.3",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-env_2.12/2.1.33/coursier-env_2.12-2.1.33-javadoc.jar",
+        "sha256": "cff9340400dc3a524464b0cd9d84068a44ef4bd60519e640f14af704d5531583",
+        "size": 1189047
+      },
+      {
+        "path": "io/get-coursier/coursier-env_2.12/2.1.33/coursier-env_2.12-2.1.33-sources.jar",
+        "sha256": "dde7e19de6c19c5034458f2a429dfffad28f3040ed646aa70d3cd96a6111c270",
+        "size": 7297
+      },
+      {
+        "path": "io/get-coursier/coursier-env_2.12/2.1.33/coursier-env_2.12-2.1.33.jar",
+        "sha256": "83b06243871e85da4c12ff7d8e09bd28a6040b62fbe05c0ebbd15072a45c5dbd",
+        "size": 50193
+      },
+      {
+        "path": "io/get-coursier/coursier-env_2.12/2.1.33/coursier-env_2.12-2.1.33.pom",
+        "sha256": "77b096d3d786902ec9e05f5a91bf53d2ff02bf09e3cc4164690f4d11903c5c04",
+        "size": 2096
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-env_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang.modules",
+        "artifactId": "scala-collection-compat_2.13",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier.jniutils",
+        "artifactId": "windows-jni-utils",
+        "version": "0.3.3",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-env_2.13/2.1.33/coursier-env_2.13-2.1.33-javadoc.jar",
+        "sha256": "dc3f8dc31b7adb68ecf06f2d669b92c729fc3825ba8d9dd667128a804615d681",
+        "size": 1180975
+      },
+      {
+        "path": "io/get-coursier/coursier-env_2.13/2.1.33/coursier-env_2.13-2.1.33-sources.jar",
+        "sha256": "83e8506d674feaaaa50f82e7e00dde9e82db9ede00bfe9b5e1fc51f29e274981",
+        "size": 7297
+      },
+      {
+        "path": "io/get-coursier/coursier-env_2.13/2.1.33/coursier-env_2.13-2.1.33.jar",
+        "sha256": "d133ecd57681a872ad9866075c657d0f818f44e1ed4b2be3fe16a2ac50f8c899",
+        "size": 51360
+      },
+      {
+        "path": "io/get-coursier/coursier-env_2.13/2.1.33/coursier-env_2.13-2.1.33.pom",
+        "sha256": "1e20f32e60edc6fc2bea09124c77e618a09929bb8be2d57802cbbc301a1c1414",
+        "size": 2096
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-exec",
+    "dependencies": [
+      {
+        "groupId": "net.java.dev.jna",
+        "artifactId": "jna",
+        "version": "5.17.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.graalvm.nativeimage",
+        "artifactId": "svm",
+        "version": "21.3.15",
+        "scope": "provided"
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-exec/2.1.33/coursier-exec-2.1.33-javadoc.jar",
+        "sha256": "b9d199c7d8ddbf2880c850dfa0af8951cdbd1329eb121b28dafd476abbe3f6ac",
+        "size": 105741
+      },
+      {
+        "path": "io/get-coursier/coursier-exec/2.1.33/coursier-exec-2.1.33-sources.jar",
+        "sha256": "90790705f27b645db0c2183bfd7f53ee7488caf651739dcdbbbbbba15feefb8c",
+        "size": 3683
+      },
+      {
+        "path": "io/get-coursier/coursier-exec/2.1.33/coursier-exec-2.1.33.jar",
+        "sha256": "67d8c361f67da8b7779cd8e25e1d5879a84b927cb3073d085c580e7294965311",
+        "size": 5004
+      },
+      {
+        "path": "io/get-coursier/coursier-exec/2.1.33/coursier-exec-2.1.33.pom",
+        "sha256": "8b4fa8febb7e7a76cf92622b51ba53295fa13d0d4e8fb71913b3940f380599ef",
+        "size": 1676
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-install_2.12",
+    "dependencies": [
+      {
+        "groupId": "com.github.alexarchambault",
+        "artifactId": "argonaut-shapeless_6.3_2.12",
+        "version": "1.3.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.typelevel",
+        "artifactId": "cats-core_2.12",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier_2.12",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-env_2.12",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-jvm_2.12",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-launcher_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-install_2.12/2.1.33/coursier-install_2.12-2.1.33-javadoc.jar",
+        "sha256": "b4b035f94c46a51e14cdf037b62545de0959af858eee294ed9ffff46e297a7f2",
+        "size": 1536055
+      },
+      {
+        "path": "io/get-coursier/coursier-install_2.12/2.1.33/coursier-install_2.12-2.1.33-sources.jar",
+        "sha256": "14f4b34644465dd057cf01dfe67ab98af5fecbaf1b9bb1c8c77b5a2159367ce0",
+        "size": 37293
+      },
+      {
+        "path": "io/get-coursier/coursier-install_2.12/2.1.33/coursier-install_2.12-2.1.33.jar",
+        "sha256": "28a176f1709f986495b81cf9edbd95718e8db37932fff574d2d71f5fe9911ac8",
+        "size": 393280
+      },
+      {
+        "path": "io/get-coursier/coursier-install_2.12/2.1.33/coursier-install_2.12-2.1.33.pom",
+        "sha256": "d58683e6f94597e09c19b41b89643a829d46122a336e814573bf2ec597117b8a",
+        "size": 2830
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-install_2.13",
+    "dependencies": [
+      {
+        "groupId": "com.github.alexarchambault",
+        "artifactId": "argonaut-shapeless_6.3_2.13",
+        "version": "1.3.1",
+        "scope": null
+      },
+      {
+        "groupId": "org.typelevel",
+        "artifactId": "cats-core_2.13",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-env_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-jvm_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-launcher_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-install_2.13/2.1.33/coursier-install_2.13-2.1.33-javadoc.jar",
+        "sha256": "c2a59cd9391a175ce875b114638bfb6e059f88ddba48e665dea3200d6aab8c4c",
+        "size": 1519818
+      },
+      {
+        "path": "io/get-coursier/coursier-install_2.13/2.1.33/coursier-install_2.13-2.1.33-sources.jar",
+        "sha256": "aa81d194226f70d741f77a3da0847d9535d86a9efbe3cbae6aaa9a1ac09adbcf",
+        "size": 37290
+      },
+      {
+        "path": "io/get-coursier/coursier-install_2.13/2.1.33/coursier-install_2.13-2.1.33.jar",
+        "sha256": "eecf1b77a22a2ae18fd5c1c54cd504eb6bf6d7723bd1c36103bd50572187d755",
+        "size": 400490
+      },
+      {
+        "path": "io/get-coursier/coursier-install_2.13/2.1.33/coursier-install_2.13-2.1.33.pom",
+        "sha256": "d60ed00ebcd7a57ceeed4f1623bbc4156a8e00d05412814f6d0b3dac12198e7f",
+        "size": 2830
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-jvm_2.12",
+    "dependencies": [
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-core_2.12",
+        "version": "2.13.5",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.12",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "org.graalvm.nativeimage",
+        "artifactId": "svm",
+        "version": "21.3.15",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier_2.12",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-archive-cache_2.12",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-env_2.12",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-exec",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-jvm_2.12/2.1.33/coursier-jvm_2.12-2.1.33-javadoc.jar",
+        "sha256": "f2276f6ada6a99429fb1a874c714616d4ac97837e92c2d0f3b8c4fd83aafc4e5",
+        "size": 1297316
+      },
+      {
+        "path": "io/get-coursier/coursier-jvm_2.12/2.1.33/coursier-jvm_2.12-2.1.33-sources.jar",
+        "sha256": "17e0f9e306ac88768baffbfa83e8706898a809025f7e067a7bb32453768a57b2",
+        "size": 16620
+      },
+      {
+        "path": "io/get-coursier/coursier-jvm_2.12/2.1.33/coursier-jvm_2.12-2.1.33.jar",
+        "sha256": "e1450372263d8324be4c18abaf79d2683302abc75ecd6da32e89805186dbfdf5",
+        "size": 121928
+      },
+      {
+        "path": "io/get-coursier/coursier-jvm_2.12/2.1.33/coursier-jvm_2.12-2.1.33.pom",
+        "sha256": "ff6f0f94d8680f299d0e08f52e5970f9b05c0e4eb9e87a68daeb03daecb44af4",
+        "size": 3114
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-jvm_2.13",
+    "dependencies": [
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-core_2.13",
+        "version": "2.13.5",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.13",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "org.graalvm.nativeimage",
+        "artifactId": "svm",
+        "version": "21.3.15",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-archive-cache_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-env_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-exec",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-jvm_2.13/2.1.33/coursier-jvm_2.13-2.1.33-javadoc.jar",
+        "sha256": "3b3819b70b88ea9d37eb704d3fa37c65c9468f89eb7b4b0b19c9cd99688afdf4",
+        "size": 1270664
+      },
+      {
+        "path": "io/get-coursier/coursier-jvm_2.13/2.1.33/coursier-jvm_2.13-2.1.33-sources.jar",
+        "sha256": "e31799766906cd49522ce9fbe8ab5fc5ff9e96b0e279c4dbe66188f0e933c577",
+        "size": 16621
+      },
+      {
+        "path": "io/get-coursier/coursier-jvm_2.13/2.1.33/coursier-jvm_2.13-2.1.33.jar",
+        "sha256": "1b96610aafcacabcd6377184d943f598ad693351f8d19b889ab2c9684c9f795e",
+        "size": 123586
+      },
+      {
+        "path": "io/get-coursier/coursier-jvm_2.13/2.1.33/coursier-jvm_2.13-2.1.33.pom",
+        "sha256": "c68430d60a56ffb7dc897be9ab329f638f65f6a11f5ad60f55a2ebf9e7033d06",
+        "size": 3114
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-launcher-native_0.4_3",
+    "dependencies": [
+      {
+        "groupId": "org.scala-native",
+        "artifactId": "tools_3",
+        "version": "0.4.17",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala3-library_3",
+        "version": "3.3.6",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-launcher_2.13",
+        "version": "2.1.33",
+        "scope": "provided"
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-launcher-native_0.4_3/2.1.33/coursier-launcher-native_0.4_3-2.1.33-javadoc.jar",
+        "sha256": "45af4e2a64666afbeb3d84506b4046a505375dc3eabe1837585c5ce69108a73e",
+        "size": 2716033
+      },
+      {
+        "path": "io/get-coursier/coursier-launcher-native_0.4_3/2.1.33/coursier-launcher-native_0.4_3-2.1.33-sources.jar",
+        "sha256": "6e41147909baa69d5f1ec5c1e68119ddf4c4343cfa9c4e23687804b5af59f8a6",
+        "size": 2106
+      },
+      {
+        "path": "io/get-coursier/coursier-launcher-native_0.4_3/2.1.33/coursier-launcher-native_0.4_3-2.1.33.jar",
+        "sha256": "45ef11e81cbf01f8fe6d5489ad3d0467e7876c9066c15242bbe0845de803a5cc",
+        "size": 10402
+      },
+      {
+        "path": "io/get-coursier/coursier-launcher-native_0.4_3/2.1.33/coursier-launcher-native_0.4_3-2.1.33.pom",
+        "sha256": "a208231f7c4a56509ee874bba80722387898486e693b01b5d91e96658725cdd9",
+        "size": 1919
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-launcher_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang.modules",
+        "artifactId": "scala-collection-compat_2.12",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault.scala-cli.tmp",
+        "artifactId": "zip-input-stream",
+        "version": "0.1.1",
+        "scope": null
+      },
+      {
+        "groupId": "ai.kien",
+        "artifactId": "python-native-libs_2.12",
+        "version": "0.2.4",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-launcher_2.12/2.1.33/coursier-launcher_2.12-2.1.33-javadoc.jar",
+        "sha256": "0e2a24dba7ecad21ddebfeae5b2dbc7dd7e76f0f9620ceb0f6f86c776eb234e5",
+        "size": 1366747
+      },
+      {
+        "path": "io/get-coursier/coursier-launcher_2.12/2.1.33/coursier-launcher_2.12-2.1.33-sources.jar",
+        "sha256": "fa603feea2206081871e6bc53ab5daaada8635c5afc32568bb92ac6ac24b99e6",
+        "size": 807219
+      },
+      {
+        "path": "io/get-coursier/coursier-launcher_2.12/2.1.33/coursier-launcher_2.12-2.1.33.jar",
+        "sha256": "1585a7e0195607a3148a686935c6d5285e70a5da0ce348a4e692d28bba8b1c0e",
+        "size": 946692
+      },
+      {
+        "path": "io/get-coursier/coursier-launcher_2.12/2.1.33/coursier-launcher_2.12-2.1.33.pom",
+        "sha256": "2f24f2d326f9f2b05d735c4975ddb84f1716680534924dae02893fe3610365ae",
+        "size": 2305
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-launcher_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang.modules",
+        "artifactId": "scala-collection-compat_2.13",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault.scala-cli.tmp",
+        "artifactId": "zip-input-stream",
+        "version": "0.1.1",
+        "scope": null
+      },
+      {
+        "groupId": "ai.kien",
+        "artifactId": "python-native-libs_2.13",
+        "version": "0.2.4",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-launcher_2.13/2.1.33/coursier-launcher_2.13-2.1.33-javadoc.jar",
+        "sha256": "6c165c6aa71825871ec9aec90a152e80806d2cfb4bb2fc24fefe828b5ed8cd6d",
+        "size": 1353347
+      },
+      {
+        "path": "io/get-coursier/coursier-launcher_2.13/2.1.33/coursier-launcher_2.13-2.1.33-sources.jar",
+        "sha256": "eaf56da3a2fa7b22b70529aa641f53990a57036368bcd85686f7f1e1999371c1",
+        "size": 807220
+      },
+      {
+        "path": "io/get-coursier/coursier-launcher_2.13/2.1.33/coursier-launcher_2.13-2.1.33.jar",
+        "sha256": "77115032ac2c0966ac66eb9544bc51f4a44ca54e5f2407fdb0354e46a6954fa5",
+        "size": 949514
+      },
+      {
+        "path": "io/get-coursier/coursier-launcher_2.13/2.1.33/coursier-launcher_2.13-2.1.33.pom",
+        "sha256": "8501177cd922e2e3a6cac305076d36634aa105e3f72ccc77fa45ccc0ef04210c",
+        "size": 2305
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-paths",
+    "dependencies": [
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "is-terminal",
+        "version": "0.1.2",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier.jniutils",
+        "artifactId": "windows-jni-utils",
+        "version": "0.3.3",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-paths/2.1.33/coursier-paths-2.1.33-javadoc.jar",
+        "sha256": "f294d069f4085eaea36b7e8d63204ccae1f67eb4d0adb5a24fe191b66379109e",
+        "size": 121881
+      },
+      {
+        "path": "io/get-coursier/coursier-paths/2.1.33/coursier-paths-2.1.33-sources.jar",
+        "sha256": "e23db4aa398bb47932772ecd3fe6ce6376bf56d6b4d797002683f3c233b2e196",
+        "size": 11972
+      },
+      {
+        "path": "io/get-coursier/coursier-paths/2.1.33/coursier-paths-2.1.33.jar",
+        "sha256": "a849e4691a99342ea71a1e049afe7331409b02ca638e8866139e43435c85457c",
+        "size": 48514
+      },
+      {
+        "path": "io/get-coursier/coursier-paths/2.1.33/coursier-paths-2.1.33.pom",
+        "sha256": "8dea824c7e8f50f6d31d8e083259a490d4cf1d1ab42639e4f86b19791664f20c",
+        "size": 1672
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-proxy-setup",
+    "dependencies": [],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-proxy-setup/2.1.33/coursier-proxy-setup-2.1.33-javadoc.jar",
+        "sha256": "ff70e54c061bc2f5f306999e1abe4dbdeceff2a22c24daf05978b55c7f2b1865",
+        "size": 92847
+      },
+      {
+        "path": "io/get-coursier/coursier-proxy-setup/2.1.33/coursier-proxy-setup-2.1.33-sources.jar",
+        "sha256": "f5911c007d6be1eb0ea18edb1d5d09e5e38313ab54aab9011d6283c4612ef57b",
+        "size": 3502
+      },
+      {
+        "path": "io/get-coursier/coursier-proxy-setup/2.1.33/coursier-proxy-setup-2.1.33.jar",
+        "sha256": "59f0c034dbb106ffaa3ce77f15155d76e0e768063fde6d5d30e09a61da9c6f1b",
+        "size": 6859
+      },
+      {
+        "path": "io/get-coursier/coursier-proxy-setup/2.1.33/coursier-proxy-setup-2.1.33.pom",
+        "sha256": "c26a655ff556d91a179ba5d327627398979d89fe0430f1c6a67f4f6cee499a10",
+        "size": 1309
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-sbt-maven-repository_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-core_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.33/coursier-sbt-maven-repository_2.12-2.1.33-javadoc.jar",
+        "sha256": "43bbdc6b34caf0b0031c74756cad6eefe468cb72fd5ceca8a5d713592bbf7741",
+        "size": 1151359
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.33/coursier-sbt-maven-repository_2.12-2.1.33-sources.jar",
+        "sha256": "f78020972cef699f221627b47b77d7c45b9962c17795d7fdaad4ee48ddd5e5c4",
+        "size": 3297
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.33/coursier-sbt-maven-repository_2.12-2.1.33.jar",
+        "sha256": "f0b6bffdc59c6acc577e453a84ef9ff6891504e76a573188e27d2c3d27a00aef",
+        "size": 22112
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.33/coursier-sbt-maven-repository_2.12-2.1.33.pom",
+        "sha256": "bd4fe7fcbd297c7143a85867e312fe4005fa36b724b0f545b3507e11a68b0e8f",
+        "size": 1939
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-sbt-maven-repository_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-core_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.33/coursier-sbt-maven-repository_2.13-2.1.33-javadoc.jar",
+        "sha256": "3e6233f374ee168bcee74ffb6617b90ef320d496436c2899893d58c057621d8d",
+        "size": 1130220
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.33/coursier-sbt-maven-repository_2.13-2.1.33-sources.jar",
+        "sha256": "d0e86c42b8ee113807b1c2af1a657b0b6ded91d687fd9215f33bd5f0d88be9d7",
+        "size": 3298
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.33/coursier-sbt-maven-repository_2.13-2.1.33.jar",
+        "sha256": "5e4c46de111ffe9fab6d124dd327c12e2ef562e58e29002b60ce5e425d9b42bc",
+        "size": 22282
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.33/coursier-sbt-maven-repository_2.13-2.1.33.pom",
+        "sha256": "fd81a4501c6063ff896cb6405172c825e4fa4a5251aa5e5bb834caee9838c944",
+        "size": 1939
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-sbt-maven-repository_sjs1_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.12",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.12",
+        "version": "2.12.20+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-core_sjs1_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.33/coursier-sbt-maven-repository_sjs1_2.12-2.1.33-javadoc.jar",
+        "sha256": "8c26fa45b9ffa43c7a9e7f89a7463361c0754a1a76e643ebbc7176cfc6c30b1d",
+        "size": 1151359
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.33/coursier-sbt-maven-repository_sjs1_2.12-2.1.33-sources.jar",
+        "sha256": "e6dc8ca880aca235f80e5eb7a04ec3b8fd7b596458506c42c26985bc23c3e1cb",
+        "size": 3297
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.33/coursier-sbt-maven-repository_sjs1_2.12-2.1.33.jar",
+        "sha256": "8f8aaff015b510258168fd4fd182804d575a55f5814bcff70f013b30d948a814",
+        "size": 37434
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_sjs1_2.12/2.1.33/coursier-sbt-maven-repository_sjs1_2.12-2.1.33.pom",
+        "sha256": "905421adbe5795e0aea6b92407990011a12176c145fe78b0607c1c981ece814a",
+        "size": 2329
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-sbt-maven-repository_sjs1_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.13",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.13",
+        "version": "2.13.16+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-core_sjs1_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.33/coursier-sbt-maven-repository_sjs1_2.13-2.1.33-javadoc.jar",
+        "sha256": "d65a09a97a081612dd85bd40ff616c1e3008b43b108d2c8bfa87b776a95d6485",
+        "size": 1130220
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.33/coursier-sbt-maven-repository_sjs1_2.13-2.1.33-sources.jar",
+        "sha256": "11f6e1ca0236ab2d3cd293e12a173f3a4b573559a90d1983f8d1cc705f60ec06",
+        "size": 3298
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.33/coursier-sbt-maven-repository_sjs1_2.13-2.1.33.jar",
+        "sha256": "377daa1560208f62abfdecaa23a8ebae9b1c915f95bf196377c6c07833b17817",
+        "size": 37690
+      },
+      {
+        "path": "io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.33/coursier-sbt-maven-repository_sjs1_2.13-2.1.33.pom",
+        "sha256": "886164b0ec2db4f7bf036137ac1d99b08cc97a8833958949a1ad7f25a8854604",
+        "size": 2329
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-scalaz-interop_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.scalaz",
+        "artifactId": "scalaz-concurrent_2.12",
+        "version": "7.2.36",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-cache_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_2.12/2.1.33/coursier-scalaz-interop_2.12-2.1.33-javadoc.jar",
+        "sha256": "6dbf4b7da10d53d67fc17b69f8fae86069f853bc9eb9f9110abd500abb99d4c5",
+        "size": 1136602
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_2.12/2.1.33/coursier-scalaz-interop_2.12-2.1.33-sources.jar",
+        "sha256": "808e1f0030d45d1bb615467785f076090e838e436846195e4571d866488b9eaf",
+        "size": 1786
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_2.12/2.1.33/coursier-scalaz-interop_2.12-2.1.33.jar",
+        "sha256": "7e34f840236557fd05672f5522b395ac1a24b546c8c32c318b57a101388914e4",
+        "size": 9616
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_2.12/2.1.33/coursier-scalaz-interop_2.12-2.1.33.pom",
+        "sha256": "397b6bf65bd0848df1ee2a6cc1b6c874ed6f5b4d057f34fb56b45736eda74c02",
+        "size": 1879
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-scalaz-interop_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.scalaz",
+        "artifactId": "scalaz-concurrent_2.13",
+        "version": "7.2.36",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-cache_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_2.13/2.1.33/coursier-scalaz-interop_2.13-2.1.33-javadoc.jar",
+        "sha256": "aa797afb54aa28dc77964cbdd7a7d6e6ac7d877d2f8e2f77594b9be8189f3dbf",
+        "size": 1129977
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_2.13/2.1.33/coursier-scalaz-interop_2.13-2.1.33-sources.jar",
+        "sha256": "bd695d08f8809913503b526138d7ddbe71a897ea453f0deec917503c7303ac70",
+        "size": 1786
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_2.13/2.1.33/coursier-scalaz-interop_2.13-2.1.33.jar",
+        "sha256": "c649667fa4efb408f0f023790e49c6eee908f56441bdc8aeb9d50c6ad50ba0c1",
+        "size": 9612
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_2.13/2.1.33/coursier-scalaz-interop_2.13-2.1.33.pom",
+        "sha256": "85926855dc60a306c97fde319e3203b2d5c14f17f25a7c6898a5ea915fc77ac5",
+        "size": 1879
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-scalaz-interop_sjs1_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.scalaz",
+        "artifactId": "scalaz-core_sjs1_2.12",
+        "version": "7.2.36",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.12",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.12",
+        "version": "2.12.20+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "fetch-js_sjs1_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.33/coursier-scalaz-interop_sjs1_2.12-2.1.33-javadoc.jar",
+        "sha256": "99dccd11890e78212797fe7a4f5dd7c1f75c3037194f1962d4eca57bbe87d3d7",
+        "size": 1136237
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.33/coursier-scalaz-interop_sjs1_2.12-2.1.33-sources.jar",
+        "sha256": "9c11ea5b365be5ddcd7dcb0709d576f10c7c170f5659dad030b22059cf0968fc",
+        "size": 1431
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.33/coursier-scalaz-interop_sjs1_2.12-2.1.33.jar",
+        "sha256": "8c347251ff0c18bdbab7fd2811b23a3562924d6e2ebf5ad1dd29d6b97f2ee41c",
+        "size": 11117
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_sjs1_2.12/2.1.33/coursier-scalaz-interop_sjs1_2.12-2.1.33.pom",
+        "sha256": "1c57ce6e095d133172335d96270f98499d70f9bfaa0333252553c14e7a9e3974",
+        "size": 2262
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-scalaz-interop_sjs1_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.scalaz",
+        "artifactId": "scalaz-core_sjs1_2.13",
+        "version": "7.2.36",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.13",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.13",
+        "version": "2.13.16+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "fetch-js_sjs1_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.33/coursier-scalaz-interop_sjs1_2.13-2.1.33-javadoc.jar",
+        "sha256": "021d118eb3069c745ed0d7e39b99ebef2f331a9d675f9a0902299636f3d86fb7",
+        "size": 1129625
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.33/coursier-scalaz-interop_sjs1_2.13-2.1.33-sources.jar",
+        "sha256": "b8607ab03a6a29b08eaf199e8a5a5347f54c2a4bf5d7b1e829ff1fb6c910ee47",
+        "size": 1431
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.33/coursier-scalaz-interop_sjs1_2.13-2.1.33.jar",
+        "sha256": "9401c17daf3b3f30ec5c90c3dd317f344511cb7f8877dff507734c78e672c7d9",
+        "size": 11123
+      },
+      {
+        "path": "io/get-coursier/coursier-scalaz-interop_sjs1_2.13/2.1.33/coursier-scalaz-interop_sjs1_2.13-2.1.33.pom",
+        "sha256": "6e60a6fa0ee5d015e53a50476e387672b1ca04a9296eccef4f00bda94e845307",
+        "size": 2262
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-util_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang.modules",
+        "artifactId": "scala-collection-compat_2.12",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-util_2.12/2.1.33/coursier-util_2.12-2.1.33-javadoc.jar",
+        "sha256": "a18f2cecc7b1481aa141c57906c9dc6ddb0e73bc5b21d68fb50d7e8a76821c34",
+        "size": 1288704
+      },
+      {
+        "path": "io/get-coursier/coursier-util_2.12/2.1.33/coursier-util_2.12-2.1.33-sources.jar",
+        "sha256": "e6e699639b58c2c04a38d55cab0f51e1adf82aea30627de46204d1f65ea0c0bb",
+        "size": 11171
+      },
+      {
+        "path": "io/get-coursier/coursier-util_2.12/2.1.33/coursier-util_2.12-2.1.33.jar",
+        "sha256": "b542e30790b290d9353556af906c959254413fb6d7324bb39cb8296ffd7bed79",
+        "size": 598866
+      },
+      {
+        "path": "io/get-coursier/coursier-util_2.12/2.1.33/coursier-util_2.12-2.1.33.pom",
+        "sha256": "d9c9d4f040c826782c9e26fda2631927c5ed63cf87d1299e11bdf813b1f88392",
+        "size": 1908
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-util_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang.modules",
+        "artifactId": "scala-collection-compat_2.13",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-util_2.13/2.1.33/coursier-util_2.13-2.1.33-javadoc.jar",
+        "sha256": "d280edbb52129a54c9b830958925f929ec08652c3b00c27d0d6f51e0b6fc4c9f",
+        "size": 1276373
+      },
+      {
+        "path": "io/get-coursier/coursier-util_2.13/2.1.33/coursier-util_2.13-2.1.33-sources.jar",
+        "sha256": "24f9cd7ff620b3a2680cd8d614acf19911eb63e936a161194e43f167095752eb",
+        "size": 11173
+      },
+      {
+        "path": "io/get-coursier/coursier-util_2.13/2.1.33/coursier-util_2.13-2.1.33.jar",
+        "sha256": "88a0802305b9e2761985f9c5a9fad33c2fea1b7270bff86ac684ec9618b93ac0",
+        "size": 600747
+      },
+      {
+        "path": "io/get-coursier/coursier-util_2.13/2.1.33/coursier-util_2.13-2.1.33.pom",
+        "sha256": "0d30c4e37af0d5641d63df0d4331c4a3367cd6ab14a19b9c5a94055984fa3b86",
+        "size": 1908
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-util_sjs1_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang.modules",
+        "artifactId": "scala-collection-compat_sjs1_2.12",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.12",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.12",
+        "version": "2.12.20+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-util_sjs1_2.12/2.1.33/coursier-util_sjs1_2.12-2.1.33-javadoc.jar",
+        "sha256": "e8ade4ffcf7f960e911c8d8fc5968fa61475ccc36da668746122210129269fed",
+        "size": 1237132
+      },
+      {
+        "path": "io/get-coursier/coursier-util_sjs1_2.12/2.1.33/coursier-util_sjs1_2.12-2.1.33-sources.jar",
+        "sha256": "3dc8fc5e3d73a32019025ebf66765e720e9df9b19617b1bb355bdfc1dd95cd27",
+        "size": 6895
+      },
+      {
+        "path": "io/get-coursier/coursier-util_sjs1_2.12/2.1.33/coursier-util_sjs1_2.12-2.1.33.jar",
+        "sha256": "944c799046d82857a86666bd440cb7390f86b7e910aa7741ba607961b780eba5",
+        "size": 108030
+      },
+      {
+        "path": "io/get-coursier/coursier-util_sjs1_2.12/2.1.33/coursier-util_sjs1_2.12-2.1.33.pom",
+        "sha256": "3f9cc8f34d30ad08e604eb54b0e128ac65405e7f9383f7246dc07e2a0bb4b77e",
+        "size": 2298
+      }
+    ]
+  },
+  {
+    "artifact": "coursier-util_sjs1_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.scala-lang.modules",
+        "artifactId": "scala-collection-compat_sjs1_2.13",
+        "version": "2.13.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.13",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.13",
+        "version": "2.13.16+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier-util_sjs1_2.13/2.1.33/coursier-util_sjs1_2.13-2.1.33-javadoc.jar",
+        "sha256": "5ae08fc197d1f527ad07c1bfe21dfc97b64628bcd0484708b72ed9b2a9c6ffab",
+        "size": 1226740
+      },
+      {
+        "path": "io/get-coursier/coursier-util_sjs1_2.13/2.1.33/coursier-util_sjs1_2.13-2.1.33-sources.jar",
+        "sha256": "37c9ee1bc869b4039cb1f765a839075f3e74dc92b35c059a05ed1bbc1052eaed",
+        "size": 6896
+      },
+      {
+        "path": "io/get-coursier/coursier-util_sjs1_2.13/2.1.33/coursier-util_sjs1_2.13-2.1.33.jar",
+        "sha256": "b31e543f8e29d9be9ff8a0aeea7927ee32620c95355e4078811dc7ad998d2efd",
+        "size": 109142
+      },
+      {
+        "path": "io/get-coursier/coursier-util_sjs1_2.13/2.1.33/coursier-util_sjs1_2.13-2.1.33.pom",
+        "sha256": "750e8fa10b64145fd313cd8e25ed4b0d474c0d6f4e96a8d4969b0b2dfe0b7d67",
+        "size": 2298
+      }
+    ]
+  },
+  {
+    "artifact": "coursier_2.12",
+    "dependencies": [
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "dependency_2.12",
+        "version": "0.3.2",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-core_2.12",
+        "version": "2.13.5",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.12",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-reflect",
+        "version": "2.12.20",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-core_2.12",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-cache_2.12",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-proxy-setup",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier_2.12/2.1.33/coursier_2.12-2.1.33-javadoc.jar",
+        "sha256": "c7aca9cf113d776f4f122b2209a1c7cb6cfba6baa5f51d63803790e8f5ee9fe9",
+        "size": 1729853
+      },
+      {
+        "path": "io/get-coursier/coursier_2.12/2.1.33/coursier_2.12-2.1.33-sources.jar",
+        "sha256": "9d46781227304932f410b6f493ff312f9ef4911279fa8157141834355a7b9dc1",
+        "size": 59233
+      },
+      {
+        "path": "io/get-coursier/coursier_2.12/2.1.33/coursier_2.12-2.1.33.jar",
+        "sha256": "9fae3b9ff4b7683606a00e7eda9f147251e23601fe75499564dd65be0cd41ff9",
+        "size": 1148763
+      },
+      {
+        "path": "io/get-coursier/coursier_2.12/2.1.33/coursier_2.12-2.1.33.pom",
+        "sha256": "63ff1c0a2fd682cfeb403be3cb63961002e0cf6681d72ab1c50a6aeebc87a874",
+        "size": 3104
+      }
+    ]
+  },
+  {
+    "artifact": "coursier_2.13",
+    "dependencies": [
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "dependency_2.13",
+        "version": "0.3.2",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-core_2.13",
+        "version": "2.13.5",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.13",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-reflect",
+        "version": "2.13.16",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-core_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-cache_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-proxy-setup",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier_2.13/2.1.33/coursier_2.13-2.1.33-javadoc.jar",
+        "sha256": "31d469da35fe3f1c3d6f6b19ca187e6640dd4cbbfda3f0c11df84793585b2301",
+        "size": 1685575
+      },
+      {
+        "path": "io/get-coursier/coursier_2.13/2.1.33/coursier_2.13-2.1.33-sources.jar",
+        "sha256": "00e24a9842a619cd0ea41b40732db4b1691cf1ff18e0e85fcacef0f8d56678e6",
+        "size": 59233
+      },
+      {
+        "path": "io/get-coursier/coursier_2.13/2.1.33/coursier_2.13-2.1.33.jar",
+        "sha256": "ad50c621af9714ed03b9c27831391804ce1dfd10a5d08d0ae64e9bea145af73d",
+        "size": 1158770
+      },
+      {
+        "path": "io/get-coursier/coursier_2.13/2.1.33/coursier_2.13-2.1.33.pom",
+        "sha256": "d4d7bf9f38444e905b10637838087b83c4f599dcb3a866f13183ead042c6f389",
+        "size": 3104
+      }
+    ]
+  },
+  {
+    "artifact": "coursier_sjs1_2.12",
+    "dependencies": [
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "dependency_sjs1_2.12",
+        "version": "0.3.2",
+        "scope": null
+      },
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "fastparse_sjs1_2.12",
+        "version": "3.1.1",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-core_sjs1_2.12",
+        "version": "2.13.5",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.12",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.12",
+        "version": "2.12.20+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.12",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-reflect",
+        "version": "2.12.20",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-core_sjs1_2.12",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "fetch-js_sjs1_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier_sjs1_2.12/2.1.33/coursier_sjs1_2.12-2.1.33-javadoc.jar",
+        "sha256": "e4a7661b94d626ac9c8c358f8660e261ee4ff319dada0713c9bdd4cd1d5d1ec5",
+        "size": 1613058
+      },
+      {
+        "path": "io/get-coursier/coursier_sjs1_2.12/2.1.33/coursier_sjs1_2.12-2.1.33-sources.jar",
+        "sha256": "13f6354fba1e3d867a12c924bcbf82effe1b139d3d80b75bc78aca64ca1ee3e0",
+        "size": 42512
+      },
+      {
+        "path": "io/get-coursier/coursier_sjs1_2.12/2.1.33/coursier_sjs1_2.12-2.1.33.jar",
+        "sha256": "d47895dbafa69a59eacd54dbabf3a895cff995479160ad39aa0147a0b30b2602",
+        "size": 765877
+      },
+      {
+        "path": "io/get-coursier/coursier_sjs1_2.12/2.1.33/coursier_sjs1_2.12-2.1.33.pom",
+        "sha256": "b51a4d010922c74fb962421ede7bf0a49886bb0e2063e9cf4f902e09d2a8faae",
+        "size": 3497
+      }
+    ]
+  },
+  {
+    "artifact": "coursier_sjs1_2.13",
+    "dependencies": [
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "dependency_sjs1_2.13",
+        "version": "0.3.2",
+        "scope": null
+      },
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "fastparse_sjs1_2.13",
+        "version": "3.1.1",
+        "scope": null
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-core_sjs1_2.13",
+        "version": "2.13.5",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.13",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.13",
+        "version": "2.13.16+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "com.github.plokhotnyuk.jsoniter-scala",
+        "artifactId": "jsoniter-scala-macros_2.13",
+        "version": "2.13.5",
+        "scope": "provided"
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-reflect",
+        "version": "2.13.16",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-core_sjs1_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "fetch-js_sjs1_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/coursier_sjs1_2.13/2.1.33/coursier_sjs1_2.13-2.1.33-javadoc.jar",
+        "sha256": "350d8f06816e8ca7bbf8bd27427a859135dc1771d099ea1957b32db924eb6eb9",
+        "size": 1573580
+      },
+      {
+        "path": "io/get-coursier/coursier_sjs1_2.13/2.1.33/coursier_sjs1_2.13-2.1.33-sources.jar",
+        "sha256": "3e854db59adc2303129b5c0c11755e48af700a521d3938d85f275ceadd241268",
+        "size": 42512
+      },
+      {
+        "path": "io/get-coursier/coursier_sjs1_2.13/2.1.33/coursier_sjs1_2.13-2.1.33.jar",
+        "sha256": "2ac68f427a25d60ee32b814c8a4ce9c6bbc69c656e059acb7ef1f64419ee4740",
+        "size": 772218
+      },
+      {
+        "path": "io/get-coursier/coursier_sjs1_2.13/2.1.33/coursier_sjs1_2.13-2.1.33.pom",
+        "sha256": "2a252e4613d33b3de4fb1ff4f46837cb4a2c58d2c673b9e9481879f054633998",
+        "size": 3497
+      }
+    ]
+  },
+  {
+    "artifact": "fetch-js_sjs1_2.12",
+    "dependencies": [
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-dom_sjs1_2.12",
+        "version": "2.4.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.12.20",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.12",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.12",
+        "version": "2.12.20+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.12",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-util_sjs1_2.12",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/fetch-js_sjs1_2.12/2.1.33/fetch-js_sjs1_2.12-2.1.33-javadoc.jar",
+        "sha256": "a581528d1543b6c75482d2464d4519a5fb57bb0380f55918d091482afdf89e84",
+        "size": 1219550
+      },
+      {
+        "path": "io/get-coursier/fetch-js_sjs1_2.12/2.1.33/fetch-js_sjs1_2.12-2.1.33-sources.jar",
+        "sha256": "ee5dff9cc081548b88b75ef5d2cced13c333f5ca4754b05a82a6ba2be7079294",
+        "size": 9490
+      },
+      {
+        "path": "io/get-coursier/fetch-js_sjs1_2.12/2.1.33/fetch-js_sjs1_2.12-2.1.33.jar",
+        "sha256": "1a6136b2143bef37adc75d14291e913b3eb0be9fb785893fd0846680a6a718a4",
+        "size": 103796
+      },
+      {
+        "path": "io/get-coursier/fetch-js_sjs1_2.12/2.1.33/fetch-js_sjs1_2.12-2.1.33.pom",
+        "sha256": "75d6f8956e9561457f854cb53e4c2b4048b59d7ed00c8c32f6411fb3db0a7970",
+        "size": 2449
+      }
+    ]
+  },
+  {
+    "artifact": "fetch-js_sjs1_2.13",
+    "dependencies": [
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-dom_sjs1_2.13",
+        "version": "2.4.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-lang",
+        "artifactId": "scala-library",
+        "version": "2.13.16",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-library_2.13",
+        "version": "1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "org.scala-js",
+        "artifactId": "scalajs-scalalib_2.13",
+        "version": "2.13.16+1.19.0",
+        "scope": null
+      },
+      {
+        "groupId": "io.github.alexarchambault",
+        "artifactId": "data-class_2.13",
+        "version": "0.2.7",
+        "scope": "provided"
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-util_sjs1_2.13",
+        "version": "2.1.33",
+        "scope": null
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/fetch-js_sjs1_2.13/2.1.33/fetch-js_sjs1_2.13-2.1.33-javadoc.jar",
+        "sha256": "ea425699b6c803bed5ee0eb656e5542cf402f6850dc3f26e322c6a666418cbda",
+        "size": 1209741
+      },
+      {
+        "path": "io/get-coursier/fetch-js_sjs1_2.13/2.1.33/fetch-js_sjs1_2.13-2.1.33-sources.jar",
+        "sha256": "2ed288c5c558d5359052c504826de8dcc7fab656770141e086cd28ffb8f8a95e",
+        "size": 9491
+      },
+      {
+        "path": "io/get-coursier/fetch-js_sjs1_2.13/2.1.33/fetch-js_sjs1_2.13-2.1.33.jar",
+        "sha256": "21095b08a9e005b222278f7ccaf249e38347efb9a4d015787da3c964ddf68cea",
+        "size": 104865
+      },
+      {
+        "path": "io/get-coursier/fetch-js_sjs1_2.13/2.1.33/fetch-js_sjs1_2.13-2.1.33.pom",
+        "sha256": "4743a8e82e4c3db6772d544ded5c8c3bef973073f214d9e0ccb43703c0b16941",
+        "size": 2449
+      }
+    ]
+  },
+  {
+    "artifact": "interface",
+    "dependencies": [
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier",
+        "artifactId": "coursier-jvm_2.13",
+        "version": "2.1.33",
+        "scope": null
+      },
+      {
+        "groupId": "io.get-coursier.jniutils",
+        "artifactId": "windows-jni-utils-coursierapi",
+        "version": "0.3.3",
+        "scope": null
+      },
+      {
+        "groupId": "org.slf4j",
+        "artifactId": "slf4j-api",
+        "version": "1.7.36",
+        "scope": null
+      },
+      {
+        "groupId": "com.lihaoyi",
+        "artifactId": "utest",
+        "version": "0.8.9",
+        "scope": "test"
+      }
+    ],
+    "files": [
+      {
+        "path": "io/get-coursier/interface/2.1.33/interface-2.1.33.jar",
+        "sha256": "f652e022416ef4b5a642de64477a4ace601111c4972a73478cf1f7d82e6b78e4",
+        "size": 78825
+      },
+      {
+        "path": "io/get-coursier/interface/2.1.33/interface-2.1.33.pom",
+        "sha256": "322556bb3ddc25070652baad74a014a48a63e37e79ebc99ae718d32764e39b5a",
+        "size": 2480
+      }
+    ]
+  }
+]

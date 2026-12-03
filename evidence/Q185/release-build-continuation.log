@@ -765,3 +765,42 @@ Downloaded https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/0.2.0/s
 [info] welcome to sbt 1.11.4 (Eclipse Adoptium Java 21.0.13.1)
 [info] loading settings for project coursierinterface-build from plugins.sbt...
 [info] loading project definition from /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/CoursierInterface/project
+[info] compiling 4 Scala sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/CoursierInterface/project/target/scala-2.12/sbt-1.0/classes ...
+[info] Non-compiled module 'compiler-bridge_2.12' for Scala 2.12.20. Compiling...
+[info]   Compilation completed in 26.861s.
+[info] done compiling
+[info] loading settings for project coursierinterface from build.sbt...
+[info] set current project to coursierinterface (in build file:/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/CoursierInterface/)
+[info] Defining ThisBuild / version
+[info] The new value will be used by ThisBuild / dynverAssertVersion, ThisBuild / dynverCheckVersion and 9 others.
+[info] 	Run `last` for details.
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/CoursierInterface/)
+[info] Defining interface / resolvers
+[info] The new value will be used by interface / externalResolvers
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/CoursierInterface/)
+[info] Defining interface / libraryDependencies
+[info] The new value will be used by interface / allDependencies, interface / dependencyPositions, interface / updatePgpSignatures / signaturesModule
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/CoursierInterface/)
+[info] Defining interface / pomPostProcess
+[info] The new value will be used by interface / makePomConfiguration
+[info] Reapplying settings...
+[info] set current project to coursierinterface (in build file:/tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/CoursierInterface/)
+[info] compiling 1 Scala source and 33 Java sources to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/CoursierInterface/interface/target/scala-2.13/classes ...
+[warn] 1 deprecation (since 2.0.0-RC6-15)
+[warn] 1 deprecation (since 2.1.0-M6)
+[warn] 1 deprecation (since 2.1.23)
+[warn] 15 deprecations (since 2.1.25)
+[warn] 37 deprecations (since 2.13.0)
+[warn] 1 deprecation (since 2.13.3)
+[warn] 56 deprecations in total; re-run with -deprecation for details
+[warn] 7 warnings found
+[warn] source value 8 is obsolete and will be removed in a future release
+[warn] target value 8 is obsolete and will be removed in a future release
+[warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[info] done compiling
+[success] Total time: 26 s, completed Dec 3, 2026, 7:15:57 PM
+[info] Wrote /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/CoursierInterface/interface/target/scala-2.13/interface-2.1.33.pom
+[success] Total time: 1 s, completed Dec 3, 2026, 7:15:58 PM
