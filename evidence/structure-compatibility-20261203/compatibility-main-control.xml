@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites tests="2" failures="0" errors="0" skipped="0" time="10.053">
+        <testsuite name="coursier.paths.StructureLockCompatibilityTests" tests="2" failures="0" errors="0" skipped="0" time="10.053" timestamp="2026-12-03T01:55:21">
+        <properties>
+        
+      </properties>
+        <testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Older relocated caller waits for the current callback" time="5.043">
+          
+        </testcase><testcase classname="coursier.paths.StructureLockCompatibilityTests" name="Current caller waits for the older relocated callback" time="5.01">
+          
+        </testcase>
+      </testsuite>
+      </testsuites>
