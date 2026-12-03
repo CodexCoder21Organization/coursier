@@ -735,3 +735,33 @@ Publish coursier-sbt-maven-repository_sjs1_2.12-2.1.33 to /tmp/claude-501/-code/
 Publish coursier-sbt-maven-repository_sjs1_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-sbt-maven-repository_sjs1_2.13/2.1.33
 [info] compiling 1 Scala source to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/coursier/out/sbt-maven-repository/jvm/2.12.20/compile.dest/classes ...
 [info] done compiling
+model contains 8 documentable templates
+Publish coursier-sbt-maven-repository_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-sbt-maven-repository_2.12/2.1.33
+Publish coursier-sbt-maven-repository_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-sbt-maven-repository_2.13/2.1.33
+model contains 32 documentable templates
+Publish coursier-util_sjs1_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-util_sjs1_2.12/2.1.33
+Publish coursier-util_sjs1_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-util_sjs1_2.13/2.1.33
+1 JAR(s) to shade
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/org/jsoup/jsoup/1.20.1/jsoup-1.20.1.jar
+model contains 45 documentable templates
+Publish coursier-util_2.12-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-util_2.12/2.1.33
+1 JAR(s) to shade
+  /home/hostusr/.cache/coursier/v1/https/repo1.maven.org/maven2/org/jsoup/jsoup/1.20.1/jsoup-1.20.1.jar
+Publish coursier-util_2.13-2.1.33 to /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/artifacts/repository/io/get-coursier/coursier-util_2.13/2.1.33
+Downloading https://repo1.maven.org/maven2/io/get-coursier/apps/maven-metadata.xml
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/apps/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/io/get-coursier/apps/1.0.70/apps-1.0.70.pom
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/apps/1.0.70/apps-1.0.70.pom
+Downloading https://repo1.maven.org/maven2/io/get-coursier/apps/1.0.70/apps-1.0.70.jar
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/apps/1.0.70/apps-1.0.70.jar
+Downloading https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/maven-metadata.xml
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/maven-metadata.xml
+Downloading https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/0.2.0/sbt-runner-0.2.0.pom
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/0.2.0/sbt-runner-0.2.0.pom
+Downloading https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/0.2.0/sbt-runner-0.2.0.jar
+Downloaded https://repo1.maven.org/maven2/io/get-coursier/sbt/sbt-runner/0.2.0/sbt-runner-0.2.0.jar
+[info] [launcher] getting org.scala-sbt sbt 1.11.4  (this may take some time)...
+[info] [launcher] getting Scala 2.12.20 (for sbt)...
+[info] welcome to sbt 1.11.4 (Eclipse Adoptium Java 21.0.13.1)
+[info] loading settings for project coursierinterface-build from plugins.sbt...
+[info] loading project definition from /tmp/claude-501/-code/dba5e12a-8c8c-488b-8e83-6bf2b9a3885b/scratchpad/lanes/Q185/CoursierInterface/project
