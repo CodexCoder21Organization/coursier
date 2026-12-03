@@ -1,0 +1,112 @@
+======================== cache.jvm[2.13.16].test.testOnly coursier.paths.* =======================
+[mill-build/build.mill-61/65] compile
+[mill-build/build.mill-61] [info] compiling 1 Scala source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/out/mill-build/mill-build/compile.dest/classes ...
+[mill-build/build.mill-61] [info] done compiling
+[build.mill-61/65] compile
+[build.mill-61] [info] compiling 41 Scala sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/out/mill-build/compile.dest/classes ...
+[61/65] ================== cache.jvm[2.13.16].test.testOnly coursier.paths.* ================= 60s
+[build.mill-61] compile 29s
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/mill-build/src/coursierbuild/Shading.scala:83:39: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill-61] [warn]   def manifest: T[JarManifest] = Task {
+[build.mill-61] [warn]                                       ^
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/mill-build/src/coursierbuild/Workers.scala:18:29: constructor URL in class URL is deprecated (since 20)
+[build.mill-61] [warn]       val url0            = new java.net.URL(s"$url/health-check")
+[build.mill-61] [warn]                             ^
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/mill-build/src/coursierbuild/Workers.scala:90:29: constructor URL in class URL is deprecated (since 20)
+[build.mill-61] [warn]       val url0            = new java.net.URL(s"$url/com/abc/test/0.1/test-0.1.pom.sha1")
+[build.mill-61] [warn]                             ^
+[61/65] ================= cache.jvm[2.13.16].test.testOnly coursier.paths.* ================= 120s
+[build.mill-61] compile 89s
+[build.mill-61] [warn] /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/build.mill:846:23: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill-61] [warn]   def manifest = Task {
+[build.mill-61] [warn]                       ^
+[build.mill-61] [warn] four warnings found
+[build.mill-61] [info] done compiling
+[265/306] paths.compile
+[263/306] cache-util.compile
+[265] [info] compiling 5 Java sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/out/paths/compile.dest/classes ...
+[263] [info] compiling 1 Java source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/out/cache-util/compile.dest/classes ...
+[259/306] mill.scalalib.ZincWorkerModule.worker
+[259] Compiling compiler interface...
+[263] [warn] source value 8 is obsolete and will be removed in a future release
+[265] [warn] source value 8 is obsolete and will be removed in a future release
+[265] [warn] target value 8 is obsolete and will be removed in a future release
+[263] [warn] target value 8 is obsolete and will be removed in a future release
+[263] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[265] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[263] [info] done compiling
+[265] [info] done compiling
+[278/306] ================ cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 180s
+[268] custom-protocol-for-test.compile 34s
+[271] util.jvm[2.13.16].compile 32s
+[268/306] custom-protocol-for-test.compile
+[268] [info] compiling 1 Scala source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/out/custom-protocol-for-test/compile.dest/classes ...
+[271/306] util.jvm[2.13.16].compile
+[271] [info] compiling 16 Scala sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/out/util/jvm/2.13.16/compile.dest/classes ...
+[268] [info] done compiling
+[271] [info] done compiling
+[292/306] cache.jvm[2.13.16].compile
+[292] [info] compiling 43 Scala sources and 1 Java source to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/out/cache/jvm/2.13.16/compile.dest/classes ...
+[292] [warn] source value 8 is obsolete and will be removed in a future release
+[292] [warn] target value 8 is obsolete and will be removed in a future release
+[292] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[292] [info] done compiling
+[299/306] cache.jvm[2.13.16].test.compile
+[299] [info] compiling 22 Scala sources and 6 Java sources to /tmp/claude-501/-code/b01594d9-0e6b-4995-81b0-c26025e4dfa1/scratchpad/sweep/ws/q013-6/workspace/coursier-parallel/out/cache/jvm/2.13.16/test/compile.dest/classes ...
+[299/306] ================ cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 240s
+[299] cache.jvm[2.13.16].test.compile 1s
+[299] [warn] source value 8 is obsolete and will be removed in a future release
+[299] [warn] target value 8 is obsolete and will be removed in a future release
+[299] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[299] [info] done compiling
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated caller waits for the current callback [2m6010ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current caller waits for the older relocated callback [2m5088ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated dot-alias caller waits for the current callback [2m5007ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current dot-alias caller waits for the older relocated callback [2m5004ms[0m  
+[306/306] ================ cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 300s
+[306] cache.jvm[2.13.16].test.testOnly 26s 0/5 completed.
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated relative caller waits for the current callback [2m5128ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current relative caller waits for the older relocated callback [2m5003ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockContentionTests.Concurrent mixed callers preserve ownership across independent roots [2m1366ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File nested request keeps outer ownership [2m18321ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path nested request keeps outer ownership [2m11622ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File dot alias keeps outer ownership [2m16169ms[0m  
+[306/306] ================ cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 360s
+[306] cache.jvm[2.13.16].test.testOnly 86s 2/5 completed.
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path dot alias keeps outer ownership [2m21096ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File symbolic folder alias keeps outer ownership [2m19611ms[0m  
+[306/306] ================ cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 420s
+[306] cache.jvm[2.13.16].test.testOnly 146s 2/5 completed.
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path symbolic folder alias keeps outer ownership [2m25729ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File relative folder alias keeps outer ownership [2m19543ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path relative folder alias keeps outer ownership [2m21267ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File nested callback failure keeps outer ownership [2m16181ms[0m  
+[306/306] ================ cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 480s
+[306] cache.jvm[2.13.16].test.testOnly 206s 2/5 completed.
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path nested callback failure keeps outer ownership [2m17857ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File to Path nested request keeps outer ownership [2m11256ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path to File nested request keeps outer ownership [2m17252ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] file A owns callback
+[306] file owner returned; next callback owns lock
+[306] file owner returned; next callback owns lock
+[306] PASS file
+[306] [32m+[39m coursier.paths.StructureLockTests.File callers keep one owner across queued and late arrivals [2m10780ms[0m  
+[306] path A owns callback
+[306/306] ================ cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 540s
+[306] cache.jvm[2.13.16].test.testOnly 266s 3/5 completed.
+[306] path owner returned; next callback owns lock
+[306] path owner returned; next callback owns lock
+[306] PASS path
+[306] [32m+[39m coursier.paths.StructureLockTests.Path callers keep one owner across queued and late arrivals [2m11029ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.UtilTests.createDirectories fine with sym links [2m15ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.simple [2m120ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.substitution [2m23ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.optional value [2m0ms[0m  
+[306] Tests: 25, Passed: 25, Failed: 0
+[306/306] ================ cache.jvm[2.13.16].test.testOnly coursier.paths.* ================ 548s
