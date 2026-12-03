@@ -1,0 +1,27 @@
+{
+  "headRefOid": "4a86d9c89328cd1de50687ed1f108a214f4279c8",
+  "id": "PR_kwDOPf2Sdc8AAAABTrEqBA",
+  "state": "OPEN",
+  "statusCheckRollup": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-03T02:01:02Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://kompile-build-ci.kotlin.build",
+      "name": "kotlin.build (kompile-remote-build)",
+      "startedAt": "2026-12-03T02:00:59Z",
+      "status": "COMPLETED",
+      "workflowName": ""
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-03T02:00:58Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://kotlin.build",
+      "name": "kotlin.build (remote)",
+      "startedAt": "2026-12-03T02:00:55Z",
+      "status": "COMPLETED",
+      "workflowName": ""
+    }
+  ]
+}
