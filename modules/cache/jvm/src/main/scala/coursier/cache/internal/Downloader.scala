@@ -52,7 +52,11 @@ import scala.util.control.NonFatal
   @since("2.1.11")
     retryBackoffInitialDelay: FiniteDuration = CacheDefaults.retryBackoffInitialDelay,
   @since("2.1.11")
-    retryBackoffMultiplier: Double = CacheDefaults.retryBackoffMultiplier
+    retryBackoffMultiplier: Double = CacheDefaults.retryBackoffMultiplier,
+  @since("2.1.32")
+    connectTimeoutMillis: Int = CacheDefaults.connectTimeoutMillis,
+  @since("2.1.32")
+    readTimeoutMillis: Int = CacheDefaults.readTimeoutMillis
 )(implicit
   S: Sync[F]
 ) {
@@ -104,6 +108,8 @@ import scala.util.control.NonFatal
           .withMaxRedirectionsOpt(maxRedirections)
           .withClassLoaders(classLoaders)
           .withCustomHandlerFactory(customHandlerFactory)
+          .withConnectTimeoutMillis(connectTimeoutMillis)
+          .withReadTimeoutMillis(readTimeoutMillis)
           .connection()
 
         conn match {
@@ -239,6 +245,8 @@ import scala.util.control.NonFatal
           .withMaxRedirectionsOpt(maxRedirections)
           .withClassLoaders(classLoaders)
           .withCustomHandlerFactory(customHandlerFactory)
+          .withConnectTimeoutMillis(connectTimeoutMillis)
+          .withReadTimeoutMillis(readTimeoutMillis)
           .connectionMaybePartial()
         conn = conn0
 
@@ -421,7 +429,9 @@ import scala.util.control.NonFatal
               hostnameVerifierOpt,
               logger,
               maxRedirections,
-              customHandlerFactory
+              customHandlerFactory,
+              connectTimeoutMillis,
+              readTimeoutMillis
             ).toOption.flatten
           )
           for (o <- lenOpt; len <- o)
@@ -443,7 +453,9 @@ import scala.util.control.NonFatal
               hostnameVerifierOpt,
               logger,
               maxRedirections,
-              customHandlerFactory
+              customHandlerFactory,
+              connectTimeoutMillis,
+              readTimeoutMillis
             ).toOption.flatten
           )
           for (o <- lenOpt; len <- o)
@@ -1099,7 +1111,9 @@ object Downloader {
     hostnameVerifierOpt: Option[HostnameVerifier],
     logger: CacheLogger,
     maxRedirectionsOpt: Option[Int],
-    customHandlerFactory: Option[URLStreamHandlerFactory] = None
+    customHandlerFactory: Option[URLStreamHandlerFactory] = None,
+    connectTimeoutMillis: Int = CacheDefaults.connectTimeoutMillis,
+    readTimeoutMillis: Int = CacheDefaults.readTimeoutMillis
   ): Either[ArtifactError, Option[Long]] = {
 
     var conn: URLConnection = null
@@ -1115,6 +1129,8 @@ object Downloader {
         .withMethod("HEAD")
         .withMaxRedirectionsOpt(maxRedirectionsOpt)
         .withCustomHandlerFactory(customHandlerFactory)
+        .withConnectTimeoutMillis(connectTimeoutMillis)
+        .withReadTimeoutMillis(readTimeoutMillis)
         .connection()
 
       conn match {

@@ -57,11 +57,24 @@ import scala.util.control.NonFatal
   @since("2.1.11")
     retryBackoffInitialDelay: FiniteDuration = CacheDefaults.retryBackoffInitialDelay,
   @since("2.1.11")
-    retryBackoffMultiplier: Double = CacheDefaults.retryBackoffMultiplier
+    retryBackoffMultiplier: Double = CacheDefaults.retryBackoffMultiplier,
+  @since("2.1.32")
+    connectTimeoutMillis: Int = CacheDefaults.connectTimeoutMillis,
+  @since("2.1.32")
+    readTimeoutMillis: Int = CacheDefaults.readTimeoutMillis
 )(implicit
   sync: Sync[F]
 ) extends Cache[F] {
   // format: on
+
+  if (connectTimeoutMillis <= 0)
+    throw new IllegalArgumentException(
+      s"connectTimeoutMillis must be positive, but was $connectTimeoutMillis"
+    )
+  if (readTimeoutMillis <= 0)
+    throw new IllegalArgumentException(
+      s"readTimeoutMillis must be positive, but was $readTimeoutMillis"
+    )
 
   private def S = sync
 
@@ -134,7 +147,9 @@ import scala.util.control.NonFatal
       clock,
       retryCount = retry,
       retryBackoffInitialDelay = retryBackoffInitialDelay,
-      retryBackoffMultiplier = retryBackoffMultiplier
+      retryBackoffMultiplier = retryBackoffMultiplier,
+      connectTimeoutMillis = connectTimeoutMillis,
+      readTimeoutMillis = readTimeoutMillis
     ).download
 
   def validateChecksum(

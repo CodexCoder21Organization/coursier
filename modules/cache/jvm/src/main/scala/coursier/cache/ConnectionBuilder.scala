@@ -22,9 +22,22 @@ import dataclass.data
   proxy: Option[Proxy] = None,
   @since("2.0.16")
     classLoaders: Seq[ClassLoader] = Nil,
-  customHandlerFactory: Option[URLStreamHandlerFactory] = None
+  customHandlerFactory: Option[URLStreamHandlerFactory] = None,
+  @since("2.1.32")
+    connectTimeoutMillis: Int = CacheDefaults.connectTimeoutMillis,
+  @since("2.1.32")
+    readTimeoutMillis: Int = CacheDefaults.readTimeoutMillis
 ) {
   // format: on
+
+  if (connectTimeoutMillis <= 0)
+    throw new IllegalArgumentException(
+      s"connectTimeoutMillis must be positive, but was $connectTimeoutMillis"
+    )
+  if (readTimeoutMillis <= 0)
+    throw new IllegalArgumentException(
+      s"readTimeoutMillis must be positive, but was $readTimeoutMillis"
+    )
 
   def connection(): URLConnection = {
     val (c, partial) = connectionMaybePartial()
@@ -49,6 +62,8 @@ import dataclass.data
       redirectionCount = 0,
       maxRedirectionsOpt,
       classLoaders,
-      customHandlerFactory
+      customHandlerFactory,
+      connectTimeoutMillis,
+      readTimeoutMillis
     ))
 }

@@ -53,6 +53,21 @@ Explicit `FileCache` retry and backoff settings apply to its downloads, includin
 waiting for another caller to finish the same cache file. These instance settings
 take precedence over the JVM retry properties.
 
+Repository connections use a 15,000 ms connect limit and a 60,000 ms read inactivity
+limit. Existing positive `sun.net.client.defaultConnectTimeout` and
+`sun.net.client.defaultReadTimeout` values remain the defaults when configured;
+zero, negative, missing or malformed values use the finite limits above. A transfer
+can take longer than the read limit while it keeps delivering data.
+
+`FileCache.withConnectTimeoutMillis` and `withReadTimeoutMillis` override these
+defaults for that cache, including update and concurrent-download checks.
+`ConnectionBuilder` accepts the same settings. Both require positive integer
+milliseconds; construction and copies reject invalid values before opening a
+connection. The settings are passed to each URL connection, including redirect
+destinations. Custom URL handlers must honor the connection's timeout settings.
+An interrupted response reports its URL and the download error without publishing
+its incomplete bytes, and later fetches can use the cache again.
+
 ## Code of Conduct
 
 The coursier project welcomes contributions from anybody wishing to participate.

@@ -148,8 +148,13 @@ object CacheUrl {
     authentication: Option[Authentication],
     sslSocketFactoryOpt: Option[SSLSocketFactory],
     hostnameVerifierOpt: Option[HostnameVerifier],
-    method: String
+    method: String,
+    connectTimeoutMillis: Int,
+    readTimeoutMillis: Int
   ): Unit = {
+
+    conn.setConnectTimeout(connectTimeoutMillis)
+    conn.setReadTimeout(readTimeoutMillis)
 
     conn match {
       case conn0: HttpURLConnection =>
@@ -359,7 +364,9 @@ object CacheUrl {
     redirectionCount: Int,
     maxRedirectionsOpt: Option[Int],
     classLoaders: Seq[ClassLoader],
-    customHandlerFactory: Option[URLStreamHandlerFactory] = None
+    customHandlerFactory: Option[URLStreamHandlerFactory] = None,
+    connectTimeoutMillis: Int = CacheDefaults.connectTimeoutMillis,
+    readTimeoutMillis: Int = CacheDefaults.readTimeoutMillis
   )
 
   @deprecated(
@@ -414,7 +421,15 @@ object CacheUrl {
           a.realmOpt.forall(authRealm.contains) &&
           !a.optional
         }
-        initialize(conn, authOpt, sslSocketFactoryOpt, hostnameVerifierOpt, method)
+        initialize(
+          conn,
+          authOpt,
+          sslSocketFactoryOpt,
+          hostnameVerifierOpt,
+          method,
+          connectTimeoutMillis,
+          readTimeoutMillis
+        )
 
         val rangeResOpt0 = rangeResOpt(conn, alreadyDownloaded, initialUrl)
 
