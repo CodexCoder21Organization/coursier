@@ -48,6 +48,12 @@ object BootstrapDownloadInactivityTests extends TestSuite {
                 val socket = server.accept()
                 try {
                   socket.setSoTimeout(10000)
+                  // Send prepared bytes before parsing the incoming request, so
+                  // that parsing cannot consume the client's body-read budget.
+                  val fault = index != 0 && stalled.get()
+                  socket.getOutputStream.write(if (fault) partial else complete)
+                  socket.getOutputStream.flush()
+                  if (!fault) socket.shutdownOutput()
                   val input   = new BufferedInputStream(socket.getInputStream)
                   val end     = Array[Byte](13, 10, 13, 10)
                   var matched = 0
@@ -58,15 +64,9 @@ object BootstrapDownloadInactivityTests extends TestSuite {
                     )
                     matched = if (value == end(matched)) matched + 1 else 0
                   }
-                  if (index != 0 && stalled.get()) {
-                    socket.getOutputStream.write(partial)
-                    socket.getOutputStream.flush()
+                  if (fault) {
                     received.countDown()
                     assert(release.await(30L, TimeUnit.SECONDS))
-                  }
-                  else {
-                    socket.getOutputStream.write(complete)
-                    socket.getOutputStream.flush()
                   }
                 }
                 finally socket.close()

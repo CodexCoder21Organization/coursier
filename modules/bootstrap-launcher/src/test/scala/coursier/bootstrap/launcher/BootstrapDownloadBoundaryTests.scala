@@ -80,6 +80,11 @@ object BootstrapDownloadBoundaryTests extends TestSuite {
                   rawSocket = rawServer.accept()
                   try {
                     rawSocket.setSoTimeout(10000)
+                    // Queue the prepared fault response before request parsing.
+                    // Header parsing is setup work, outside the body condition.
+                    rawSocket.getOutputStream.write(if (index == 0) readinessResponse else response)
+                    rawSocket.getOutputStream.flush()
+                    if (index == 0 || mode == "truncated") rawSocket.shutdownOutput()
                     val input   = new BufferedInputStream(rawSocket.getInputStream)
                     var matched = 0
                     val end     = Array[Byte](13, 10, 13, 10)
@@ -90,14 +95,8 @@ object BootstrapDownloadBoundaryTests extends TestSuite {
                       )
                       matched = if (value == end(matched)) matched + 1 else 0
                     }
-                    if (index == 0) {
-                      rawSocket.getOutputStream.write(readinessResponse)
-                      rawSocket.getOutputStream.flush()
-                    }
-                    else {
+                    if (index != 0) {
                       requested.countDown()
-                      rawSocket.getOutputStream.write(response)
-                      rawSocket.getOutputStream.flush()
                       if (mode == "unknown") assert(release.await(30L, TimeUnit.SECONDS))
                     }
                   }
