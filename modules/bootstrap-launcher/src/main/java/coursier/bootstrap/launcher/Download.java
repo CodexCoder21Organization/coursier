@@ -20,6 +20,7 @@ import java.util.Base64;
 import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 import java.util.concurrent.*;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicBoolean;
@@ -82,13 +83,120 @@ class Download {
         }
     }
 
+    private static void awaitCleanup(CountDownLatch completion, long waitMillis) throws IOException {
+        long deadline = System.nanoTime() + TimeUnit.MILLISECONDS.toNanos(waitMillis);
+        boolean interrupted = Thread.interrupted();
+        try {
+            while (completion.getCount() != 0L) {
+                long remaining = deadline - System.nanoTime();
+                if (remaining <= 0L)
+                    throw new IOException("Bootstrap output cleanup did not finish within " + waitMillis + " ms");
+                try {
+                    completion.await(remaining, TimeUnit.NANOSECONDS);
+                } catch (InterruptedException ex) {
+                    // The file is still owned here; restore interruption once
+                    // the concurrent open or cleanup has finished.
+                    interrupted = true;
+                }
+            }
+        } finally {
+            if (interrupted)
+                Thread.currentThread().interrupt();
+        }
+    }
+
+    private static final class DownloadOutput {
+        final File file;
+        final DownloadOperation operation;
+        final AtomicBoolean opening = new AtomicBoolean();
+        final AtomicBoolean closing = new AtomicBoolean();
+        final CountDownLatch opened = new CountDownLatch(1);
+        final CountDownLatch closed = new CountDownLatch(1);
+        volatile OutputStream stream;
+        volatile IOException cleanupFailure;
+
+        DownloadOutput(File file, DownloadOperation operation) {
+            this.file = file;
+            this.operation = operation;
+        }
+
+        OutputStream open() throws IOException {
+            if (!opening.compareAndSet(false, true))
+                throw new InterruptedIOException("Download cancelled before opening " + file);
+            try {
+                stream = Files.newOutputStream(file.toPath());
+                return stream;
+            } finally {
+                opened.countDown();
+            }
+        }
+
+        void close() throws IOException {
+            if (closing.compareAndSet(false, true)) {
+                try {
+                    // Claiming an unopened output prevents any later creation.
+                    // An open already in flight publishes its handle first.
+                    if (opening.compareAndSet(false, true))
+                        opened.countDown();
+                    awaitCleanup(opened, 2L * operation.cleanupWaitMillis.get());
+                    try {
+                        if (stream != null)
+                            stream.close();
+                    } catch (IOException ex) {
+                        cleanupFailure = ex;
+                    }
+                    try {
+                        Files.deleteIfExists(file.toPath());
+                    } catch (IOException ex) {
+                        if (cleanupFailure == null)
+                            cleanupFailure = ex;
+                        else
+                            cleanupFailure.addSuppressed(ex);
+                    }
+                } catch (IOException ex) {
+                    cleanupFailure = ex;
+                } finally {
+                    closed.countDown();
+                }
+            } else {
+                // Do not release the file lock while a shutdown hook still
+                // owns deletion, or it could delete a later caller's output.
+                awaitCleanup(closed, 2L * operation.cleanupWaitMillis.get());
+            }
+            if (cleanupFailure != null)
+                throw cleanupFailure;
+        }
+    }
+
     private static final class DownloadOperation {
         final ExecutorService pool;
         final AtomicBoolean cancelled = new AtomicBoolean();
         final AtomicLong cleanupWaitMillis = new AtomicLong(15000L + 60000L);
+        final Set<DownloadOutput> outputs = Collections.newSetFromMap(new ConcurrentHashMap<DownloadOutput, Boolean>());
 
         DownloadOperation(ExecutorService pool) {
             this.pool = pool;
+        }
+
+        void closeForExit() {
+            cancelled.set(true);
+            pool.shutdownNow();
+            IOException failure = null;
+            for (DownloadOutput output : outputs) {
+                try {
+                    output.close();
+                } catch (IOException ex) {
+                    if (failure == null)
+                        failure = ex;
+                    else if (failure != ex)
+                        failure.addSuppressed(ex);
+                }
+            }
+            if (failure != null)
+                throw new RuntimeException("Cannot remove incomplete bootstrap output during process exit", failure);
+            // System.exit may have been requested by a download worker. Waiting
+            // for that worker here would wait for this hook itself to return.
+            // The JVM closes the remaining connections when process exit ends.
         }
 
         void close() {
@@ -141,7 +249,7 @@ class Download {
         ExecutorService pool = Executors.newFixedThreadPool(concurrentDownloadCount, threadFactory);
 
         DownloadOperation operation = new DownloadOperation(pool);
-        Thread shutdownHook = new Thread(operation::close, "coursier-bootstrap-download-cleanup");
+        Thread shutdownHook = new Thread(operation::closeForExit, "coursier-bootstrap-download-cleanup");
         Runtime.getRuntime().addShutdownHook(shutdownHook);
         int exitCode;
         try {
@@ -182,12 +290,15 @@ class Download {
     }
 
     private void doDownload(URL url, File tmpDest, File dest, DownloadOperation operation) throws IOException {
-        URLConnection conn = url.openConnection();
+        DownloadOutput downloadOutput = new DownloadOutput(tmpDest, operation);
+        operation.outputs.add(downloadOutput);
+        URLConnection conn = null;
         long size = -1L;
         long received = 0L;
-        boolean completed = false;
         Throwable failure = null;
         try {
+            checkCancelled(operation);
+            conn = url.openConnection();
             conn.setConnectTimeout(timeoutMillis("coursier.bootstrap.connectTimeout", "sun.net.client.defaultConnectTimeout", 15000));
             conn.setReadTimeout(timeoutMillis("coursier.bootstrap.readTimeout", "sun.net.client.defaultReadTimeout", 60000));
             operation.cleanupWaitMillis.accumulateAndGet((long) conn.getConnectTimeout() + conn.getReadTimeout(), Math::max);
@@ -210,7 +321,8 @@ class Download {
                         .map(Optional::of).orElse(directCredentialsOpt.flatMap(credentials -> credentials.getPasswordOpt().map(password -> password.getValue()))) // Java 9: .or(() -> directCredentialsOpt.flatMap(credentials -> credentials.getPasswordOpt().map(password -> password.getValue())))
                         .map(password -> Base64.getEncoder().encodeToString((user + ":" + password).getBytes(StandardCharsets.UTF_8)))
                 );
-                basicAuthOpt.ifPresent(basicAuth -> ((HttpURLConnection)conn).setRequestProperty("Authorization", "Basic " + basicAuth));
+                if (basicAuthOpt.isPresent())
+                    ((HttpURLConnection)conn).setRequestProperty("Authorization", "Basic " + basicAuthOpt.get());
             }
             long lastModified = conn.getLastModified();
             checkCancelled(operation);
@@ -218,7 +330,7 @@ class Download {
             checkCancelled(operation);
             try (InputStream input = conn.getInputStream()) {
                 checkCancelled(operation);
-                try (OutputStream output = Files.newOutputStream(tmpDest.toPath())) {
+                try (OutputStream output = downloadOutput.open()) {
                     byte[] buffer = new byte[16384];
                     int count;
                     while ((count = input.read(buffer)) != -1) {
@@ -235,7 +347,6 @@ class Download {
                 throw new IOException("Incomplete response body");
             tmpDest.setLastModified(lastModified);
             Files.move(tmpDest.toPath(), dest.toPath(), StandardCopyOption.ATOMIC_MOVE);
-            completed = true;
         } catch (IOException ex) {
             IOException downloadFailure = new IOException("Error downloading " + url + " (expected " +
                     (size < 0 ? "unknown" : Long.toString(size)) + " B, got " + received + " B): " + ex.getMessage(), ex);
@@ -246,17 +357,16 @@ class Download {
             throw ex;
         } finally {
             try {
-                if (!completed) {
-                    try {
-                        Files.deleteIfExists(tmpDest.toPath());
-                    } catch (IOException cleanup) {
-                        if (failure != null)
-                            failure.addSuppressed(cleanup);
-                        else
-                            throw cleanup;
-                    }
+                try {
+                    downloadOutput.close();
+                } catch (IOException cleanup) {
+                    if (failure != null && failure != cleanup)
+                        failure.addSuppressed(cleanup);
+                    else if (failure == null)
+                        throw cleanup;
                 }
             } finally {
+                operation.outputs.remove(downloadOutput);
                 if (conn instanceof HttpURLConnection)
                     ((HttpURLConnection) conn).disconnect();
             }
