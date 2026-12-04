@@ -4,6 +4,7 @@ import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.io.InterruptedIOException;
 import java.io.OutputStream;
 import java.net.HttpURLConnection;
 import java.net.MalformedURLException;
@@ -21,6 +22,8 @@ import java.util.List;
 import java.util.Optional;
 import java.util.concurrent.*;
 import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicLong;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
@@ -71,6 +74,56 @@ class Download {
         return new Download(concurrentDownloadCount, cacheDir, directCredentials);
     }
 
+    private static final class DownloadFailed extends RuntimeException {
+        final int exitCode;
+
+        DownloadFailed(int exitCode) {
+            this.exitCode = exitCode;
+        }
+    }
+
+    private static final class DownloadOperation {
+        final ExecutorService pool;
+        final AtomicBoolean cancelled = new AtomicBoolean();
+        final AtomicLong cleanupWaitMillis = new AtomicLong(75000L);
+
+        DownloadOperation(ExecutorService pool) {
+            this.pool = pool;
+        }
+
+        void close() {
+            cancelled.set(true);
+            pool.shutdownNow();
+            // Socket reads need not react to interruption. Let their existing
+            // connect/read limits expire, then wait for each worker's finally.
+            long waitMillis = 2L * cleanupWaitMillis.get();
+            long deadline = System.nanoTime() + TimeUnit.MILLISECONDS.toNanos(waitMillis);
+            boolean interrupted = Thread.interrupted();
+            try {
+                while (!pool.isTerminated()) {
+                    long remaining = deadline - System.nanoTime();
+                    if (remaining <= 0L)
+                        throw new IllegalStateException("Bootstrap download workers did not stop within " + waitMillis + " ms after cancellation");
+                    try {
+                        pool.awaitTermination(remaining, TimeUnit.NANOSECONDS);
+                    } catch (InterruptedException ex) {
+                        // Cleanup still owns these workers. Restore the caller's
+                        // interruption only after their resources are released.
+                        interrupted = true;
+                    }
+                }
+            } finally {
+                if (interrupted)
+                    Thread.currentThread().interrupt();
+            }
+        }
+    }
+
+    private static void checkCancelled(DownloadOperation operation) throws InterruptedIOException {
+        if (operation.cancelled.get() || Thread.currentThread().isInterrupted())
+            throw new InterruptedIOException("Download cancelled");
+    }
+
     List<URL> getLocalURLs(List<URL> urls) throws MalformedURLException {
 
         ThreadFactory threadFactory = new ThreadFactory() {
@@ -80,18 +133,36 @@ class Download {
                 String name = "coursier-bootstrap-downloader-" + counter.getAndIncrement();
                 Thread t = defaultThreadFactory.newThread(r);
                 t.setName(name);
-                t.setDaemon(true);
+                t.setDaemon(false);
                 return t;
             }
         };
 
         ExecutorService pool = Executors.newFixedThreadPool(concurrentDownloadCount, threadFactory);
 
+        DownloadOperation operation = new DownloadOperation(pool);
+        Thread shutdownHook = new Thread(operation::close, "coursier-bootstrap-download-cleanup");
+        Runtime.getRuntime().addShutdownHook(shutdownHook);
+        int exitCode;
         try {
-            return getLocalURLs(urls, pool);
+            return getLocalURLs(urls, operation);
+        } catch (DownloadFailed ex) {
+            exitCode = ex.exitCode;
         } finally {
-            pool.shutdown();
+            try {
+                operation.close();
+            } finally {
+                try {
+                    Runtime.getRuntime().removeShutdownHook(shutdownHook);
+                } catch (IllegalStateException ex) {
+                    // JVM shutdown already started; the registered hook owns
+                    // the same cleanup and must be allowed to finish it.
+                }
+            }
         }
+        // System.exit skips worker finally blocks, so it belongs after cleanup.
+        System.exit(exitCode);
+        throw new IllegalStateException("Bootstrap process exit returned unexpectedly");
     }
 
     private static int timeoutMillis(String property, String jdkProperty, int defaultValue) {
@@ -110,13 +181,17 @@ class Download {
         return existing != null && existing > 0 ? existing : defaultValue;
     }
 
-    private void doDownload(URL url, File tmpDest, File dest) throws IOException {
+    private void doDownload(URL url, File tmpDest, File dest, DownloadOperation operation) throws IOException {
         URLConnection conn = url.openConnection();
         long size = -1L;
         long received = 0L;
+        boolean completed = false;
+        Throwable failure = null;
         try {
             conn.setConnectTimeout(timeoutMillis("coursier.bootstrap.connectTimeout", "sun.net.client.defaultConnectTimeout", 15000));
             conn.setReadTimeout(timeoutMillis("coursier.bootstrap.readTimeout", "sun.net.client.defaultReadTimeout", 60000));
+            operation.cleanupWaitMillis.accumulateAndGet((long) conn.getConnectTimeout() + conn.getReadTimeout(), Math::max);
+            checkCancelled(operation);
             if (conn instanceof HttpURLConnection) {
                 final Optional<String> userInfoOpt = Optional.ofNullable(url.getUserInfo());
                 final Optional<String> userInfoUserOpt = userInfoOpt.map(userInfo -> userInfo.split(":", 2)[0]);
@@ -138,41 +213,60 @@ class Download {
                 basicAuthOpt.ifPresent(basicAuth -> ((HttpURLConnection)conn).setRequestProperty("Authorization", "Basic " + basicAuth));
             }
             long lastModified = conn.getLastModified();
+            checkCancelled(operation);
             size = conn.getContentLengthLong();
-            try (InputStream input = conn.getInputStream();
-                 OutputStream output = Files.newOutputStream(tmpDest.toPath())) {
-                byte[] buffer = new byte[16384];
-                int count;
-                while ((count = input.read(buffer)) != -1) {
-                    output.write(buffer, 0, count);
-                    received += count;
+            checkCancelled(operation);
+            try (InputStream input = conn.getInputStream()) {
+                checkCancelled(operation);
+                try (OutputStream output = Files.newOutputStream(tmpDest.toPath())) {
+                    byte[] buffer = new byte[16384];
+                    int count;
+                    while ((count = input.read(buffer)) != -1) {
+                        checkCancelled(operation);
+                        output.write(buffer, 0, count);
+                        received += count;
+                    }
                 }
             }
+            checkCancelled(operation);
             // Seems java.net.HttpURLConnection doesn't always throw if the connection gets
             // abruptly closed during transfer, hence this extra check.
             if (size >= 0 && received != size)
                 throw new IOException("Incomplete response body");
             tmpDest.setLastModified(lastModified);
             Files.move(tmpDest.toPath(), dest.toPath(), StandardCopyOption.ATOMIC_MOVE);
+            completed = true;
         } catch (IOException ex) {
-            IOException failure = new IOException("Error downloading " + url + " (expected " +
+            IOException downloadFailure = new IOException("Error downloading " + url + " (expected " +
                     (size < 0 ? "unknown" : Long.toString(size)) + " B, got " + received + " B): " + ex.getMessage(), ex);
-            try {
-                Files.deleteIfExists(tmpDest.toPath());
-            } catch (IOException cleanup) {
-                failure.addSuppressed(cleanup);
-            }
-            throw failure;
+            failure = downloadFailure;
+            throw downloadFailure;
+        } catch (RuntimeException | Error ex) {
+            failure = ex;
+            throw ex;
         } finally {
-            if (conn instanceof HttpURLConnection)
-                ((HttpURLConnection) conn).disconnect();
+            try {
+                if (!completed) {
+                    try {
+                        Files.deleteIfExists(tmpDest.toPath());
+                    } catch (IOException cleanup) {
+                        if (failure != null)
+                            failure.addSuppressed(cleanup);
+                        else
+                            throw cleanup;
+                    }
+                }
+            } finally {
+                if (conn instanceof HttpURLConnection)
+                    ((HttpURLConnection) conn).disconnect();
+            }
         }
     }
 
-    private List<URL> getLocalURLs(List<URL> urls, ExecutorService pool) throws MalformedURLException {
+    private List<URL> getLocalURLs(List<URL> urls, DownloadOperation operation) throws MalformedURLException {
 
         CompletionService<URL> completionService =
-                new ExecutorCompletionService<>(pool);
+                new ExecutorCompletionService<>(operation.pool);
 
         List<URL> localURLs = new ArrayList<>();
         List<URL> missingURLs = new ArrayList<>();
@@ -206,6 +300,7 @@ class Download {
                 final File lockFile = CachePath.lockFile(tmpDest);
 
                 while (!dest.exists() && retry) {
+                    checkCancelled(operation);
                     retry = false;
 
                     try (FileOutputStream out = CachePath.withStructureLock(cacheDir, () -> {
@@ -226,7 +321,7 @@ class Download {
                                 retry = true;
                             } else
                                 try {
-                                    doDownload(url, tmpDest, dest);
+                                    doDownload(url, tmpDest, dest, operation);
                                 }
                                 finally {
                                     lockFile.delete();
@@ -248,7 +343,10 @@ class Download {
                                 throw e;
                         }
                     } catch (Exception e) {
-                        System.err.println("Error while downloading " + url + ": " + e.getMessage());
+                        // Cancellation is requested because another failure was
+                        // already reported, or the caller is ending the operation.
+                        if (!operation.cancelled.get())
+                            System.err.println("Error while downloading " + url + ": " + e.getMessage());
                         throw e;
                     }
                 }
@@ -278,13 +376,13 @@ class Download {
                     System.err.print(clearLine + "Downloaded " + (missingURLs.size() - nowMissing) + " missing file(s) / " + missingURLs.size() + "\n" + up);
                 } catch (ExecutionException ex) {
                     // Error message already printed from the Callable above
-                    System.exit(255);
+                    throw new DownloadFailed(255);
                 }
             }
         } catch (InterruptedException ex) {
-            // ???
             System.err.println("Interrupted");
-            System.exit(1);
+            Thread.currentThread().interrupt();
+            throw new DownloadFailed(1);
         }
 
         if (!missingURLs.isEmpty()) {
