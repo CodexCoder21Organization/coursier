@@ -89,7 +89,9 @@ these settings require positive integer milliseconds. For example:
 A stalled or incomplete response fails with the requested URL and the expected and
 received byte counts. Downloads can exceed the launcher's heap size, and incomplete
 files are never accepted as cached artifacts. A later invocation can fetch the same
-URL after the server recovers.
+URL after the server recovers. Failed or interrupted bootstrap operations stop their
+other downloads and remove incomplete temporary output before the launcher exits.
+An orderly JVM shutdown also cleans up active bootstrap downloads.
 
 These guarantees require a bootstrap built from this fork. Updating the application
 being fetched does not replace the bootstrap executable that runs before it.

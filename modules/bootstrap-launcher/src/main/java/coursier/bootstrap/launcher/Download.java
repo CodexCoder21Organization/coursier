@@ -85,7 +85,7 @@ class Download {
     private static final class DownloadOperation {
         final ExecutorService pool;
         final AtomicBoolean cancelled = new AtomicBoolean();
-        final AtomicLong cleanupWaitMillis = new AtomicLong(75000L);
+        final AtomicLong cleanupWaitMillis = new AtomicLong(15000L + 60000L);
 
         DownloadOperation(ExecutorService pool) {
             this.pool = pool;
