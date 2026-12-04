@@ -1,0 +1,38 @@
+name: Bootstrap launcher tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  merge_group:
+
+permissions:
+  contents: read
+
+jobs:
+  bootstrap-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      JAVA_TOOL_OPTIONS: >-
+        -Xmx512m
+        -Dsun.net.client.defaultConnectTimeout=15000
+        -Dsun.net.client.defaultReadTimeout=60000
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Run the bootstrap launcher tests with the runner's JDK 21
+        shell: bash
+        run: |
+          export JAVA_HOME="${JAVA_HOME_21_X64:?The runner must provide JDK 21}"
+          export PATH="$JAVA_HOME/bin:$PATH"
+          java -version
+          ./mill -i -j 1 bootstrap-launcher.test.test
+      - name: Upload the test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bootstrap-launcher-test-report
+          path: out/bootstrap-launcher/test/test.dest/test-report.xml
+          if-no-files-found: error
