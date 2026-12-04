@@ -1,7 +1,7 @@
 package coursier.bootstrap.launcher
 
-import java.io.File
-import java.net.{InetAddress, InetSocketAddress, ServerSocket, Socket}
+import java.io.{BufferedInputStream, ByteArrayOutputStream, File}
+import java.net.{InetAddress, InetSocketAddress, ServerSocket, Socket, SocketException}
 import java.nio.charset.StandardCharsets.UTF_8
 import java.nio.file.{Files, Path}
 import java.util.concurrent.{CountDownLatch, Executors, TimeUnit}
@@ -70,32 +70,67 @@ object BootstrapDownloadBoundaryTests extends TestSuite {
              else "HTTP/1.1 200 OK\r\nContent-Length: 100\r\nConnection: close\r\n\r\n\u0001\u0002")
               .getBytes(UTF_8)
           rawServer.setSoTimeout(10000)
+          val readinessResponse =
+            "HTTP/1.1 200 OK\r\nContent-Length: 0\r\nConnection: close\r\n\r\n".getBytes(UTF_8)
           workers.execute(new Runnable {
             def run(): Unit =
               try {
                 rawReady.countDown()
-                rawSocket = rawServer.accept()
-                rawSocket.setSoTimeout(10000)
-                val input   = rawSocket.getInputStream
-                var matched = 0
-                val end     = Array[Byte](13, 10, 13, 10)
-                while (matched < end.length) {
-                  val value = input.read()
-                  if (value < 0) throw new java.io.EOFException(
-                    "Bootstrap closed before its request headers completed"
-                  )
-                  matched = if (value == end(matched)) matched + 1 else 0
+                (0 until 2).foreach { index =>
+                  rawSocket = rawServer.accept()
+                  try {
+                    rawSocket.setSoTimeout(10000)
+                    val input   = new BufferedInputStream(rawSocket.getInputStream)
+                    var matched = 0
+                    val end     = Array[Byte](13, 10, 13, 10)
+                    while (matched < end.length) {
+                      val value = input.read()
+                      if (value < 0) throw new java.io.EOFException(
+                        "Bootstrap closed before its request headers completed"
+                      )
+                      matched = if (value == end(matched)) matched + 1 else 0
+                    }
+                    if (index == 0) {
+                      rawSocket.getOutputStream.write(readinessResponse)
+                      rawSocket.getOutputStream.flush()
+                    }
+                    else {
+                      requested.countDown()
+                      rawSocket.getOutputStream.write(response)
+                      rawSocket.getOutputStream.flush()
+                      if (mode == "unknown") assert(release.await(30L, TimeUnit.SECONDS))
+                    }
+                  }
+                  finally rawSocket.close()
                 }
-                requested.countDown()
-                rawSocket.getOutputStream.write(response)
-                rawSocket.getOutputStream.flush()
-                if (mode == "unknown") assert(release.await(30L, TimeUnit.SECONDS))
               }
-              finally
-                try if (rawSocket != null) rawSocket.close()
-                finally rawFinished.countDown()
+              catch {
+                case _: SocketException if rawServer.isClosed =>
+                // Fixture cleanup ends an unused accept after setup/test failure.
+              }
+              finally rawFinished.countDown()
           })
           assert(rawReady.await(10L, TimeUnit.SECONDS))
+          // Complete a real request before starting a child with the short limit.
+          val readiness = new Socket()
+          try {
+            readiness.connect(new InetSocketAddress("127.0.0.1", rawServer.getLocalPort), 10000)
+            readiness.setSoTimeout(10000)
+            readiness.getOutputStream.write(
+              "GET /ready HTTP/1.1\r\nHost: localhost\r\nConnection: close\r\n\r\n".getBytes(UTF_8)
+            )
+            readiness.getOutputStream.flush()
+            val bytes  = new ByteArrayOutputStream()
+            val input  = readiness.getInputStream
+            val buffer = new Array[Byte](1024)
+            var count  = input.read(buffer)
+            while (count != -1) {
+              bytes.write(buffer, 0, count)
+              count = input.read(buffer)
+            }
+            assert(bytes.toByteArray.toSeq == readinessResponse.toSeq)
+          }
+          finally readiness.close()
           rawServer.getLocalPort
         }
         else server.getAddress.getPort

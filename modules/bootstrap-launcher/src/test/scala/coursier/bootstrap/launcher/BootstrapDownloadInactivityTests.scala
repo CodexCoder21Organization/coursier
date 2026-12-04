@@ -1,7 +1,7 @@
 package coursier.bootstrap.launcher
 
-import java.io.{ByteArrayOutputStream, File}
-import java.net.{InetAddress, ServerSocket, SocketException}
+import java.io.{BufferedInputStream, ByteArrayOutputStream, File}
+import java.net.{InetAddress, InetSocketAddress, ServerSocket, Socket, SocketException}
 import java.nio.charset.StandardCharsets.UTF_8
 import java.nio.file.Files
 import java.util.concurrent.{CountDownLatch, Executors, TimeUnit}
@@ -43,12 +43,12 @@ object BootstrapDownloadInactivityTests extends TestSuite {
           def run(): Unit =
             try {
               ready.countDown()
-              // The second request verifies recovery using the same URL/cache.
-              (0 until 2).foreach { _ =>
+              // Readiness, the stalled download, then recovery use this one server.
+              (0 until 3).foreach { index =>
                 val socket = server.accept()
                 try {
                   socket.setSoTimeout(10000)
-                  val input   = socket.getInputStream
+                  val input   = new BufferedInputStream(socket.getInputStream)
                   val end     = Array[Byte](13, 10, 13, 10)
                   var matched = 0
                   while (matched < end.length) {
@@ -58,7 +58,7 @@ object BootstrapDownloadInactivityTests extends TestSuite {
                     )
                     matched = if (value == end(matched)) matched + 1 else 0
                   }
-                  if (stalled.get()) {
+                  if (index != 0 && stalled.get()) {
                     socket.getOutputStream.write(partial)
                     socket.getOutputStream.flush()
                     received.countDown()
@@ -79,6 +79,26 @@ object BootstrapDownloadInactivityTests extends TestSuite {
             finally finishedServing.countDown()
         })
         assert(ready.await(10L, TimeUnit.SECONDS))
+        val readiness = new Socket()
+        try {
+          readiness.connect(new InetSocketAddress("127.0.0.1", server.getLocalPort), 10000)
+          readiness.setSoTimeout(10000)
+          readiness.getOutputStream.write(
+            "GET /ready HTTP/1.1\r\nHost: localhost\r\nConnection: close\r\n\r\n".getBytes(UTF_8)
+          )
+          readiness.getOutputStream.flush()
+          val response = new ByteArrayOutputStream()
+          val input    = readiness.getInputStream
+          val buffer   = new Array[Byte](1024)
+          var count    = input.read(buffer)
+          while (count != -1) {
+            response.write(buffer, 0, count)
+            count = input.read(buffer)
+          }
+          assert(response.toByteArray.toSeq == complete.toSeq)
+        }
+        finally readiness.close()
+
         val url         = s"http://127.0.0.1:${server.getLocalPort}/artifact.jar"
         val resources   = root.resolve("resources")
         val resourceDir = resources.resolve("coursier/bootstrap/launcher")
