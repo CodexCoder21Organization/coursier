@@ -26,8 +26,19 @@ jobs:
         shell: bash
         run: |
           export JAVA_HOME="${JAVA_HOME_21_X64:?The runner must provide JDK 21}"
-          export PATH="$JAVA_HOME/bin:$PATH"
+          tool_bin="$RUNNER_TEMP/coursier-bootstrap-bin"
+          mkdir -p "$tool_bin"
+          curl --fail --location --silent --show-error \
+            --connect-timeout 15 --max-time 120 \
+            https://github.com/coursier/coursier/releases/download/v2.1.25-M26/coursier \
+            --output "$tool_bin/cs"
+          printf '%s  %s\n' \
+            d6fdd69e7337b0cbe8f27deab038775621128d9500e19de1cdb16091985489d2 \
+            "$tool_bin/cs" | sha256sum --check
+          chmod +x "$tool_bin/cs"
+          export PATH="$tool_bin:$JAVA_HOME/bin:$PATH"
           java -version
+          cs java-home --jvm adoptium:8
           ./mill -i -j 1 bootstrap-launcher.test.test
       - name: Upload the test report
         if: always()
