@@ -1,0 +1,49 @@
+name: Bootstrap launcher tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  merge_group:
+
+permissions:
+  contents: read
+
+jobs:
+  bootstrap-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      JAVA_TOOL_OPTIONS: >-
+        -Xmx512m
+        -Dsun.net.client.defaultConnectTimeout=15000
+        -Dsun.net.client.defaultReadTimeout=60000
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Run the bootstrap launcher tests with the runner's JDK 21
+        shell: bash
+        run: |
+          export JAVA_HOME="${JAVA_HOME_21_X64:?The runner must provide JDK 21}"
+          tool_bin="$RUNNER_TEMP/coursier-bootstrap-bin"
+          mkdir -p "$tool_bin"
+          curl --fail --location --silent --show-error \
+            --connect-timeout 15 --max-time 120 \
+            https://github.com/coursier/coursier/releases/download/v2.1.25-M26/coursier \
+            --output "$tool_bin/cs"
+          printf '%s  %s\n' \
+            d6fdd69e7337b0cbe8f27deab038775621128d9500e19de1cdb16091985489d2 \
+            "$tool_bin/cs" | sha256sum --check
+          chmod +x "$tool_bin/cs"
+          export PATH="$tool_bin:$JAVA_HOME/bin:$PATH"
+          java -version
+          cs java-home --jvm adoptium:8
+          ./mill -i -j 1 bootstrap-launcher.test.test
+      - name: Upload the test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bootstrap-launcher-test-report
+          path: out/bootstrap-launcher/test/test.dest/test-report.xml
+          if-no-files-found: error

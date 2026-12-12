@@ -73,6 +73,36 @@ the defaults. Custom URL handlers must honor the connection's timeout settings.
 An interrupted response reports its URL and the download error without publishing
 its incomplete bytes, and later fetches can use the cache again.
 
+## Bootstrap executable downloads
+
+The bootstrap executable also uses finite connection and read inactivity limits:
+15,000 ms to connect and 60,000 ms without receiving data. Positive existing
+`sun.net.client.defaultConnectTimeout` and `sun.net.client.defaultReadTimeout`
+settings supply its defaults. Set `coursier.bootstrap.connectTimeout` or
+`coursier.bootstrap.readTimeout` to override either limit for bootstrap downloads;
+these settings require positive integer milliseconds. For example:
+
+```bash
+./coursier -J-Dcoursier.bootstrap.readTimeout=10000 fetch org.example:library:1.0
+```
+
+A stalled or incomplete response fails with the requested URL and the expected and
+received byte counts. Downloads can exceed the launcher's heap size, and incomplete
+files are never accepted as cached artifacts. A later invocation can fetch the same
+URL after the server recovers. Failed or interrupted bootstrap operations stop their
+other downloads and remove incomplete temporary output before the launcher exits.
+An orderly JVM shutdown also cleans up active bootstrap downloads.
+
+These guarantees require a bootstrap built from this fork. Updating the application
+being fetched does not replace the bootstrap executable that runs before it.
+External Coursier 2.1.25-M26 launchers can instead receive finite JDK socket defaults
+before their initial downloads:
+
+```bash
+./coursier -J-Dsun.net.client.defaultConnectTimeout=15000 \
+  -J-Dsun.net.client.defaultReadTimeout=60000 fetch org.example:library:1.0
+```
+
 ## Code of Conduct
 
 The coursier project welcomes contributions from anybody wishing to participate.
