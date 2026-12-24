@@ -1,0 +1,663 @@
+============================== cache.jvm[2.13.16].test ==============================
+[306/306] cache.jvm[2.13.16].test.test
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.ConfiguredInactivityTests.configured limits bound direct response headers [2m2415ms[0m  
+[306] [32m+[39m coursier.cache.ConfiguredInactivityTests.configured limits bound a direct partial body [2m2029ms[0m  
+[306] [32m+[39m coursier.cache.ConfiguredInactivityTests.configured limits reach redirected response headers [2m2083ms[0m  
+[306] [32m+[39m coursier.cache.ConfiguredInactivityTests.configured limits reach a redirected partial body [2m2112ms[0m  
+[306] [32m+[39m coursier.cache.ConfiguredInactivityTests.body progress permits a transfer longer than one inactivity interval [2m4034ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.ConnectionInactivitySettingsTests.connections have finite default socket limits [2m1117ms[0m  
+[306] [32m+[39m coursier.cache.ConnectionInactivitySettingsTests.positive existing JDK limits remain the default socket limits [2m1813ms[0m  
+[306] [32m+[39m coursier.cache.ConnectionInactivitySettingsTests.existing hexadecimal and octal JDK limits keep their values [2m1850ms[0m  
+[306] [32m+[39m coursier.cache.ConnectionInactivitySettingsTests.invalid existing JDK limits use finite default socket limits [2m2660ms[0m  
+[306] [32m+[39m coursier.cache.ConnectionInactivitySettingsTests.connection constructors and copies preserve positive limits without IO [2m3ms[0m  
+[306] [32m+[39m coursier.cache.ConnectionInactivitySettingsTests.connection constructors and copies reject non-positive limits [2m6ms[0m  
+[306] [32m+[39m coursier.cache.ConnectionInactivitySettingsTests.FileCache constructors and copies preserve positive limits as settings only [2m7ms[0m  
+[306] [32m+[39m coursier.cache.ConnectionInactivitySettingsTests.FileCache constructors and copies reject non-positive limits immediately [2m61ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.DigestBasedCacheTests.simple [2m1740ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.known tiny response does not request an oversized transfer buffer [2m32ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.known 199 byte POM uses its response length [2m14ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.known one byte response uses a one byte buffer [2m14ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.identity response uses its uncompressed length [2m27ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.mixed case identity response uses its uncompressed length [2m16ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.deflate content encoding retains the default maximum [2m44ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.known responses at the default boundary stay bounded [2m131ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.known empty response keeps read buffers at one byte or less [2m12ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.known empty response requests zero bytes from the response stream [2m20ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.known body larger than configured maximum uses at most that maximum [2m27ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.unknown chunked response retains the default maximum [2m86ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.unknown identity response retains the default maximum [2m47ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.gzip response with known encoded length returns all decoded bytes [2m31ms[0m  
+[306] [32m+[39m coursier.cache.DownloadBufferCapacityTests.partial response resumes from the persisted prefix with a bounded read buffer [2m33ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] DOWNLOAD_BUFFER_CPU smallNs=420000000 largeNs=350000000 ratio=0.8333333333333334
+[306] 
+[306] [32m+[39m coursier.cache.DownloadBufferCostTests.small bodies do not initialize the buffer element by element [2m8924ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.large gzip body streams into the cache before the remainder arrives [2m213ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.large deflate body streams into the cache before the remainder arrives [2m190ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.large multi-member gzip streams inside a later member before the remainder arrives [2m176ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.repeated encoding fields decode every layer in field order [2m27ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.a later identity field cannot hide an unsupported encoding [2m19ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.a truncated later gzip member cannot publish earlier members [2m338ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.gzip reports decoded progress before the next compressed fragment [2m18ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.inner deflate EOF cannot hide a corrupt outer gzip trailer [2m15ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.inner deflate EOF cannot hide an incomplete outer gzip trailer [2m15ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.repeated mixed encoding fields preserve order and empty list members [2m9ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.unknown repeated encoding fields reject even beside blank fields [2m35ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.repeated encoding fields cannot append to a decoded saved prefix [2m7ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.complete gzip members including empty members decode with one byte buffers [2m21ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.each member checks both its checksum and uncompressed size [2m31ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.gzip optional headers and their checksum are verified on later members [2m437ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.all nested layers complete with default and one byte buffers [2m148ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.deflate EOF rejects additional outer output rather than discarding it [2m16ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.deflate cannot complete while a preset dictionary is still required [2m9ms[0m  
+[306] [32m+[39m coursier.cache.DownloadEncodingIntegrityTests.gzip rejects trailing bytes that are not another complete member [2m16ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306/306] ============================== cache.jvm[2.13.16].test ============================= 60s
+[306] cache.jvm[2.13.16].test.test 54s 6/25 completed.
+[306] [32m+[39m coursier.cache.DownloadInactivityTests.a repository that stops sending releases the download and allows recovery [2m60144ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.zero buffer size is rejected before creating a temporary file [2m15ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.negative buffer size is rejected before creating a temporary file [2m15ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.short fixed-length response does not publish a partial artifact [2m12ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.empty body with positive fixed length is an incomplete response [2m10ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.short fixed-length response counts bytes across multiple reads [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.partial body remains temporary until the connection reaches EOF [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.exact fixed-length response publishes all bytes [2m13ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.zero length response ignores trailing bytes [2m19ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.fragmented fixed-length response does not expose bytes after its length [2m13ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.two byte buffer stays within the framed length after a fragmented read [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.close-delimited response reads through connection close [2m15ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.chunked framing takes precedence over a conflicting content length [2m24ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.gzip known length decodes fully with bounded progress increments [2m17ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.mixed case identity encoding is accepted [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.mixed case identity encoding still enforces a short length [2m52ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.negative content length is rejected [2m15ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.non-decimal content length is rejected [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.overflowing content length is rejected [2m15ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.empty content length is rejected [2m7ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.content length at Int max reports the received byte count [2m14ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.content length above Int max reports the received byte count [2m25ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.five gigabyte content length reports the received byte count [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.Long max content length reports the received byte count [2m13ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.redirect body length does not replace the final response length [2m16ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.short final response after redirect reports the original artifact URL [2m9ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.valid range response resumes the existing prefix [2m7ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.valid range response can frame the suffix without content length [2m7ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.range response with an incorrect start is rejected without restarting [2m10ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.range response without content range is rejected [2m16ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.malformed content range is rejected with its exact value [2m16ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.range end mismatch is rejected [2m12ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.range total mismatch is rejected [2m7ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.unknown range total is rejected [2m8ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.range ending at or beyond the total is rejected [2m18ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.overflowing range start is rejected [2m9ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.overflowing range end is rejected [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.overflowing range total is rejected [2m7ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.content length conflicting with range is rejected [2m9ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.unsolicited range response must start at byte zero [2m9ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.range response from byte zero can satisfy a full download [2m14ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.server ignoring range with a full response replaces the prefix [2m24ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.short range response with content length removes its temporary file [2m27ms[0m  
+[306] [32m+[39m coursier.cache.DownloadLengthIntegrityTests.short range response uses content range length when content length is absent [2m15ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.valid mixed case range unit completes the artifact [2m25ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.unsolicited 304 cannot publish an empty artifact [2m16ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.cut off chunked response removes temporary bytes [2m20ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.cut off gzip response removes temporary bytes [2m15ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.short other encoded response cannot publish partial bytes [2m15ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.correct mixed case gzip decodes the body [2m9ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.chunked range obeys its content range without content length [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.short chunked range cannot publish a partial artifact [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.empty close delimited response is a valid empty artifact [2m14ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.correct deflate body decodes without comparing decoded and wire lengths [2m10ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.concurrent callers never publish the same short artifact [2m53ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.concurrent callers share one correct artifact download [2m49ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.HEAD metadata length does not require response bytes [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.chunked range must consume the closing chunk before publishing [2m12ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.chunked range rejects data beyond its stated range [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.range data stays temporary until the closing chunk arrives [2m13ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.no body status with a saved prefix is rejected and cleaned [2m31ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.empty content encoding means an unencoded body [2m17ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.empty list elements do not change identity encoding [2m10ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.empty list elements do not allow unknown encodings [2m9ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.only empty encoding list elements mean an unencoded body [2m51ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.empty list elements preserve compressed decoding [2m36ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.empty encoding list elements preserve length validation [2m21ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.empty encoding list elements preserve saved prefix handling [2m18ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.empty list elements preserve encoded resume rejection [2m7ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.unknown encodings cannot publish response bytes [2m26ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.mixed case deflate is decoded [2m15ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.chunked gzip validates the closing chunk after its trailer [2m30ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.valid chunked gzip is decoded through the closing chunk [2m18ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.complete framing cannot hide an incomplete gzip trailer [2m14ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.invalid gzip header removes a saved temporary prefix [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.encoded resume cannot append decoded bytes to an earlier representation [2m10ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.gzip decoder completion still checks the declared response length [2m14ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.deflate decoder completion still checks the declared response length [2m9ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.chunked deflate validates the closing chunk after decoding [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.valid chunked deflate is decoded through the closing chunk [2m13ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.mixed case stacked content codings decode in reverse order [2m20ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.corrupt gzip trailer cannot publish decoded data [2m11ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.corrupt deflate checksum cannot publish decoded data [2m8ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.gzip members in separate chunks all decode before publication [2m18ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.empty encoded body with one byte buffer still validates its trailer [2m12ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.body bearing successful statuses retain their complete artifact bytes [2m46ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.encoded download output error is not reported as a coding error [2m8ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.HTTP error responses retain their complete original download error [2m14ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.close delimited response reports progress before its next body fragment [2m13ms[0m  
+[306] [32m+[39m coursier.cache.DownloadResponseFramingTests.unfollowed redirects retain their complete response body [2m53ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.ExistingHandlerTimeoutTests.existing handler limits bound a held response [2m1836ms[0m  
+[306] [32m+[39m coursier.cache.ExistingHandlerTimeoutTests.each positive handler limit is retained independently [2m915ms[0m  
+[306] [32m+[39m coursier.cache.ExistingHandlerTimeoutTests.explicit overrides replace handler limits even at default values [2m889ms[0m  
+[306] [32m+[39m coursier.cache.ExistingHandlerTimeoutTests.positive JDK properties do not replace positive handler limits [2m1903ms[0m  
+[306] [32m+[39m coursier.cache.ExistingHandlerTimeoutTests.FileCache preserves handler limits across redirects and recovery [2m2086ms[0m  
+[306] [32m+[39m coursier.cache.ExistingHandlerTimeoutTests.FileCache explicit overrides replace handler limits [2m1456ms[0m  
+[306] [32m+[39m coursier.cache.ExistingHandlerTimeoutTests.update HEAD preserves existing handler limits [2m2002ms[0m  
+[306] [32m+[39m coursier.cache.ExistingHandlerTimeoutTests.same-file watcher HEAD preserves existing handler limits [2m1990ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.FileCacheLocationOwnershipTests.independent locations [2m18ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheLocationOwnershipTests.independent locations after an owner error [2m37ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheLocationOwnershipTests.same location joins its owner [2m65ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttp.301 [2m1668ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttp.302 [2m109ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttp.304 [2m74ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttp.307 [2m79ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttp.308 [2m54ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpsToHttps [2m190ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttps.enabled [2m166ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToHttps.disabled [2m73ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttps.enabled [2m244ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttps.disabled [2m77ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttp.enabled [2m69ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttp.enabledAllRealms [2m76ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttp.disabled.0 [2m47ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpToAuthHttp.disabled.1 [2m97ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.oldRfc2617.enabled [2m117ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.oldRfc2617.enabledAllRealms [2m77ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.oldRfc2617.enabledSeveralCreds [2m110ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.oldRfc2617.disabled [2m64ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.rfc7617WithCharset.enabled [2m80ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.rfc7617WithCharset.enabledAllRealms [2m56ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.rfc7617WithCharset.enabledSeveralCreds [2m62ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.rfc7617WithCharset.disabled [2m48ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.beyondRfc7617.enabled [2m71ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.beyondRfc7617.enabledAllRealms [2m132ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.beyondRfc7617.enabledSeveralCreds [2m147ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToAuthHttp.beyondRfc7617.disabled [2m42ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpsToAuthHttps.enabled [2m123ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpsToAuthHttps.enabledAllRealms [2m73ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.httpsToAuthHttps.disabled [2m63ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpsToAuthHttps.enabled [2m71ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpsToAuthHttps.enabledAllRealms [2m85ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpsToAuthHttps.disabled [2m108ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToNoAuthHttps.enabled.0 [2m194ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToNoAuthHttps.enabled.1 [2m193ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToNoAuthHttps.enabledAllRealms [2m92ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authHttpToNoAuthHttps.disabled [2m46ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.credentialFile.0 [2m77ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.credentialFile.1 [2m68ms[0m  
+[306/306] ============================= cache.jvm[2.13.16].test ============================= 120s
+[306] cache.jvm[2.13.16].test.test 114s 11/25 completed.
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.randomCase.cred file https [2m74ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.randomCase.cred file http [2m77ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.randomCase.conf file https [2m99ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.randomCase.conf file http [2m59ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.maxRedirects.should be followed.0 [2m38ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.maxRedirects.should be followed.1 [2m52ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.maxRedirects.should be followed.2 [2m89ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.maxRedirects.should not stackoverflow.0 [2m13297ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.passCredentialsOnRedirect.enabled.0 [2m471ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.passCredentialsOnRedirect.enabled.1 [2m303ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.passCredentialsOnRedirect.disabled.0 [2m449ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.passCredentialsOnRedirect.disabled.1 [2m318ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.decodeGzip [2m288ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.redirections.authThenNotFound [2m120ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.custom protocols.unknown [2m27ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.custom protocols.with classloader [2m69ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.simple.0 [2m32ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.simple.1 [2m24ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.simple.2 [2m23ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.fromHeader.SHA-256 [2m250ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.fromHeader.SHA-1 [2m79ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.checksums.fromHeader.MD5 [2m98ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.lastModifiedEx [2m51ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.stored digests work - SHA1 [2m8ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.stored digests work - MD5 [2m14ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.stored digests should not be stored outside of cache [2m10ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.wrong stored digest should delete file in cache [2m23ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.un-escape characters in file URL [2m11ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheRedirectionTests.does not accept redundant path elements like .. or . [2m1ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.FileCacheRetrySettingsTests.explicit retry settings govern same-file waiting [2m141ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.FileCacheTests.check for updates once [2m182ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheTests.check extra artifact.0 [2m102ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheTests.check extra artifact.1 [2m213ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheTests.check extra artifact.2 [2m221ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheTests.check extra artifact.3 [2m96ms[0m  
+[306] [32m+[39m coursier.cache.FileCacheTests.check extra artifact.4 [2m58ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306/306] ============================= cache.jvm[2.13.16].test ============================= 180s
+[306] cache.jvm[2.13.16].test.test 174s 14/25 completed.
+[306] [32m+[39m coursier.cache.HeadInactivityTests.update checks cannot wait indefinitely for HEAD headers [2m60190ms[0m  
+[306/306] ============================= cache.jvm[2.13.16].test ============================= 240s
+[306] cache.jvm[2.13.16].test.test 234s 14/25 completed.
+[306] [32m+[39m coursier.cache.HeadInactivityTests.a same-file waiter cannot wait indefinitely for HEAD headers [2m60142ms[0m  
+[306] [32m+[39m coursier.cache.HeadInactivityTests.configured limits reach update HEAD requests [2m2098ms[0m  
+[306] [32m+[39m coursier.cache.HeadInactivityTests.configured limits reach same-file watcher HEAD requests [2m2065ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.IncompleteDownloadRetryTests.short once [2m41ms[0m  
+[306] [32m+[39m coursier.cache.IncompleteDownloadRetryTests.zero bytes once [2m26ms[0m  
+[306] [32m+[39m coursier.cache.IncompleteDownloadRetryTests.one byte short once [2m27ms[0m  
+[306] [32m+[39m coursier.cache.IncompleteDownloadRetryTests.always short and later recovery [2m189ms[0m  
+[306] [32m+[39m coursier.cache.IncompleteDownloadRetryTests.explicit retry budget [2m30ms[0m  
+[306] [32m+[39m coursier.cache.IncompleteDownloadRetryTests.disabled retry fails once and can recover [2m26ms[0m  
+[306] [32m+[39m coursier.cache.IncompleteDownloadRetryTests.short gzip once [2m23ms[0m  
+[306] [32m+[39m coursier.cache.IncompleteDownloadRetryTests.403 is not retried [2m9ms[0m  
+[306] [32m+[39m coursier.cache.IncompleteDownloadRetryTests.404 is not retried [2m25ms[0m  
+[306] [32m+[39m coursier.cache.IncompleteDownloadRetryTests.leftover prefix and full 200 [2m16ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.cache.ProtocolHandlerFactoryTests.declining custom factory uses discovered handler [2m114ms[0m  
+[306] [32m+[39m coursier.cache.ProtocolHandlerFactoryTests.accepting custom factory wins over discovered handler [2m23ms[0m  
+[306] [32m+[39m coursier.cache.ProtocolHandlerFactoryTests.discovered handler works without custom factory [2m9ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] process A output: ERROR download error: Caught java.io.IOException (Server returned HTTP response code: 500 for URL: http://127.0.0.1:42997/artifact) while downloading http://127.0.0.1:42997/artifact
+[306] process B output: OK 4096 bytes, SHA-256 d41d438c379110c7f7b2c561b1f04f26c1b4549110791f8e022f48974280c13e
+[306] process C output: OK 4096 bytes, SHA-256 d41d438c379110c7f7b2c561b1f04f26c1b4549110791f8e022f48974280c13e
+[306] [32m+[39m coursier.cache.SharedDownloadOwnershipTests.a process arriving after a failed owner waits for the current owner [2m2511ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.parse.CachePolicyParserTests.simple.0 [2m9ms[0m  
+[306] [32m+[39m coursier.parse.CachePolicyParserTests.simple.1 [2m0ms[0m  
+[306] [32m+[39m coursier.parse.CachePolicyParserTests.several.0 [2m12ms[0m  
+[306] [32m+[39m coursier.parse.CachePolicyParserTests.several.1 [2m0ms[0m  
+[306] [32m+[39m coursier.parse.CachePolicyParserTests.several.default [2m0ms[0m  
+[306] [32m+[39m coursier.parse.CachePolicyParserTests.several.noDefault [2m0ms[0m  
+[306] [32m+[39m coursier.parse.CachePolicyParserTests.several.2 [2m0ms[0m  
+[306] [32m+[39m coursier.parse.CachePolicyParserTests.several.3 [2m0ms[0m  
+[306] [32m+[39m coursier.parse.CachePolicyParserTests.several.4 [2m0ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated caller waits for the current callback [2m5019ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current caller waits for the older relocated callback [2m5016ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated dot-alias caller waits for the current callback [2m5006ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current dot-alias caller waits for the older relocated callback [2m5029ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Older relocated relative caller waits for the current callback [2m5004ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockCompatibilityTests.Current relative caller waits for the older relocated callback [2m5006ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockContentionTests.Concurrent mixed callers preserve ownership across independent roots [2m305ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306/306] ============================= cache.jvm[2.13.16].test ============================= 300s
+[306] cache.jvm[2.13.16].test.test 294s 21/25 completed.
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File nested request keeps outer ownership [2m5358ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path nested request keeps outer ownership [2m5193ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File dot alias keeps outer ownership [2m4248ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path dot alias keeps outer ownership [2m3522ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File symbolic folder alias keeps outer ownership [2m4904ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path symbolic folder alias keeps outer ownership [2m4088ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File relative folder alias keeps outer ownership [2m4432ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path relative folder alias keeps outer ownership [2m3247ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File nested callback failure keeps outer ownership [2m4357ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path nested callback failure keeps outer ownership [2m3992ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.File to Path nested request keeps outer ownership [2m3583ms[0m  
+[306] [32m+[39m coursier.paths.StructureLockReentryTests.Path to File nested request keeps outer ownership [2m3181ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.StructureLockRemovalTests.Current File caller survives an older owner removing its file after an existence check [2m8ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] file A owns callback
+[306] file owner returned; next callback owns lock
+[306] file owner returned; next callback owns lock
+[306] PASS file
+[306] [32m+[39m coursier.paths.StructureLockTests.File callers keep one owner across queued and late arrivals [2m10652ms[0m  
+[306] path A owns callback
+[306/306] ============================= cache.jvm[2.13.16].test ============================= 360s
+[306] cache.jvm[2.13.16].test.test 354s 23/25 completed.
+[306] path owner returned; next callback owns lock
+[306] path owner returned; next callback owns lock
+[306] PASS path
+[306] [32m+[39m coursier.paths.StructureLockTests.Path callers keep one owner across queued and late arrivals [2m10663ms[0m  
+[306] -------------------------------- Running Tests --------------------------------
+[306] [32m+[39m coursier.paths.UtilTests.createDirectories fine with sym links [2m5ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.simple [2m15ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.substitution [2m0ms[0m  
+[306] [32m+[39m coursier.paths.UtilTests.property expansion.optional value [2m0ms[0m  
+[306] ----------------------------------- Results -----------------------------------
+[306] - coursier.paths.UtilTests [2m20ms[0m
+[306]   [32m+[39m createDirectories fine with sym links [2m5ms[0m  
+[306]   - property expansion [2m15ms[0m
+[306]     [32m+[39m simple [2m15ms[0m  
+[306]     [32m+[39m substitution [2m0ms[0m  
+[306]     [32m+[39m optional value [2m0ms[0m  
+[306] - coursier.paths.StructureLockTests [2m21315ms[0m
+[306]   [32m+[39m File callers keep one owner across queued and late arrivals [2m10652ms[0m  
+[306]   [32m+[39m Path callers keep one owner across queued and late arrivals [2m10663ms[0m  
+[306] - coursier.paths.StructureLockRemovalTests [2m8ms[0m
+[306]   [32m+[39m Current File caller survives an older owner removing its file after an existence check [2m8ms[0m  
+[306] - coursier.paths.StructureLockReentryTests [2m50105ms[0m
+[306]   [32m+[39m File nested request keeps outer ownership [2m5358ms[0m  
+[306]   [32m+[39m Path nested request keeps outer ownership [2m5193ms[0m  
+[306]   [32m+[39m File dot alias keeps outer ownership [2m4248ms[0m  
+[306]   [32m+[39m Path dot alias keeps outer ownership [2m3522ms[0m  
+[306]   [32m+[39m File symbolic folder alias keeps outer ownership [2m4904ms[0m  
+[306]   [32m+[39m Path symbolic folder alias keeps outer ownership [2m4088ms[0m  
+[306]   [32m+[39m File relative folder alias keeps outer ownership [2m4432ms[0m  
+[306]   [32m+[39m Path relative folder alias keeps outer ownership [2m3247ms[0m  
+[306]   [32m+[39m File nested callback failure keeps outer ownership [2m4357ms[0m  
+[306]   [32m+[39m Path nested callback failure keeps outer ownership [2m3992ms[0m  
+[306]   [32m+[39m File to Path nested request keeps outer ownership [2m3583ms[0m  
+[306]   [32m+[39m Path to File nested request keeps outer ownership [2m3181ms[0m  
+[306] - coursier.paths.StructureLockContentionTests [2m305ms[0m
+[306]   [32m+[39m Concurrent mixed callers preserve ownership across independent roots [2m305ms[0m  
+[306] - coursier.paths.StructureLockCompatibilityTests [2m30080ms[0m
+[306]   [32m+[39m Older relocated caller waits for the current callback [2m5019ms[0m  
+[306]   [32m+[39m Current caller waits for the older relocated callback [2m5016ms[0m  
+[306]   [32m+[39m Older relocated dot-alias caller waits for the current callback [2m5006ms[0m  
+[306]   [32m+[39m Current dot-alias caller waits for the older relocated callback [2m5029ms[0m  
+[306]   [32m+[39m Older relocated relative caller waits for the current callback [2m5004ms[0m  
+[306]   [32m+[39m Current relative caller waits for the older relocated callback [2m5006ms[0m  
+[306] - coursier.parse.CachePolicyParserTests [2m21ms[0m
+[306]   - simple [2m9ms[0m
+[306]     [32m+[39m 0 [2m9ms[0m  
+[306]     [32m+[39m 1 [2m0ms[0m  
+[306]   - several [2m12ms[0m
+[306]     [32m+[39m 0 [2m12ms[0m  
+[306]     [32m+[39m 1 [2m0ms[0m  
+[306]     [32m+[39m default [2m0ms[0m  
+[306]     [32m+[39m noDefault [2m0ms[0m  
+[306]     [32m+[39m 2 [2m0ms[0m  
+[306]     [32m+[39m 3 [2m0ms[0m  
+[306]     [32m+[39m 4 [2m0ms[0m  
+[306] - coursier.cache.SharedDownloadOwnershipTests [2m2511ms[0m
+[306]   [32m+[39m a process arriving after a failed owner waits for the current owner [2m2511ms[0m  
+[306] - coursier.cache.ProtocolHandlerFactoryTests [2m146ms[0m
+[306]   [32m+[39m declining custom factory uses discovered handler [2m114ms[0m  
+[306]   [32m+[39m accepting custom factory wins over discovered handler [2m23ms[0m  
+[306]   [32m+[39m discovered handler works without custom factory [2m9ms[0m  
+[306] - coursier.cache.IncompleteDownloadRetryTests [2m412ms[0m
+[306]   [32m+[39m short once [2m41ms[0m  
+[306]   [32m+[39m zero bytes once [2m26ms[0m  
+[306]   [32m+[39m one byte short once [2m27ms[0m  
+[306]   [32m+[39m always short and later recovery [2m189ms[0m  
+[306]   [32m+[39m explicit retry budget [2m30ms[0m  
+[306]   [32m+[39m disabled retry fails once and can recover [2m26ms[0m  
+[306]   [32m+[39m short gzip once [2m23ms[0m  
+[306]   [32m+[39m 403 is not retried [2m9ms[0m  
+[306]   [32m+[39m 404 is not retried [2m25ms[0m  
+[306]   [32m+[39m leftover prefix and full 200 [2m16ms[0m  
+[306] - coursier.cache.HeadInactivityTests [2m124495ms[0m
+[306]   [32m+[39m update checks cannot wait indefinitely for HEAD headers [2m60190ms[0m  
+[306]   [32m+[39m a same-file waiter cannot wait indefinitely for HEAD headers [2m60142ms[0m  
+[306]   [32m+[39m configured limits reach update HEAD requests [2m2098ms[0m  
+[306]   [32m+[39m configured limits reach same-file watcher HEAD requests [2m2065ms[0m  
+[306] - coursier.cache.FileCacheTests [2m872ms[0m
+[306]   [32m+[39m check for updates once [2m182ms[0m  
+[306]   - check extra artifact [2m690ms[0m
+[306]     [32m+[39m 0 [2m102ms[0m  
+[306]     [32m+[39m 1 [2m213ms[0m  
+[306]     [32m+[39m 2 [2m221ms[0m  
+[306]     [32m+[39m 3 [2m96ms[0m  
+[306]     [32m+[39m 4 [2m58ms[0m  
+[306] - coursier.cache.FileCacheRetrySettingsTests [2m141ms[0m
+[306]   [32m+[39m explicit retry settings govern same-file waiting [2m141ms[0m  
+[306] - coursier.cache.FileCacheRedirectionTests [2m21676ms[0m
+[306]   - redirections [2m20956ms[0m
+[306]     - httpToHttp [2m1984ms[0m
+[306]       [32m+[39m 301 [2m1668ms[0m  
+[306]       [32m+[39m 302 [2m109ms[0m  
+[306]       [32m+[39m 304 [2m74ms[0m  
+[306]       [32m+[39m 307 [2m79ms[0m  
+[306]       [32m+[39m 308 [2m54ms[0m  
+[306]     [32m+[39m httpsToHttps [2m190ms[0m  
+[306]     - httpToHttps [2m239ms[0m
+[306]       [32m+[39m enabled [2m166ms[0m  
+[306]       [32m+[39m disabled [2m73ms[0m  
+[306]     - httpToAuthHttps [2m321ms[0m
+[306]       [32m+[39m enabled [2m244ms[0m  
+[306]       [32m+[39m disabled [2m77ms[0m  
+[306]     - httpToAuthHttp [2m289ms[0m
+[306]       [32m+[39m enabled [2m69ms[0m  
+[306]       [32m+[39m enabledAllRealms [2m76ms[0m  
+[306]       - disabled [2m144ms[0m
+[306]         [32m+[39m 0 [2m47ms[0m  
+[306]         [32m+[39m 1 [2m97ms[0m  
+[306]     - authHttpToAuthHttp [2m1006ms[0m
+[306]       - oldRfc2617 [2m368ms[0m
+[306]         [32m+[39m enabled [2m117ms[0m  
+[306]         [32m+[39m enabledAllRealms [2m77ms[0m  
+[306]         [32m+[39m enabledSeveralCreds [2m110ms[0m  
+[306]         [32m+[39m disabled [2m64ms[0m  
+[306]       - rfc7617WithCharset [2m246ms[0m
+[306]         [32m+[39m enabled [2m80ms[0m  
+[306]         [32m+[39m enabledAllRealms [2m56ms[0m  
+[306]         [32m+[39m enabledSeveralCreds [2m62ms[0m  
+[306]         [32m+[39m disabled [2m48ms[0m  
+[306]       - beyondRfc7617 [2m392ms[0m
+[306]         [32m+[39m enabled [2m71ms[0m  
+[306]         [32m+[39m enabledAllRealms [2m132ms[0m  
+[306]         [32m+[39m enabledSeveralCreds [2m147ms[0m  
+[306]         [32m+[39m disabled [2m42ms[0m  
+[306]     - httpsToAuthHttps [2m259ms[0m
+[306]       [32m+[39m enabled [2m123ms[0m  
+[306]       [32m+[39m enabledAllRealms [2m73ms[0m  
+[306]       [32m+[39m disabled [2m63ms[0m  
+[306]     - authHttpsToAuthHttps [2m264ms[0m
+[306]       [32m+[39m enabled [2m71ms[0m  
+[306]       [32m+[39m enabledAllRealms [2m85ms[0m  
+[306]       [32m+[39m disabled [2m108ms[0m  
+[306]     - authHttpToNoAuthHttps [2m525ms[0m
+[306]       - enabled [2m387ms[0m
+[306]         [32m+[39m 0 [2m194ms[0m  
+[306]         [32m+[39m 1 [2m193ms[0m  
+[306]       [32m+[39m enabledAllRealms [2m92ms[0m  
+[306]       [32m+[39m disabled [2m46ms[0m  
+[306]     - credentialFile [2m145ms[0m
+[306]       [32m+[39m 0 [2m77ms[0m  
+[306]       [32m+[39m 1 [2m68ms[0m  
+[306]     - randomCase [2m309ms[0m
+[306]       [32m+[39m cred file https [2m74ms[0m  
+[306]       [32m+[39m cred file http [2m77ms[0m  
+[306]       [32m+[39m conf file https [2m99ms[0m  
+[306]       [32m+[39m conf file http [2m59ms[0m  
+[306]     - maxRedirects [2m13476ms[0m
+[306]       - should be followed [2m179ms[0m
+[306]         [32m+[39m 0 [2m38ms[0m  
+[306]         [32m+[39m 1 [2m52ms[0m  
+[306]         [32m+[39m 2 [2m89ms[0m  
+[306]       - should not stackoverflow [2m13297ms[0m
+[306]         [32m+[39m 0 [2m13297ms[0m  
+[306]     - passCredentialsOnRedirect [2m1541ms[0m
+[306]       - enabled [2m774ms[0m
+[306]         [32m+[39m 0 [2m471ms[0m  
+[306]         [32m+[39m 1 [2m303ms[0m  
+[306]       - disabled [2m767ms[0m
+[306]         [32m+[39m 0 [2m449ms[0m  
+[306]         [32m+[39m 1 [2m318ms[0m  
+[306]     [32m+[39m decodeGzip [2m288ms[0m  
+[306]     [32m+[39m authThenNotFound [2m120ms[0m  
+[306]   - custom protocols [2m96ms[0m
+[306]     [32m+[39m unknown [2m27ms[0m  
+[306]     [32m+[39m with classloader [2m69ms[0m  
+[306]   - checksums [2m506ms[0m
+[306]     - simple [2m79ms[0m
+[306]       [32m+[39m 0 [2m32ms[0m  
+[306]       [32m+[39m 1 [2m24ms[0m  
+[306]       [32m+[39m 2 [2m23ms[0m  
+[306]     - fromHeader [2m427ms[0m
+[306]       [32m+[39m SHA-256 [2m250ms[0m  
+[306]       [32m+[39m SHA-1 [2m79ms[0m  
+[306]       [32m+[39m MD5 [2m98ms[0m  
+[306]   [32m+[39m lastModifiedEx [2m51ms[0m  
+[306]   [32m+[39m stored digests work - SHA1 [2m8ms[0m  
+[306]   [32m+[39m stored digests work - MD5 [2m14ms[0m  
+[306]   [32m+[39m stored digests should not be stored outside of cache [2m10ms[0m  
+[306]   [32m+[39m wrong stored digest should delete file in cache [2m23ms[0m  
+[306]   [32m+[39m un-escape characters in file URL [2m11ms[0m  
+[306]   [32m+[39m does not accept redundant path elements like .. or . [2m1ms[0m  
+[306] - coursier.cache.FileCacheLocationOwnershipTests [2m120ms[0m
+[306]   [32m+[39m independent locations [2m18ms[0m  
+[306]   [32m+[39m independent locations after an owner error [2m37ms[0m  
+[306]   [32m+[39m same location joins its owner [2m65ms[0m  
+[306] - coursier.cache.ExistingHandlerTimeoutTests [2m13077ms[0m
+[306]   [32m+[39m existing handler limits bound a held response [2m1836ms[0m  
+[306]   [32m+[39m each positive handler limit is retained independently [2m915ms[0m  
+[306]   [32m+[39m explicit overrides replace handler limits even at default values [2m889ms[0m  
+[306]   [32m+[39m positive JDK properties do not replace positive handler limits [2m1903ms[0m  
+[306]   [32m+[39m FileCache preserves handler limits across redirects and recovery [2m2086ms[0m  
+[306]   [32m+[39m FileCache explicit overrides replace handler limits [2m1456ms[0m  
+[306]   [32m+[39m update HEAD preserves existing handler limits [2m2002ms[0m  
+[306]   [32m+[39m same-file watcher HEAD preserves existing handler limits [2m1990ms[0m  
+[306] - coursier.cache.DownloadResponseFramingTests [2m869ms[0m
+[306]   [32m+[39m valid mixed case range unit completes the artifact [2m25ms[0m  
+[306]   [32m+[39m unsolicited 304 cannot publish an empty artifact [2m16ms[0m  
+[306]   [32m+[39m cut off chunked response removes temporary bytes [2m20ms[0m  
+[306]   [32m+[39m cut off gzip response removes temporary bytes [2m15ms[0m  
+[306]   [32m+[39m short other encoded response cannot publish partial bytes [2m15ms[0m  
+[306]   [32m+[39m correct mixed case gzip decodes the body [2m9ms[0m  
+[306]   [32m+[39m chunked range obeys its content range without content length [2m11ms[0m  
+[306]   [32m+[39m short chunked range cannot publish a partial artifact [2m11ms[0m  
+[306]   [32m+[39m empty close delimited response is a valid empty artifact [2m14ms[0m  
+[306]   [32m+[39m correct deflate body decodes without comparing decoded and wire lengths [2m10ms[0m  
+[306]   [32m+[39m concurrent callers never publish the same short artifact [2m53ms[0m  
+[306]   [32m+[39m concurrent callers share one correct artifact download [2m49ms[0m  
+[306]   [32m+[39m HEAD metadata length does not require response bytes [2m11ms[0m  
+[306]   [32m+[39m chunked range must consume the closing chunk before publishing [2m12ms[0m  
+[306]   [32m+[39m chunked range rejects data beyond its stated range [2m11ms[0m  
+[306]   [32m+[39m range data stays temporary until the closing chunk arrives [2m13ms[0m  
+[306]   [32m+[39m no body status with a saved prefix is rejected and cleaned [2m31ms[0m  
+[306]   [32m+[39m empty content encoding means an unencoded body [2m17ms[0m  
+[306]   [32m+[39m empty list elements do not change identity encoding [2m10ms[0m  
+[306]   [32m+[39m empty list elements do not allow unknown encodings [2m9ms[0m  
+[306]   [32m+[39m only empty encoding list elements mean an unencoded body [2m51ms[0m  
+[306]   [32m+[39m empty list elements preserve compressed decoding [2m36ms[0m  
+[306]   [32m+[39m empty encoding list elements preserve length validation [2m21ms[0m  
+[306]   [32m+[39m empty encoding list elements preserve saved prefix handling [2m18ms[0m  
+[306]   [32m+[39m empty list elements preserve encoded resume rejection [2m7ms[0m  
+[306]   [32m+[39m unknown encodings cannot publish response bytes [2m26ms[0m  
+[306]   [32m+[39m mixed case deflate is decoded [2m15ms[0m  
+[306]   [32m+[39m chunked gzip validates the closing chunk after its trailer [2m30ms[0m  
+[306]   [32m+[39m valid chunked gzip is decoded through the closing chunk [2m18ms[0m  
+[306]   [32m+[39m complete framing cannot hide an incomplete gzip trailer [2m14ms[0m  
+[306]   [32m+[39m invalid gzip header removes a saved temporary prefix [2m11ms[0m  
+[306]   [32m+[39m encoded resume cannot append decoded bytes to an earlier representation [2m10ms[0m  
+[306]   [32m+[39m gzip decoder completion still checks the declared response length [2m14ms[0m  
+[306]   [32m+[39m deflate decoder completion still checks the declared response length [2m9ms[0m  
+[306]   [32m+[39m chunked deflate validates the closing chunk after decoding [2m11ms[0m  
+[306]   [32m+[39m valid chunked deflate is decoded through the closing chunk [2m13ms[0m  
+[306]   [32m+[39m mixed case stacked content codings decode in reverse order [2m20ms[0m  
+[306]   [32m+[39m corrupt gzip trailer cannot publish decoded data [2m11ms[0m  
+[306]   [32m+[39m corrupt deflate checksum cannot publish decoded data [2m8ms[0m  
+[306]   [32m+[39m gzip members in separate chunks all decode before publication [2m18ms[0m  
+[306]   [32m+[39m empty encoded body with one byte buffer still validates its trailer [2m12ms[0m  
+[306]   [32m+[39m body bearing successful statuses retain their complete artifact bytes [2m46ms[0m  
+[306]   [32m+[39m encoded download output error is not reported as a coding error [2m8ms[0m  
+[306]   [32m+[39m HTTP error responses retain their complete original download error [2m14ms[0m  
+[306]   [32m+[39m close delimited response reports progress before its next body fragment [2m13ms[0m  
+[306]   [32m+[39m unfollowed redirects retain their complete response body [2m53ms[0m  
+[306] - coursier.cache.DownloadLengthIntegrityTests [2m611ms[0m
+[306]   [32m+[39m zero buffer size is rejected before creating a temporary file [2m15ms[0m  
+[306]   [32m+[39m negative buffer size is rejected before creating a temporary file [2m15ms[0m  
+[306]   [32m+[39m short fixed-length response does not publish a partial artifact [2m12ms[0m  
+[306]   [32m+[39m empty body with positive fixed length is an incomplete response [2m10ms[0m  
+[306]   [32m+[39m short fixed-length response counts bytes across multiple reads [2m11ms[0m  
+[306]   [32m+[39m partial body remains temporary until the connection reaches EOF [2m11ms[0m  
+[306]   [32m+[39m exact fixed-length response publishes all bytes [2m13ms[0m  
+[306]   [32m+[39m zero length response ignores trailing bytes [2m19ms[0m  
+[306]   [32m+[39m fragmented fixed-length response does not expose bytes after its length [2m13ms[0m  
+[306]   [32m+[39m two byte buffer stays within the framed length after a fragmented read [2m11ms[0m  
+[306]   [32m+[39m close-delimited response reads through connection close [2m15ms[0m  
+[306]   [32m+[39m chunked framing takes precedence over a conflicting content length [2m24ms[0m  
+[306]   [32m+[39m gzip known length decodes fully with bounded progress increments [2m17ms[0m  
+[306]   [32m+[39m mixed case identity encoding is accepted [2m11ms[0m  
+[306]   [32m+[39m mixed case identity encoding still enforces a short length [2m52ms[0m  
+[306]   [32m+[39m negative content length is rejected [2m15ms[0m  
+[306]   [32m+[39m non-decimal content length is rejected [2m11ms[0m  
+[306]   [32m+[39m overflowing content length is rejected [2m15ms[0m  
+[306]   [32m+[39m empty content length is rejected [2m7ms[0m  
+[306]   [32m+[39m content length at Int max reports the received byte count [2m14ms[0m  
+[306]   [32m+[39m content length above Int max reports the received byte count [2m25ms[0m  
+[306]   [32m+[39m five gigabyte content length reports the received byte count [2m11ms[0m  
+[306]   [32m+[39m Long max content length reports the received byte count [2m13ms[0m  
+[306]   [32m+[39m redirect body length does not replace the final response length [2m16ms[0m  
+[306]   [32m+[39m short final response after redirect reports the original artifact URL [2m9ms[0m  
+[306]   [32m+[39m valid range response resumes the existing prefix [2m7ms[0m  
+[306]   [32m+[39m valid range response can frame the suffix without content length [2m7ms[0m  
+[306]   [32m+[39m range response with an incorrect start is rejected without restarting [2m10ms[0m  
+[306]   [32m+[39m range response without content range is rejected [2m16ms[0m  
+[306]   [32m+[39m malformed content range is rejected with its exact value [2m16ms[0m  
+[306]   [32m+[39m range end mismatch is rejected [2m12ms[0m  
+[306]   [32m+[39m range total mismatch is rejected [2m7ms[0m  
+[306]   [32m+[39m unknown range total is rejected [2m8ms[0m  
+[306]   [32m+[39m range ending at or beyond the total is rejected [2m18ms[0m  
+[306]   [32m+[39m overflowing range start is rejected [2m9ms[0m  
+[306]   [32m+[39m overflowing range end is rejected [2m11ms[0m  
+[306]   [32m+[39m overflowing range total is rejected [2m7ms[0m  
+[306]   [32m+[39m content length conflicting with range is rejected [2m9ms[0m  
+[306]   [32m+[39m unsolicited range response must start at byte zero [2m9ms[0m  
+[306]   [32m+[39m range response from byte zero can satisfy a full download [2m14ms[0m  
+[306]   [32m+[39m server ignoring range with a full response replaces the prefix [2m24ms[0m  
+[306]   [32m+[39m short range response with content length removes its temporary file [2m27ms[0m  
+[306]   [32m+[39m short range response uses content range length when content length is absent [2m15ms[0m  
+[306] - coursier.cache.DownloadInactivityTests [2m60144ms[0m
+[306]   [32m+[39m a repository that stops sending releases the download and allows recovery [2m60144ms[0m  
+[306] - coursier.cache.DownloadEncodingIntegrityTests [2m1740ms[0m
+[306]   [32m+[39m large gzip body streams into the cache before the remainder arrives [2m213ms[0m  
+[306]   [32m+[39m large deflate body streams into the cache before the remainder arrives [2m190ms[0m  
+[306]   [32m+[39m large multi-member gzip streams inside a later member before the remainder arrives [2m176ms[0m  
+[306]   [32m+[39m repeated encoding fields decode every layer in field order [2m27ms[0m  
+[306]   [32m+[39m a later identity field cannot hide an unsupported encoding [2m19ms[0m  
+[306]   [32m+[39m a truncated later gzip member cannot publish earlier members [2m338ms[0m  
+[306]   [32m+[39m gzip reports decoded progress before the next compressed fragment [2m18ms[0m  
+[306]   [32m+[39m inner deflate EOF cannot hide a corrupt outer gzip trailer [2m15ms[0m  
+[306]   [32m+[39m inner deflate EOF cannot hide an incomplete outer gzip trailer [2m15ms[0m  
+[306]   [32m+[39m repeated mixed encoding fields preserve order and empty list members [2m9ms[0m  
+[306]   [32m+[39m unknown repeated encoding fields reject even beside blank fields [2m35ms[0m  
+[306]   [32m+[39m repeated encoding fields cannot append to a decoded saved prefix [2m7ms[0m  
+[306]   [32m+[39m complete gzip members including empty members decode with one byte buffers [2m21ms[0m  
+[306]   [32m+[39m each member checks both its checksum and uncompressed size [2m31ms[0m  
+[306]   [32m+[39m gzip optional headers and their checksum are verified on later members [2m437ms[0m  
+[306]   [32m+[39m all nested layers complete with default and one byte buffers [2m148ms[0m  
+[306]   [32m+[39m deflate EOF rejects additional outer output rather than discarding it [2m16ms[0m  
+[306]   [32m+[39m deflate cannot complete while a preset dictionary is still required [2m9ms[0m  
+[306]   [32m+[39m gzip rejects trailing bytes that are not another complete member [2m16ms[0m  
+[306] - coursier.cache.DownloadBufferCostTests [2m8924ms[0m
+[306]   [32m+[39m small bodies do not initialize the buffer element by element [2m8924ms[0m  
+[306] - coursier.cache.DownloadBufferCapacityTests [2m534ms[0m
+[306]   [32m+[39m known tiny response does not request an oversized transfer buffer [2m32ms[0m  
+[306]   [32m+[39m known 199 byte POM uses its response length [2m14ms[0m  
+[306]   [32m+[39m known one byte response uses a one byte buffer [2m14ms[0m  
+[306]   [32m+[39m identity response uses its uncompressed length [2m27ms[0m  
+[306]   [32m+[39m mixed case identity response uses its uncompressed length [2m16ms[0m  
+[306]   [32m+[39m deflate content encoding retains the default maximum [2m44ms[0m  
+[306]   [32m+[39m known responses at the default boundary stay bounded [2m131ms[0m  
+[306]   [32m+[39m known empty response keeps read buffers at one byte or less [2m12ms[0m  
+[306]   [32m+[39m known empty response requests zero bytes from the response stream [2m20ms[0m  
+[306]   [32m+[39m known body larger than configured maximum uses at most that maximum [2m27ms[0m  
+[306]   [32m+[39m unknown chunked response retains the default maximum [2m86ms[0m  
+[306]   [32m+[39m unknown identity response retains the default maximum [2m47ms[0m  
+[306]   [32m+[39m gzip response with known encoded length returns all decoded bytes [2m31ms[0m  
+[306]   [32m+[39m partial response resumes from the persisted prefix with a bounded read buffer [2m33ms[0m  
+[306] - coursier.cache.DigestBasedCacheTests [2m1740ms[0m
+[306]   [32m+[39m simple [2m1740ms[0m  
+[306] - coursier.cache.ConnectionInactivitySettingsTests [2m7517ms[0m
+[306]   [32m+[39m connections have finite default socket limits [2m1117ms[0m  
+[306]   [32m+[39m positive existing JDK limits remain the default socket limits [2m1813ms[0m  
+[306]   [32m+[39m existing hexadecimal and octal JDK limits keep their values [2m1850ms[0m  
+[306]   [32m+[39m invalid existing JDK limits use finite default socket limits [2m2660ms[0m  
+[306]   [32m+[39m connection constructors and copies preserve positive limits without IO [2m3ms[0m  
+[306]   [32m+[39m connection constructors and copies reject non-positive limits [2m6ms[0m  
+[306]   [32m+[39m FileCache constructors and copies preserve positive limits as settings only [2m7ms[0m  
+[306]   [32m+[39m FileCache constructors and copies reject non-positive limits immediately [2m61ms[0m  
+[306] - coursier.cache.ConfiguredInactivityTests [2m12673ms[0m
+[306]   [32m+[39m configured limits bound direct response headers [2m2415ms[0m  
+[306]   [32m+[39m configured limits bound a direct partial body [2m2029ms[0m  
+[306]   [32m+[39m configured limits reach redirected response headers [2m2083ms[0m  
+[306]   [32m+[39m configured limits reach a redirected partial body [2m2112ms[0m  
+[306]   [32m+[39m body progress permits a transfer longer than one inactivity interval [2m4034ms[0m  
+[306] 
+[306] Tests: 276, Passed: 276, Failed: 0
+[306/306] ============================= cache.jvm[2.13.16].test ============================= 367s

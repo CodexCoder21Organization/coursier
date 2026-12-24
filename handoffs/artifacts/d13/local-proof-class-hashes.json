@@ -1,0 +1,13 @@
+{
+  "coursier/cache/FileCache.class": "a71692ef998213be4f44eba0d80ff71ab23d2302ee7ab0620e9408db2e095545",
+  "coursier/cache/internal/Downloader$$anonfun$2.class": "10ec749eba042b6283862637dee5965d5a8be875c6e030637e75a7e2e385075c",
+  "coursier/cache/internal/Downloader$$anonfun$coursier$cache$internal$Downloader$$downloading$1.class": "5e8ec5970476ca14130a3b81851ed0d771c1e8ef81eb2394adfd81fd9773fd39",
+  "coursier/cache/internal/Downloader$.class": "ca908bceffab366988aadc4149db5337a136258853c7da589668cc74f24199a1",
+  "coursier/cache/internal/Downloader$Blocking$$anonfun$1.class": "b4d78dba9f8546ef8486ef943a37a5c0fc18bfa62207bb237d74e64d68880ef8",
+  "coursier/cache/internal/Downloader$Blocking$.class": "f5e5d3cf111eccf99b084e317f7c302bdf44c909adf3e4b03034b9fd1677694d",
+  "coursier/cache/internal/Downloader$DecodingInputStream.class": "a5ab2659819561b4cf26a3eeb6e025874d2f06f5e6b7a95e2dea87949336e12d",
+  "coursier/cache/internal/Downloader$DeflateInputStream.class": "e62b235fe54b0589573ce150a464af4bd255d4f768002984d3f4ec599be6c266",
+  "coursier/cache/internal/Downloader$IncompleteResponse.class": "90149233a4dad96248d34e466a67658581ac37c17cc9ed51027adbb96d5f6d4f",
+  "coursier/cache/internal/Downloader$ResponseInputStream.class": "55b3f53935b69d746a9f82767714191bf3c4658880c0dff6799a925115157ce3",
+  "coursier/cache/internal/Downloader$UnknownProtocol$.class": "ab6c940a26fb3197eae4c71c71a499cb724244d6632f0ebd13c7289427d5b1ba"
+}

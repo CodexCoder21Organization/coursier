@@ -1,0 +1,173 @@
+=============== cache.jvm[2.13.16].test.testOnly...he.IncompleteDownloadRetryTests ===============
+[mill-build/build.mill-61/65] compile
+[mill-build/build.mill-61] [info] compiling 1 Scala source to /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/out/mill-build/mill-build/compile.dest/classes ...
+[mill-build/build.mill-61] [info] done compiling
+[build.mill-61/65] compile
+[build.mill-61] [info] compiling 41 Scala sources to /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/out/mill-build/compile.dest/classes ...
+[61/65] =============== cache.jvm[2.13.16].test.te...ompleteDownloadRetryTests =============== 60s
+[build.mill-61] compile 22s
+[build.mill-61] [warn] /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/mill-build/src/coursierbuild/Shading.scala:83:39: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill-61] [warn]   def manifest: T[JarManifest] = Task {
+[build.mill-61] [warn]                                       ^
+[build.mill-61] [warn] /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/mill-build/src/coursierbuild/Workers.scala:18:29: constructor URL in class URL is deprecated (since 20)
+[build.mill-61] [warn]       val url0            = new java.net.URL(s"$url/health-check")
+[build.mill-61] [warn]                             ^
+[build.mill-61] [warn] /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/mill-build/src/coursierbuild/Workers.scala:90:29: constructor URL in class URL is deprecated (since 20)
+[build.mill-61] [warn]       val url0            = new java.net.URL(s"$url/com/abc/test/0.1/test-0.1.pom.sha1")
+[build.mill-61] [warn]                             ^
+[build.mill-61] [warn] /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/build.mill:846:23: class JarManifest in package api is deprecated (since Mill 0.12.10): Use mill.uitl.JarManifest instead
+[build.mill-61] [warn]   def manifest = Task {
+[build.mill-61] [warn]                       ^
+[build.mill-61] [warn] four warnings found
+[build.mill-61] [info] done compiling
+[095/306] util.jvm[2.13.16].javacSystemJvm
+[095] Downloading https://github.com/coursier/jvm-index/raw/master/index.json
+[095] Downloaded https://github.com/coursier/jvm-index/raw/master/index.json
+[095/306] =============== cache.jvm[2.13.16].test....mpleteDownloadRetryTests =============== 120s
+[095] util.jvm[2.13.16].javacSystemJvm 8s
+[095] Downloading https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[095] Still downloading:
+[095] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (8.82 %, 9059991 / 102672241)
+[095] 
+[095] Still downloading:
+[095] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (21.00 %, 21558700 / 102672241)
+[095] 
+[095] Still downloading:
+[095] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (51.78 %, 53163232 / 102672241)
+[095] 
+[095] Still downloading:
+[095] https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz (91.19 %, 93630918 / 102672241)
+[095] 
+[095] Downloaded https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u514b01.tar.gz
+[079/306] mill.scalalib.ZincWorkerModule.worker
+[079] Compiling compiler interface...
+[112/306] util.jvm[2.13.16].compile
+[112] [info] compiling 16 Scala sources to /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/out/util/jvm/2.13.16/compile.dest/classes ...
+[112/306] =============== cache.jvm[2.13.16].test....mpleteDownloadRetryTests =============== 180s
+[112] util.jvm[2.13.16].compile 28s
+[112] [info] done compiling
+[137/306] paths.compile
+[137] [info] compiling 5 Java sources to /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/out/paths/compile.dest/classes ...
+[137] [warn] source value 8 is obsolete and will be removed in a future release
+[137] [warn] target value 8 is obsolete and will be removed in a future release
+[137] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[137] [info] done compiling
+[162/306] cache-util.compile
+[162] [info] compiling 1 Java source to /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/out/cache-util/compile.dest/classes ...
+[162] [warn] source value 8 is obsolete and will be removed in a future release
+[162] [warn] target value 8 is obsolete and will be removed in a future release
+[162] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[162] [info] done compiling
+[202/306] cache.jvm[2.13.16].compile
+[202] [info] compiling 43 Scala sources and 1 Java source to /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/out/cache/jvm/2.13.16/compile.dest/classes ...
+[202/306] =============== cache.jvm[2.13.16].test....mpleteDownloadRetryTests =============== 240s
+[202] cache.jvm[2.13.16].compile 21s
+[202] [warn] source value 8 is obsolete and will be removed in a future release
+[202] [warn] target value 8 is obsolete and will be removed in a future release
+[202] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[202] [info] done compiling
+[260/306] custom-protocol-for-test.compile
+[260] [info] compiling 1 Scala source to /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/out/custom-protocol-for-test/compile.dest/classes ...
+[260] [info] done compiling
+[290/306] cache.jvm[2.13.16].test.compile
+[290] [info] compiling 29 Scala sources and 7 Java sources to /tmp/claude-501/s/962001540825/scratchpad/lanes/d13/workspace/coursier/out/cache/jvm/2.13.16/test/compile.dest/classes ...
+[290] [warn] source value 8 is obsolete and will be removed in a future release
+[290] [warn] target value 8 is obsolete and will be removed in a future release
+[290] [warn] To suppress warnings about obsolete options, use -Xlint:-options.
+[290] [info] done compiling
+[306/306] cache.jvm[2.13.16].test.testOnly
+[306] -------------------------------- Running Tests --------------------------------
+[306] X coursier.cache.IncompleteDownloadRetryTests.short once 886ms 
+[306]   utest.AssertionError: assert(first == Right(body.toSeq))
+[306]   first: Either[ArtifactError, Seq[Byte]] = Left(
+[306]     value = coursier.cache.ArtifactError$DownloadError: download error: Incomplete response from http://127.0.0.1:46829/artifact: expected 17 bytes, received 4 bytes
+[306]   )
+[306]   body: Array[Byte] = Array(99, 111, 109, 112, 108, 101, 116, 101, 32, 97, 114, 116, 105, 102, 97, 99, 116)
+[306]   first != Right(body.toSeq):
+[306]   - Left(
+[306]   -   value = coursier.cache.ArtifactError$DownloadError: download error: Incomplete response from http://127.0.0.1:46829/artifact: expected 17 bytes, received 4 bytes
+[306]   + Right(
+[306]   +   value = ArraySeq(99, 111, 109, 112, 108, 101, 116, 101, 32, 97, 114, 116, 105, 102, 97, 99, 116)
+[306]     )
+[306]     utest.asserts.Asserts$.assertImpl(Asserts.scala:30)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.scenario(IncompleteDownloadRetryTests.scala:117)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.$anonfun$tests$2(IncompleteDownloadRetryTests.scala:139)
+[306] X coursier.cache.IncompleteDownloadRetryTests.zero bytes once 138ms 
+[306]   utest.AssertionError: assert(first == Right(body.toSeq))
+[306]   first: Either[ArtifactError, Seq[Byte]] = Left(
+[306]     value = coursier.cache.ArtifactError$DownloadError: download error: Incomplete response from http://127.0.0.1:37421/artifact: expected 17 bytes, received 0 bytes
+[306]   )
+[306]   body: Array[Byte] = Array(99, 111, 109, 112, 108, 101, 116, 101, 32, 97, 114, 116, 105, 102, 97, 99, 116)
+[306]   first != Right(body.toSeq):
+[306]   - Left(
+[306]   -   value = coursier.cache.ArtifactError$DownloadError: download error: Incomplete response from http://127.0.0.1:37421/artifact: expected 17 bytes, received 0 bytes
+[306]   + Right(
+[306]   +   value = ArraySeq(99, 111, 109, 112, 108, 101, 116, 101, 32, 97, 114, 116, 105, 102, 97, 99, 116)
+[306]     )
+[306]     utest.asserts.Asserts$.assertImpl(Asserts.scala:30)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.scenario(IncompleteDownloadRetryTests.scala:117)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.$anonfun$tests$3(IncompleteDownloadRetryTests.scala:140)
+[306] X coursier.cache.IncompleteDownloadRetryTests.one byte short once 43ms 
+[306]   utest.AssertionError: assert(first == Right(body.toSeq))
+[306]   first: Either[ArtifactError, Seq[Byte]] = Left(
+[306]     value = coursier.cache.ArtifactError$DownloadError: download error: Incomplete response from http://127.0.0.1:42665/artifact: expected 17 bytes, received 16 bytes
+[306]   )
+[306]   body: Array[Byte] = Array(99, 111, 109, 112, 108, 101, 116, 101, 32, 97, 114, 116, 105, 102, 97, 99, 116)
+[306]   first != Right(body.toSeq):
+[306]   - Left(
+[306]   -   value = coursier.cache.ArtifactError$DownloadError: download error: Incomplete response from http://127.0.0.1:42665/artifact: expected 17 bytes, received 16 bytes
+[306]   + Right(
+[306]   +   value = ArraySeq(99, 111, 109, 112, 108, 101, 116, 101, 32, 97, 114, 116, 105, 102, 97, 99, 116)
+[306]     )
+[306]     utest.asserts.Asserts$.assertImpl(Asserts.scala:30)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.scenario(IncompleteDownloadRetryTests.scala:117)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.$anonfun$tests$4(IncompleteDownloadRetryTests.scala:141)
+[306] X coursier.cache.IncompleteDownloadRetryTests.always short and later recovery 30ms 
+[306]   utest.AssertionError: assert(requests.get() == attempts)
+[306]   requests: AtomicInteger = 1
+[306]   attempts: Int = 5
+[306]   requests.get() != attempts:
+[306]   - 1
+[306]   + 5
+[306]     utest.asserts.Asserts$.assertImpl(Asserts.scala:30)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.scenario(IncompleteDownloadRetryTests.scala:104)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.$anonfun$tests$5(IncompleteDownloadRetryTests.scala:142)
+[306] X coursier.cache.IncompleteDownloadRetryTests.explicit retry budget 31ms 
+[306]   utest.AssertionError: assert(requests.get() == attempts)
+[306]   requests: AtomicInteger = 1
+[306]   attempts: Int = 2
+[306]   requests.get() != attempts:
+[306]   - 1
+[306]   + 2
+[306]     utest.asserts.Asserts$.assertImpl(Asserts.scala:30)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.scenario(IncompleteDownloadRetryTests.scala:104)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.$anonfun$tests$6(IncompleteDownloadRetryTests.scala:143)
+[306] + coursier.cache.IncompleteDownloadRetryTests.disabled retry fails once and can recover 73ms  
+[306] X coursier.cache.IncompleteDownloadRetryTests.short gzip once 50ms 
+[306]   utest.AssertionError: assert(first == Right(body.toSeq))
+[306]   first: Either[ArtifactError, Seq[Byte]] = Left(
+[306]     value = coursier.cache.ArtifactError$DownloadError: download error: Incomplete response from http://127.0.0.1:33651/artifact: expected 37 bytes, received 4 bytes
+[306]   )
+[306]   body: Array[Byte] = Array(99, 111, 109, 112, 108, 101, 116, 101, 32, 97, 114, 116, 105, 102, 97, 99, 116)
+[306]   first != Right(body.toSeq):
+[306]   - Left(
+[306]   -   value = coursier.cache.ArtifactError$DownloadError: download error: Incomplete response from http://127.0.0.1:33651/artifact: expected 37 bytes, received 4 bytes
+[306]   + Right(
+[306]   +   value = ArraySeq(99, 111, 109, 112, 108, 101, 116, 101, 32, 97, 114, 116, 105, 102, 97, 99, 116)
+[306]     )
+[306]     utest.asserts.Asserts$.assertImpl(Asserts.scala:30)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.scenario(IncompleteDownloadRetryTests.scala:117)
+[306]     coursier.cache.IncompleteDownloadRetryTests$.$anonfun$tests$8(IncompleteDownloadRetryTests.scala:147)
+[306] + coursier.cache.IncompleteDownloadRetryTests.403 is not retried 25ms  
+[306] + coursier.cache.IncompleteDownloadRetryTests.404 is not retried 14ms  
+[306] + coursier.cache.IncompleteDownloadRetryTests.leftover prefix and full 200 26ms  
+[306] Tests: 10, Passed: 4, Failed: 6
+[306/306, 1 failed] =============== cache.jvm[2.13.16]....eDownloadRetryTests =============== 277s
+1 tasks failed
+cache.jvm[2.13.16].test.testOnly 6 tests failed: 
+  coursier.cache.IncompleteDownloadRetryTests coursier.cache.IncompleteDownloadRetryTests.short once
+  coursier.cache.IncompleteDownloadRetryTests coursier.cache.IncompleteDownloadRetryTests.zero bytes once
+  coursier.cache.IncompleteDownloadRetryTests coursier.cache.IncompleteDownloadRetryTests.one byte short once
+  coursier.cache.IncompleteDownloadRetryTests coursier.cache.IncompleteDownloadRetryTests.always short and later recovery
+  coursier.cache.IncompleteDownloadRetryTests coursier.cache.IncompleteDownloadRetryTests.explicit retry budget
+  and 1 more ...
