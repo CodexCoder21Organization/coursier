@@ -866,6 +866,11 @@ object Downloader {
 
   private val checksumHeader = Seq("MD5", "SHA1", "SHA256")
 
+  private final class IncompleteResponse(url: String, expected: Long, received: Long)
+      extends Exception(
+        s"Incomplete response from $url: expected $expected bytes, received $received bytes"
+      )
+
   private def contentEncoding(conn: URLConnection): Option[String] = {
     // Indexed fields retain wire order, unlike getHeaderFields and getContentEncoding.
     val values = Iterator.from(0)
@@ -947,10 +952,7 @@ object Downloader {
         if (n < 0) {
           ended = true
           for (expected <- expectedLength if count0 != expected)
-            throw new ArtifactError.DownloadError(
-              s"Incomplete response from $url: expected $expected bytes, received $count0 bytes",
-              None
-            )
+            throw new IncompleteResponse(url, expected, count0)
         }
         else {
           count0 += n
@@ -1025,10 +1027,7 @@ object Downloader {
         val read      = in.read(b, 0, math.min(bufferSize.toLong, remaining).toInt)
         if (read < 0)
           for (expected <- expectedLength)
-            throw new ArtifactError.DownloadError(
-              s"Incomplete response from $url: expected $expected bytes, received $count bytes",
-              None
-            )
+            throw new IncompleteResponse(url, expected, count)
         else {
           out.write(b, 0, read)
           out.flush()
@@ -1048,49 +1047,56 @@ object Downloader {
     f: => Either[ArtifactError, T],
     ifLocked: => Option[Either[ArtifactError, T]]
   ): Either[ArtifactError, T] =
-    retry.retryOpt {
-      try {
-        val res0 = CacheLocks.withDownloadLock(file) {
-          try f
-          catch {
-            case nfe: FileNotFoundException if nfe.getMessage != null =>
-              Left(new ArtifactError.NotFound(nfe.getMessage))
+    try retry.retryOpt {
+        try {
+          val res0 = CacheLocks.withDownloadLock(file) {
+            try f
+            catch {
+              case nfe: FileNotFoundException if nfe.getMessage != null =>
+                Left(new ArtifactError.NotFound(nfe.getMessage))
+            }
           }
+
+          res0.orElse(ifLocked)
         }
+        catch {
+          case error: IncompleteResponse => throw error
 
-        res0.orElse(ifLocked)
+          case NonFatal(e) if throwExceptions =>
+            val ex = new ArtifactError.DownloadError(
+              s"Caught ${e.getClass().getName()}${Option(e.getMessage).fold("")(" (" + _ + ")")} while downloading $url",
+              Some(e)
+            )
+            throw ex
+
+          case UnknownProtocol(e, msg0) =>
+            val docUrl = "https://get-coursier.io/docs/extra.html#extra-protocols"
+
+            val msg = List(
+              s"Caught ${e.getClass.getName} ($msg0) while downloading $url.",
+              s"Visit $docUrl to learn how to handle custom protocols."
+            ).mkString(" ")
+
+            val ex = new ArtifactError.DownloadError(msg, Some(e))
+
+            Some(Left(ex))
+
+          case NonFatal(e) =>
+            val ex = new ArtifactError.DownloadError(
+              s"Caught ${e.getClass().getName()}${Option(e.getMessage).fold("")(" (" + _ + ")")} while downloading $url",
+              Some(e)
+            )
+            Some(Left(ex))
+        }
+      } {
+        case _: IncompleteResponse                        =>
+        case _: AccessDeniedException if Properties.isWin =>
+        case _: javax.net.ssl.SSLException                =>
+        // TODO Allow to log that exception.
       }
-      catch {
-        case NonFatal(e) if throwExceptions =>
-          val ex = new ArtifactError.DownloadError(
-            s"Caught ${e.getClass().getName()}${Option(e.getMessage).fold("")(" (" + _ + ")")} while downloading $url",
-            Some(e)
-          )
-          throw ex
-
-        case UnknownProtocol(e, msg0) =>
-          val docUrl = "https://get-coursier.io/docs/extra.html#extra-protocols"
-
-          val msg = List(
-            s"Caught ${e.getClass.getName} ($msg0) while downloading $url.",
-            s"Visit $docUrl to learn how to handle custom protocols."
-          ).mkString(" ")
-
-          val ex = new ArtifactError.DownloadError(msg, Some(e))
-
-          Some(Left(ex))
-
-        case NonFatal(e) =>
-          val ex = new ArtifactError.DownloadError(
-            s"Caught ${e.getClass().getName()}${Option(e.getMessage).fold("")(" (" + _ + ")")} while downloading $url",
-            Some(e)
-          )
-          Some(Left(ex))
-      }
-    } {
-      case _: AccessDeniedException if Properties.isWin =>
-      case _: javax.net.ssl.SSLException                =>
-      // TODO Allow to log that exception.
+    catch {
+      case error: IncompleteResponse =>
+        Left(new ArtifactError.DownloadError(error.getMessage, None))
     }
 
   private object UnknownProtocol {
