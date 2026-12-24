@@ -28,9 +28,11 @@ response bodies use a buffer no larger than their response length, with a one-by
 minimum for empty bodies. Resumed downloads use the remaining response length;
 unknown-length and encoded bodies retain the configured size.
 
-Uncompressed downloads with a declared length stop at that length and fail if the
-connection ends early. The error includes the artifact URL and expected and received
-byte counts; rejected downloads remove their temporary files and never enter the cache.
+Uncompressed downloads with a declared length stop at that length. A connection that
+ends before its declared response length is retried using the cache's retry count and
+backoff settings. If the attempts are exhausted, the error includes the artifact URL
+and expected and received byte counts; rejected attempts remove their temporary files
+and never enter the cache.
 Malformed lengths are rejected. Chunked transfer framing takes precedence over a
 Content-Length header, and close-delimited responses are read until EOF. Chunked downloads
 validate the closing chunk even when a range count or a decoded body has already completed.
